@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "id": "person:balaam",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "NUM.22.5-24.25",
+    "NUM.22.1-25.18",
+    "NUM.31.8",
+    "NUM.31.16",
+    "JOS.13.22",
+    "2PE.2.15-16",
+    "JUD.1.11",
+    "REV.2.14"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:NUM.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.31"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2PE.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JUD.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Balaam"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Balaam",
+      "summary": "Balaam was a diviner—a person who read signs and omens to determine the future and performed rituals to change future events (see study note on Num 22:5-6; cp. Josh 13:22). He was a diviner for hire, so when Balak, king of Moab, wanted to hire him to curse Israel, he was eager to get started.",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "Balaam was a diviner—a person who read signs and omens to determine the future and performed rituals to change future events (see study note on Num 22:5-6; cp. [Josh 13:22](ref:JOS.13.22)). He was a diviner for hire, so when Balak, king of Moab, wanted to hire him to curse Israel, he was eager to get started. Even when God told him not to go, he hoped God would change his mind because he was very interested in the money ([2 Pet 2:15](ref:2PE.2.15)).\n\nFinally, God allowed Balaam to go, but only if Balaam agreed to say what God told him to say, and only to frustrate Balak’s purposes ([Deut 23:4-5](ref:DEU.23.4-5)). On the road, Balaam’s donkey stopped and refused to move because the angel of the Lord was blocking the way. The donkey could see the angel, but Balaam was blind and foolish. Still, Balaam was smart enough not to curse the Israelites when God told him to bless them, and to Balak’s great frustration, that was all Balaam could do.\n\nRecently, an inscription was found that mentions Balaam son of Beor, a diviner who had visions at night (cp. [Num 22:9-12](ref:NUM.22.9-12), [20](ref:NUM.22.20)). The inscription was written on a plaster wall at Deir ‘Alla, eight miles east of the Jordan River, not far north of where the Hebrews were camped at the time of the Balaam incident. This nonbiblical text, dated 800–750 BC, identifies Balaam as a “seer of the gods” and reports that the gods, whose names in the inscription are similar to Shaddai (“Almighty”; cp. [Num 24:4](ref:NUM.24.4), [16](ref:NUM.24.16)), delivered a message to Balaam and announced judgment upon the world (cp. [Num 24:15-25](ref:NUM.24.15-25)). The inscription provides rare extrabiblical evidence about a Bible character.\n\nWhile Balaam’s character and motives appear somewhat mixed in [Numbers 22–24](ref:NUM.22.1-24.25), chapter [25](ref:NUM.25.1-18) describes how the men of Israel sinned by sleeping with Moabite women and worshiping their gods, which made God angry with his people. While Balaam is not mentioned here, [Numbers 31:16](ref:NUM.31.16) names him as the originator of this plot. After his visions were finished, Balaam apparently remained in Moab and kept working the angles until he found a way to damage Israel and get the money. The Israelites killed him a short time later ([Num 31:8](ref:NUM.31.8)). Balaam became known as a magician with bad motives (see [Deut 23:4-5](ref:DEU.23.4-5); [Josh 13:22](ref:JOS.13.22)), a false teacher who was only interested in pay (see [Neh 13:2](ref:NEH.13.2); [2 Pet 2:15](ref:2PE.2.15); [Jude 1:11](ref:JUD.1.11)), and someone who led Israel into idolatry and immorality ([Num 31:16](ref:NUM.31.16); see [Rev 2:14](ref:REV.2.14)).",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "NUM.22.1-25.18"
+        },
+        {
+          "ref": "NUM.31.8"
+        },
+        {
+          "ref": "NUM.31.16"
+        },
+        {
+          "ref": "JOS.13.22"
+        },
+        {
+          "ref": "2PE.2.15-16"
+        },
+        {
+          "ref": "JUD.1.11"
+        },
+        {
+          "ref": "REV.2.14"
+        }
+      ]
+    }
+  },
+  "order": 23,
+  "book": "NUM"
+}

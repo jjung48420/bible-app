@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "id": "chapter:HEB.10",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "HEB.10"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:HEB"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.40"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JAS.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.110"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.31"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.32"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Hebrews 10"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Hebrews 10",
+      "summary": "These verses quote Ps 40:6-8. Psalm 40 is a hymn of praise to God in which the psalmist confesses his desire to do God’s will. The author of Hebrews understands Christ to be the speaker.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Hebrews 8:1–10:18",
+          "body": "This passage on Jesus’ superior offering argues that his ministry as the heavenly High Priest is superior to that of earthly priests.",
+          "refs": [
+            "HEB.8.1-10.18"
+          ]
+        },
+        {
+          "kind": "context",
+          "heading": "Hebrews 9:1–10:18",
+          "body": "This section argues that Christ’s death, the sacrifice in the new covenant, is superior to the sacrifices in the old covenant. In [9:1-10](ref:HEB.9.1-10), the author describes aspects of worship under the *regulations* of the old covenant (see [Exod 28–29](ref:EXO.28.1-29.46); [Lev 1–10](ref:LEV.1.1-10.20); [16:1–17:16](ref:LEV.16.1-17.16)). In [Heb 9:11–10:18](ref:HEB.9.11-10.18), these regulations are contrasted with Christ’s superior offering.",
+          "refs": [
+            "HEB.9.1-10.18"
+          ]
+        },
+        {
+          "kind": "context",
+          "heading": "Hebrews 9:11–10:18",
+          "body": "The author now contrasts the old system ([9:1-10](ref:HEB.9.1-10)) with the superior sacrifice made by Christ as High Priest: The blood of Christ’s offering was his own blood, not the blood of animals ([9:13-22](ref:HEB.9.13-22); cp. [9:7](ref:HEB.9.7)); Christ’s offering was made in the heavenly Tabernacle, not the earthly one ([9:23-24](ref:HEB.9.23-24); cp. [9:1-5](ref:HEB.9.1-5)); and Christ’s offering, rather than being made continually, was made just one time ([9:25–10:18](ref:HEB.9.25-10.18); cp. [7:27](ref:HEB.7.27); [9:6-7](ref:HEB.9.6-7)).",
+          "refs": [
+            "HEB.9.11-10.18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 10:5-7",
+          "body": "These verses quote [Ps 40:6-8](ref:PSA.40.6-8). [Psalm 40](ref:PSA.40.1-17) is a hymn of praise to God in which the psalmist confesses his desire to do God’s will. The author of Hebrews understands *Christ* to be the speaker.",
+          "refs": [
+            "HEB.10.5-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 10:8-10",
+          "body": "The author follows the flow of thought in the psalm with great precision.\n*First, Christ said, “You did not want animal sacrifices...”:* The author of Hebrews understands this as God’s rejection of the old system of sacrifices.\n*Then he said, “Look, I have come to do your will”:* The author of Hebrews takes this to be Christ’s willingness to be the supreme sacrifice for sins.\nThe author of Hebrews concludes that because of Christ’s sacrifice, God has canceled the first covenant—*God’s will*, as shown by [Ps 40:6-8](ref:PSA.40.6-8), was that Christ would die for sins as a *sacrifice*, and this only had to be done *once for all time*.",
+          "refs": [
+            "HEB.10.8-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 10:11-14",
+          "body": "Christ’s superior offering was decisive, in contrast with the sacrifices made by the priests of the old covenant.",
+          "refs": [
+            "HEB.10.11-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 10:12-13",
+          "body": "Christ’s sacrifice contrasts with that of the earthly high priests in that he *offered himself to God as a*... *sacrifice*, rather than offering animal sacrifices.\nAfter the sacrifice was accomplished, *he sat down in the place of honor* (see [Ps 110:1](ref:PSA.110.1)). Instead of standing daily like the priests of the old covenant ([Heb 10:11](ref:HEB.10.11)), *he waits until his enemies are humbled and made a footstool under his feet* ([Ps 110:1](ref:PSA.110.1)).",
+          "refs": [
+            "HEB.10.12-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 10:15-17",
+          "body": "The author again quotes from [Jer 31:33-34](ref:JER.31.33-34) (see [Heb 8:7-12](ref:HEB.8.7-12)) to support the statement in [10:14](ref:HEB.10.14), that Christ’s one offering under the new covenant has made worshipers perfect forever.\nGod’s *laws* have now been placed *in their hearts* and *on their minds*. This has internalized the believer’s relationship with God.\n*I will never again remember their sins and lawless deeds:* As the author has shown ([9:11–10:14](ref:HEB.9.11-10.14)), the superior sacrifice of Christ has made this new covenant reality possible.",
+          "refs": [
+            "HEB.10.15-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 10:19-25",
+          "body": "The author of Hebrews repeats words and concepts from [4:14-16](ref:HEB.4.14-16) to mark off and summarize the central section ([4:14–10:18](ref:HEB.4.14-10.18)) and to introduce the exhortations that follow, offering a concise statement of the message of Hebrews: The new covenant, established by Jesus’ superior ministry, gives us a superior basis for drawing near to God and for persevering in the Christian life.",
+          "refs": [
+            "HEB.10.19-25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 10:26-31",
+          "body": "The author interjects a strong warning concerning the danger of rejecting God’s Son and his authoritative word. The warning challenges hearers to respond with a commitment to follow Christ.",
+          "refs": [
+            "HEB.10.26-31"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 10:26-27",
+          "body": "*deliberately:* Open rebellion against God’s laws was described as “sinning with a high hand” (see study note on Num 15:30-31). Here the author has in mind specifically a rejection of Christ and his work. Christ’s sacrifice for sins has done away with the sacrificial system of the old covenant ([Heb 9:11–10:18](ref:HEB.9.11-10.18)). If a person rejects the Son’s sacrifice, *there is no* other *sacrifice*—nowhere else to go—for forgiveness. A person who rejects Christ can only expect *judgment* as one of God’s *enemies* (cp. [Isa 26:10-11](ref:ISA.26.10-11)).",
+          "refs": [
+            "HEB.10.26-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 10:28-29",
+          "body": "The author argues from lesser to greater (see study note on 9:14). The lesser situation is the old punishment of *death* for a person *who refused to obey the law of Moses* (see [Deut 13:6-11](ref:DEU.13.6-11)). The greater situation concerns those who reject Christ and treat him with contempt.\n*how much worse the punishment:* Eternal damnation is the fate awaiting those who have rejected Christ.\n*The blood of the covenant, which made us holy*, is Christ’s perfect sacrifice ([9:11–10:18](ref:HEB.9.11-10.18)).\n*insulted and disdained the Holy Spirit:* Those who reject the Spirit’s prompting and mercy deny the validity of the Good News and the superiority of Christ and his saving work (cp. [Mark 3:22-30](ref:MRK.3.22-30)).",
+          "refs": [
+            "HEB.10.28-29"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 10:30-31",
+          "body": "*“The* Lord* will judge his own people”:* [Deut 32:36](ref:DEU.32.36); cp. [1 Pet 4:17-18](ref:1PE.4.17-18).\nThat God will pay them back and will judge his own people shows the dreadful circumstances of those who have rejected Christ. Once God moves to judge a person, no one can rescue that person out of God’s hand ([Deut 32:39](ref:DEU.32.39)).",
+          "refs": [
+            "HEB.10.30-31"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 10:32-39",
+          "body": "The harsh warning ([10:26-31](ref:HEB.10.26-31)) is followed by a word of encouragement. The hearers’ own faithfulness in the past is used as a positive example for them to follow now.",
+          "refs": [
+            "HEB.10.32-39"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 10:35-36",
+          "body": "Based on their exemplary faithfulness in the past ([10:32-34](ref:HEB.10.32-34)), the author urges them not to *throw away this confident trust in the Lord*. The word translated confident trust is also used in Hebrews to speak of boldness in entering the presence of God ([4:16](ref:HEB.4.16); [10:19](ref:HEB.10.19); cp. [3:6](ref:HEB.3.6)). Those who remain faithful receive a *great reward* (see [1:14](ref:HEB.1.14); [6:12](ref:HEB.6.12); [9:15](ref:HEB.9.15); [Jas 1:12](ref:JAS.1.12)). *Patient endurance* is the key response needed in the face of persecution, as the author argues in [Heb 10:32–12:17](ref:HEB.10.32-12.17).",
+          "refs": [
+            "HEB.10.35-36"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 10:37-38",
+          "body": "These verses quote [Hab 2:3-4](ref:HAB.2.3-4) to contrast the righteous and the wicked as they face God’s judgment (cp. [Rom 1:17](ref:ROM.1.17); [Gal 3:11](ref:GAL.3.11)).",
+          "refs": [
+            "HEB.10.37-38"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "HEB",
+  "chapter": 10
+}

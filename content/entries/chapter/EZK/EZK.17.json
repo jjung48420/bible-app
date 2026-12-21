@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "id": "chapter:EZK.17",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EZK.17"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EZK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HAG.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Ezekiel 17"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Ezekiel 17",
+      "summary": "This chapter uses a riddle, a form of metaphorical speech that both conceals and reveals. It is also a fable, a story that communicates a moral message about humans by transposing it into the world of plants and animals.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Ezekiel 15:1–19:14",
+          "body": "This section contains a series of eight metaphors, each reiterating from a different angle the certainty of Jerusalem’s forthcoming judgment. The images are of a worthless vine (ch [15](ref:EZK.15.1-8)); a faithless wife (ch [16](ref:EZK.16.1-63)); a vine and two eagles (ch [17](ref:EZK.17.1-24)); sour grapes (ch [18](ref:EZK.18.1-32)); a lion and her cubs (ch [19](ref:EZK.19.1-14)); a sword (ch [21](ref:EZK.21.1-32)); two degenerate sisters (ch [23](ref:EZK.23.1-49)); and a cooking pot (ch [24](ref:EZK.24.1-27)).",
+          "refs": [
+            "EZK.15.1-19.14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 17:1-24",
+          "body": "This chapter uses a *riddle*, a form of metaphorical speech that both conceals and reveals. It is also a fable, a story that communicates a moral message about humans by transposing it into the world of plants and animals. The imaginative context creates a distance between the story and the reality and thus disarms the hearer’s defenses against an unpalatable message.",
+          "refs": [
+            "EZK.17.1-24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 17:3-6",
+          "body": "Babylon was the *city filled with merchants* (see [16:29](ref:EZK.16.29)).",
+          "refs": [
+            "EZK.17.3-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 17:7-9",
+          "body": "There was a second *great eagle* like the first, although not quite so glorious.\nThe fate of the vine was predictable. In seeking to gain more, it would lose what it already had. The second eagle would not do anything for it, and the anger of the first eagle would be justly aroused.",
+          "refs": [
+            "EZK.17.7-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 17:11-18",
+          "body": "The first eagle was Nebuchadnezzar, king of Babylon. The cedar sprig was Jehoiachin, who was carried off to Babylon by Nebuchadnezzar. The replacement that grew into a low vine was Zedekiah, and the second eagle was Egypt, from whom Zedekiah was seeking help in his bid to break free of the Babylonians. The hot east wind of judgment blew from Babylon, uprooting and withering Jerusalem.\nThe image of the eagle that spared no effort in providing for the vine seems to describe God’s care for Israel more than Nebuchadnezzar’s concern for Zedekiah. These connections point us to a fundamental analogy between Zedekiah’s rebellion against his overlord, Nebuchadnezzar, and Israel’s rebellion against the Lord. Zedekiah’s rebellion against the might of the Babylonians was foolish to the point of being suicidal. Even more foolish was Israel’s rebellion against the Lord, the God of heaven and earth.",
+          "refs": [
+            "EZK.17.11-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 17:19-21",
+          "body": "God would punish Israel’s king for *breaking* his *covenant* with *treason* against the Lord who had planted him in the land of promise.\n*I will bring him to Babylon and put him on trial:* See [2 Kgs 25:5-7](ref:2KI.25.5-7).",
+          "refs": [
+            "EZK.17.19-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 17:22-24",
+          "body": "The last part of the chapter turns the fable around. Now the Lord would take *a branch from the... cedar* tree and *plant it on... Israel’s highest mountain*. As elsewhere in the Old Testament, tree imagery stands for the royal line, with a new shoot representing a fresh start (cp. [Isa 11:1](ref:ISA.11.1)). The judgment upon the vine would not end the monarchy after all. God would plant a fresh branch that would grow into a more *majestic cedar* than the first cedar had ever been. Although the present dynasty of kings had reached a dead end in Zedekiah, a new beginning was not only possible but inevitable in God’s time (see [Hag 2:21-23](ref:HAG.2.21-23); [Matt 1:11-16](ref:MAT.1.11-16); [2:1-11](ref:MAT.2.1-11)).\nGod *cuts the tall tree down*, *makes the short tree grow tall*, and *gives the dead tree new life*, enabling *birds of every sort* (representing the nations) to find shelter and shade under its branches. God’s promise of an eternal throne for David would not ultimately be thwarted by the failures of David’s descendants, the kings of Judah. One day, the dynasty of David—in the person of Jesus—would once again be raised up as the source of blessing for all nations.",
+          "refs": [
+            "EZK.17.22-24"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EZK",
+  "chapter": 17
+}

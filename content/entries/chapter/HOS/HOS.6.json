@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "chapter:HOS.6",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "HOS.6"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:HOS"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.136"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:AMO.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MIC.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.18"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Hosea 6"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Hosea 6",
+      "summary": "In response to God’s acts of judgment on Israel, the religious leaders called the people to return to the Lord in repentance and urged everyone to know the Lord. The rains in early spring were essential to the agricultural cycle of the land.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Hosea 6:1-3",
+          "body": "In response to God’s acts of judgment on Israel, the religious leaders called the people to *return to the* Lord in repentance and urged everyone to *know the* Lord.\nThe *rains in early spring* were essential to the agricultural cycle of the land.",
+          "refs": [
+            "HOS.6.1-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hosea 6:7-11",
+          "body": "Hosea traces the way that human rebellion against God began with Adam and spread through the cities of Israel to the land of Judah.",
+          "refs": [
+            "HOS.6.7-11"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "HOS",
+  "chapter": 6
+}

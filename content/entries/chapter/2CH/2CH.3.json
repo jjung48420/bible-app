@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "id": "chapter:2CH.3",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2CH.3"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2CH"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Chronicles 3"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Chronicles 3",
+      "summary": ", 1 Kgs 6:2-10).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 3:1-4",
+          "body": "Although in Chronicles *the Temple* is the central topic of Solomon’s reign, attention to its actual architecture and furnishings is considerably less than that found in Kings (e.g., [1 Kgs 6:2-10](ref:1KI.6.2-10)).",
+          "refs": [
+            "2CH.3.1-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 3:5-7",
+          "body": "The interior of the Temple was finished with costly materials (see [1 Kgs 6:15-18](ref:1KI.6.15-18), [29](ref:1KI.6.29)).",
+          "refs": [
+            "2CH.3.5-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 3:10-13",
+          "body": "The *figures shaped like cherubim* were made of costly wild olive wood and were covered with gold. Similar carvings have been found in Mesopotamia, Syria, and Canaan; such figures were a distinguishing feature of ancient thrones. Cherubim were composite creatures signifying the union of royalty (lion) with the highest powers of strength (bull), speed (eagle), and sagacity (human). Ancient temples found in Phoenicia show the throne of the deity supported by two animals. The sides of ancient Canaanite thrones were commonly shaped as cherubs. The cherubs of Solomon’s Temple were distinct because they were not designed to serve as a human throne. They were attached to the Ark, which was the footstool to God’s throne, with the wings touching in the middle and extending to the walls of the throne room. There was no actual seat to the throne, since none was necessary.",
+          "refs": [
+            "2CH.3.10-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 3:15-16",
+          "body": "The *two pillars* set in the porch of *the Temple* were made of bronze and were ornately decorated (cp. [1 Kgs 7:15-22](ref:1KI.7.15-22)).",
+          "refs": [
+            "2CH.3.15-16"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2CH",
+  "chapter": 3
+}

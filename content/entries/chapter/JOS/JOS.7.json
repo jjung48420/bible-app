@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:JOS.7",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOS.7"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JOS"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.27"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.14"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Joshua 7"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Joshua 7",
+      "summary": "Now that Jericho belonged to Israel, Joshua’s first military problem involved securing a foothold in the hill country. The conquest of Jericho inspired Israel’s confidence and consigned the people of Canaan to discouragement and despair.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Joshua 7:1-26",
+          "body": "Now that Jericho belonged to Israel, Joshua’s first military problem involved securing a foothold in the hill country. The conquest of Jericho inspired Israel’s confidence and consigned the people of Canaan to discouragement and despair. Yet everything hinged on Israel’s obedience to God. One man’s sin and its consequences demonstrate how serious was the command to destroy Jericho (see “Complete Dedication” Theme Note).",
+          "refs": [
+            "JOS.7.1-26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 7:3-4",
+          "body": "God’s provision of victory at Jericho apparently bred complacency and overconfidence; Joshua did not even consult with God before sending a small contingent of troops to Ai.",
+          "refs": [
+            "JOS.7.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 7:8-9",
+          "body": "Joshua’s fears were realistic. All Canaan had thought that Israel was invincible. However, because tiny Ai had defeated Israel, the Canaanites might think it could happen again.\nIf God allowed the wicked to *wipe* his people *off the face of the earth,* the nations would not have a witness that God continues to be involved with his world.\n*your great name:* Cp. [Exod 32:11-12](ref:EXO.32.11-12); [Num 14:13-19](ref:NUM.14.13-19).",
+          "refs": [
+            "JOS.7.8-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 7:10-11",
+          "body": "*Get up!* God’s command was abrupt, stern, and outwardly unsympathetic. For Israel to regain God’s favor, Joshua needed to act swiftly and decisively.",
+          "refs": [
+            "JOS.7.10-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 7:16-18",
+          "body": "Achan might have been *singled out* by use of the Urim and Thummim, a God-given system of sacred lots. These items remained in the care of the high priest, probably in a bag or a pouch (see [Exod 28:30](ref:EXO.28.30); [Num 27:21](ref:NUM.27.21)). They might have been two different-colored objects, perhaps stones or gems. Inquiries were phrased as “yes” or “no” questions.",
+          "refs": [
+            "JOS.7.16-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 7:19-20",
+          "body": "*My son:* This gentle, compassionate form of address reveals Joshua as a caring leader, sorry for this young man trapped by impulsive greed. Although Joshua and Achan both knew that Achan would die for his crime, Joshua entreated him to repent. Achan responded with a full confession.",
+          "refs": [
+            "JOS.7.19-20"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JOS",
+  "chapter": 7
+}

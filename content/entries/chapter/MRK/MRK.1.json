@@ -1,0 +1,499 @@
+{
+  "schema": 1,
+  "id": "chapter:MRK.1",
+  "type": "chapter_overview",
+  "version": 2,
+  "updated": "2026-12-21",
+  "book": "MRK",
+  "chapter": 1,
+  "refs": [
+    "MRK.1"
+  ],
+  "tags": [
+    "kingdom-of-god",
+    "baptism",
+    "discipleship",
+    "authority",
+    "messiah",
+    "new-testament"
+  ],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:MRK"
+    },
+    {
+      "type": "quotes",
+      "target": "chapter:ISA.40",
+      "note": {
+        "ko": "광야에서 주의 길을 예비하라는 예언",
+        "en": "The prophecy of preparing the Lord’s way in the wilderness"
+      }
+    },
+    {
+      "type": "quotes",
+      "target": "chapter:MAL.3",
+      "note": {
+        "ko": "길을 예비할 사자를 보내리라는 예언",
+        "en": "The promise of a messenger sent to prepare the way"
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAL.4",
+      "note": {
+        "ko": "마지막 때에 다시 올 엘리야",
+        "en": "Elijah expected to return in the last days"
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.1",
+      "note": {
+        "ko": "털옷과 가죽띠를 띤 엘리야의 모습",
+        "en": "Elijah’s hair garment and leather belt"
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.13",
+      "note": {
+        "ko": "문둥병자를 부정하다고 하여 격리한 규례",
+        "en": "The law isolating those with skin disease as unclean"
+      }
+    },
+    {
+      "type": "parallel",
+      "target": "chapter:MAT.3",
+      "note": {
+        "ko": "요한의 사역과 예수의 세례",
+        "en": "John’s ministry and Jesus’ baptism"
+      }
+    },
+    {
+      "type": "parallel",
+      "target": "chapter:LUK.3",
+      "note": {
+        "ko": "요한의 사역과 예수의 세례",
+        "en": "John’s ministry and Jesus’ baptism"
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.1",
+      "note": {
+        "ko": "갈릴리 바닷가의 부르심 이전에 있었던 첫 만남",
+        "en": "An earlier encounter before the call by the lake"
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.15",
+      "note": {
+        "ko": "갈라진 하늘과 찢어진 휘장, 하나님의 아들이라는 백부장의 고백",
+        "en": "Torn heavens and torn curtain; the centurion’s confession"
+      }
+    },
+    {
+      "type": "mentions",
+      "target": "person:john-the-baptist"
+    },
+    {
+      "type": "mentions",
+      "target": "person:simon-peter"
+    },
+    {
+      "type": "mentions",
+      "target": "person:james-son-of-zebedee"
+    },
+    {
+      "type": "mentions",
+      "target": "person:john-son-of-zebedee"
+    },
+    {
+      "type": "related",
+      "target": "person:john-mark",
+      "note": {
+        "ko": "전통적으로 이 복음서의 저자로 여겨지는 인물",
+        "en": "Traditionally regarded as the author of this Gospel"
+      }
+    },
+    {
+      "type": "related",
+      "target": "concept:coming-of-god-s-kingdom"
+    },
+    {
+      "type": "related",
+      "target": "concept:secret-of-the-messiah"
+    },
+    {
+      "type": "related",
+      "target": "concept:following-jesus"
+    },
+    {
+      "type": "related",
+      "target": "concept:messiah"
+    },
+    {
+      "type": "related",
+      "target": "concept:clean-unclean-and-holy"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Introduction to Mark: Setting",
+      "supports": "church tradition that Mark wrote in Rome after Peter’s martyrdom (mid-60s AD)"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Introduction to Mark: Author",
+      "supports": "Papias via Eusebius; unanimous early attribution to John Mark"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Introduction to Mark: Audience",
+      "supports": "written for the church in Rome according to tradition; Gentile readers"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Introduction to Mark: Meaning and Message",
+      "supports": "witnesses to Jesus as Son of God, incl. the centurion (15:39)"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 1:1",
+      "supports": "Messiah/Christ = anointed; Son of God"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 1:2-3",
+      "supports": "composite quotation of Mal 3:1 and Isa 40:3 under Isaiah’s name"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 1:4",
+      "supports": "wilderness near the Jordan; origin of John’s baptism unclear; Qumran comparison"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 1:5",
+      "supports": "belief that there had been no prophet for over 400 years; Elijah expectation"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 1:6",
+      "supports": "Elijah’s clothing; locusts permitted as food"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 1:10",
+      "supports": "same verb for the heavens splitting and the curtain in 15:38"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 1:12-13",
+      "supports": "forty days recall Israel’s forty years; victory over Satan behind later exorcisms"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 1:14-15",
+      "supports": "summary introducing 1:14–3:6"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 1:15",
+      "supports": "Kingdom not tied to territory; meaning of repent and believe"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 1:17",
+      "supports": "following as Mark’s picture of discipleship"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 1:16-20",
+      "supports": "earlier encounter in John 1:35-42"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 1:21",
+      "supports": "invited to teach in the synagogue"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 1:22",
+      "supports": "scribes as professional scholars of the law, associated with the Pharisees; authority by citation"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 1:25",
+      "supports": "authority without magic words; the messianic secret"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 1:32-34",
+      "supports": "healings after sunset following the Sabbath"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 1:33",
+      "supports": "growing popularity contrasted with growing rejection in 2:1–3:6"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 1:38-39",
+      "supports": "size of Galilee; ruled by Herod Antipas"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 1:40",
+      "supports": "leprosy as various skin diseases; unclean and ostracized"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 1:41",
+      "supports": "touching the leper reflects the new order of the Kingdom"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 1:43-45",
+      "supports": "showing himself to the priest as public testimony"
+    },
+    {
+      "source": "bible-text",
+      "locator": "MRK.1"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Mark 1"
+    }
+  ],
+  "review": {
+    "status": "needs_review",
+    "flags": [
+      "ai_generated"
+    ]
+  },
+  "text": {
+    "ko": {
+      "origin": "authored",
+      "title": "예수는 누구인가에 대한 첫 대답",
+      "summary": "마가는 예수의 탄생 이야기 없이 곧장 광야의 세례 요한에서 시작한다. 세례와 하늘의 음성, 광야의 시험, 하나님 나라의 선포, 어부들을 부르심, 귀신 축출과 치유가 숨 가쁘게 이어지고, 사람들은 그분의 권세에 놀란다. 이 장면들은 모두 첫 절이 내건 물음, 곧 이 예수가 누구신가에 대한 마가의 첫 대답이다.",
+      "sections": [
+        {
+          "kind": "background",
+          "heading": "누가, 누구를 위해 썼나",
+          "body": "마가복음 본문에는 저자의 이름이 나오지 않는다. 그러나 초대 교회는 한결같이 이 복음서를 마가 요한의 글로 여겼다. 2세기 초 파피아스의 증언은 유세비우스의 교회사에 인용되어 전해지는데, 그에 따르면 마가는 베드로의 통역자로서 베드로가 전한 예수의 말씀과 행적을 기록했다. 전승은 또 베드로가 60년대 중반 로마에서 순교한 뒤 로마 교회의 요청으로 이 글이 쓰였다고 전한다. 유대 관습을 따로 풀어 설명하는 대목(7:3-4)으로 보아, 첫 독자들은 헬라어를 쓰는 이방인 그리스도인이었을 것이다.",
+          "basis": "tradition"
+        },
+        {
+          "kind": "summary",
+          "heading": "숨 가쁜 첫 장의 흐름",
+          "body": "1–13절은 준비 단계다. 세례 요한이 광야에서 회개의 세례를 전하고(본문 표기는 침례), 예수께서 요단 강에서 세례를 받으실 때 하늘이 갈라지고 성령이 비둘기같이 내려오며, 하늘에서 그를 사랑하는 아들로 인정하는 음성이 들린다. 이어 성령이 예수를 광야로 몰아내시고, 예수는 사십 일 동안 사단에게 시험을 받으신다. 14–15절은 예수의 선포를 한 문장으로 요약한다. 그 뒤로 어부 네 사람을 부르심(16–20절), 가버나움 회당에서 더러운 귀신을 쫓아내심(21–28절), 시몬의 장모와 온 동네의 병자를 고치심(29–34절), 새벽 기도 뒤 다른 마을로 떠나심(35–39절), 문둥병자를 깨끗하게 하심(40–45절)이 이어진다. 마가는 곧이라는 말을 거듭 쓰며 이야기를 빠르게 몰아간다.",
+          "basis": "scripture",
+          "refs": [
+            "MRK.1.1-45"
+          ]
+        },
+        {
+          "kind": "people_places",
+          "heading": "광야의 선지자 요한",
+          "body": "요한의 등장은 큰 관심을 불러일으켰다. 당시에는 사백 년 넘게 선지자가 없었다고 널리 믿었기 때문에, 선지자는 이스라엘의 지난 역사나 메시아가 다스릴 미래와 연결된 존재였다. 요한은 옛 선지자들처럼 회개를 외쳤고, 약대털 옷과 가죽띠 차림은 엘리야(왕하 1:8)를 떠올리게 했다. 말라기는 마지막 때에 엘리야가 다시 오리라고 예고했다(말 4:5). 그가 먹은 메뚜기는 율법이 허락한 음식이었다(레 11:20-24). 마가가 이사야의 글이라고 소개한 인용은 실제로 말라기 3:1과 이사야 40:3을 합친 것인데, 가장 대표적인 출처의 이름만 밝히는 유대인의 관행을 따른 것이다. 요한의 세례가 어디서 비롯되었는지는 분명하지 않다. 쿰란 공동체에도 물로 씻는 입문 예식이 있었지만 정기적으로 반복되었고, 요한의 세례는 단 한 번 받는 것이었다.",
+          "basis": "historical",
+          "refs": [
+            "MRK.1.2-8",
+            "MAL.3.1",
+            "ISA.40.3",
+            "2KI.1.8",
+            "MAL.4.5"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "서기관, 회당, 문둥병",
+          "body": "서기관은 율법을 가르치고 필사하며 해석하는 전문 학자로, 주로 바리새인과 연결되어 있었다. 이들은 앞선 서기관들의 말을 인용함으로써 권위를 얻었다. 그래서 다른 권위를 끌어오지 않고 스스로 권세 있게 가르치시는 예수의 모습이 사람들을 놀라게 했다. 예수께서 회당에서 가르치신 것은 이미 교사로 알려져 초청을 받았기 때문으로 보인다. 병자들이 몰려온 때가 해 진 뒤였다는 점도 눈여겨볼 만하다. 그날은 안식일이었고(21절), 많은 사람이 보는 가운데 치유가 이루어진 것은 안식일이 끝난 저녁이었다.\n\n문둥병은 여러 피부병을 두루 가리키는 말이었다. 이 병에 걸린 사람은 부정하다고 여겨져 가족과 사회에서 떨어져 살아야 했다(레 13:45-46). 예수께서 고침 받은 사람에게 제사장에게 가서 몸을 보이라고 하신 것은, 율법이 정한 대로 회복을 공인받고 예물을 드려 공동체 앞에 증거가 되게 하려는 것이었다. 예수의 사역 무대인 갈릴리는 남북 약 65킬로미터, 동서 약 40킬로미터 크기의 지역으로, 당시 헤롯 안디바가 다스렸다.",
+          "basis": "historical",
+          "refs": [
+            "MRK.1.21-22",
+            "MRK.1.32",
+            "MRK.1.40-44",
+            "LEV.13.45-46"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "권세로 드러나는 정체",
+          "body": "마가는 첫 절에서 예수를 그리스도, 하나님의 아들로 소개한다. 그리스도는 히브리어 메시아에 해당하는 헬라어로, 둘 다 기름 부음 받은 자라는 뜻이다. 1장의 사건들은 이 칭호의 의미를 하나씩 보여 준다. 하늘이 갈라진 것은 예수께서 아버지께 나아가는 특별한 길을 가지셨음을 나타내는데, 같은 동사가 15:38에서 성소 휘장이 찢어질 때 다시 쓰인다. 사십 일의 시험은 이스라엘의 광야 사십 년을 떠올리게 한다. 이스라엘은 실패했지만 예수는 이기셨다. 예수께서 소리치거나 주문을 외지 않고 말씀 한마디로 귀신을 내쫓으신 것은 광야에서 거둔 그 승리가 구체적으로 펼쳐지는 장면이다. 귀신들은 그분이 누구인지 알았지만 예수는 그들의 입을 막으셨다. 마가복음 곳곳에 나오는 이른바 메시아 비밀의 첫 장면이다.",
+          "basis": "interpretation",
+          "refs": [
+            "MRK.1.1",
+            "MRK.1.10-13",
+            "MRK.1.23-27",
+            "MRK.1.34"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "하나님 나라와 따름의 부르심",
+          "body": "예수의 선포의 핵심은 하나님 나라가 가까이 왔다는 것이다. 틴데일 주석에 따르면 이 나라는 특정한 영토가 아니라, 예수라는 인격 안에서 시작되어 그를 따르는 사람들에게로 넓어지는 하나님의 다스리심이다. 이에 맞는 응답은 회개, 곧 죄에서 돌이켜 하나님께 자신을 맡기는 것과 복음을 믿는 것이다. 어부들이 그물과 아버지를 두고 곧바로 따른 장면은 마가가 그리는 제자도의 원형이다. 따르라는 부르심은 8:34에서 모든 사람을 향한 부르심으로 다시 울린다. 예수께서 문둥병자에게 손을 대신 것도 같은 맥락에 있다. 부정하다고 밀려난 사람을 만지신 손길은 하나님 나라가 가져온 새 질서를 보여 준다.",
+          "basis": "interpretation",
+          "refs": [
+            "MRK.1.14-20",
+            "MRK.1.41",
+            "MRK.8.34"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "마가복음 전체에서 1장의 자리",
+          "body": "14–15절의 요약은 1:14부터 3:6까지를 여는 안내문 역할을 한다. 1장에서 예수의 인기는 점점 커지지만(33, 37, 45절), 2장부터는 종교 지도자들의 거부가 함께 자라난다. 그런데 예수께서는 인기에 머무르지 않으셨다. 모두가 찾는다는 말을 듣고도 새벽에 기도하신 뒤 전도하러 다른 마을로 떠나셨다(35–38절). 또 1장의 장면들은 복음서의 끝과 짝을 이룬다. 첫 절에서 마가가, 11절에서 하늘의 음성이 예수를 하나님의 아들로 부른 것처럼, 십자가 앞에서는 로마 백부장이 같은 고백을 한다(15:39). 하늘이 갈라지는 장면으로 시작한 이야기가 휘장이 찢어지는 장면으로 이어지는 것이다.",
+          "basis": "interpretation",
+          "refs": [
+            "MRK.1.14-15",
+            "MRK.1.33-38",
+            "MRK.1.45",
+            "MRK.15.38-39"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "함께 읽을 본문",
+          "body": "이사야 40장과 말라기 3장의 예언, 엘리야의 모습(왕하 1:8), 문둥병 규례(레 13장)가 이 장의 배경을 이룬다. 마태복음 3–4장과 누가복음 3–4장도 요한의 사역과 예수의 세례, 광야의 시험을 함께 전한다. 요한복음 1:35-42는 갈릴리 바닷가에서 부르시기 전에 예수와 제자들 사이에 먼저 만남이 있었음을 알려 준다.",
+          "basis": "scripture",
+          "refs": [
+            "ISA.40.3",
+            "MAL.3.1",
+            "MAT.3.1-17",
+            "LUK.3.1-22",
+            "JHN.1.35-42"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "MRK.1.1",
+          "note": "마가복음 전체의 제목이자 주제다. 이 책은 처음부터 끝까지 예수가 누구신지를 말한다."
+        },
+        {
+          "ref": "MRK.1.15",
+          "note": "예수의 선포를 한 문장으로 요약한다. 하나님 나라의 도래와 회개, 믿음이 함께 묶인다."
+        },
+        {
+          "ref": "MRK.1.41",
+          "note": "부정하다고 밀려난 사람에게 손을 대신 장면은 하나님 나라의 새 질서를 보여 준다."
+        }
+      ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "A First Answer: Who Is Jesus?",
+      "summary": "Mark skips Jesus’ birth and starts straight with John the Baptist in the wilderness. Baptism and a voice from heaven, testing in the wilderness, the announcement of God’s Kingdom, the call of fishermen, exorcisms and healings follow at breathless pace, and people are amazed at Jesus’ authority. Every scene is Mark’s first answer to the question his opening line raises: who is this Jesus?",
+      "sections": [
+        {
+          "kind": "background",
+          "heading": "Who wrote it, and for whom",
+          "body": "The Gospel itself does not name its author, but the early church unanimously attributed it to John Mark. Papias, writing in the early second century and quoted in Eusebius’s Church History, said Mark was Peter’s interpreter and wrote down what Peter taught about Jesus’ words and deeds. Tradition adds that the church in Rome asked Mark to write after Peter’s martyrdom there in the mid-60s AD. Because the author explains Jewish customs (7:3-4), the first readers were most likely Greek-speaking Gentile Christians.",
+          "basis": "tradition"
+        },
+        {
+          "kind": "summary",
+          "heading": "The breathless first chapter",
+          "body": "Verses 1–13 prepare the stage. John preaches a baptism of repentance in the wilderness; when Jesus is baptized in the Jordan, the heavens split, the Spirit descends like a dove, and a voice from heaven names him the beloved Son. The Spirit then drives Jesus into the wilderness, where he is tempted by Satan for forty days. Verses 14–15 sum up Jesus’ preaching in one sentence. Then come the call of four fishermen (16–20), an exorcism in the Capernaum synagogue (21–28), the healing of Simon’s mother-in-law and of the whole town’s sick (29–34), prayer at dawn and departure for other villages (35–39), and the cleansing of a leper (40–45). Mark’s repeated word immediately keeps driving the story forward.",
+          "basis": "scripture",
+          "refs": [
+            "MRK.1.1-45"
+          ]
+        },
+        {
+          "kind": "people_places",
+          "heading": "John, the wilderness prophet",
+          "body": "John’s appearance stirred great interest. It was widely believed that there had been no prophet for over four hundred years, so prophets belonged to Israel’s past or to the Messiah’s future. John preached repentance like the old prophets, and his camel-hair clothing and leather belt recalled Elijah (2 Kgs 1:8), whom Malachi said would return in the last days (Mal 4:5). The locusts he ate were permitted by the Law (Lev 11:20-24). The quotation Mark attributes to Isaiah actually combines Malachi 3:1 and Isaiah 40:3, following the Jewish practice of naming only the most prominent source. The origin of John’s baptism is unclear: the Qumran community had a washing rite that was repeated regularly, but John’s baptism was once for all.",
+          "basis": "historical",
+          "refs": [
+            "MRK.1.2-8",
+            "MAL.3.1",
+            "ISA.40.3",
+            "2KI.1.8",
+            "MAL.4.5"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "Scribes, synagogues, and leprosy",
+          "body": "Scribes were professional scholars who taught, copied, and interpreted the law, mostly associated with the Pharisees. Their authority came from quoting earlier scribes, which is why Jesus, teaching with his own authority, amazed people. That he taught in the synagogue suggests he was already known as a teacher and was invited to speak. Note that the crowds of sick people came after sunset: that day was the Sabbath (v. 21), and the public healings took place in the evening once it had ended.\n\nThe word leprosy covered a range of skin diseases. Those affected were considered unclean and were cut off from family and society (Lev 13:45-46). Jesus sent the healed man to the priest so that his cleansing could be certified and the prescribed offering made—a public testimony. Galilee, where Jesus worked, measured roughly 65 by 40 kilometers and was ruled at the time by Herod Antipas.",
+          "basis": "historical",
+          "refs": [
+            "MRK.1.21-22",
+            "MRK.1.32",
+            "MRK.1.40-44",
+            "LEV.13.45-46"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "Identity revealed through authority",
+          "body": "Mark’s first line introduces Jesus as the Christ, the Son of God. “Christ” is the Greek equivalent of the Hebrew “Messiah”; both mean “anointed.” The events of chapter 1 unfold what these titles mean. The splitting heavens show Jesus’ unique access to the Father, and the same verb returns in 15:38 when the Temple curtain is torn. The forty days of testing recall Israel’s forty years in the wilderness: Israel failed, but Jesus prevailed. When he expels a demon with a word—no shouting, no incantations—that victory is being worked out in practice. The demons know who he is, but Jesus silences them: the first instance of the so-called messianic secret that runs through Mark.",
+          "basis": "interpretation",
+          "refs": [
+            "MRK.1.1",
+            "MRK.1.10-13",
+            "MRK.1.23-27",
+            "MRK.1.34"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "The Kingdom and the call to follow",
+          "body": "At the heart of Jesus’ preaching is the nearness of God’s Kingdom. According to the Tyndale notes, this Kingdom is not a territory but God’s reign, which began in the person of Jesus and extends to those who follow him. The fitting response is to repent—to turn from sin and yield to God—and to believe the Good News. The fishermen leaving their nets and their father at once are Mark’s model of discipleship, and the call to follow is extended to everyone in 8:34. Jesus touching the leper belongs here too: reaching out to someone pushed away as unclean shows the new order the Kingdom brings.",
+          "basis": "interpretation",
+          "refs": [
+            "MRK.1.14-20",
+            "MRK.1.41",
+            "MRK.8.34"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "Chapter 1 within Mark’s Gospel",
+          "body": "The summary in 1:14-15 introduces the section running to 3:6. In chapter 1 Jesus’ popularity keeps growing (vv. 33, 37, 45), but from chapter 2 rejection by the religious leaders grows alongside it. Jesus does not settle into popularity: told that everyone is looking for him, he prays at dawn and moves on to preach elsewhere (35–38). Chapter 1 also pairs with the Gospel’s end. As Mark (v. 1) and the heavenly voice (v. 11) call Jesus the Son of God, so a Roman centurion makes the same confession at the cross (15:39). A story that opens with the heavens torn open leads to the curtain torn in two.",
+          "basis": "interpretation",
+          "refs": [
+            "MRK.1.14-15",
+            "MRK.1.33-38",
+            "MRK.1.45",
+            "MRK.15.38-39"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "Read alongside",
+          "body": "Isaiah 40, Malachi 3, Elijah’s appearance (2 Kgs 1:8), and the laws on skin disease (Lev 13) form the background to this chapter. Matthew 3–4 and Luke 3–4 also tell of John’s ministry, Jesus’ baptism, and the wilderness testing. John 1:35-42 shows that Jesus and these disciples had met before the call by the lake.",
+          "basis": "scripture",
+          "refs": [
+            "ISA.40.3",
+            "MAL.3.1",
+            "MAT.3.1-17",
+            "LUK.3.1-22",
+            "JHN.1.35-42"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "MRK.1.1",
+          "note": "The title and theme of the whole Gospel: from start to finish it is about who Jesus is."
+        },
+        {
+          "ref": "MRK.1.15",
+          "note": "Jesus’ message in one sentence, binding together the Kingdom’s arrival, repentance, and faith."
+        },
+        {
+          "ref": "MRK.1.41",
+          "note": "Touching a man pushed out as unclean shows the new order of the Kingdom."
+        }
+      ],
+      "translatedFrom": "ko"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "chapter:HOS.4",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "HOS.4"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:HOS"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MIC.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.44"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Hosea 4"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Hosea 4",
+      "summary": "When we are accused of a crime, our human inclination is to blame someone else, but God makes it clear that the blame for Israel’s apostasy lay with her religious leaders, priests, and false prophets.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Hosea 4:4-5",
+          "body": "When we are accused of a crime, our human inclination is to *blame* someone else, but God makes it clear that the blame for Israel’s apostasy lay with her religious leaders,* priests*, and *false prophets*.\nGod’s judgment on the priests and prophets was that they would *stumble* and *fall* (the same word in Hebrew), both professionally and personally.",
+          "refs": [
+            "HOS.4.4-5"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "HOS",
+  "chapter": 4
+}

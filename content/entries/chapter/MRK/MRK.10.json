@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "id": "chapter:MRK.10",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MRK.10"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:MRK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAL.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.51"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Mark 10"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Mark 10",
+      "summary": "The Pharisees’ question about divorce was much debated in Judaism, but it had a hostile purpose as they tried to trap Jesus (see 2:16, 18, 24; 7:5; 8:11; 12:13). 2). If Jesus answered in agreement with John the Baptist, the Pharisees could indict him before Herod.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Mark 9:30–10:31",
+          "body": "This section is the second cycle (see study note on 8:27–9:1) containing a prediction about Jesus’ suffering ([9:30-32](ref:MRK.9.30-32)), an error by the disciples ([9:33-34](ref:MRK.9.33-34)), and teaching about discipleship ([9:35–10:31](ref:MRK.9.35-10.31)).",
+          "refs": [
+            "MRK.9.30-10.31"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Mark 10:1-2",
+          "body": "The Pharisees’ question about divorce was much debated in Judaism, but it had a hostile purpose as they *tried to trap* Jesus (see [2:16](ref:MRK.2.16), [18](ref:MRK.2.18), [24](ref:MRK.2.24); [7:5](ref:MRK.7.5); [8:11](ref:MRK.8.11); [12:13](ref:MRK.12.13)). John the Baptist was beheaded over his teaching that Herod Antipas’s divorce and remarriage was unlawful ([6:18-19](ref:MRK.6.18-19)), and according to the Jewish historian Josephus, John was martyred close to Jesus’ current location *east of the Jordan River*, at Herod Antipas’s fortress at Machaerus (see [6:28](ref:MRK.6.28); Josephus, Antiquities 18.5.2). If Jesus answered in agreement with John the Baptist, the Pharisees could indict him before Herod. But if Jesus said that divorce was lawful, he would be contradicting a prophet.",
+          "refs": [
+            "MRK.10.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Mark 10:5-9",
+          "body": "God permitted divorce as a concession to the *hard hearts* of the people. But God’s will is more aptly expressed in the passages that Jesus quotes from the law of Moses ([Gen 1:27](ref:GEN.1.27); [2:23-24](ref:GEN.2.23-24); see also [Mal 2:16](ref:MAL.2.16)). Jesus shows that God delights in marriage, which is the creation of a new union in which two become one. No one should rebel against God’s will by seeking to split apart what God has united.",
+          "refs": [
+            "MRK.10.5-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Mark 10:11-12",
+          "body": "*Whoever divorces... and marries someone else commits adultery:* The parallel in [Luke 16:18](ref:LUK.16.18) agrees with Mark and mentions no exceptions to this prohibition of divorce, while Matthew’s parallel account allows an exception in cases of infidelity ([Matt 19:9](ref:MAT.19.9); see also [Matt 5:32](ref:MAT.5.32)). Paul also allows an exception if an unbelieving partner deserts the marriage ([1 Cor 7:15](ref:1CO.7.15)). Mark’s account focuses on the core principles—God hates divorce ([Mal 2:16](ref:MAL.2.16)), marriage is meant to be for life, and divorce betrays the divine purpose of marriage.",
+          "refs": [
+            "MRK.10.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Mark 10:13-16",
+          "body": "Jesus’ love and concern for *children* has already been seen in [5:41-43](ref:MRK.5.41-43); [9:36-37](ref:MRK.9.36-37), [42](ref:MRK.9.42). Jesus uses the incident to teach that *the Kingdom of God belongs to those who are like these children.*",
+          "refs": [
+            "MRK.10.13-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Mark 10:14-15",
+          "body": "Mark does not explain what characteristics of children make them fit for *the Kingdom of God*; [Matthew 18:4-5](ref:MAT.18.4-5) suggests that the attributes include humility and the ability to receive things simply.",
+          "refs": [
+            "MRK.10.14-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Mark 10:17-31",
+          "body": "The story of the rich man continues the themes of discipleship begun in [9:33](ref:MRK.9.33) and the requirements for entering the Kingdom of God ([10:13-16](ref:MRK.10.13-16)). The attitude of the rich man contrasts sharply with the childlike faith necessary for entering the Kingdom of God.",
+          "refs": [
+            "MRK.10.17-31"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Mark 10:23-27",
+          "body": "Jesus astounded the disciples by reversing the idea, popular at that time, that riches were a sign of God’s favor.",
+          "refs": [
+            "MRK.10.23-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Mark 10:29-30",
+          "body": "Jesus assured his disciples that they would receive whatever they had given up for him many times over, including a new family in Christ (*brothers*, *sisters*, *mothers*, *children*) and Christian hospitality (*houses*).\n*a hundred times:* What is gained in following Jesus far outweighs any loss. *And in the world to come* they will inherit the *eternal life* that the rich man desired but did not receive.",
+          "refs": [
+            "MRK.10.29-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Mark 10:32-34",
+          "body": "The disciples’ *awe* and the people’s *fear* cast a dark shadow over what lay ahead, given the hostility of the Jerusalem leaders toward Jesus (see [3:22-30](ref:MRK.3.22-30); [7:1-13](ref:MRK.7.1-13)). Taking the disciples aside again, Jesus described the coming events in the greatest detail yet (see also [8:31](ref:MRK.8.31); [9:31](ref:MRK.9.31)). He knew what was about to happen; what awaited him in Jerusalem was neither a tragedy nor fate, but God’s will (see [8:31-33](ref:MRK.8.31-33); [Acts 4:27-28](ref:ACT.4.27-28)). As the Son of God, Jesus had unique knowledge of his upcoming unique death as the Savior of the world.",
+          "refs": [
+            "MRK.10.32-34"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Mark 10:35-45",
+          "body": "Following Jesus’ third prediction of his suffering ([10:32-33](ref:MRK.10.32-33)) comes another example of the disciples’ failure (see [8:31-33](ref:MRK.8.31-33); [9:31-34](ref:MRK.9.31-34)). The first part of the account involves the foolish request of James and John ([10:35-37](ref:MRK.10.35-37)) and Jesus’ reply to them ([10:38-40](ref:MRK.10.38-40)). Then Jesus explains to the other disciples what greatness and leadership in the Kingdom of God mean ([10:41-44](ref:MRK.10.41-44)). Jesus’ own supreme example of servanthood ([10:45](ref:MRK.10.45)) illustrates and concludes this account.",
+          "refs": [
+            "MRK.10.35-45"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Mark 10:42-44",
+          "body": "The unbelieving world (*the rulers in this world*) thinks that leadership means lording it over others. Just as Jesus’ role as Messiah and Son of God meant suffering and death ([8:31](ref:MRK.8.31); [9:31](ref:MRK.9.31); [10:32-34](ref:MRK.10.32-34), [45](ref:MRK.10.45)), being his follower involves serving others, not ruling over them ([9:35](ref:MRK.9.35); [John 10:11](ref:JHN.10.11)).",
+          "refs": [
+            "MRK.10.42-44"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Mark 10:46-52",
+          "body": "The healing of blind Bartimaeus is the last healing miracle recorded in Mark. This event and the healing of the blind man in [8:22-26](ref:MRK.8.22-26) form bookends around this section (see Mark Book Introduction, “Literary Features”). It is also a bridge to Jesus’ entrance into Jerusalem as Israel’s Messiah in [11:1-11](ref:MRK.11.1-11). Bartimaeus’s confession (*Jesus, Son of David*) prepares the reader for the confession of the people upon Jesus’ arrival in Jerusalem ([11:10](ref:MRK.11.10)).",
+          "refs": [
+            "MRK.10.46-52"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Mark 10:47-48",
+          "body": "*Bartimaeus heard:* Jesus’ great fame had spread to Jericho, even as it had spread to Gentile areas ([3:8](ref:MRK.3.8)).\n*Jesus, Son of David:* Mark does not explain how Bartimaeus knew of Jesus’ Davidic ancestry. Perhaps he knew that Jesus was the Messiah. The blind man, however, did not here associate this title with political or military goals as did the vast majority of people in his day. Instead, Bartimaeus focused on the fact that Jesus was concerned with bringing God’s Kingdom to the poor, maimed, lame, and blind, and he requested mercy and healing ([10:51](ref:MRK.10.51))—which was in harmony with Jesus’ own understanding (cp. [Luke 4:18-19](ref:LUK.4.18-19)).",
+          "refs": [
+            "MRK.10.47-48"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "MRK",
+  "chapter": 10
+}

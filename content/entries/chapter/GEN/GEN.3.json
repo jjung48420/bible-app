@@ -1,0 +1,493 @@
+{
+  "schema": 1,
+  "id": "chapter:GEN.3",
+  "type": "chapter_overview",
+  "version": 2,
+  "updated": "2026-12-21",
+  "book": "GEN",
+  "chapter": 3,
+  "refs": [
+    "GEN.3"
+  ],
+  "tags": [
+    "fall",
+    "sin",
+    "temptation",
+    "serpent",
+    "curse",
+    "grace",
+    "messianic-hope",
+    "eden"
+  ],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:GEN"
+    },
+    {
+      "type": "follows",
+      "target": "chapter:GEN.2",
+      "note": {
+        "ko": "2장의 한 가지 금령과 부끄러움 없는 순전함이 3장에서 무너진다.",
+        "en": "The single command and unashamed innocence of chapter 2 collapse in chapter 3."
+      }
+    },
+    {
+      "type": "precedes",
+      "target": "chapter:GEN.4",
+      "note": {
+        "ko": "에덴 밖에서 죄는 형제 살해로 번지고, 가인도 에덴 동편으로 떠난다.",
+        "en": "Outside Eden, sin spreads to fratricide, and Cain too goes east of Eden."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.5",
+      "note": {
+        "ko": "바울은 한 사람 아담으로 들어온 죄와 죽음을 한 사람 그리스도로 말미암은 은혜와 생명에 대비한다.",
+        "en": "Paul contrasts the sin and death that came through Adam with the grace and life that come through Christ."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.8",
+      "note": {
+        "ko": "사람의 죄로 저주 아래 놓인 피조물이 함께 탄식하며 회복을 기다린다.",
+        "en": "Creation, affected by human sin, groans as it waits for renewal."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CO.11",
+      "note": {
+        "ko": "바울은 뱀이 하와를 미혹한 일을 교회를 향한 경고의 예로 든다.",
+        "en": "Paul cites the serpent's deception of Eve as a warning to the church."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.12",
+      "note": {
+        "ko": "요한계시록은 옛 뱀을 마귀요 사탄이라 부르며 그의 패배를 그린다.",
+        "en": "Revelation names the ancient serpent as the devil and Satan and depicts his defeat."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.22",
+      "note": {
+        "ko": "막혔던 생명나무의 길이 다시 열리고, 다시 저주가 없다.",
+        "en": "Access to the tree of life is restored, and there is no more curse."
+      }
+    },
+    {
+      "type": "mentions",
+      "target": "person:adam-and-eve"
+    },
+    {
+      "type": "mentions",
+      "target": "person:satan"
+    },
+    {
+      "type": "mentions",
+      "target": "concept:fall"
+    },
+    {
+      "type": "mentions",
+      "target": "concept:death"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Introduction: Summary",
+      "supports": "2:4–4:26 traces the sin of Adam and Eve, its curse and its spread"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 1:27",
+      "supports": "ha-adam often denotes humanity collectively"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 2:9",
+      "supports": "eating from the tree as a grasp for autonomy and wisdom that belong to God"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 3:1-24",
+      "supports": "rebellion shattered harmony with earth, animals, each other and God"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 3:1",
+      "supports": "serpent a created animal, later identified as Satan (Rev 12:9; 20:2); 2 Cor 11:3, 14; 'arum/'arummim wordplay; twisting God's words"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 3:2-3",
+      "supports": "four ways the woman altered God's command"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 3:4-5",
+      "supports": "serpent's denial of the penalty and promise to be like God"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 3:6",
+      "supports": "deciding good and evil for oneself; the man present and culpable; Rom 5:12-21"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 3:7",
+      "supports": "shame; fig leaves could not cover broken relationships"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 3:8",
+      "supports": "cool of the day vs theophany-in-storm reading"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 3:9-10",
+      "supports": "rhetorical question; shame and fear drove them to hide"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 3:12",
+      "supports": "the man blames the woman and God"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 3:13",
+      "supports": "the woman blames the serpent; blame does not remove guilt"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 3:14-19",
+      "supports": "judgment in order of transgression; proportionate, principled judgment"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 3:14",
+      "supports": "the created animal, like the ground, is cursed"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 3:15",
+      "supports": "seed as collective noun; hostility between humans and snakes; traditional Christian messianic reading (Gal 3:16; 4:4; Isa 53; 1 Cor 15:55-57; Rev 12:7-9; 20:7-10)"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 3:16",
+      "supports": "desire to control; antagonism in marriage"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 3:17-19",
+      "supports": "judgment tied to eating; cursed ground; sin's effect on creation (Rom 8:22)"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 3:20",
+      "supports": "Eve's name associated with life; expression of hope"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 3:21",
+      "supports": "God's merciful provision of clothing"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 3:22",
+      "supports": "barring the tree of life as mercy; Rev 2:7; 22:2, 14, 19"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 3:23",
+      "supports": "garden as sanctuary; principle behind Tabernacle access laws (Lev 16:1-2)"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 3:24",
+      "supports": "cherubim guard God's presence (Exod 26:31); eastward movement as leaving God's presence (Gen 4:16)"
+    },
+    {
+      "source": "bible-text",
+      "locator": "GEN.3"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Genesis 3"
+    }
+  ],
+  "review": {
+    "status": "needs_review",
+    "flags": [
+      "ai_generated",
+      "disputed_topic",
+      "needs_fact_check"
+    ],
+    "notes": "Beyond the Tyndale material, relies on general knowledge to check: (1) the label protoevangelium (원시복음) for Gen 3:15; (2) that 3:16's desire is also read as longing or dependence rather than a desire to control; (3) that some interpreters read Gen 2–3 as representative of all humanity rather than primarily as the history of a first couple; (4) Rev 22:3 (no more curse) and Rev 20:10 as echoes of Gen 3."
+  },
+  "text": {
+    "ko": {
+      "origin": "authored",
+      "title": "의심에서 시작된 타락과 첫 약속",
+      "summary": "뱀은 하나님의 말씀을 비틀어 하나님의 선하심을 의심하게 만든다. 사람은 무엇이 선하고 악한지 스스로 정하려 했고, 그 결과 하나님과의, 서로와의, 땅과의 관계가 모두 깨졌다. 그러나 심판 한가운데서도 하나님은 먼저 찾아오시고, 가죽옷을 입히시며, 여자의 후손에 대한 약속을 남기신다. 3장은 죄의 기원이자 은혜의 첫걸음이다.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "벌거벗은 사람과 간교한 뱀",
+          "body": "2장은 두 사람이 벌거벗었으나 부끄러워하지 않았다는 말로 끝났다. 3장은 들짐승 가운데 가장 간교한 뱀으로 시작한다. 히브리어에서 간교하다(아룸)와 벌거벗다(아룸밈)는 소리가 비슷한 말놀이를 이룬다. 무방비한 사람과 교활한 뱀이 나란히 놓인 것이다. 3장은 1–2장이 그린 선한 세상이 어떻게 무너졌는지를 설명한다.",
+          "basis": "scripture",
+          "refs": [
+            "GEN.2.25",
+            "GEN.3.1"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "열매, 숨음, 심판, 추방",
+          "body": "뱀은 여자에게 하나님이 정말 동산의 모든 나무를 금하셨느냐고 묻고, 먹어도 죽지 않을 뿐 아니라 하나님처럼 선악을 알게 되리라고 말한다. 여자는 열매를 먹고 함께 있던 남편에게도 주었다. 눈이 밝아진 두 사람은 벗은 줄 알고 무화과나무 잎으로 몸을 가린 뒤, 하나님의 소리를 듣고 숨는다. 하나님의 물음 앞에서 남자는 여자와 하나님을, 여자는 뱀을 탓한다. 하나님은 뱀, 여자, 남자 순으로 심판을 선언하시고, 가죽옷을 지어 입히신 뒤 그들을 동산에서 내보내신다. 그룹들과 두루 도는 화염검이 생명나무로 가는 길을 지킨다.",
+          "basis": "scripture",
+          "refs": [
+            "GEN.3.1-24"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "유혹은 어떻게 작동하는가",
+          "body": "뱀의 첫수는 하나님의 말씀을 비트는 것이었다. 금지된 것은 한 나무뿐이었는데, 뱀은 마치 모든 나무를 금하신 것처럼 물어 하나님의 선하심을 의심하게 만든다. 여자의 대답도 하나님의 말씀에서 조금씩 어긋난다. Tyndale 해설은 네 가지를 짚는다. 마음껏 먹으라는 넉넉한 허락을 그저 먹을 수 있다는 정도로 줄였고, 한 나무 말고는 모두 허락되었다는 강조를 흐렸으며, 만지지도 말라는 말을 덧붙였고, 죽음의 확실성을 누그러뜨렸다.\n\n뱀은 이어 죽음의 경고를 정면으로 부정하고, 하나님처럼 된다는 보상으로 시선을 돌린다. 여기서 문제의 핵심은 과일 하나를 먹은 행위 자체보다 깊다. 무엇이 선하고 악한지를 하나님 대신 스스로 정하려 한 것, 하나님께만 속한 지혜와 자율을 움켜쥐려 한 것이다. 그 결과는 약속된 지혜가 아니라 수치와 두려움, 숨음과 책임 전가였다. 무화과나무 잎은 몸은 가렸지만 깨어진 관계까지 덮지는 못했다.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.3.1-7",
+            "GEN.3.12-13"
+          ]
+        },
+        {
+          "kind": "people_places",
+          "heading": "뱀은 누구인가",
+          "body": "창세기 본문은 뱀을 하나님이 지으신 들짐승 가운데 하나로 소개할 뿐, 그 정체를 더 설명하지 않는다. 심판에서 저주를 받는 것도 동물인 뱀이다(14절). 요한계시록은 옛 뱀을 마귀요 사탄이라 부르고(계 12:9; 20:2), 바울은 뱀이 하와를 미혹한 일을 교회를 향한 경고의 예로 들면서 사탄의 위장술을 함께 말한다(고후 11:3, 14). 기독교 전통은 이를 따라 에덴의 뱀 배후에 사탄이 있었다고 읽는다. 다만 이 연결은 창세기 자체보다 후대의 계시에서 분명해진다는 점을 구분해 둘 필요가 있다.",
+          "basis": "tradition",
+          "refs": [
+            "GEN.3.1",
+            "GEN.3.14",
+            "REV.12.9",
+            "REV.20.2",
+            "2CO.11.3",
+            "2CO.11.14"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "심판 속에 숨은 자비",
+          "body": "심판은 범죄의 순서대로 뱀, 여자, 남자에게 내려지고, 각자의 자리와 관계에 맞게 주어진다. 저주라는 말은 뱀과 땅에 쓰였고 사람에게 직접 쓰이지는 않았다. 여자는 해산의 고통과 남편과의 긴장된 관계를, 남자는 적대적으로 변한 땅과의 관계를 겪는다. 먹지 말라 하신 열매를 먹은 죄에 대해 땀 흘려야 겨우 먹을 수 있는 수고가 따른다. Tyndale 해설은 이것이 변덕이 아니라 죄에 비례하는, 원칙 있는 심판이라고 설명한다.\n\n그러나 심판이 마지막 말은 아니다. 하나님은 숨은 사람을 먼저 부르며 찾아오신다. 아담은 죽음의 선고를 들은 직후 아내의 이름을 생명과 관련된 하와로 짓는데, 이는 소망의 표현으로 읽힌다. 하나님은 무화과나무 잎보다 든든한 가죽옷을 지어 입히신 뒤 그들을 내보내신다. 생명나무로 가는 길을 막으신 것도 타락한 상태로 영원히 살지 않게 하시려는 자비로 읽을 수 있다.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.3.9",
+            "GEN.3.14-24"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "여자의 후손: 원시복음",
+          "body": "15절에서 하나님은 뱀과 여자, 뱀의 후손과 여자의 후손 사이에 적대 관계를 두시고, 여자의 후손이 뱀의 머리를, 뱀이 그의 발꿈치를 상하게 하리라고 말씀하신다. 후손(직역하면 씨)은 한 사람도, 여러 사람도 가리킬 수 있는 집합 명사다. 문자적으로는 사람과 뱀 사이에 이어질 적대를 묘사하는 말로 읽을 수 있다.\n\n기독교 해석자들은 전통적으로 이 구절을 그리스도에 대한 예언으로 이해해 왔고, 그래서 이 구절을 원시복음, 곧 성경 최초의 복음이라 부르기도 한다. 이 읽기에서 발꿈치가 상하는 것은 하나님의 종이 받을 고난을(사 53장), 머리가 상하는 것은 그리스도의 죽음과 부활과 최종 승리로 사탄이 당할 결정적 패배를 가리킨다(고전 15:55-57; 계 12:7-9; 20:7-10). 아브라함의 씨를 그리스도로 본 바울의 해석(갈 3:16)과 때가 차매 여자에게서 나신 아들(갈 4:4)도 이 흐름에서 함께 읽힌다. 이는 신약의 빛 아래에서 읽는 기독교의 해석이며, 원래 본문이 어디까지를 내다보았는지에 대해서는 해석자마다 견해가 다르다.",
+          "basis": "tradition",
+          "refs": [
+            "GEN.3.15",
+            "ISA.53.1-12",
+            "GAL.3.16",
+            "GAL.4.4",
+            "1CO.15.55-57",
+            "REV.12.7-9",
+            "REV.20.7-10"
+          ]
+        },
+        {
+          "kind": "background",
+          "heading": "성소에서 쫓겨나다",
+          "body": "타락 이전의 동산은 사람이 하나님의 거룩한 임재 가운데 자유롭게 다니던 성소였다. 죄는 그 자리를 떠나게 만들었다. Tyndale 해설은 같은 원리가 훗날 성막과 성전에서 하나님의 임재로 나아가는 길을 제한한 율법에도 깔려 있다고 본다(레 16:1-2). 동산 동편에 세워진 그룹은 하나님의 임재로 나아가는 길을 지키는 천사적 존재로, 성막의 휘장에도 수놓아졌다(출 26:31).\n\n창세기에서 동쪽으로 가는 움직임은 종종 하나님의 임재나 복에서 멀어짐을 암시한다. 4장에서 가인도 여호와 앞을 떠나 에덴 동편으로 간다(창 4:16).",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.3.23-24",
+            "LEV.16.1-2",
+            "EXO.26.31",
+            "GEN.4.16"
+          ]
+        },
+        {
+          "kind": "notes",
+          "heading": "해석이 갈리는 대목들",
+          "body": "8절의 날이 서늘할 때는 전통적으로 저녁 무렵의 선선한 때로 이해되어 왔다. 그러나 이를 폭풍 가운데 강력하게 나타나시는 하나님의 임재로 보는 해석도 있다. 그렇다면 두 사람은 심판하러 오시는 하나님의 소리를 피해 숨은 셈이 된다.\n\n16절에서 여자가 남편을 사모한다는 말을 Tyndale 해설은 남편을 지배하려는 욕구로 읽는다. 그리움이나 의존으로 읽는 해석도 있다. 어느 쪽이든 결혼 관계에 긴장이 들어왔다는 점은 분명하다.\n\n2–3장의 장르와 역사성에 대해서도 견해가 다양하다. 전통적인 읽기는 아담과 하와를 인류의 첫 부부로 보며, 바울도 아담과 그리스도를 역사 속의 두 대표로 나란히 놓는다(롬 5:12-21). 한편 사람(하아담)이라는 말이 인류 전체를 가리키기도 한다는 점에 주목해, 이 이야기가 모든 인간의 이야기를 대표적으로 담고 있다는 면을 강조하는 해석도 있다.",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.3.8",
+            "GEN.3.16",
+            "ROM.5.12-21"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "첫 아담에서 마지막 아담으로",
+          "body": "3장 6절은 여자의 역할만이 아니라 함께 있던 남자의 책임도 분명히 한다. 로마서 5장은 한 사람 아담으로 말미암아 죄와 죽음이 온 인류에 들어왔듯, 한 사람 예수 그리스도로 말미암아 은혜와 생명이 넘친다고 대비한다(롬 5:12-21). 로마서 8장은 사람의 죄가 피조 세계 전체에 영향을 끼쳤고, 피조물이 함께 탄식하며 회복을 기다린다고 말한다(롬 8:22).\n\n요한계시록은 이 이야기를 닫는다. 옛 뱀은 결국 패배하고(계 12:9; 20:10), 막혀 있던 생명나무의 길은 다시 열리며(계 2:7; 22:2, 14), 다시는 저주가 없다(계 22:3). 창세기 3장에서 잃어버린 것이 성경의 마지막 장들에서 회복된다.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.3.6",
+            "ROM.5.12-21",
+            "ROM.8.22",
+            "REV.12.9",
+            "REV.20.10",
+            "REV.2.7",
+            "REV.22.2-3",
+            "REV.22.14"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.3.9",
+          "note": "죄 지은 사람이 숨었을 때 하나님이 먼저 찾아오신다. 하나님의 첫 질문은 정죄가 아니라 부르심이다."
+        },
+        {
+          "ref": "GEN.3.15",
+          "note": "뱀과 여자의 후손 사이의 싸움. 기독교 전통은 이를 원시복음, 곧 그리스도의 승리에 대한 첫 약속으로 읽는다."
+        },
+        {
+          "ref": "GEN.3.21",
+          "note": "심판 직후에도 하나님은 친히 가죽옷을 지어 입히신다. 심판 속에 깃든 자비를 보여 준다."
+        }
+      ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "The Fall and the First Promise",
+      "summary": "The serpent twists God's words until God's goodness looks doubtful. The humans try to decide good and evil for themselves, and every relationship breaks: with God, with each other, with the ground. Yet in the middle of judgment God comes looking for them, clothes them with garments of skin, and speaks of the woman's offspring. Genesis 3 tells both where sin began and where grace first appears.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Naked humans, a shrewd serpent",
+          "body": "Chapter 2 ended with the couple naked and unashamed. Chapter 3 opens with the serpent, the shrewdest of the wild animals. In Hebrew, shrewd (arum) and naked (arummim) sound alike: the vulnerable humans are set beside the cunning serpent. This chapter explains how the good world of chapters 1–2 came apart.",
+          "basis": "scripture",
+          "refs": [
+            "GEN.2.25",
+            "GEN.3.1"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Fruit, hiding, judgment, exile",
+          "body": "The serpent asks the woman whether God really forbade every tree, then tells her she will not die but will become like God, knowing good and evil. She eats and gives the fruit to her husband, who is with her. Their eyes are opened; they see they are naked, cover themselves with fig leaves, and hide when they hear God. Questioned, the man blames the woman and God, and the woman blames the serpent. God pronounces judgment on the serpent, the woman and the man in turn, clothes the couple in garments of skin, and sends them out of the garden. Cherubim and a flaming sword guard the way to the tree of life.",
+          "basis": "scripture",
+          "refs": [
+            "GEN.3.1-24"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "How temptation works",
+          "body": "The serpent's first move is to twist God's words. Only one tree was forbidden, yet he asks as though God had banned them all, casting doubt on God's goodness. The woman's reply drifts from what God said. Tyndale notes four shifts: she reduces God's generous permission to eat freely to a bare may eat, blurs the point that every tree but one was available, adds a ban on touching, and softens the certainty of death.\n\nThe serpent then flatly denies the penalty and turns her eyes to the prize of being like God. The heart of the sin goes deeper than eating a piece of fruit: it is claiming the right to decide good and evil in God's place, grasping at a wisdom and autonomy that belong to God alone. What follows is not wisdom but shame and fear, hiding and blame. Fig leaves could cover bodies but not broken relationships.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.3.1-7",
+            "GEN.3.12-13"
+          ]
+        },
+        {
+          "kind": "people_places",
+          "heading": "Who is the serpent?",
+          "body": "Genesis introduces the serpent simply as one of the wild animals God made and says nothing more about its identity; in the judgment it is the animal that is cursed (v. 14). Revelation calls the ancient serpent the devil and Satan (Rev 12:9; 20:2), and Paul uses the serpent's deception of Eve as a warning while also speaking of Satan's disguises (2 Cor 11:3, 14). Christian tradition therefore sees Satan behind the serpent in Eden. It is worth noting that this identification becomes clear in later revelation rather than in Genesis itself.",
+          "basis": "tradition",
+          "refs": [
+            "GEN.3.1",
+            "GEN.3.14",
+            "REV.12.9",
+            "REV.20.2",
+            "2CO.11.3",
+            "2CO.11.14"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "Mercy inside judgment",
+          "body": "Judgment falls in the order of the offense, serpent, woman, man, each fitted to their situation and relationships. The word cursed is applied to the serpent and to the ground, not directly to the humans. The woman faces pain in childbearing and strain in her marriage; the man faces a ground that now resists him. Having eaten what was forbidden, they will now eat only by sweat and toil. Tyndale calls this principled, proportionate judgment, not caprice.\n\nYet judgment is not the last word. God comes first, calling to the hiding man. Right after hearing the sentence of death, Adam names his wife Eve, a name associated with life, an act of hope. God makes garments of skin, sturdier than fig leaves, before sending them out. Even barring the way to the tree of life can be read as mercy, sparing them an endless life in a fallen state.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.3.9",
+            "GEN.3.14-24"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "The woman's offspring: the first gospel",
+          "body": "In verse 15 God puts hostility between the serpent and the woman, and between their offspring: the woman's offspring will strike the serpent's head, and the serpent will strike his heel. Offspring (literally seed) is a collective noun that can mean one descendant or many. At a literal level it describes ongoing hostility between humans and snakes.\n\nChristian interpreters have traditionally read the verse as a prophecy of Christ, which is why it is often called the protoevangelium, the first gospel. On this reading the bruised heel points to the suffering of God's servant (Isa 53), and the crushed head to Satan's decisive defeat through Christ's death, resurrection and final victory (1 Cor 15:55-57; Rev 12:7-9; 20:7-10). Paul's identification of Abraham's seed with Christ (Gal 3:16) and of the Son born of a woman (Gal 4:4) are read along the same line. This is a Christian reading in the light of the New Testament; interpreters differ on how much the original text itself foresaw.",
+          "basis": "tradition",
+          "refs": [
+            "GEN.3.15",
+            "ISA.53.1-12",
+            "GAL.3.16",
+            "GAL.4.4",
+            "1CO.15.55-57",
+            "REV.12.7-9",
+            "REV.20.7-10"
+          ]
+        },
+        {
+          "kind": "background",
+          "heading": "Banished from the sanctuary",
+          "body": "Before the Fall the garden was a sanctuary where humans moved freely in God's holy presence; sin now required them to leave. Tyndale sees the same principle behind the laws that later restricted access to God's presence in the Tabernacle and Temple (Lev 16:1-2). The cherubim placed east of the garden are angelic beings who guard access to God's presence; they were also woven into the Tabernacle curtain (Exod 26:31).\n\nIn Genesis, moving eastward often hints at leaving God's presence or blessing. In chapter 4 Cain, too, goes out from the Lord's presence to the east of Eden (Gen 4:16).",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.3.23-24",
+            "LEV.16.1-2",
+            "EXO.26.31",
+            "GEN.4.16"
+          ]
+        },
+        {
+          "kind": "notes",
+          "heading": "Where readings differ",
+          "body": "The cool of the day in verse 8 has traditionally been understood as the breezy evening hours. Others read it as a powerful appearance of God in a storm; on that view the couple hid from the sound of the Lord coming in judgment.\n\nIn verse 16, Tyndale reads the woman's desire for her husband as a desire to control him. Others read it as longing or dependence. Either way, tension has entered the marriage.\n\nViews also differ on the genre and historicity of chapters 2–3. The traditional reading takes Adam and Eve as humanity's first couple, and Paul sets Adam and Christ side by side as two representative figures (Rom 5:12-21). Others, noting that ha-adam can mean humanity as a whole, emphasize that it is also the story of every human being.",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.3.8",
+            "GEN.3.16",
+            "ROM.5.12-21"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "From the first Adam to the last",
+          "body": "Verse 6 makes clear that the man, who was with the woman, was fully responsible too. Romans 5 contrasts the sin and death that entered humanity through one man, Adam, with the grace and life that overflow through one man, Jesus Christ (Rom 5:12-21). Romans 8 says human sin has affected the whole creation, which groans as it waits for renewal (Rom 8:22).\n\nRevelation closes the story. The ancient serpent is finally defeated (Rev 12:9; 20:10), the blocked way to the tree of life is opened again (Rev 2:7; 22:2, 14), and there is no more curse (Rev 22:3). What was lost in Genesis 3 is restored in the Bible's final chapters.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.3.6",
+            "ROM.5.12-21",
+            "ROM.8.22",
+            "REV.12.9",
+            "REV.20.10",
+            "REV.2.7",
+            "REV.22.2-3",
+            "REV.22.14"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.3.9",
+          "note": "When the guilty hide, God comes looking. His first word is not condemnation but a call."
+        },
+        {
+          "ref": "GEN.3.15",
+          "note": "Conflict between the serpent and the woman's offspring; Christian tradition reads it as the first promise of Christ's victory."
+        },
+        {
+          "ref": "GEN.3.21",
+          "note": "Right after judgment, God himself clothes them: mercy woven into judgment."
+        }
+      ],
+      "translatedFrom": "ko"
+    }
+  }
+}

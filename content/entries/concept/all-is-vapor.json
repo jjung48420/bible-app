@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "id": "concept:all-is-vapor",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ECC.1.2-9.12",
+    "DEU.32.21",
+    "2KI.17.15",
+    "JOB.7.16",
+    "PSA.62.9",
+    "PSA.78.33",
+    "PSA.94.11",
+    "PSA.144.4",
+    "PRO.21.6",
+    "ECC.1.2",
+    "ISA.30.7",
+    "ISA.49.4",
+    "ISA.57.13"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:ECC.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.62"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.78"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.94"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.144"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.21"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: All Is “Vapor”"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "All Is “Vapor”",
+      "summary": "A key word in Ecclesiastes is the Hebrew term hebel (“vapor,” often translated “meaningless”). This word expresses the core of the Teacher’s judgment concerning life in this world.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "A key word in Ecclesiastes is the Hebrew term *hebel* (“vapor,” often translated “meaningless”). This word expresses the core of the Teacher’s judgment concerning life in this world.\n\nAt its root, *hebel* means physical “breath” or “vapor.” *Hebel* is used seventy-eight times in the Old Testament, but in only three instances is the physical meaning clearly intended ([Ps 62:9](ref:PSA.62.9); [Prov 21:6](ref:PRO.21.6); [Isa 57:13](ref:ISA.57.13)). In the other seventy-five instances, the word is used metaphorically to describe what is incomprehensible, futile, meaningless, false, transitory, or insubstantial. The term is often used to describe the insubstantiality, unreality, and worthlessness of false gods ([Deut 32:21](ref:DEU.32.21); [2 Kgs 17:15](ref:2KI.17.15)). In this sense, *hebel* is the opposite of “glory”—the substantial, weighty, and lasting presence of God. Sometimes the word *hebel* stands for the way life is fleeting and momentary, like vapor ([Job 7:16](ref:JOB.7.16); [Ps 144:4](ref:PSA.144.4)). In other cases, it refers to the meaninglessness and frustration of life ([Pss 78:33](ref:PSA.78.33); [94:11](ref:PSA.94.11); [Isa 49:4](ref:ISA.49.4)).\n\nThere is a long tradition of understanding *hebel* in Ecclesiastes as meaning “vanity,” not in the sense of thinking too highly of oneself, but in the sense of experiencing life as futile and without purpose or meaning. The ancient Greek translation of the Old Testament used the word *mataiotēs*, which means “emptiness” or “futility.” The Latin Vulgate then translated *hebel* with the Latin word vanitas, which means “purposelessness, pointlessness, hollowness, worthlessness.” From the Vulgate comes the long-standing tradition of translating the word as “vanity” in English. Most translators today understand the word *hebel* in this sense: Life on earth has no apparent purpose or meaning, and all that we do is futile.\n\nSome translators, however, understand *hebel* in Ecclesiastes to be referring primarily to the transitory impermanence of life. Vapor has no permanence or weight. This translation leads to a different understanding of Ecclesiastes: Life is not so much meaningless and futile as it is impermanent and fleeting. Many phrases in Ecclesiastes allude to the fleeting nature of human life and its efforts. In the New Testament, a similar thought can be found in [James 4:13-15](ref:JAS.4.13-15). The understanding of *hebel* as “impermanence” in Ecclesiastes has merit in explaining the book coherently; it is, however, a minority view among scholars.\n\nThe NLT translates *hebel* in Ecclesiastes as “meaningless.” However, while reading Ecclesiastes, it is helpful to keep in mind the root of the word (“breath” or “vapor”) that stands behind the metaphors.\n\nThe brevity, frustration, and apparent meaninglessness of life can be depressing. This discouragement should motivate us toward working more wisely and diligently and enjoying life while we can. We have all observed the apparent absurdity of life’s tragedies, such as the success of a wicked fool or unchecked injustice. But these things come into proportion when we remember God’s sovereignty, because “God will judge us for everything we do, including every secret thing, whether good or bad” ([Eccl 12:14](ref:ECC.12.14)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "DEU.32.21"
+        },
+        {
+          "ref": "2KI.17.15"
+        },
+        {
+          "ref": "JOB.7.16"
+        },
+        {
+          "ref": "PSA.62.9"
+        },
+        {
+          "ref": "PSA.78.33"
+        },
+        {
+          "ref": "PSA.94.11"
+        },
+        {
+          "ref": "PSA.144.4"
+        },
+        {
+          "ref": "PRO.21.6"
+        },
+        {
+          "ref": "ECC.1.2"
+        },
+        {
+          "ref": "ISA.30.7"
+        },
+        {
+          "ref": "ISA.49.4"
+        },
+        {
+          "ref": "ISA.57.13"
+        }
+      ]
+    }
+  },
+  "order": 1135,
+  "book": "ECC"
+}

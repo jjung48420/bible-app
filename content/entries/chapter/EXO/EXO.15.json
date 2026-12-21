@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "chapter:EXO.15",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EXO.15"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EXO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.95"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.96"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.118"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.59"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.63"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Exodus 15"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Exodus 15",
+      "summary": "Scholars believe this song of rescue to be one of the oldest preserved examples of the Hebrew language, attesting to its importance in Israel’s thought and faith. It is divided into three stanzas: 15:1-5, 6-12, 13-18.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Exodus 15:1-18",
+          "body": "Scholars believe this *song* of rescue to be one of the oldest preserved examples of the Hebrew language, attesting to its importance in Israel’s thought and faith. It is divided into three stanzas: [15:1-5](ref:EXO.15.1-5), [6-12](ref:EXO.15.6-12), [13-18](ref:EXO.15.13-18). The first stanza rejoices in the Lord’s personal rescue of Moses and his people (note the recurrence of the first-person pronouns). The second exults in the great contrast between the Lord and the Egyptians. The third stanza reflects on what these events would mean for the future.",
+          "refs": [
+            "EXO.15.1-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 15:1-5",
+          "body": "God’s salvation and rescue had implications for personal faith.",
+          "refs": [
+            "EXO.15.1-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 15:6-12",
+          "body": "The personal tone continues as the Lord is referred to as *you* and is contrasted dramatically with *them* ([15:7](ref:EXO.15.7)). All that the enemy intended ([15:9](ref:EXO.15.9)) was brought to nothing ([15:10](ref:EXO.15.10)) before the mighty power of God.",
+          "refs": [
+            "EXO.15.6-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 15:9-10",
+          "body": "Compared to the Creator’s plans, all the plans of even the most powerful humans are nothing (see [Ps 2:2-5](ref:PSA.2.2-5)). They are like dust that can be blown away with one puff of his *breath* (see [Isa 40:15-17](ref:ISA.40.15-17)).",
+          "refs": [
+            "EXO.15.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 15:13-18",
+          "body": "*The people* God has *redeemed* have confidence for the future. In light of what the Lord had done in rescuing Israel from his enemies, there was no question that he would be able to carry through on his promise to take them safely into the Promised Land.",
+          "refs": [
+            "EXO.15.13-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 15:14-15",
+          "body": "*Philistia, Edom*,* Moab*, and* Canaan* are the four peoples that would most feel the hand of God’s judgment as he dispossessed them to give the land to the people of Israel. What God had done to Egypt would have been common news throughout that part of the world (see Rahab’s report in [Josh 2:9-11](ref:JOS.2.9-11), where the same imagery as in [Exod 15:15](ref:EXO.15.15), to *melt away*, is used).",
+          "refs": [
+            "EXO.15.14-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 15:19-21",
+          "body": "*Miriam* led the women in praise. In many ancient societies, men and women performed ceremonies separately. Women had special roles in ritual praise and lamentation.",
+          "refs": [
+            "EXO.15.19-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 15:22–17:7",
+          "body": "On the journey from the sea to Sinai, God continued his providential care for the people’s needs. In the events of rescue, he primarily revealed his power. Here he revealed that he cares about his people’s basic needs.",
+          "refs": [
+            "EXO.15.22-17.7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 15:22-27",
+          "body": "First at *Marah* and then at *Elim*, God provided water for the people.\nThe precise location of the *desert of Shur* ([15:22](ref:EXO.15.22)) is unknown.",
+          "refs": [
+            "EXO.15.22-27"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EXO",
+  "chapter": 15
+}

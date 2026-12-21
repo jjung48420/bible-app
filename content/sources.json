@@ -1,0 +1,44 @@
+[
+  {
+    "id": "tyndale-osn",
+    "title": "Tyndale Open Study Notes (release 1.25)",
+    "publisher": "Tyndale House Publishers",
+    "year": "2022",
+    "url": "https://tyndaleopenresources.com/",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Adapted from Tyndale Open Study Notes. The original work by Tyndale House Publishers is available for free at http://www.tyndaleopenresources.com.",
+    "perspective": "Evangelical study-Bible notes (originally written for the NLT Study Bible). Generally favours traditional authorship and early dates while noting some alternative views.",
+    "note": "Extracted text is shown verbatim except for markup cleanup and one typo fix (Esther: 'Festivalfeast' → 'Festival'). Korean text derived from it is a translation made for this project, not by Tyndale."
+  },
+  {
+    "id": "tyndale-osn-ko",
+    "title": "Tyndale Open Study Notes — book introduction summaries, Korean translation",
+    "publisher": "Translated in the personal KRV·NKJV parallel Bible project (not published by Tyndale)",
+    "license": "CC BY-SA 4.0 (derivative translation)",
+    "attribution": "Adapted from Tyndale Open Study Notes. The original work by Tyndale House Publishers is available for free at http://www.tyndaleopenresources.com. Translated into Korean; proper nouns follow 개역한글 spelling.",
+    "note": "Translation needs human review before being marked verified."
+  },
+  {
+    "id": "krv",
+    "title": "개역한글 (Korean Revised Version)",
+    "publisher": "대한성서공회 (text via getbible.net)",
+    "year": "1961",
+    "url": "https://getbible.net/",
+    "license": "Public domain in Korea (copyright expired 2011)",
+    "note": "Scripture text is displayed exactly as in the dataset; it is never paraphrased by this app."
+  },
+  {
+    "id": "nkjv",
+    "title": "New King James Version",
+    "publisher": "Thomas Nelson",
+    "year": "1982",
+    "license": "All rights reserved — personal local use only; excluded from public builds",
+    "note": "Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved."
+  },
+  {
+    "id": "bible-text",
+    "title": "The biblical text itself (KRV / NKJV)",
+    "license": "See krv / nkjv",
+    "note": "Cited when a statement restates what the passage explicitly says."
+  }
+]

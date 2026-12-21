@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "chapter:NUM.22",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "NUM.22"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:NUM"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MIC.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Numbers 22"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Numbers 22",
+      "summary": "The narrative of Balak and Balaam describes a pivotal moment in Israel’s history and contains humor, drama, and profound theological insights. The Lord’s will must be accomplished—nothing could thwart his plan for Israel.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Numbers 21:1–22:1",
+          "body": "In the march toward the Promised Land, Israel moved from Mount Hor to the plains of Moab ([22:1](ref:NUM.22.1)). The account of Israel’s march is punctuated by the book’s emphasis on the Lord’s patient plan to lead Israel into Canaan despite their frailties.\nAlthough the general direction of travel is clear, the exact route taken by the Hebrews remains unknown. Many of the places are hard to identify, and the archaeological evidence from some sites does not fit the time frame usually associated with the wilderness period. An honest appraisal of the wilderness itinerary is still beset by significant geographical and historical uncertainties.",
+          "refs": [
+            "NUM.21.1-22.1"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 22:2–24:25",
+          "body": "The narrative of Balak and Balaam describes a pivotal moment in Israel’s history and contains humor, drama, and profound theological insights. The Lord’s will must be accomplished—nothing could thwart his plan for Israel.",
+          "refs": [
+            "NUM.22.2-24.25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 22:2-3",
+          "body": "*Balak* is unknown outside of this incident ([Josh 24:9](ref:JOS.24.9); [Judg 11:25](ref:JDG.11.25); [Mic 6:5](ref:MIC.6.5); [Rev 2:14](ref:REV.2.14)). His territory had been seized by Sihon, the Amorite king ([Num 21:26](ref:NUM.21.26)), whom Israel had just defeated ([21:21-31](ref:NUM.21.21-31)). Balak may have imagined that his tiny kingdom was next.",
+          "refs": [
+            "NUM.22.2-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 22:5-6",
+          "body": "*Balaam* was a pagan religious specialist (a diviner) from northwest Mesopotamia (see “Balaam” Profile). Like other ancient peoples, Moab and Midian believed that the spoken word—in the form of a blessing or curse—was powerful when uttered by a skilled diviner. Members of this trained profession claimed to possess special powers to learn about and manipulate the future course of events (see [Deut 18:14](ref:DEU.18.14); [1 Sam 6:2](ref:1SA.6.2); [2 Kgs 21:6](ref:2KI.21.6); [Isa 44:25](ref:ISA.44.25); [Dan 2:1-12](ref:DAN.2.1-12), [27-28](ref:DAN.2.27-28); [Mic 5:12](ref:MIC.5.12); [Zech 10:2](ref:ZEC.10.2)). Israel’s enemies appealed to Balaam to pronounce curses upon the Hebrews, for they believed that such spoken words would be effective against them. Ancient armies pronounced such curses on their enemies before they entered battle. Belief in the power of the spoken word was common in ancient Israel even when not linked with divination (e.g., [Gen 27:1-40](ref:GEN.27.1-40); [Deut 27:15-26](ref:DEU.27.15-26); [1 Sam 14:24-28](ref:1SA.14.24-28); cp. [Matt 21:18-22](ref:MAT.21.18-22)).\n*Pethor* ([Num 22:5](ref:NUM.22.5)) is probably ancient Pitru, located on the west side of the Euphrates River south of Carchemish, 400 miles from Moab.",
+          "refs": [
+            "NUM.22.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 22:9-18",
+          "body": "God prohibited Balaam from going with Balak’s messengers.",
+          "refs": [
+            "NUM.22.9-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 22:19-20",
+          "body": "Balaam agreed to inquire about the Lord’s wishes one more time. God allowed him to accompany Balak’s representatives but admonished him to do exactly what God commanded (cp. [22:35](ref:NUM.22.35)).",
+          "refs": [
+            "NUM.22.19-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 22:21-41",
+          "body": "The passage is clearly making fun of this professional seer, whose spiritual insights and obedience to God are not equal to those of his donkey.",
+          "refs": [
+            "NUM.22.21-41"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 22:28-31",
+          "body": "The only scriptural parallel to this phenomenon of a talking animal is the serpent who spoke with Eve ([Gen 3:1-5](ref:GEN.3.1-5)). God used the donkey to rebuke the foolish diviner ([2 Pet 2:15-16](ref:2PE.2.15-16)).",
+          "refs": [
+            "NUM.22.28-31"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 22:39-41",
+          "body": "Balak attempted to secure Balaam’s curse on Israel, first through a ritual offering and meal that would invoke the gods and Balaam, and second by taking Balaam to see the Israelite camp.\n*Kiriath-huzoth* is an unknown location.",
+          "refs": [
+            "NUM.22.39-41"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "NUM",
+  "chapter": 22
+}

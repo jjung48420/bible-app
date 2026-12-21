@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "id": "concept:god-s-covenant-love",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "DEU.33.3",
+    "DEU.7.6-11",
+    "ISA.49.14-18",
+    "HOS.11.1-11",
+    "MAL.1.2-3",
+    "MAT.3.16-17",
+    "LUK.15.1-32",
+    "JHN.3.16",
+    "JHN.16.25-27",
+    "ROM.5.6-8",
+    "ROM.9.13-26",
+    "EPH.1.4",
+    "EPH.2.4-7",
+    "HEB.12.6-11",
+    "1JN.3.1",
+    "1JN.4.8-9",
+    "1JN.4.16"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:DEU.33"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.49"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HOS.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAL.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: God’s Covenant Love"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "God’s Covenant Love",
+      "summary": "Often in the Bible, God’s love is understood in the ordinary sense that God has strongly affectionate feelings toward humankind. In certain contexts, however, such as the covenant document of Deuteronomy, love refers to God’s commitment to his people.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Often in the Bible, God’s love is understood in the ordinary sense that God has strongly affectionate feelings toward humankind. In certain contexts, however, such as the covenant document of Deuteronomy, love refers to God’s commitment to his people.\n\nIn the ancient Near East, a conquering king would characteristically speak of his relationship to vassal peoples in terms of love, meaning that he had chosen those people to enjoy his favor and to benefit from his protection in exchange for their loyal service. Similarly, God chose Israel to be his servant nation not because the Israelites deserved it but because he loved them ([Deut 7:6-11](ref:DEU.7.6-11)). Put another way, he loved them because he had chosen them. The strongest affirmation of God’s love-choice can be found in [Malachi 1:2-3](ref:MAL.1.2-3): God chose Jacob but rejected Esau (see also [Rom 9:13-26](ref:ROM.9.13-26)).\n\nThe special covenantal relationship that God had with Israel was extended to include both Jews and Gentiles through Jesus Christ ([Acts 10:1–11:18](ref:ACT.10.1-11.18); [Eph 2:11-22](ref:EPH.2.11-22)). This new covenant was established through the ultimate demonstration of God’s love in the suffering and death of his son ([Luke 22:20](ref:LUK.22.20); [John 3:16](ref:JHN.3.16)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "DEU.7.6-11"
+        },
+        {
+          "ref": "DEU.33.3"
+        },
+        {
+          "ref": "ISA.49.14-18"
+        },
+        {
+          "ref": "HOS.11.1-11"
+        },
+        {
+          "ref": "MAL.1.2-3"
+        },
+        {
+          "ref": "MAT.3.16-17"
+        },
+        {
+          "ref": "LUK.15.1-32"
+        },
+        {
+          "ref": "JHN.3.16"
+        },
+        {
+          "ref": "JHN.16.25-27"
+        },
+        {
+          "ref": "ROM.5.6-8"
+        },
+        {
+          "ref": "ROM.9.13-26"
+        },
+        {
+          "ref": "EPH.1.4"
+        }
+      ]
+    }
+  },
+  "order": 1045,
+  "book": "DEU"
+}

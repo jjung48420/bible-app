@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "id": "concept:apostasy",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "HEB.2.1-4",
+    "NUM.16.1-50",
+    "DEU.13.1-18",
+    "2KI.17.5-23",
+    "EZK.8.1-18",
+    "MAT.24.10-13",
+    "GAL.1.6-9",
+    "2TI.3.1-9",
+    "HEB.6.4-8",
+    "HEB.10.26-31",
+    "2PE.2.1-22",
+    "1JN.2.18-19"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:HEB.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GAL.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2TI.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Apostasy"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Apostasy",
+      "summary": "Sadly, opposition to God is not limited to those outside the community of faith; the Bible tells of many people who seemed to know God but turned away (see Num 16; Deut 13; 2 Kgs 17:5-23; Ezek 8).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Sadly, opposition to God is not limited to those outside the community of faith; the Bible tells of many people who seemed to know God but turned away (see [Num 16](ref:NUM.16.1-50); [Deut 13](ref:DEU.13.1-18); [2 Kgs 17:5-23](ref:2KI.17.5-23); [Ezek 8](ref:EZK.8.1-18)). God brings just consequences to those who turn away from him ([Job 11:20](ref:JOB.11.20); [Prov 1:24-31](ref:PRO.1.24-31); [Jer 11:11](ref:JER.11.11)). Jesus spoke of those who fall away and the judgment they will receive ([Matt 16:27](ref:MAT.16.27); [23:13](ref:MAT.23.13); [24:10-13](ref:MAT.24.10-13); [25:41-46](ref:MAT.25.41-46)), and the writers of the New Testament follow his lead ([Gal 1:6-9](ref:GAL.1.6-9); [2 Tim 3:1-9](ref:2TI.3.1-9); [2 Pet 2:1-22](ref:2PE.2.1-22); [1 Jn 2:18-19](ref:1JN.2.18-19)).\n\nThe Bible as a whole is clear that disobeying God has severe consequences (see, e.g., [Gen 9:5-6](ref:GEN.9.5-6); [Num 35:16-21](ref:NUM.35.16-21); [Lev 20:10](ref:LEV.20.10); [Zech 5:4](ref:ZEC.5.4)). Those who oppose God’s will and rule will ultimately be excluded from his life-giving presence ([Isa 66:14-24](ref:ISA.66.14-24)). In this vein, several passages in Hebrews warn that those who fail to take God’s word seriously are in deep spiritual trouble and will face the judgment of God (see [Heb 2:1-4](ref:HEB.2.1-4); [4:12-13](ref:HEB.4.12-13); [6:4-8](ref:HEB.6.4-8); [10:26-31](ref:HEB.10.26-31); [12:25-29](ref:HEB.12.25-29)).\n\nScholars have understood the nature of the apostasy (falling away) and judgment described in the “warning passages” of Hebrews in various ways: (1) Some have understood the warnings to be hypothetical, suggesting that the harshness serves simply to shock the hearers out of spiritual lethargy, with no impending judgment in view. (2) A second position holds that those with whom the author was concerned were Jewish and had not yet converted to Christianity. Thus they were under God’s judgment because they were not yet a part of the new covenant. (3) A third view argues that the “apostates” in view were Christians who, because of their spiritual condition, faced some measure of God’s judgment as believers, but were in no danger of actually losing their salvation. (4) A fourth view suggests that the apostates had been full members of the Christian community and had experienced the full reality of the Christian faith but had now turned their backs on Christ and the church. (5) A fifth view is that, rather than having been true believers, the apostates showed that they never really knew Christ in the first place.\n\nUltimately, warnings of judgment are an expression of God’s grace, seeking to turn the rebellious person to the ways of God. Taking the consequences of apostasy seriously can help us build resolve in faithfully following Jesus.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "NUM.16.1-50"
+        },
+        {
+          "ref": "DEU.13.1-18"
+        },
+        {
+          "ref": "2KI.17.5-23"
+        },
+        {
+          "ref": "EZK.8.1-18"
+        },
+        {
+          "ref": "MAT.24.10-13"
+        },
+        {
+          "ref": "GAL.1.6-9"
+        },
+        {
+          "ref": "2TI.3.1-9"
+        },
+        {
+          "ref": "HEB.2.1-4"
+        },
+        {
+          "ref": "HEB.6.4-8"
+        },
+        {
+          "ref": "HEB.10.26-31"
+        },
+        {
+          "ref": "2PE.2.1-22"
+        },
+        {
+          "ref": "1JN.2.18-19"
+        }
+      ]
+    }
+  },
+  "order": 1279,
+  "book": "HEB"
+}

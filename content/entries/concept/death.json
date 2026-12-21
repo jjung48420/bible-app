@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "id": "concept:death",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GEN.49.29-33",
+    "GEN.2.15-17",
+    "GEN.3.19",
+    "GEN.6.17",
+    "GEN.9.5-6",
+    "EXO.21.12-17",
+    "EXO.21.28-29",
+    "EXO.23.7",
+    "EXO.31.14-15",
+    "LEV.24.16",
+    "DEU.32.39",
+    "JOB.10.18-22",
+    "JOB.19.25-27",
+    "PSA.90.1-12",
+    "PSA.94.17",
+    "PRO.14.32",
+    "ECC.12.1-7",
+    "ISA.25.6-9",
+    "ISA.26.19",
+    "ISA.40.6-8",
+    "DAN.12.2-3",
+    "MRK.12.26-27",
+    "ROM.5.12-17",
+    "1CO.15.20-26",
+    "1CO.15.51-58",
+    "REV.20.4-6",
+    "REV.20.11-15",
+    "REV.21.3-8"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:GEN.49"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.31"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Death"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Death",
+      "summary": "Humans are mortal, and death is the natural end of earthly life (Ps 90:1-6). Human identity began with the earth’s dust being animated by the breath of God (Gen 2:7). This passive state returns at death as God withdraws his breath and the human body collapses again into dust (3:19; Job 4:19-21; Isa 40:6-8).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Humans are mortal, and death is the natural end of earthly life ([Ps 90:1-6](ref:PSA.90.1-6)). Human identity began with the earth’s dust being animated by the breath of God ([Gen 2:7](ref:GEN.2.7)). This passive state returns at death as God withdraws his breath and the human body collapses again into dust ([3:19](ref:GEN.3.19); [Job 4:19-21](ref:JOB.4.19-21); [Isa 40:6-8](ref:ISA.40.6-8)). Human life depends entirely and continuously on the Creator of life—his breath is a gift that sustains us in life for as long as he grants it ([Ps 104:29](ref:PSA.104.29)).\n\nDeath entered the human race by sin and brought ruin to it; death comes suddenly, bringing mourning and an apparent end to hopes and dreams. Death is the severest penalty in human justice. In the Old Testament, the death penalty was a punishment for murder ([Gen 9:6](ref:GEN.9.6); [Exod 21:12](ref:EXO.21.12)) or blasphemy ([Lev 24:16](ref:LEV.24.16); [John 10:30-33](ref:JHN.10.30-33))—violations that threatened the living community.\n\nIn the Old Testament, the opposite of “the land of the living” ([Ps 27:13](ref:PSA.27.13)) was Sheol, the realm of the dead that was shrouded in darkness and silence ([Job 10:21-22](ref:JOB.10.21-22); [Ps 94:17](ref:PSA.94.17); [Jon 2:6](ref:JON.2.6)). Yet even in death, God’s people cannot be separated from his presence (see [Prov 14:32](ref:PRO.14.32)). God is sovereign and rules over death ([Deut 32:39](ref:DEU.32.39)).\n\nWhile the Old Testament often speaks of death simply in terms of joining one’s ancestors—without specific reference to resurrection (see, e.g., [Gen 49:29-33](ref:GEN.49.29-33))—there are some allusions to resurrection (see [Job 19:25-27](ref:JOB.19.25-27); [Isa 25:6-9](ref:ISA.25.6-9); [26:19](ref:ISA.26.19); [Dan 12:2](ref:DAN.12.2)). Jewish belief in resurrection seems to have become more widespread during the intertestamental period, and resurrection is a prominent theme in the New Testament. Through Christ, God’s redeemed people will triumph over death ([1 Cor 15:54-57](ref:1CO.15.54-57)), the last enemy to be destroyed ([1 Cor 15:26](ref:1CO.15.26)). Death results from sin ([Rom 5:12](ref:ROM.5.12)), and those who live in sin and refuse to turn to God will be punished in the lake of fire in what is called the second death ([Rev 21:8](ref:REV.21.8)). But Christ’s death defeated death, and his resurrection serves as the paradigm for all believers ([Col 1:18](ref:COL.1.18)). He is the Lord of the living and of the dead ([Rom 14:9](ref:ROM.14.9)). The time of death—when the natural inclination is to mourn—should also be the time of the greatest demonstration of faith, for the recipient of God’s promises has a hope beyond the grave.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.2.15-17"
+        },
+        {
+          "ref": "GEN.3.19"
+        },
+        {
+          "ref": "GEN.6.17"
+        },
+        {
+          "ref": "GEN.9.5-6"
+        },
+        {
+          "ref": "GEN.49.29-33"
+        },
+        {
+          "ref": "EXO.21.12-17"
+        },
+        {
+          "ref": "EXO.21.28-29"
+        },
+        {
+          "ref": "EXO.23.7"
+        },
+        {
+          "ref": "EXO.31.14-15"
+        },
+        {
+          "ref": "LEV.24.16"
+        },
+        {
+          "ref": "DEU.32.39"
+        },
+        {
+          "ref": "JOB.10.18-22"
+        }
+      ]
+    }
+  },
+  "order": 1013,
+  "book": "GEN"
+}

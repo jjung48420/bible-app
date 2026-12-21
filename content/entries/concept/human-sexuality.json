@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "id": "concept:human-sexuality",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GEN.1.27-28",
+    "GEN.2.18-25",
+    "LEV.18.1-30",
+    "DEU.22.13-29",
+    "RUT.4.11-13",
+    "2SA.11.2-27",
+    "PSA.127.3-5",
+    "ECC.2.8-11",
+    "SNG.1.8-8.14",
+    "MAL.2.15-16",
+    "MAT.19.3-12",
+    "1CO.6.12-7.40",
+    "EPH.5.31-33",
+    "1TH.4.3-8"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:GEN.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:RUT.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.127"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ECC.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Human Sexuality"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Human Sexuality",
+      "summary": "When God created the first human beings in his own image, he created them as sexual beings, male and female (Gen 1:27). Through their sexuality, they were to fill and govern the world (1:28) and provide intimate companionship for one another in marriage (2:18-25).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "When God created the first human beings in his own image, he created them as sexual beings, male and female ([Gen 1:27](ref:GEN.1.27)). Through their sexuality, they were to fill and govern the world ([1:28](ref:GEN.1.28)) and provide intimate companionship for one another in marriage ([2:18-25](ref:GEN.2.18-25)). Male and female sexuality is central to what it means to be human and is included in God’s declaration of creation as “very good” ([1:31](ref:GEN.1.31)).\n\nSexual intimacy united the first man and woman as one, an effect that sexual intimacy continues to have. Since biblical sexuality is not just physical but has the total person in view, it validates sexual relations only as part of the partners’ permanent mutual commitment to each other’s ultimate good. The Bible speaks of engaging in sexual intercourse as literally “knowing” another person intimately (see study note on Gen 4:1). Since Creation, God’s intended context for sexual activity has been the intimate union of marriage—namely, a permanent and loving heterosexual commitment ([Gen 1:27-28](ref:GEN.1.27-28); [2:23-24](ref:GEN.2.23-24)). The sexual relationship cements the marriage bond in an intimacy that may result in reproduction and can continue even when reproduction is no longer possible.\n\nAlthough sexuality was created before sin, it did not emerge unscathed from human rebellion. Sexuality is a powerful force that is easily corrupted if not carefully channeled (see [Lev 18](ref:LEV.18.1-30); [1 Thes 4:3-8](ref:1TH.4.3-8)). Sexual intimacy apart from marital commitment perverts the order that God intended for creation. Incest, for example, violates sexual boundaries (see [Lev 18:7-18](ref:LEV.18.7-18)), collapses family structures (see [Gen 19:30-38](ref:GEN.19.30-38)), and fragments the community. Whereas perverted sexuality causes much harm, tears the community down (see [Gen 38:1-30](ref:GEN.38.1-30); [39:7-9](ref:GEN.39.7-9); [Judg 19–20](ref:JDG.19.1-20.48)), and exalts the individual (see [2 Sam 13:11-14](ref:2SA.13.11-14)), biblical sexuality builds up the sexual partners and the community.\n\nHuman sexuality has been damaged through our fall into sin ([Gen 3](ref:GEN.3.1-24)), but God has redeemed it through the death and resurrection of Jesus Christ (see [1 Cor 6:12-20](ref:1CO.6.12-20); [Eph 5:31-33](ref:EPH.5.31-33)). He restores sexual wholeness in those who trust his work in their lives by the Holy Spirit ([1 Cor 6:9-11](ref:1CO.6.9-11), [15-20](ref:1CO.6.15-20); [1 Thes 4:1-8](ref:1TH.4.1-8)). Those who commit their sexuality to Christ’s work in their lives can serve as a testament to others of God’s love for his people ([Eph 5:25-33](ref:EPH.5.25-33)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.1.27-28"
+        },
+        {
+          "ref": "GEN.2.18-25"
+        },
+        {
+          "ref": "LEV.18.1-30"
+        },
+        {
+          "ref": "DEU.22.13-29"
+        },
+        {
+          "ref": "RUT.4.11-13"
+        },
+        {
+          "ref": "2SA.11.2-27"
+        },
+        {
+          "ref": "PSA.127.3-5"
+        },
+        {
+          "ref": "ECC.2.8-11"
+        },
+        {
+          "ref": "SNG.1.8-8.14"
+        },
+        {
+          "ref": "MAL.2.15-16"
+        },
+        {
+          "ref": "MAT.19.3-12"
+        },
+        {
+          "ref": "1CO.6.12-7.40"
+        }
+      ]
+    }
+  },
+  "order": 1001,
+  "book": "GEN"
+}

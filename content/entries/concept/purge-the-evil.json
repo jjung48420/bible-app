@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "id": "concept:purge-the-evil",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "DEU.17.2-13",
+    "LEV.19.1-2",
+    "DEU.9.3-6",
+    "DEU.13.5",
+    "JOS.7.1-26",
+    "2CH.34.3-8",
+    "ISA.1.24-26",
+    "ISA.4.2-6",
+    "ISA.33.14",
+    "EZK.20.32-38",
+    "MAT.18.8-9",
+    "ACT.5.1-11",
+    "ROM.14.10",
+    "1CO.11.27-30",
+    "2CO.5.10",
+    "HEB.9.27-28",
+    "HEB.10.31",
+    "HEB.12.28-29",
+    "JAS.5.19-20",
+    "1PE.4.5"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:DEU.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.34"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.4"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Purge the Evil"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Purge the Evil",
+      "summary": "Sin is so abhorrent to God that it cannot coexist with him. The same should be true for his people. God is holy, and he expects his people to reflect his holiness (Lev 11:45; 19:2).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Sin is so abhorrent to God that it cannot coexist with him. The same should be true for his people. God is holy, and he expects his people to reflect his holiness ([Lev 11:45](ref:LEV.11.45); [19:2](ref:LEV.19.2)).\n\nGod required severe measures to remove sin from the covenant community. God offered forgiveness, but only for the truly repentant; those who hardened their hearts could expect God’s judgment—a purging process that devours sinners and their sins and leaves nothing behind (see [Deut 9:3](ref:DEU.9.3); [13:5](ref:DEU.13.5); [Isa 33:14](ref:ISA.33.14); [Heb 12:28-29](ref:HEB.12.28-29)). Such cleansing is meant to heal the community of believers and deter others from rebelling against the Lord ([Deut 17:13](ref:DEU.17.13)).\n\nIn the Old Testament, God’s judgment among his people was often immediate (see, e.g., [Num 11:1-3](ref:NUM.11.1-3); [16:1-50](ref:NUM.16.1-50); [Josh 7](ref:JOS.7.1-26)). God thus made his people keenly aware of his demand for obedience and of the penalty for those who did not comply.\n\nGod’s retribution is now reserved for the future day of judgment, when the sins of the unrighteous will be exposed and judged ([Rom 14:10](ref:ROM.14.10); [2 Cor 5:10](ref:2CO.5.10); [Heb 9:27](ref:HEB.9.27); [1 Pet 4:5](ref:1PE.4.5)). However, some instances of calamity can be understood as God’s judgment on his disobedient children (e.g., [Acts 5:1-11](ref:ACT.5.1-11); see [1 Cor 11:27-30](ref:1CO.11.27-30)). It is still a “terrible thing to fall into the hands of the living God” ([Heb 10:31](ref:HEB.10.31)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "LEV.19.1-2"
+        },
+        {
+          "ref": "DEU.9.3-6"
+        },
+        {
+          "ref": "DEU.13.5"
+        },
+        {
+          "ref": "DEU.17.2-13"
+        },
+        {
+          "ref": "JOS.7.1-26"
+        },
+        {
+          "ref": "2CH.34.3-8"
+        },
+        {
+          "ref": "ISA.1.24-26"
+        },
+        {
+          "ref": "ISA.4.2-6"
+        },
+        {
+          "ref": "ISA.33.14"
+        },
+        {
+          "ref": "EZK.20.32-38"
+        },
+        {
+          "ref": "MAT.18.8-9"
+        },
+        {
+          "ref": "ACT.5.1-11"
+        }
+      ]
+    }
+  },
+  "order": 1042,
+  "book": "DEU"
+}

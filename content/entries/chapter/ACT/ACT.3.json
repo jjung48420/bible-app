@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:ACT.3",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ACT.3"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ACT"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Acts 3"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Acts 3",
+      "summary": "Jesus’ promise that his disciples would do even greater works than he had done (John 14:12; see Mark 16:20) was fulfilled in the signs, wonders, and mighty works of the apostles (Acts 2:43; 5:12; 8:4-8).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Acts 3:1-11",
+          "body": "Jesus’ promise that his disciples would do even greater works than he had done ([John 14:12](ref:JHN.14.12); see [Mark 16:20](ref:MRK.16.20)) was fulfilled in the signs, wonders, and mighty works of the apostles ([Acts 2:43](ref:ACT.2.43); [5:12](ref:ACT.5.12); [8:4-8](ref:ACT.8.4-8)). Here, Peter clearly exercised the power to heal *in the name of Jesus Christ the Nazarene* ([3:6](ref:ACT.3.6), [16](ref:ACT.3.16)). The cure was instant and undeniable ([3:8](ref:ACT.3.8)), resulting in the man’s *praising God* ([3:8-9](ref:ACT.3.8-9); cp. [2:47](ref:ACT.2.47); [16:25](ref:ACT.16.25); [Luke 2:20](ref:LUK.2.20); [17:15-18](ref:LUK.17.15-18); [18:43](ref:LUK.18.43); [19:37](ref:LUK.19.37); [24:53](ref:LUK.24.53)). This is the first of many demonstrations of divine power given to disciples in Acts ([Acts 4:24-31](ref:ACT.4.24-31); [5:12](ref:ACT.5.12); [6:8](ref:ACT.6.8); [8:6](ref:ACT.8.6); [9:33-42](ref:ACT.9.33-42); [28:8](ref:ACT.28.8)).",
+          "refs": [
+            "ACT.3.1-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 3:10-11",
+          "body": "The *Beautiful Gate* was probably the Nicanor Gate, built of Corinthian bronze and located on the east side of the Temple (see Josephus, War 5.5.3). It was adorned in a costly manner, with plates of silver and gold upon its panels richer and thicker than other gates.\n*Solomon’s Colonnade* was a portico on the east side of the Temple (see Josephus, War 5.5.1-3; Antiquities 20.9.7).",
+          "refs": [
+            "ACT.3.10-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 3:12-26",
+          "body": "The evangelistic speeches in the book of Acts focus on *Jesus*, the crucified and risen Lord. They call people to repentance and faith in Jesus as the promised *Messiah* and the divinely appointed Judge ([2:38](ref:ACT.2.38); [3:19](ref:ACT.3.19); [11:18](ref:ACT.11.18); [17:30](ref:ACT.17.30); [26:20](ref:ACT.26.20)). They also offer the same Good News for the people of Israel and the Gentile world—“there is peace with God through Jesus Christ, who is Lord of all” ([10:36](ref:ACT.10.36)).",
+          "refs": [
+            "ACT.3.12-26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 3:19-21",
+          "body": "The message of Good News offers *refreshment* (see [Matt 11:28-29](ref:MAT.11.28-29)). The second coming of Christ will be one of those *times of refreshment* from God, when he will *again send*... *Jesus* to his people.",
+          "refs": [
+            "ACT.3.19-21"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ACT",
+  "chapter": 3
+}

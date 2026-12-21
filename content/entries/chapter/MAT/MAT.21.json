@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "chapter:MAT.21",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MAT.21"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:MAT"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ZEC.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.62"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Matthew 21"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Matthew 21",
+      "summary": "Jesus’ entry into Jerusalem initiates Matthew’s account of how the Messiah’s suffering and resurrection establish salvation.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Matthew 21:1-11",
+          "body": "Jesus’ entry into Jerusalem initiates Matthew’s account of how the Messiah’s suffering and resurrection establish salvation.",
+          "refs": [
+            "MAT.21.1-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 21:4-5",
+          "body": "The Old Testament fulfillment here emphasizes the Messiah’s non-violent, *humble*, and saving work (see [11:28-30](ref:MAT.11.28-30); [Isa 62:11](ref:ISA.62.11); [Zech 9:9-10](ref:ZEC.9.9-10)).",
+          "refs": [
+            "MAT.21.4-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 21:12-13",
+          "body": "The close association of the Temple cleansing (see [John 2:13-16](ref:JHN.2.13-16)) with the cursing of the fig tree ([Matt 21:18-19](ref:MAT.21.18-19)) reveals Jesus as the Messiah who confronted Israel and warned that God judges those who reject the Messiah and his message.",
+          "refs": [
+            "MAT.21.12-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 21:23–22:46",
+          "body": "This section focuses on the Jewish leaders’ attack on Jesus’ authority. In each case, Jesus’ wisdom revealed the leaders’ spiritual blindness. These debates also revealed Jesus’ status as Messiah and the consequences of rejecting him. Tragically, the leaders grew more resistant with each encounter and plotted to eliminate Jesus ([21:23](ref:MAT.21.23), [46](ref:MAT.21.46); [22:15-17](ref:MAT.22.15-17), [23](ref:MAT.22.23), [34](ref:MAT.22.34), [41](ref:MAT.22.41)).",
+          "refs": [
+            "MAT.21.23-22.46"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 21:28–22:14",
+          "body": "Three parables expose the guilt of those who had rejected the Messiah and forfeited their privilege as God’s chosen people. The new people of God are only those who embrace the Messiah.",
+          "refs": [
+            "MAT.21.28-22.14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 21:28-32",
+          "body": "This parable continues the point about John’s significance.",
+          "refs": [
+            "MAT.21.28-32"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 21:33-46",
+          "body": "In this *story* Jesus draws on [Isa 5:1-7](ref:ISA.5.1-7). The people of Israel who rejected God’s Messiah forfeited the privilege of being God’s people. The Christian community, comprised of both Jews and Gentiles, has now been called to be the people of God (cp. [Rom 9:4-8](ref:ROM.9.4-8); [11:1-12](ref:ROM.11.1-12)).",
+          "refs": [
+            "MAT.21.33-46"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 21:34-35",
+          "body": "*sent his servants:* The prophets had spoken God’s word to Israel. The tenant *farmers* represented the leaders of Israel, whom Jesus held responsible for the deaths of God’s prophets ([23:29-37](ref:MAT.23.29-37)).",
+          "refs": [
+            "MAT.21.34-35"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "MAT",
+  "chapter": 21
+}

@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:DAN.5",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "DAN.5"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:DAN"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZR.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.38"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Daniel 5"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Daniel 5",
+      "summary": "Earthly kingdoms all pass away. As Nebuchadnezzar’s dream implied, Babylon would pass away and a new sovereign kingdom would take its place (2:39). After Nebuchadnezzar’s death in 562 BC, violence and debauchery increased in the palaces of Babylon until, during Belshazzar’s feast in 539 BC, even God’s holy vessels were polluted and defiled.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Daniel 2:1–6:28",
+          "body": "This section contains stories and dreams from the experiences of Daniel and his friends in Babylon. Daniel exercised his special gift of understanding the meaning of dreams and his mastery of literature and science ([1:17](ref:DAN.1.17)). Chapter 2 gives a broad schematic view of all history until the appearance of God’s kingdom ([2:44-49](ref:DAN.2.44-49)). Chapters [3–6](ref:DAN.3.1-6.28) portray the demise of Babylon and the rise of Persia. History moves toward its inexorable goal—the everlasting Kingdom of God ([2:44](ref:DAN.2.44); [4:2-3](ref:DAN.4.2-3), [34](ref:DAN.4.34); [6:26](ref:DAN.6.26)).",
+          "refs": [
+            "DAN.2.1-6.28"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Daniel 5:1-30",
+          "body": "Earthly kingdoms all pass away. As Nebuchadnezzar’s dream implied, Babylon would pass away and a new sovereign kingdom would take its place ([2:39](ref:DAN.2.39)). After Nebuchadnezzar’s death in 562 BC, violence and debauchery increased in the palaces of Babylon until, during Belshazzar’s feast in 539 BC, even God’s holy vessels were polluted and defiled. God’s judgment came with lightning swiftness that night ([5:30](ref:DAN.5.30)), and the next kingdom took over (see [2:32](ref:DAN.2.32), [39](ref:DAN.2.39); [5:31](ref:DAN.5.31)).",
+          "refs": [
+            "DAN.5.1-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Daniel 5:2-4",
+          "body": "The *gold and silver cups* from the Temple in Jerusalem had been taken into captivity along with the people ([1:2](ref:DAN.1.2)), but previous Babylonian kings had not defiled them. They were eventually returned to Jerusalem ([Ezra 1:7-11](ref:EZR.1.7-11)).\n*predecessor* (literally father): Belshazzar was the oldest son of Nabonidus; his relationship with Nebuchadnezzar is uncertain.\n*While they drank from them they praised their idols:* If Belshazzar had ever known of the honor Nebuchadnezzar had shown toward the Most High God decades earlier ([Dan 4:34-37](ref:DAN.4.34-37)), he had long forgotten it. Two ancient Greek historians, Herodotus and Xenophon, record the all-night festivities, dancing, and excessive drinking that took place as the city was taken by Persia.",
+          "refs": [
+            "DAN.5.2-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Daniel 5:5-6",
+          "body": "The supernatural *hand* shocked and terrified the carousers. Yet Belshazzar remained unrepentant ([5:29](ref:DAN.5.29); cp. [Jer 38:19-24](ref:JER.38.19-24); [Acts 24:25](ref:ACT.24.25)).",
+          "refs": [
+            "DAN.5.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Daniel 5:11-12",
+          "body": "The queen mother reasoned that someone who had *the spirit of the holy gods* and could *interpret dreams* (see [1:17](ref:DAN.1.17)) should also be able to interpret *the writing*.",
+          "refs": [
+            "DAN.5.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Daniel 5:18-21",
+          "body": "Daniel presented Nebuchadnezzar as an object lesson that should have guided his successors. Instead, Belshazzar had made the same mistake of exalting himself and dishonoring the *Most High God*.",
+          "refs": [
+            "DAN.5.18-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Daniel 5:25-28",
+          "body": "Mene, Mene, Tekel,* and* Parsin: These Aramaic units of measure are used on a balance to weigh quantities of goods being bought and sold. Belshazzar knew the words, but Daniel explained what they meant in this context. The God of Israel measures kings and kingdoms in the balances of justice and righteousness (cp. [4:27](ref:DAN.4.27)).",
+          "refs": [
+            "DAN.5.25-28"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "DAN",
+  "chapter": 5
+}

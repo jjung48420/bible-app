@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "concept:messianic-banquet",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "LUK.14.1-24",
+    "ISA.25.6",
+    "ISA.65.13-14",
+    "LUK.5.29-35",
+    "LUK.6.21",
+    "LUK.7.36-50",
+    "LUK.9.10-17",
+    "LUK.11.37-41",
+    "LUK.12.35-40",
+    "LUK.13.24-30",
+    "LUK.17.8",
+    "LUK.22.30"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:LUK.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.65"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.12"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Messianic Banquet"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Messianic Banquet",
+      "summary": "Through his teaching and miracles, Jesus announced that the messianic banquet was about to be served. All may come and feast at the table of salvation in God’s Kingdom.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Through his teaching and miracles, Jesus announced that the messianic banquet was about to be served. All may come and feast at the table of salvation in God’s Kingdom.\n\nJesus described his ministry as a wedding feast, with himself as the groom ([Luke 5:33-35](ref:LUK.5.33-35)) and the Kingdom of God as a great banquet. All were invited, but some refused to come ([Luke 14:15-24](ref:LUK.14.15-24); see also [Matt 8:11-12](ref:MAT.8.11-12)). Jesus often ate with diverse people, from despised tax collectors to pious Pharisees ([5:29-32](ref:LUK.5.29-32); [7:36-50](ref:LUK.7.36-50); [11:37-41](ref:LUK.11.37-41); [14:1-6](ref:LUK.14.1-6)). Jesus also used imagery of feasting and banquets in his teaching and parables ([5:33-35](ref:LUK.5.33-35); [12:35-38](ref:LUK.12.35-38); [14:7-14](ref:LUK.14.7-14), [15-24](ref:LUK.14.15-24); [17:7-10](ref:LUK.17.7-10); [22:28-30](ref:LUK.22.28-30)). And he fed vast multitudes with a few loaves and fishes ([9:10-17](ref:LUK.9.10-17)).\n\nThe Old Testament background to this feasting imagery is [Isa 25:6](ref:ISA.25.6), where God’s final salvation is described as a great feast for all people: “The Lord of Heaven’s Armies will spread a wonderful feast for all the people of the world. It will be a delicious banquet, with clear, well-aged wine and choice meat” (see also [Isa 65:13-14](ref:ISA.65.13-14)).\n\nJesus’ public ministry marked the invitation to the banquet and its inauguration. Through his death and resurrection, he achieved salvation. All people can now come to God’s banquet table and receive the spiritual blessings of the Kingdom. At the same time, this banquet awaits its final consummation in the future Kingdom, when Jesus’ disciples will “eat and drink at my table in my Kingdom” and “sit on thrones, judging the twelve tribes of Israel” ([Luke 22:30](ref:LUK.22.30); see also [Rev 19:7-9](ref:REV.19.7-9)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "ISA.25.6"
+        },
+        {
+          "ref": "ISA.65.13-14"
+        },
+        {
+          "ref": "LUK.5.29-35"
+        },
+        {
+          "ref": "LUK.6.21"
+        },
+        {
+          "ref": "LUK.7.36-50"
+        },
+        {
+          "ref": "LUK.9.10-17"
+        },
+        {
+          "ref": "LUK.11.37-41"
+        },
+        {
+          "ref": "LUK.12.35-40"
+        },
+        {
+          "ref": "LUK.13.24-30"
+        },
+        {
+          "ref": "LUK.14.1-24"
+        },
+        {
+          "ref": "LUK.17.8"
+        },
+        {
+          "ref": "LUK.22.30"
+        }
+      ]
+    }
+  },
+  "order": 1211,
+  "book": "LUK"
+}

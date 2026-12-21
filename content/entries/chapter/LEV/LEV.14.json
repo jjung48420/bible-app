@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:LEV.14",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "LEV.14"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:LEV"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HEB.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Leviticus 14"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Leviticus 14",
+      "summary": "These verses, dealing with the purification of infected individuals, are best understood when read in conjunction with 13:1-46.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Leviticus 13:1–14:57",
+          "body": "Concerning the regulations pertaining to infections, the principle of normal and abnormal comes into play (see “Clean, Unclean, and Holy” Theme Note). Whether in a person, clothing, or a building, infections are not normal: They indicate disease and death, the antitheses of wholeness, and were therefore declared unclean.",
+          "refs": [
+            "LEV.13.1-14.57"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Leviticus 14:1-32",
+          "body": "These verses, dealing with the purification of infected individuals, are best understood when read in conjunction with [13:1-46](ref:LEV.13.1-46).",
+          "refs": [
+            "LEV.14.1-32"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Leviticus 14:5-7",
+          "body": "Killing the bird and sprinkling its blood ([14:7](ref:LEV.14.7)) reflects [Exod 24:6-8](ref:EXO.24.6-8), where all of Israel was sprinkled with blood to establish the people as God’s covenant community. Here the individual was cleansed by being sprinkled with blood and allowed to return to community membership. Fresh water was also used in cleansing ceremonies ([Num 8:7](ref:NUM.8.7)) and in sacrifice preparation ([Lev 1:9](ref:LEV.1.9), [13](ref:LEV.1.13)).",
+          "refs": [
+            "LEV.14.5-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Leviticus 14:15-17",
+          "body": "In the ancient world, *olive oil* was commonly used to aid healing (see [Isa 1:6](ref:ISA.1.6); [Luke 10:34](ref:LUK.10.34)). Its use here might symbolize the healing and cleansing of the infection, which allowed the person to return to the community. Perhaps it also represented restored union between God, the priest, and the worshiper.",
+          "refs": [
+            "LEV.14.15-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Leviticus 14:21-32",
+          "body": "The ritual for the *poor* was very similar to the conventional purification offering, but it allowed for the use of less expensive birds in place of a lamb (see [5:7-13](ref:LEV.5.7-13)).",
+          "refs": [
+            "LEV.14.21-32"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Leviticus 14:33-53",
+          "body": "The contamination of buildings by rot or mildew made them unhealthy or even unsafe. These buildings were considered diseased and therefore not whole or clean (see study note on 11:1–15:33). The inspection and treatment process was similar to the one for mildew in clothing ([13:47-59](ref:LEV.13.47-59)).",
+          "refs": [
+            "LEV.14.33-53"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Leviticus 14:54-57",
+          "body": "A summary statement about infections of all sorts (cp. [11:46-47](ref:LEV.11.46-47)).",
+          "refs": [
+            "LEV.14.54-57"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "LEV",
+  "chapter": 14
+}

@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "id": "concept:little-horn",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "DAN.7.8-27",
+    "DAN.7.8",
+    "DAN.7.11",
+    "DAN.7.20-21",
+    "DAN.7.24-26",
+    "DAN.8.9-12",
+    "DAN.9.26-27",
+    "MRK.13.14",
+    "2TH.2.5-12",
+    "2JN.1.7",
+    "REV.13.1-10",
+    "REV.20.10"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:DAN.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2TH.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2JN.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.20"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Little Horn"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Little Horn",
+      "summary": "The little horn in Daniel’s vision stands for a king; it has personal features such as human eyes and a mouth. This imagery is characteristic of apocalyptic literature. The little horn captures Daniel’s attention because of its “boastful speech” and its violent actions against other kings, God’s people, and the Most High.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The little horn in Daniel’s vision stands for a king; it has personal features such as human eyes and a mouth. This imagery is characteristic of apocalyptic literature. The little horn captures Daniel’s attention because of its “boastful speech” and its violent actions against other kings, God’s people, and the Most High.\n\nWhat or who is the little horn? The little horn of [Daniel 7:8](ref:DAN.7.8) is closely tied to the figures of evil in [9:27](ref:DAN.9.27) and [11:40-45](ref:DAN.11.40-45). Antiochus IV Epiphanes ([8:9-14](ref:DAN.8.9-14), [23-25](ref:DAN.8.23-25); [11:21-39](ref:DAN.11.21-39)) has characteristics similar to the little horn of [7:8](ref:DAN.7.8), but they do not appear to be identical. Ancient and modern interpreters have held that the little horn is the Antichrist to come. Some maintain that certain historical persons of the Greek and Roman empires have preliminarily fulfilled the vision (e.g., Antiochus IV Epiphanes, Nero, Caligula, Domitian). According to this view, this being yet to come will be a man, not a demon or Satan.\n\nIt is also helpful to see the little horn as representing the embodiment of evil that is directed against God and his people. Some interpreters believe that no single man will fulfill this vision, but that the vision represents the evil forces at work in the world. Others hold that the Antichrist has already come. The idea of the Antichrist does seem to have an ultimate fulfillment, as suggested by the New Testament (see [2 Thes 2:3-12](ref:2TH.2.3-12); [1 John 2:18](ref:1JN.2.18); [4:3](ref:1JN.4.3); [2 Jn 1:7](ref:2JN.1.7); [Rev 13:1](ref:REV.13.1), [5](ref:REV.13.5); [16:13-14](ref:REV.16.13-14); [17:11](ref:REV.17.11); [19:20-21](ref:REV.19.20-21); [20:10](ref:REV.20.10)).\n\nRegardless, this little horn reminds God’s people that evil violently opposes God and his people. The king described here usurps the kingdoms of this world ([Dan 7:8](ref:DAN.7.8)), but his demonic system will not prevail because evil will be destroyed. God’s people can take comfort in knowing that this onslaught and manifestation of evil will be short lived ([Rev 12:12](ref:REV.12.12)) and the works of this hellish kingdom will be demolished ([Dan 7:11-12](ref:DAN.7.11-12)). God’s chosen leader, the one “like a son of man” installed by the Ancient One ([7:13-14](ref:DAN.7.13-14)), will rule by God’s divine approval and power, and his reign will prevail in an indestructible kingdom. God’s people are encouraged to endure and be faithful. They live in hope of a righteous kingdom in which God will live among his people (see [Rev 21:3](ref:REV.21.3)). “The passionate commitment of the Lord of Heaven’s Armies will make this happen!” ([Isa 9:7](ref:ISA.9.7)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "DAN.7.8"
+        },
+        {
+          "ref": "DAN.7.11"
+        },
+        {
+          "ref": "DAN.7.20-21"
+        },
+        {
+          "ref": "DAN.7.24-26"
+        },
+        {
+          "ref": "DAN.8.9-12"
+        },
+        {
+          "ref": "DAN.9.26-27"
+        },
+        {
+          "ref": "MRK.13.14"
+        },
+        {
+          "ref": "2TH.2.5-12"
+        },
+        {
+          "ref": "2JN.1.7"
+        },
+        {
+          "ref": "REV.13.1-10"
+        },
+        {
+          "ref": "REV.20.10"
+        }
+      ]
+    }
+  },
+  "order": 1172,
+  "book": "DAN"
+}

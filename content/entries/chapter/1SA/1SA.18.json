@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:1SA.18",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1SA.18"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1SA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.91"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.7"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Samuel 18"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Samuel 18",
+      "summary": "Out of his love for David and recognition that God had chosen David to be Israel’s next king (see 20:13-17, 30-31; 23:17), Jonathan made a solemn pact of friendship with David.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 18:3-4",
+          "body": "Out of his love for David and recognition that God had chosen David to be Israel’s next king (see [20:13-17](ref:1SA.20.13-17), [30-31](ref:1SA.20.30-31); [23:17](ref:1SA.23.17)), *Jonathan made a solemn pact* of friendship with David. By giving David items that symbolized his official status as the king’s son and crown prince, Jonathan symbolically gave David his right of succession to the throne.",
+          "refs": [
+            "1SA.18.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 18:8-15",
+          "body": "Saul came to view David as a threat rather than an ally and would do anything to get rid of him.",
+          "refs": [
+            "1SA.18.8-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 18:17-19",
+          "body": "*Saul* offered his *older daughter, Merab*, to David. But it was an insincere gesture.",
+          "refs": [
+            "1SA.18.17-19"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1SA",
+  "chapter": 18
+}

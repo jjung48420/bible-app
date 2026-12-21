@@ -1,0 +1,540 @@
+{
+  "schema": 1,
+  "id": "chapter:MRK.2",
+  "type": "chapter_overview",
+  "version": 2,
+  "updated": "2026-12-21",
+  "book": "MRK",
+  "chapter": 2,
+  "refs": [
+    "MRK.2"
+  ],
+  "tags": [
+    "controversy",
+    "pharisees",
+    "sabbath",
+    "fasting",
+    "forgiveness",
+    "authority",
+    "son-of-man",
+    "new-testament"
+  ],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:MRK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.1",
+      "note": {
+        "ko": "1장의 인기가 2장의 갈등으로 이어진다",
+        "en": "Chapter 1’s popularity gives way to chapter 2’s conflict"
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.3",
+      "note": {
+        "ko": "다섯 번째 논쟁(3:1-6)과 예수를 죽이려는 의논",
+        "en": "The fifth controversy (3:1-6) and the plot to kill Jesus"
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.14",
+      "note": {
+        "ko": "신성모독이라는 고발이 공회 재판에서 다시 등장한다",
+        "en": "The charge of blasphemy returns at Jesus’ trial"
+      }
+    },
+    {
+      "type": "background",
+      "target": "chapter:1SA.21",
+      "note": {
+        "ko": "다윗이 놉에서 진설병을 먹은 사건",
+        "en": "David eats the consecrated bread at Nob"
+      }
+    },
+    {
+      "type": "background",
+      "target": "chapter:LEV.24",
+      "note": {
+        "ko": "진설병은 제사장의 몫이라는 규례",
+        "en": "The law reserving the bread of the Presence for priests"
+      }
+    },
+    {
+      "type": "background",
+      "target": "chapter:DEU.23",
+      "note": {
+        "ko": "남의 밭에서 손으로 이삭을 따는 것을 허락한 규례",
+        "en": "The law allowing grain to be picked by hand in a neighbor’s field"
+      }
+    },
+    {
+      "type": "background",
+      "target": "chapter:EXO.20",
+      "note": {
+        "ko": "안식일 계명",
+        "en": "The Sabbath commandment"
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.7",
+      "note": {
+        "ko": "인자 칭호의 배경",
+        "en": "Background to the title Son of Man"
+      }
+    },
+    {
+      "type": "parallel",
+      "target": "chapter:MAT.9",
+      "note": {
+        "ko": "중풍병자 치유, 마태(레위)를 부르심, 금식 논쟁",
+        "en": "The paralyzed man, the call of Matthew (Levi), the fasting question"
+      }
+    },
+    {
+      "type": "parallel",
+      "target": "chapter:MAT.12",
+      "note": {
+        "ko": "안식일 밀밭 논쟁",
+        "en": "The Sabbath grainfield dispute"
+      }
+    },
+    {
+      "type": "parallel",
+      "target": "chapter:LUK.5",
+      "note": {
+        "ko": "중풍병자 치유, 레위를 부르심, 금식 논쟁",
+        "en": "The paralyzed man, the call of Levi, the fasting question"
+      }
+    },
+    {
+      "type": "parallel",
+      "target": "chapter:LUK.6",
+      "note": {
+        "ko": "안식일 밀밭 논쟁",
+        "en": "The Sabbath grainfield dispute"
+      }
+    },
+    {
+      "type": "mentions",
+      "target": "concept:pharisees"
+    },
+    {
+      "type": "mentions",
+      "target": "concept:sadducees"
+    },
+    {
+      "type": "related",
+      "target": "concept:jewish-leaders",
+      "note": {
+        "ko": "예수와 맞선 이들은 유대인 전체가 아니라 종교 지도자들이었다",
+        "en": "Jesus’ opponents were religious leaders, not the Jewish people as a whole"
+      }
+    },
+    {
+      "type": "mentions",
+      "target": "person:matthew-levi"
+    },
+    {
+      "type": "mentions",
+      "target": "person:david"
+    },
+    {
+      "type": "mentions",
+      "target": "person:abiathar"
+    },
+    {
+      "type": "related",
+      "target": "concept:son-of-man-2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Introduction to Mark: Summary",
+      "supports": "controversy collections in 2:1–3:6 and 12:13-37"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 2:1–3:6",
+      "supports": "five controversy stories grouped by theme; authority and hostility"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 1:22",
+      "supports": "scribes as professional scholars of the law, associated with the Pharisees"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 1:33",
+      "supports": "growing popularity contrasted with growing rejection"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: The Pharisees",
+      "supports": "origin, beliefs, oral tradition, synagogue influence, contrast with Sadducees, conflict with Jesus"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Jewish Leaders",
+      "supports": "Jesus’ opponents were leaders, not Jews in general"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 2:4",
+      "supports": "flat roof of mud, thatch and branches"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 2:5",
+      "supports": "forgiveness heard as a claim to divine authority"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 2:9-11",
+      "supports": "healing demonstrates the authority to forgive"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 2:13-15",
+      "supports": "Levi = Matthew; kind of tax collected; why tax collectors were hated"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Matthew (Levi)",
+      "supports": "tax collectors regarded as sinners, profiting from the occupiers"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 2:16",
+      "supports": "eating together understood as accepting sinners as friends"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 2:17",
+      "supports": "doctor proverb; salvation for those who know they are sinners"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 2:18-22",
+      "supports": "Pharisees fasted Mondays and Thursdays; occasions of Jewish fasting"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 2:19-20",
+      "supports": "bridegroom imagery; fasting after Jesus is taken away by death"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 2:21-22",
+      "supports": "old and new incompatible; patch and wineskins"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 2:23-28",
+      "supports": "Deut 23:25 allows hand-picking; charge of working on the Sabbath (Exod 34:21)"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 2:25-26",
+      "supports": "1 Sam 21; twelve loaves reserved for priests (Lev 24:5-9)"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 2:27-28",
+      "supports": "Lord of the Sabbath as a claim to divine authority"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: The Son of Man",
+      "supports": "Son of Man as Jesus’ favourite self-designation; Daniel 7 background"
+    },
+    {
+      "source": "bible-text",
+      "locator": "MRK.2"
+    },
+    {
+      "source": "bible-text",
+      "locator": "1SA.21.1-6; 1SA.22.20",
+      "supports": "Ahimelech as the priest at Nob; Abiathar his son"
+    },
+    {
+      "source": "bible-text",
+      "locator": "MRK.3.6; MRK.14.64"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Mark 2"
+    }
+  ],
+  "review": {
+    "status": "needs_review",
+    "flags": [
+      "ai_generated"
+    ]
+  },
+  "text": {
+    "ko": {
+      "origin": "authored",
+      "title": "네 번의 논쟁, 하나의 질문",
+      "summary": "1장에서 무리의 환호를 받던 예수는 2장에서 처음으로 종교 지도자들과 부딪친다. 죄 사함, 세리와의 식사, 금식, 안식일을 둘러싼 네 논쟁은 겉보기에 율법 해석의 차이 같지만, 결국 한 가지 물음으로 모인다. 이 사람은 어떤 권세를 가졌는가? 마가는 이 갈등을 통해 예수가 하나님의 권한을 지닌 인자이심을 드러내고, 그 갈등이 십자가로 이어질 것을 미리 보여 준다.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "환호에서 갈등으로",
+          "body": "1장은 예수의 소문이 온 갈릴리에 퍼지고 사방에서 사람들이 몰려오는 장면으로 끝났다. 2장은 다시 가버나움의 한 집에서 시작한다. 문 앞까지 사람이 가득한데, 이번에는 그 무리 가운데 예수를 지켜보며 속으로 따지는 서기관들이 앉아 있다. 환호와 함께 의심과 반대가 자라기 시작한 것이다.",
+          "basis": "scripture",
+          "refs": [
+            "MRK.1.45",
+            "MRK.2.1-2",
+            "MRK.2.6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "네 장면",
+          "body": "첫째, 네 사람이 지붕을 뜯고 중풍병자를 달아 내리자 예수께서 그의 죄가 사해졌다고 선언하신다. 서기관들이 속으로 이를 참람한 말, 곧 하나님을 모독하는 말로 여기자, 예수는 병자를 일으켜 걷게 하심으로 인자에게 땅에서 죄를 사하는 권세가 있음을 보이신다(1–12절). 둘째, 세관에 앉은 레위를 부르시고 그의 집에서 세리와 죄인들과 함께 식사하신다. 바리새인의 서기관들이 이를 문제 삼자, 의원은 병든 사람에게 필요하다고 답하신다(13–17절). 셋째, 요한의 제자들과 바리새인들은 금식하는데 왜 예수의 제자들은 하지 않느냐는 물음에 신랑과 혼인집 손님, 생베 조각과 새 포도주의 비유로 답하신다(18–22절). 넷째, 안식일에 제자들이 밀 이삭을 자르자 바리새인들이 항의하고, 예수는 다윗이 진설병을 먹은 일을 들어 답하시며 인자가 안식일에도 주인이라고 선언하신다(23–28절).",
+          "basis": "scripture",
+          "refs": [
+            "MRK.2.1-28"
+          ]
+        },
+        {
+          "kind": "people_places",
+          "heading": "바리새인과 서기관은 누구였나",
+          "body": "바리새인은 사두개인, 에세네파와 함께 당시 유대교의 3대 분파 가운데 하나였다. 정치 세력이라기보다 평신도 중심의 경건 운동으로, 주전 2세기에 헬라의 문화와 종교가 유대교에 뒤섞이는 것에 반대한 경건한 자들(하시딤)에게서 나왔다. 이들은 모세의 기록된 율법뿐 아니라 모세에게서 전해졌다고 믿은 구전 전통까지 엄격하게 지키려 했다. 율법을 일상의 여러 상황에 적용할 수 있도록 세밀한 지침을 만든 것도 그 때문이다. 온 백성이 율법에 순종하면 나라가 죄에서 깨끗해지고 하나님이 그 나라를 세우시리라는 소망이 그 열심의 바탕이었다. 수는 많지 않았지만 지역 회당을 중심으로 영향력이 컸다는 점에서, 예루살렘 성전과 공회에서 힘을 가졌던 사두개인과 대조된다.\n\n서기관은 율법을 가르치고 필사하고 해석하는 전문 학자였다. 이들은 주로 바리새인과 연결되어 있었고, 16절의 바리새인의 서기관들이라는 표현도 바리새파에 속한 율법 학자들을 가리킨다. 이들은 단순한 악역이 아니라, 하나님을 두려워하고 율법을 지키려 애쓴 이스라엘의 신학적 목자들이었다. 그래서 그들과 예수의 충돌은 더 날카로웠다. 또 이 갈등은 유대인 전체와의 갈등이 아니라는 점도 기억해야 한다. 예수 자신이 유대인이었고, 그분과 맞선 이들은 종교적 권위를 가진 특정한 지도자들이었다.",
+          "basis": "historical",
+          "refs": [
+            "MRK.2.6",
+            "MRK.2.16",
+            "MRK.2.24"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "세리와 죄인과의 식탁이 왜 문제였나",
+          "body": "레위 같은 세리는 판매세와 관세, 통행세를 걷는 사람이었다(인두세를 걷는 사람과는 구별된다). 이들은 정해진 것보다 더 많이 걷어 사람들을 착취하는 일이 잦았고(눅 19:8), 점령국 로마를 위해 일하며 이익을 챙겼기 때문에 민족의 배신자로 취급받았다. 동족 유대인들은 이들을 경멸받는 죄인으로 여겼다. 본문의 죄인들도 이처럼 평판이 나쁜 사람들을 가리킨다.\n\n함께 식사한다는 것은 단순히 밥을 같이 먹는 일이 아니었다. 틴데일 주석에 따르면 바리새인의 서기관들은 예수께서 이들과 한 상에 앉으신 것을 의도적으로 그들을 친구로 받아들이는 행동으로 이해했다. 온 백성이 율법에 순종해야 하나님의 나라가 온다고 믿은 이들에게, 율법 선생으로 알려진 사람이 공공연한 죄인들과 어울리는 것은 거룩함을 가볍게 여기는 일로 보였을 것이다. 그러나 예수께서는 바로 그 식탁에서 이 사람들이 하나님 나라에 초대받았음을 보여 주셨다.",
+          "basis": "historical",
+          "refs": [
+            "MRK.2.14-16",
+            "LUK.19.8"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "금식과 혼인 잔치",
+          "body": "바리새인들은 일주일에 두 번, 월요일과 목요일에 정기적으로 금식했다(눅 18:12). 유대인들은 슬픔을 당했을 때나 하나님의 은혜를 특별히 구할 때에도 금식했고, 속죄일 규례(레 16:29-31)도 금식의 근거로 여겨졌다. 요한의 제자들 역시 금식을 지켰다. 그러니 예수의 제자들이 금식하지 않는 것은 경건의 기본을 소홀히 하는 것처럼 보였다. 예수께서는 혼인 잔치의 비유로 답하신다. 신랑이 함께 있는 잔칫날에 손님이 금식하는 것은 어울리지 않는다. 지금은 슬픔의 금식이 아니라 기쁨의 잔치가 어울리는 때라는 것이다.",
+          "basis": "historical",
+          "refs": [
+            "MRK.2.18-20",
+            "LUK.18.12",
+            "LEV.16.29-31"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "안식일, 밀 이삭, 진설병",
+          "body": "안식일 계명(출 20:8-11)은 이스라엘 신앙의 중요한 표지였다. 남의 밭에서 손으로 이삭을 따 먹는 것 자체는 율법이 허락한 일이었다(신 23:25). 틴데일 주석에 따르면 문제는 날이었다. 이삭을 비벼 껍질을 벗기는 일이 노동으로 여겨졌고, 율법은 밭 갈 때와 거둘 때에도 안식일에는 쉬라고 했다(출 34:21). 바리새인들의 항의는 율법을 일상에 정확히 적용하려는 그들의 방식에서 나온 것이다.\n\n예수께서는 다윗의 일로 답하신다. 사울을 피해 달아나던 다윗과 일행이 굶주렸을 때, 제사장만 먹을 수 있는 진설병을 받아먹은 사건이다(삼상 21장). 진설병은 성막의 상 위에 차려 두던 열두 덩이의 떡으로, 레위기 24:5-9는 이를 제사장의 몫으로 정한다. 율법의 문자로 보면 다윗은 금지된 일을 했다. 그러나 예수께서는 그 이면에 더 깊은 원리가 있음을 지적하신다.",
+          "basis": "historical",
+          "refs": [
+            "MRK.2.23-26",
+            "EXO.20.8-11",
+            "DEU.23.25",
+            "EXO.34.21",
+            "LEV.24.5-9"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "모든 논쟁은 예수의 권세를 묻는다",
+          "body": "네 논쟁의 주제는 서로 다르지만 결국 하나의 질문으로 모인다. 예수는 어떤 권세를 가졌는가? 죄 사함은 하나님만 하실 수 있다는 서기관들의 생각은 옳았다. 그래서 예수의 선언은 하나님의 권위를 주장하는 말로 들렸다. 예수께서는 눈에 보이지 않는 죄 사함을 눈에 보이는 치유로 확증하신다. 세리와의 식사에서는 자신을 의원으로, 죄인을 병자로 비유하신다. 구원은 스스로 의롭다고 여기는 사람이 아니라 자신이 죄인임을 아는 사람에게 열려 있다.\n\n금식 논쟁에서 예수는 자신을 신랑으로 소개하신다. 생베 조각과 새 포도주의 비유는 하나님 나라가 도래한 새 시대를 옛 관습의 틀에 그대로 담을 수 없음을 보여 준다. 마지막으로, 안식일이 사람을 위해 있다면 사람의 주이신 인자는 안식일의 주인이기도 하다. 죄 사함과 마찬가지로 이것도 하나님의 권위를 주장하는 말이다. 인자는 예수께서 즐겨 쓰신 자기 칭호로, 다니엘 7:13-14에서 하늘 구름을 타고 와 영원한 권세를 받는 인물을 배경으로 한다.",
+          "basis": "interpretation",
+          "refs": [
+            "MRK.2.7-10",
+            "MRK.2.17",
+            "MRK.2.19-22",
+            "MRK.2.27-28"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "왜 마가는 이 갈등을 앞에 모았나",
+          "body": "틴데일 주석은 2:1–3:6을 주제에 따라 모은 다섯 개의 논쟁 이야기로 본다. 이 모음은 예수의 권세와 지도자들의 적대감이 함께 커지는 과정을 보여 준다. 처음에 서기관들은 속으로만 따지고(6절), 다음에는 제자들에게 묻고(16절), 이어 예수께 직접 항의하며(18, 24절), 마침내 3:6에서 바리새인들이 헤롯당과 함께 예수를 죽일 방법을 의논한다. 갈릴리 사역의 첫머리에 이미 십자가의 그림자가 드리운 것이다. 신랑을 빼앗길 날(20절)은 예수의 죽음을 일찍이 내비치는 말이고, 2장에서 처음 나온 신성모독이라는 고발은 마지막 공회 재판에서 다시 등장한다(14:64). 마가는 독자들에게 예수를 향한 반대가 우연한 오해가 아니라, 그분이 하나님의 권위로 말하고 행하셨기 때문에 생긴 것임을 보여 준다. 예루살렘에서도 같은 성격의 논쟁 모음이 다시 나온다(12:13-37).",
+          "basis": "interpretation",
+          "refs": [
+            "MRK.2.6",
+            "MRK.2.16",
+            "MRK.2.18",
+            "MRK.2.24",
+            "MRK.3.6",
+            "MRK.2.20",
+            "MRK.14.64"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "함께 읽을 본문",
+          "body": "진설병 사건은 사무엘상 21:1-6에 나온다. 그 본문에서 다윗에게 떡을 준 제사장은 아히멜렉이고, 아비아달은 그의 아들로 놉의 학살에서 홀로 살아남아 다윗에게 피한 인물이다(삼상 22:20). 그래서 마가가 아비아달 대제사장 때라고 쓴 표현은 독자들이 오래 논의해 온 대목이다. 이 네 논쟁은 마태복음 9장과 12장, 누가복음 5–6장에도 나오며, 마태복음은 레위를 마태라고 부른다(마 9:9). 이어지는 3:1-6의 다섯 번째 논쟁은 다시 안식일 문제를 다룬다.",
+          "basis": "scripture",
+          "refs": [
+            "1SA.21.1-6",
+            "1SA.22.20",
+            "MAT.9.1-17",
+            "MAT.12.1-8",
+            "LUK.5.17-39",
+            "LUK.6.1-5",
+            "MRK.3.1-6"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "MRK.2.10",
+          "note": "보이지 않는 죄 사함의 권세를 보이는 치유로 확증하신다. 인자라는 칭호가 마가복음에서 처음 나온다."
+        },
+        {
+          "ref": "MRK.2.17",
+          "note": "예수께서 누구를 위해 오셨는지를 밝히는 사명 선언이다."
+        },
+        {
+          "ref": "MRK.2.27-28",
+          "note": "안식일의 목적과 그 위에 계신 인자의 권위를 함께 선언한다."
+        }
+      ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "Four Disputes, One Question",
+      "summary": "Cheered by crowds in chapter 1, Jesus clashes with religious leaders for the first time in chapter 2. The four disputes—over forgiveness, eating with tax collectors, fasting, and the Sabbath—look like arguments about the law, but they converge on one question: what authority does this man have? Through them Mark reveals Jesus as the Son of Man who holds God’s own authority, and shows early on that this conflict will lead to the cross.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "From acclaim to conflict",
+          "body": "Chapter 1 ended with news of Jesus spreading through Galilee and people coming from everywhere. Chapter 2 opens again in a house in Capernaum, packed to the door—but now some scribes sit in the crowd, watching Jesus and questioning him in their hearts. Alongside the acclaim, suspicion and opposition begin to grow.",
+          "basis": "scripture",
+          "refs": [
+            "MRK.1.45",
+            "MRK.2.1-2",
+            "MRK.2.6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Four scenes",
+          "body": "First, four men dig through a roof and lower a paralyzed man, and Jesus declares his sins forgiven. When scribes silently judge this blasphemy, Jesus makes the man get up and walk, showing that the Son of Man has authority on earth to forgive sins (1–12). Second, Jesus calls Levi from his tax booth and eats at his house with tax collectors and sinners; when scribes of the Pharisees object, he answers that a doctor is for the sick (13–17). Third, asked why his disciples do not fast like John’s disciples and the Pharisees, he answers with images of a bridegroom and wedding guests, a patch of new cloth, and new wine (18–22). Fourth, when his disciples pick grain on the Sabbath and the Pharisees protest, he points to David eating the consecrated bread and declares that the Son of Man is Lord even of the Sabbath (23–28).",
+          "basis": "scripture",
+          "refs": [
+            "MRK.2.1-28"
+          ]
+        },
+        {
+          "kind": "people_places",
+          "heading": "Who were the Pharisees and scribes?",
+          "body": "The Pharisees were one of the three major Jewish sects of the time, alongside the Sadducees and the Essenes. Less a political party than a lay movement of piety, they arose from the hasidim (“pious ones”) who resisted the blending of Greek culture and religion into Judaism in the second century BC. They sought to keep strictly not only the written law of Moses but also oral traditions they believed went back to Moses, producing detailed guidelines for applying the law to everyday situations. Behind their zeal lay a hope: if the whole people obeyed the law, the nation would be cleansed of sin and God would establish his Kingdom. Few in number, they were influential mainly through local synagogues, in contrast to the Sadducees, whose power lay in the Jerusalem Temple and the high council.\n\nScribes were professional scholars who taught, copied, and interpreted the law. Most were associated with the Pharisees; the scribes of the Pharisees in verse 16 are legal experts belonging to that party. They were not cartoon villains but God-fearing, law-keeping theological shepherds of Israel—which is why their clash with Jesus was so sharp. Nor was this a conflict with the Jewish people as a whole: Jesus himself was a Jew, and his opponents were particular leaders who held religious authority.",
+          "basis": "historical",
+          "refs": [
+            "MRK.2.6",
+            "MRK.2.16",
+            "MRK.2.24"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "Why eating with tax collectors offended",
+          "body": "Tax collectors like Levi collected sales taxes, customs, and road tolls (as distinct from those who collected the poll tax). They often gouged the public (Luke 19:8), and because they profited by working for the occupying Romans, they were seen as traitors. Their fellow Jews regarded them as despised sinners, and the sinners in this passage are people of similarly bad reputation.\n\nSharing a meal was more than eating together. According to the Tyndale notes, the scribes of the Pharisees understood Jesus’ sitting at table with such people as deliberately accepting them as friends. To those who believed God’s Kingdom would come when the whole people obeyed the law, a known teacher mixing with open sinners looked like making light of holiness. Yet at that very table Jesus showed that these people were invited into God’s Kingdom.",
+          "basis": "historical",
+          "refs": [
+            "MRK.2.14-16",
+            "LUK.19.8"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "Fasting and the wedding feast",
+          "body": "The Pharisees fasted regularly twice a week, on Mondays and Thursdays (Luke 18:12). Jews also fasted in mourning or when earnestly seeking God’s favor, and the Day of Atonement laws (Lev 16:29-31) were taken as a basis for fasting. John’s disciples fasted too. So disciples who did not fast seemed to neglect basic piety. Jesus answers with a wedding image: guests do not fast while the bridegroom is with them. This is a time not for the fasting of grief but for the joy of a feast.",
+          "basis": "historical",
+          "refs": [
+            "MRK.2.18-20",
+            "LUK.18.12",
+            "LEV.16.29-31"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "Sabbath, grain, and the consecrated bread",
+          "body": "The Sabbath commandment (Exod 20:8-11) was a key mark of Israel’s faith. Picking grain by hand in someone else’s field was itself lawful (Deut 23:25). According to the Tyndale notes, the problem was the day: rubbing the husks off the kernels counted as work, and the law required rest on the Sabbath even at plowing and harvest time (Exod 34:21). The Pharisees’ protest grew out of their careful application of the law to daily life.\n\nJesus answers with David. Fleeing Saul, David and his men were hungry and received the consecrated bread that only priests could eat (1 Sam 21). This bread of the Presence—twelve loaves set out on the table in the sanctuary—was reserved for priests by Leviticus 24:5-9. By the letter of the law David did what was forbidden, but Jesus points to a deeper principle at work.",
+          "basis": "historical",
+          "refs": [
+            "MRK.2.23-26",
+            "EXO.20.8-11",
+            "DEU.23.25",
+            "EXO.34.21",
+            "LEV.24.5-9"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "Every dispute is about Jesus’ authority",
+          "body": "The four disputes differ in topic but converge on one question: what authority does Jesus have? The scribes were right that only God can forgive sins, which is why Jesus’ declaration sounded like a claim to divine authority. Jesus confirms the invisible forgiveness with a visible healing. At Levi’s table he compares himself to a doctor and sinners to the sick: salvation is open to those who know they are sinners, not to those who consider themselves righteous.\n\nIn the fasting dispute Jesus presents himself as the bridegroom. The images of the patch and the new wine show that the new age of God’s arriving Kingdom cannot simply be poured into the forms of old customs. Finally, if the Sabbath exists for people, then the Son of Man, Lord of humanity, is Lord of the Sabbath too—like forgiving sins, a claim to divine authority. Son of Man was Jesus’ favorite way of referring to himself, drawing on the figure in Daniel 7:13-14 who comes with the clouds of heaven and receives everlasting dominion.",
+          "basis": "interpretation",
+          "refs": [
+            "MRK.2.7-10",
+            "MRK.2.17",
+            "MRK.2.19-22",
+            "MRK.2.27-28"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "Why Mark gathers these conflicts early",
+          "body": "The Tyndale notes read 2:1–3:6 as five controversy stories grouped by theme, showing Jesus’ authority and the leaders’ hostility growing together. At first the scribes object only in their hearts (v. 6); next they question the disciples (v. 16); then they confront Jesus directly (vv. 18, 24); and finally, in 3:6, Pharisees plot with the Herodians how to kill him. The shadow of the cross already falls on the opening of the Galilean ministry. The day the bridegroom is taken away (v. 20) hints early at Jesus’ death, and the charge of blasphemy first raised here returns at his trial before the council (14:64). Mark shows his readers that opposition to Jesus was no accidental misunderstanding: it arose because he spoke and acted with God’s authority. A similar collection of disputes appears again in Jerusalem (12:13-37).",
+          "basis": "interpretation",
+          "refs": [
+            "MRK.2.6",
+            "MRK.2.16",
+            "MRK.2.18",
+            "MRK.2.24",
+            "MRK.3.6",
+            "MRK.2.20",
+            "MRK.14.64"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "Read alongside",
+          "body": "The episode of the consecrated bread is in 1 Samuel 21:1-6. There the priest who gives David the bread is Ahimelech; Abiathar is his son, the lone survivor of the massacre at Nob who fled to David (1 Sam 22:20). Mark’s phrase in the days of Abiathar the high priest has therefore long been discussed by readers. These four disputes also appear in Matthew 9 and 12 and Luke 5–6, and Matthew calls Levi by the name Matthew (Matt 9:9). The fifth controversy that follows in 3:1-6 returns to the Sabbath.",
+          "basis": "scripture",
+          "refs": [
+            "1SA.21.1-6",
+            "1SA.22.20",
+            "MAT.9.1-17",
+            "MAT.12.1-8",
+            "LUK.5.17-39",
+            "LUK.6.1-5",
+            "MRK.3.1-6"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "MRK.2.10",
+          "note": "A visible healing confirms an invisible authority to forgive; the first use of Son of Man in Mark."
+        },
+        {
+          "ref": "MRK.2.17",
+          "note": "Jesus’ own statement of whom he came for."
+        },
+        {
+          "ref": "MRK.2.27-28",
+          "note": "The purpose of the Sabbath, and the Son of Man’s authority over it."
+        }
+      ],
+      "translatedFrom": "ko"
+    }
+  }
+}

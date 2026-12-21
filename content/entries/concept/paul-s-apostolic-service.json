@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "id": "concept:paul-s-apostolic-service",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2CO.10.1-13.10",
+    "MAT.10.5-42",
+    "MAT.28.18-20",
+    "MRK.1.17",
+    "MRK.2.14",
+    "MRK.3.14-15",
+    "JHN.21.15-17",
+    "ACT.1.2-8",
+    "ACT.1.20-26",
+    "ACT.2.42-43",
+    "ACT.4.33",
+    "ACT.5.12",
+    "ACT.6.2-4",
+    "ACT.10.39-43",
+    "ACT.14.3",
+    "ROM.1.5",
+    "ROM.15.17-21",
+    "1CO.4.8-13",
+    "1CO.12.28-29",
+    "2CO.2.17",
+    "2CO.4.2",
+    "2CO.6.3-12",
+    "2CO.10.12-18",
+    "EPH.2.20",
+    "EPH.3.4-5",
+    "EPH.4.11-13",
+    "1TH.2.7-12"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:2CO.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Paul’s Apostolic Service"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Paul’s Apostolic Service",
+      "summary": "To understand Paul’s role as an apostle of Jesus Christ, there is perhaps no better place to look than Paul’s own description in 2 Corinthians. In this letter, Paul reveals the heart of his ministry. Paul was God’s special messenger for the establishment and nurture of churches in the Gentile world.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "To understand Paul’s role as an apostle of Jesus Christ, there is perhaps no better place to look than Paul’s own description in 2 Corinthians. In this letter, Paul reveals the heart of his ministry. Paul was God’s special messenger for the establishment and nurture of churches in the Gentile world. His service was marked by seriousness and sincerity, and his message raised life and death issues ([2 Cor 2:15-17](ref:2CO.2.15-17)). As a pioneer missionary, he took the Good News to places where Christ’s name was not yet known (see [Rom 15:20-21](ref:ROM.15.20-21)).\n\nPaul’s message of Good News was clear and incisive (see, e.g., [2 Cor 5:1-21](ref:2CO.5.1-21)), and it was backed up and illustrated by his own life. He always sought to minister with truth and integrity ([2:17](ref:2CO.2.17); [4:2](ref:2CO.4.2)). And as Paul carried the message of Christ, the cross served as the pattern for his ministry to others ([11:16-33](ref:2CO.11.16-33)).\n\nPaul’s authority was apparently disputed, so he needed to offer a personal account of how God had called him as an apostle and established his ministry at Corinth ([10:12-18](ref:2CO.10.12-18)). For those who demanded proof of Paul’s credentials ([13:3](ref:2CO.13.3)) and who criticized his weaknesses, he simply pointed to the cross of Jesus ([13:4](ref:2CO.13.4)) and to the lessons he had learned from it (see [4:10](ref:2CO.4.10)). Paul was quite conscious of his own limitations and that he needed divine grace to accomplish his work. But true apostolic authority expresses itself precisely in human weakness reinforced by divine strength ([12:1-10](ref:2CO.12.1-10)).\n\nPaul also performed miraculous works to verify his claim to apostleship ([12:12](ref:2CO.12.12)). These works apparently were not enough to prevent doubts from arising in the young church at Corinth. Yet Paul exercised his ministry with great patience, not giving up when the Corinthians challenged him. This patience replicates that of Jesus, who endured much hositility from others ([Heb 12:2-3](ref:HEB.12.2-3)).\n\nPaul’s example provides a few lessons for all those who are involved in Christian service: (1) Christian leaders should take criticism as a summons to self-examination, to see if any accusation is well-founded. (2) Christian leaders should be patient in the face of groundless opposition, staying focused on the task at hand. (3) There is a place for reasoned defense and explanation of one’s motives, while at the same time recognizing that the Lord is the ultimate Judge.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "MAT.10.5-42"
+        },
+        {
+          "ref": "MAT.28.18-20"
+        },
+        {
+          "ref": "MRK.1.17"
+        },
+        {
+          "ref": "MRK.2.14"
+        },
+        {
+          "ref": "MRK.3.14-15"
+        },
+        {
+          "ref": "JHN.21.15-17"
+        },
+        {
+          "ref": "ACT.1.2-8"
+        },
+        {
+          "ref": "ACT.1.20-26"
+        },
+        {
+          "ref": "ACT.2.42-43"
+        },
+        {
+          "ref": "ACT.4.33"
+        },
+        {
+          "ref": "ACT.5.12"
+        },
+        {
+          "ref": "ACT.6.2-4"
+        }
+      ]
+    }
+  },
+  "order": 1259,
+  "book": "2CO"
+}

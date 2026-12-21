@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "id": "concept:heart-in-the-psalms",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.139.1-24",
+    "PSA.7.9",
+    "PSA.9.1",
+    "PSA.13.2",
+    "PSA.14.1",
+    "PSA.16.7-9",
+    "PSA.17.3",
+    "PSA.19.8",
+    "PSA.20.4",
+    "PSA.21.2",
+    "PSA.22.14",
+    "PSA.22.26",
+    "PSA.24.4",
+    "PSA.26.2",
+    "PSA.27.3",
+    "PSA.27.14",
+    "PSA.28.3",
+    "PSA.28.7",
+    "PSA.33.21",
+    "PSA.34.17-18",
+    "PSA.37.4",
+    "PSA.38.8",
+    "PSA.38.10",
+    "PSA.51.10",
+    "PSA.51.17",
+    "PSA.55.4",
+    "PSA.55.21",
+    "PSA.57.7",
+    "PSA.58.2",
+    "PSA.61.2",
+    "PSA.62.4",
+    "PSA.62.8-10",
+    "PSA.64.6",
+    "PSA.69.20",
+    "PSA.73.1",
+    "PSA.73.7",
+    "PSA.73.13",
+    "PSA.73.21",
+    "PSA.73.26",
+    "PSA.78.8",
+    "PSA.78.37",
+    "PSA.81.12",
+    "PSA.84.2",
+    "PSA.86.12",
+    "PSA.89.50",
+    "PSA.95.8",
+    "PSA.95.10",
+    "PSA.102.4",
+    "PSA.108.1",
+    "PSA.109.22",
+    "PSA.111.1",
+    "PSA.119.70",
+    "PSA.119.111",
+    "PSA.119.145",
+    "PSA.131.1",
+    "PSA.138.1",
+    "PSA.140.2",
+    "PSA.147.3"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:PSA.139"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.20"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Heart in the Psalms"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Heart in the Psalms",
+      "summary": "The Hebrew words leb and lebab (both meaning “heart”) are hard to translate because they rarely refer to the physical human heart. Rather, these terms usually refer to the center of one’s being, an image for a person’s thought life, reflections, and will.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The Hebrew words *leb* and *lebab* (both meaning “heart”) are hard to translate because they rarely refer to the physical human heart. Rather, these terms usually refer to the center of one’s being, an image for a person’s thought life, reflections, and will. The story of the heart reveals a person’s commitment and direction in life.\n\nThe hearts of the wicked are cunning and scheming ([Ps 58:2](ref:PSA.58.2); [64:6](ref:PSA.64.6); [140:2](ref:PSA.140.2)). The wicked are deceptive, hypocritical, greedy, jealous, and lacking in integrity ([10:3](ref:PSA.10.3); [28:3](ref:PSA.28.3); [41:6](ref:PSA.41.6); [55:21](ref:PSA.55.21); [62:4](ref:PSA.62.4); [141:4](ref:PSA.141.4)). As time goes on, they become more arrogant, callous, and stubborn ([14:1](ref:PSA.14.1); [17:10](ref:PSA.17.10); [73:7](ref:PSA.73.7); [78:8](ref:PSA.78.8); [81:12](ref:PSA.81.12); [95:8](ref:PSA.95.8), [10](ref:PSA.95.10); [101:5](ref:PSA.101.5); [119:70](ref:PSA.119.70)). The wicked are only committed to themselves ([78:37](ref:PSA.78.37)), and their destructive way of life ([5:9](ref:PSA.5.9)) leads to their own destruction.\n\nMeanwhile, the psalmists openly confess their sorrow, trouble, anguish, and despair ([13:2](ref:PSA.13.2); [22:14](ref:PSA.22.14); [25:17](ref:PSA.25.17); [38:8](ref:PSA.38.8), [10](ref:PSA.38.10); [40:12](ref:PSA.40.12); [55:4](ref:PSA.55.4); [61:2](ref:PSA.61.2); [69:20](ref:PSA.69.20); [73:21](ref:PSA.73.21), [26](ref:PSA.73.26); [109:22](ref:PSA.109.22); [143:4](ref:PSA.143.4); [147:3](ref:PSA.147.3)). Through their pain, their hearts grow. They pray intensely ([62:8](ref:PSA.62.8); [119:145](ref:PSA.119.145)), long for God ([84:2](ref:PSA.84.2)), trust in him ([28:7](ref:PSA.28.7)), and open their hearts to God’s examination ([7:9](ref:PSA.7.9); [17:3](ref:PSA.17.3); [26:2](ref:PSA.26.2); [139:1-6](ref:PSA.139.1-6), [23](ref:PSA.139.23)). Their commitment does not waver, and their hearts are pure ([24:4](ref:PSA.24.4); [51:10](ref:PSA.51.10); [73:1](ref:PSA.73.1), [13](ref:PSA.73.13)) and contented ([131:1](ref:PSA.131.1)), even when broken. As their broken hearts ([34:17-18](ref:PSA.34.17-18); [51:17](ref:PSA.51.17)) are healed by the Lord ([147:3](ref:PSA.147.3)), they become strong, confident ([27:3](ref:PSA.27.3), [14](ref:PSA.27.14); [31:24](ref:PSA.31.24); [57:7](ref:PSA.57.7); [108:1](ref:PSA.108.1); [112:7-8](ref:PSA.112.7-8); [138:3](ref:PSA.138.3)), and full of life ([22:26](ref:PSA.22.26); [69:32](ref:PSA.69.32)). In the end, the Lord satisfies them and gives them the desires of their hearts ([20:4](ref:PSA.20.4); [21:2](ref:PSA.21.2); [37:4](ref:PSA.37.4)). This fills the godly with joy and praise ([4:7](ref:PSA.4.7); [9:1](ref:PSA.9.1); [13:5](ref:PSA.13.5); [16:7](ref:PSA.16.7), [9](ref:PSA.16.9); [19:8](ref:PSA.19.8); [30:11-12](ref:PSA.30.11-12); [33:21](ref:PSA.33.21); [86:12](ref:PSA.86.12); [89:50](ref:PSA.89.50); [102:4](ref:PSA.102.4); [105:3](ref:PSA.105.3); [111:1](ref:PSA.111.1); [119:7](ref:PSA.119.7), [111](ref:PSA.119.111); [138:1](ref:PSA.138.1)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "PSA.7.9"
+        },
+        {
+          "ref": "PSA.9.1"
+        },
+        {
+          "ref": "PSA.13.2"
+        },
+        {
+          "ref": "PSA.14.1"
+        },
+        {
+          "ref": "PSA.16.7-9"
+        },
+        {
+          "ref": "PSA.17.3"
+        },
+        {
+          "ref": "PSA.19.8"
+        },
+        {
+          "ref": "PSA.20.4"
+        },
+        {
+          "ref": "PSA.21.2"
+        },
+        {
+          "ref": "PSA.22.14"
+        },
+        {
+          "ref": "PSA.22.26"
+        },
+        {
+          "ref": "PSA.24.4"
+        }
+      ]
+    }
+  },
+  "order": 1124,
+  "book": "PSA"
+}

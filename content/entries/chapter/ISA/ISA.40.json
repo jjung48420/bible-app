@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "chapter:ISA.40",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ISA.40"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ISA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.104"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAL.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAL.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Isaiah 40"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Isaiah 40",
+      "summary": "The rest of Isaiah provides a message of comfort and a revelation of God’s character and his purposes for Israel. As 39:6-7 predicted, Judah would experience judgment and exile after the time of Isaiah.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Isaiah 40:1-2",
+          "body": "The rest of Isaiah provides a message of comfort and a revelation of God’s character and his purposes for Israel. As [39:6-7](ref:ISA.39.6-7) predicted, Judah would experience judgment and exile after the time of Isaiah. Throughout chs [40–66](ref:ISA.40.1-66.24), Isaiah prophesied from the vantage point of the Exile having already become a reality. Therefore, the Babylonian exile provides the background for understanding these chapters.",
+          "refs": [
+            "ISA.40.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 40:1-11",
+          "body": "This section announces the good news of God’s coming salvation. The Lord is coming to vindicate his own and to judge his enemies. Salvation would be accomplished through the arrival, suffering, and exaltation of the Lord’s servant—the Messiah, Jesus Christ.",
+          "refs": [
+            "ISA.40.1-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 40:1-31",
+          "body": "This chapter introduces chs [40–66](ref:ISA.40.1-66.24). In this section, *comfort* refers to the result of God’s merciful way of dealing with people in the age to come. It includes encouragement, strength, and acceptance. God wants to rescue his people ([40:1-11](ref:ISA.40.1-11)) and is more than able to do so ([40:12-26](ref:ISA.40.12-26)). The exiles needed to believe God’s promises and wait on him for their rescue ([40:27-31](ref:ISA.40.27-31); see also [30:15-18](ref:ISA.30.15-18)).",
+          "refs": [
+            "ISA.40.1-31"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 40:3-5",
+          "body": "There is now a shift from the general announcement of the good news to the specific expectation of God’s coming. The good news ([40:1-2](ref:ISA.40.1-2)) is grounded in God himself. Isaiah portrayed the Lord as coming on a highway through the desert (see ch [35](ref:ISA.35.1-10)), although the imagery is here reversed: In ch [35](ref:ISA.35.1-10), the people were traveling to Zion, toward the Lord. Here, the Lord is coming toward his people (see also [52:8](ref:ISA.52.8), where the two images are brought together).",
+          "refs": [
+            "ISA.40.3-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 40:6-8",
+          "body": "All humanity is mortal and fleeting. By contrast, God persists in his plans and succeeds. Time does not limit him from carrying out his will (see [14:24](ref:ISA.14.24)).",
+          "refs": [
+            "ISA.40.6-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 40:9-11",
+          "body": "God is the good news. Although he comes like a warrior to rescue his people with power, he also holds them tenderly as a shepherd.",
+          "refs": [
+            "ISA.40.9-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 40:12-17",
+          "body": "Against the backdrop of Israel’s questions (spoken by the prophet), the Lord affirmed that he is the incomparable God, a wise and sovereign creator who rules over the nations.",
+          "refs": [
+            "ISA.40.12-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 40:12-13",
+          "body": "These rhetorical questions evoke the answer “No one!” God alone created all that exists. He will judge creation ([24:17](ref:ISA.24.17)), and he alone can and will restore creation through his salvation.",
+          "refs": [
+            "ISA.40.12-13"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ISA",
+  "chapter": 40
+}

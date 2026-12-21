@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "id": "person:isaiah",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ISA.1.1-66.24",
+    "2KI.19.1-20.19",
+    "2CH.26.22",
+    "2CH.32.20",
+    "2CH.32.32",
+    "MAT.3.3",
+    "MAT.4.14-16",
+    "MAT.8.17",
+    "MAT.12.17-21",
+    "MAT.13.14-15",
+    "MAT.15.7-9",
+    "MRK.1.2-3",
+    "MRK.7.6-7",
+    "LUK.3.4-6",
+    "LUK.4.17-19",
+    "JHN.1.23",
+    "JHN.12.38-41",
+    "ACT.8.28-34",
+    "ACT.28.25-27",
+    "ROM.9.27-29",
+    "ROM.10.15-16",
+    "ROM.10.20-21",
+    "ROM.15.12",
+    "GAL.4.27"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:ISA.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.13"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Isaiah"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Isaiah",
+      "summary": "Isaiah was a Judean prophet during the reigns of Uzziah, Jotham, Ahaz, and Hezekiah. He was the son of Amoz (Isa 1:1) and was possibly related to King Amaziah. He lived in Jerusalem, was well educated, and had deep insight into human nature.",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "Isaiah was a Judean prophet during the reigns of Uzziah, Jotham, Ahaz, and Hezekiah. He was the son of Amoz ([Isa 1:1](ref:ISA.1.1)) and was possibly related to King Amaziah. He lived in Jerusalem, was well educated, and had deep insight into human nature. He had a long ministry (about 740~685 BC); as Judah’s political and religious counselor, he had access to kings and was apparently the court historian ([2 Chr 26:22](ref:2CH.26.22); [32:32](ref:2CH.32.32)). Isaiah’s wife was called a “prophetess” (see Study Note on [Isa 8:3](ref:ISA.8.3)); their sons were Shear-jashub ([7:3](ref:ISA.7.3)) and Maher-shalal-hash-baz ([8:3](ref:ISA.8.3)).\n\nIsaiah opposed social and political evil at all levels. He censured fortune-tellers. He rebuked kings for their willfulness and indifference. He denounced wealthy, influential people who ignored their responsibilities. And he exhorted everyone to obey God’s covenant. Isaiah opposed Canaanite idolatry and insincere religious observances ([1:10-17](ref:ISA.1.10-17); [29:13](ref:ISA.29.13)), proclaiming judgment and declaring that only a righteous remnant would survive ([6:11-13](ref:ISA.6.11-13)). He foretold the coming Messiah, the peaceful prince of God’s kingdom ([9:6-7](ref:ISA.9.6-7); [11:1-11](ref:ISA.11.1-11)) who was also an obedient, suffering servant ([53:3-12](ref:ISA.53.3-12)). The book of Isaiah has more overtones of the New Testament than any other Old Testament book and is frequently cited by New Testament authors.",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "2KI.19.1-20.19"
+        },
+        {
+          "ref": "2CH.26.22"
+        },
+        {
+          "ref": "2CH.32.20"
+        },
+        {
+          "ref": "2CH.32.32"
+        },
+        {
+          "ref": "MAT.3.3"
+        },
+        {
+          "ref": "MAT.4.14-16"
+        },
+        {
+          "ref": "MAT.8.17"
+        },
+        {
+          "ref": "MAT.12.17-21"
+        },
+        {
+          "ref": "MAT.13.14-15"
+        },
+        {
+          "ref": "MAT.15.7-9"
+        },
+        {
+          "ref": "MRK.1.2-3"
+        },
+        {
+          "ref": "MRK.7.6-7"
+        }
+      ]
+    }
+  },
+  "order": 72,
+  "book": "ISA"
+}

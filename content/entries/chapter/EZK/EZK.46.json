@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "chapter:EZK.46",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EZK.46"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EZK"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Ezekiel 46"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Ezekiel 46",
+      "summary": "Ezekiel continued to outline the responsibilities of the prince at the special celebrations by specifying his duties on Sabbath days and at new moon celebrations. The prince would be the representative worshiper on behalf of the people.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 46:1-15",
+          "body": "Ezekiel continued to outline the responsibilities of *the prince* at the special celebrations by specifying his duties on *Sabbath days* and at *new moon celebrations*. The prince would be the representative worshiper on behalf of the people. He would pass through the Temple in procession with them, and he would also be uniquely able to approach the realm of the sacred on their behalf.",
+          "refs": [
+            "EZK.46.1-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 46:9-10",
+          "body": "During *religious festivals*, the people were to present themselves before the Lord by proceeding through the Temple from north to south or vice versa, with *the prince* in their midst. Their motion was to follow the profane north–south axis rather than the sacred east–west axis along which the priests’ activities took place.",
+          "refs": [
+            "EZK.46.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 46:16-18",
+          "body": "Because the *land* assigned to *the prince* was the Lord’s gift to him and to his family, he could not give it permanently to *one of his servants*. Each *Year of Jubilee*, the fiftieth year when all land in Israel reverted to its original family owners, this land would revert to the crown. This provision was intended to remove the temptation for the king to acquire more and more land with which to reward his faithful servants, resulting in less land for the ordinary people. The land belonged to the Lord, and he divided it among his people. No one, not even the king, was permitted to tamper with the people’s inheritance.",
+          "refs": [
+            "EZK.46.16-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 46:19-24",
+          "body": "The vision of the Temple proper (chs [40–46](ref:EZK.40.1-46.24)) concludes with a return to the point at which the tour began. The prophet began his tour in the outer court, and having traveled to the center and back out again twice, he completed it at the edges of the outer court, in *the kitchens* where the various *sacrifices* offered by the people were to be cooked. Some sacrifices were burned whole on the altar, while others were only partially burned, with portions being returned so that the worshiper could feast with his family in the Lord’s presence.",
+          "refs": [
+            "EZK.46.19-24"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EZK",
+  "chapter": 46
+}

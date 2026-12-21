@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "id": "concept:circumcision-in-the-new-testament",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ACT.15.1-29",
+    "GEN.17.9-14",
+    "LEV.12.3",
+    "JOS.5.2-9",
+    "JER.9.25-26",
+    "LUK.1.59",
+    "LUK.2.21",
+    "JHN.7.22-24",
+    "ACT.7.8",
+    "ACT.15.1-5",
+    "ACT.15.19-21",
+    "ACT.15.28-31",
+    "ACT.16.2-3",
+    "ACT.21.18-24",
+    "ROM.2.25-29",
+    "1CO.7.17-19",
+    "GAL.2.3-5",
+    "GAL.2.11-21",
+    "GAL.5.6",
+    "GAL.6.15",
+    "PHP.3.5-9",
+    "COL.2.11-23"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:ACT.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.7"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Circumcision in the New Testament"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Circumcision in the New Testament",
+      "summary": "Circumcision (cutting off the male foreskin) was widely practiced in the ancient Near East (see Jer 9:25-26). For Jews, it had religious significance as the sign of the covenant that God had established with the people of Israel (Gen 17:9-14; Josh 5:2; John 7:22; Acts 7:8; Sirach 44:20).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Circumcision (cutting off the male foreskin) was widely practiced in the ancient Near East (see [Jer 9:25-26](ref:JER.9.25-26)). For Jews, it had religious significance as the sign of the covenant that God had established with the people of Israel ([Gen 17:9-14](ref:GEN.17.9-14); [Josh 5:2](ref:JOS.5.2); [John 7:22](ref:JHN.7.22); [Acts 7:8](ref:ACT.7.8); Sirach 44:20). It was normally performed on the eighth day of a male infant’s life ([Gen 17:12](ref:GEN.17.12); [Lev 12:3](ref:LEV.12.3); [Luke 1:59](ref:LUK.1.59); [Acts 7:8](ref:ACT.7.8)). The New Testament notes the circumcision of John the Baptist, Jesus, Paul, and Timothy ([Luke 1:59](ref:LUK.1.59); [2:21](ref:LUK.2.21); [Acts 16:2-3](ref:ACT.16.2-3); [Phil 3:5](ref:PHP.3.5)). Circumcision became a metaphor for the renewal of a person’s relationship with God ([Deut 10:16](ref:DEU.10.16); [30:6](ref:DEU.30.6); [Jer 4:4](ref:JER.4.4); [Rom 2:28-29](ref:ROM.2.28-29)). In the late 40s AD, some Jewish Christians tried to require Gentile Christians to undergo circumcision ([Acts 15:1](ref:ACT.15.1), [5](ref:ACT.15.5); see [21:20-21](ref:ACT.21.20-21); [Gal 2:4](ref:GAL.2.4), [11-13](ref:GAL.2.11-13)), to which Paul and Barnabas objected ([Acts 15:2](ref:ACT.15.2)). The ensuing church council at Jerusalem settled the matter in favor of not requiring Gentiles to be circumcised ([15:19-21](ref:ACT.15.19-21), [28-29](ref:ACT.15.28-29)).\n\nPaul insisted that “it makes no difference whether or not a man has been circumcised” ([1 Cor 7:19](ref:1CO.7.19)). “What is important is faith expressing itself in love” ([Gal 5:6](ref:GAL.5.6)). In Galatians, Paul argued against vigorous Jewish opponents and insisted that everyone enters God’s family simply through faith in Jesus Christ ([Gal 2:14-21](ref:GAL.2.14-21)). Circumcision is not required for acceptance by God ([Gal 5:6](ref:GAL.5.6)). The cross of Christ is the way that sinners enter into covenant with God ([Gal 2:14-21](ref:GAL.2.14-21); [Col 2:11-15](ref:COL.2.11-15)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.17.9-14"
+        },
+        {
+          "ref": "LEV.12.3"
+        },
+        {
+          "ref": "JOS.5.2-9"
+        },
+        {
+          "ref": "JER.9.25-26"
+        },
+        {
+          "ref": "LUK.1.59"
+        },
+        {
+          "ref": "LUK.2.21"
+        },
+        {
+          "ref": "JHN.7.22-24"
+        },
+        {
+          "ref": "ACT.7.8"
+        },
+        {
+          "ref": "ACT.15.1-5"
+        },
+        {
+          "ref": "ACT.15.19-21"
+        },
+        {
+          "ref": "ACT.15.28-31"
+        },
+        {
+          "ref": "ACT.16.2-3"
+        }
+      ]
+    }
+  },
+  "order": 1236,
+  "book": "ACT"
+}

@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:REV.12",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "REV.12"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:REV"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CO.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EPH.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Revelation 12"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Revelation 12",
+      "summary": "The people of God, portrayed as a woman who brings forth the Messiah, are under attack by the devil even though he has already been defeated (12:1-17). With his two minions, the beast and the false prophet, Satan attempts to continue controlling the world (13:1-18) before the final confrontation with the Lord (14:1-20).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Revelation 12:1–14:20",
+          "body": "The people of God, portrayed as a woman who brings forth the Messiah, are under attack by the devil even though he has already been defeated ([12:1-17](ref:REV.12.1-17)). With his two minions, the beast and the false prophet, Satan attempts to continue controlling the world ([13:1-18](ref:REV.13.1-18)) before the final confrontation with the Lord ([14:1-20](ref:REV.14.1-20)).",
+          "refs": [
+            "REV.12.1-14.20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 12:1-17",
+          "body": "Satan (pictured as a dragon) plots to challenge God’s purposes but is thwarted. Having failed in direct confrontation with God and Christ, he attempts to attack God’s people. Three brief scenes present an overview of the story ([12:1-6](ref:REV.12.1-6)), followed by elaborations of the war in heaven ([12:7-9](ref:REV.12.7-9)) and the war on earth ([12:13-17](ref:REV.12.13-17)).",
+          "refs": [
+            "REV.12.1-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 12:3-4",
+          "body": "The *large red dragon* represents Satan (see [12:9](ref:REV.12.9)).\n*seven heads and ten horns:* The numbers represent a mixture of divine and created powers (see [17:7-14](ref:REV.17.7-14)).\nThe historic battle between evil and the people of God is staged in cosmic dimensions (see [Gen 3:1-7](ref:GEN.3.1-7), [14-15](ref:GEN.3.14-15); [Job 1:9-12](ref:JOB.1.9-12)).\nHerod’s desire to kill Jesus embodied Satan’s attempt *to devour her baby* after *it was born* (see [Matt 2:7-8](ref:MAT.2.7-8), [16](ref:MAT.2.16)).",
+          "refs": [
+            "REV.12.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 12:7-9",
+          "body": "This scene clarifies the dragon’s identity and power.\nGod dispatches *Michael*, the warrior archangel (see [Dan 12:1](ref:DAN.12.1); [Jude 1:9](ref:JUD.1.9)), to confront *the dragon and his angels*. God does not have to engage in the battle himself (see [Matt 26:53](ref:MAT.26.53)), and Satan is defeated.",
+          "refs": [
+            "REV.12.7-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 12:10-11",
+          "body": "Satan’s defeat is encouraging for Christians who, like the recipients of Revelation, are not *afraid to die* (see [John 12:24-26](ref:JHN.12.24-26)).",
+          "refs": [
+            "REV.12.10-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 12:15-16",
+          "body": "John pictures Satan as Leviathan (cp. [Job 41:1](ref:JOB.41.1)) trying to destroy God’s people (the woman; see study note on Rev 12:1). The protective *earth* responds and the waters of chaos are contained, as at creation (cp. [Gen 1:2](ref:GEN.1.2), [6-7](ref:GEN.1.6-7), [9-10](ref:GEN.1.9-10)).",
+          "refs": [
+            "REV.12.15-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 12:18–13:18",
+          "body": "John portrays the dragon conducting its war ([12:17](ref:REV.12.17)) through two beasts who with Satan form an evil trinity.",
+          "refs": [
+            "REV.13.1-18"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "REV",
+  "chapter": 12
+}

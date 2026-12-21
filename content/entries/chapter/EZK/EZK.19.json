@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "id": "chapter:EZK.19",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EZK.19"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EZK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.23"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Ezekiel 19"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Ezekiel 19",
+      "summary": "An ancient Near Eastern funeral song had a distinctive rhythm and style and usually extolled the virtues of the person who had died, contrasting past glory with the current loss. In this case, those being lamented were not yet dead, and the dirge contained a catalogue of their faults.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Ezekiel 15:1–19:14",
+          "body": "This section contains a series of eight metaphors, each reiterating from a different angle the certainty of Jerusalem’s forthcoming judgment. The images are of a worthless vine (ch [15](ref:EZK.15.1-8)); a faithless wife (ch [16](ref:EZK.16.1-63)); a vine and two eagles (ch [17](ref:EZK.17.1-24)); sour grapes (ch [18](ref:EZK.18.1-32)); a lion and her cubs (ch [19](ref:EZK.19.1-14)); a sword (ch [21](ref:EZK.21.1-32)); two degenerate sisters (ch [23](ref:EZK.23.1-49)); and a cooking pot (ch [24](ref:EZK.24.1-27)).",
+          "refs": [
+            "EZK.15.1-19.14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 19:1-14",
+          "body": "An ancient Near Eastern *funeral song* had a distinctive rhythm and style and usually extolled the virtues of the person who had died, contrasting past glory with the current loss. In this case, those being lamented were not yet dead, and the dirge contained a catalogue of their faults. This dirge profoundly communicated the certainty of their fate and the reasons for it.\nThe lion ([19:2-9](ref:EZK.19.2-9)) and the vine ([19:10-14](ref:EZK.19.10-14)) were familiar images for *the princes of Israel*, the royal dynasty of Judah.",
+          "refs": [
+            "EZK.19.1-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 19:2-4",
+          "body": "The first picture is of a *lioness* and *one of her cubs*, whom she chose as the leader of her pack. This cub represented Jehoahaz, who reigned for a mere three months before being carried to Egypt by Pharaoh Neco ([2 Kgs 23:33-34](ref:2KI.23.33-34)).\n*hunt... devour prey... man-eater:* The prophet characterizes Jehoahaz’s brief reign in entirely negative terms.\nLions were traditionally hunted with a net and a *pit*, here a metaphor for the violent way that Jehoahaz would be carried *away* to *Egypt*.",
+          "refs": [
+            "EZK.19.2-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 19:5-7",
+          "body": "The behavior of the second cub was similar to that of the first but even more violent, as he *destroyed their towns and cities*. This cub could represent Jehoiakim, Jehoiachin, or Zedekiah. It is not clear which towns and cities the king of Judah destroyed—the prophet might have been thinking of the negative effect that foolish foreign policy had on the cities and towns of Judah.",
+          "refs": [
+            "EZK.19.5-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 19:8-9",
+          "body": "Jehoiakim was captured and killed by the Babylonians in Judah. Jehoiachin was exiled to Babylon along with Ezekiel. Zedekiah’s reign ended with the destruction of Jerusalem in 586 BC.",
+          "refs": [
+            "EZK.19.8-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 19:11-12",
+          "body": "Judah’s pride led to its downfall as the Lord *uprooted* it in his wrath (cp. [17:1-10](ref:EZK.17.1-10)). He then replanted Judah in the *desert* of exile.",
+          "refs": [
+            "EZK.19.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 19:13-14",
+          "body": "The *fire* (probably Zedekiah) that came from the vine’s own *branches* consumed the *fruit* (the land and people). After this destruction, there was no branch left that was strong enough to be *a ruler’s scepter*. Zedekiah would have no immediate successor.",
+          "refs": [
+            "EZK.19.13-14"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EZK",
+  "chapter": 19
+}

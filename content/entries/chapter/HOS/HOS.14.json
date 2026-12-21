@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:HOS.14",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "HOS.14"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:HOS"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.103"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.27"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.33"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.92"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.91"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Hosea 14"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Hosea 14",
+      "summary": "Destruction was not God’s last word to his covenant people. Although judgment must come, God’s healing, restoring grace is always more powerful than human sin.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Hosea 14:1-9",
+          "body": "Destruction was not God’s last word to his covenant people. Although judgment must come, God’s healing, restoring grace is always more powerful than human sin.",
+          "refs": [
+            "HOS.14.1-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hosea 14:2-3",
+          "body": "Hosea composed a model prayer of confession to help his people return to the Lord. God’s prophets not only identified with God in his outrage over Israel’s rebellion; they also identified with the people in their broken condition (see also [Dan 9:4-19](ref:DAN.9.4-19)).\n*Forgive all our sins:* The Israelites should throw themselves upon God’s mercy and grace, freely acknowledging their many sins.\n*so that we may offer you our praises:* Israel’s inclination was to offer animal sacrifices for sin, but the Lord had made it clear that sacrifices were not the solution (see [Hos 6:6](ref:HOS.6.6)). Israel should offer God genuine repentance.",
+          "refs": [
+            "HOS.14.2-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hosea 14:5-7",
+          "body": "Hosea describes the effect of God’s healing love on repentant Israel. God promises to provide the fertility that Israel had sought from the baals.",
+          "refs": [
+            "HOS.14.5-7"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "HOS",
+  "chapter": 14
+}

@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "id": "concept:god-s-uniqueness",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.10.1-16",
+    "GEN.1.1-2.4",
+    "EXO.15.11",
+    "EXO.20.2-6",
+    "DEU.4.32-39",
+    "DEU.33.26",
+    "JOB.38.1-41.34",
+    "PSA.86.8",
+    "PSA.115.4-7",
+    "PSA.139.1-18",
+    "ISA.42.8",
+    "ISA.44.9-20",
+    "JER.14.22",
+    "AMO.4.13",
+    "AMO.5.8-9",
+    "REV.15.3-4"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:JER.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.33"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.38"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.86"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.115"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: God’s Uniqueness"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "God’s Uniqueness",
+      "summary": "As Creator, God stands wholly apart from the things he has created. God is not part of nature; he created and rules nature. He has always existed as the living God, the intelligent Designer who decreed that the universe should function according to his laws.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "As Creator, God stands wholly apart from the things he has created. God is not part of nature; he created and rules nature. He has always existed as the living God, the intelligent Designer who decreed that the universe should function according to his laws. He gave life to all living beings. As God, he is present everywhere and knows all things. He is the living God of love, holiness, justice, and power.\n\nThe nations around Israel worshiped numerous gods, who were often identified with elements of the natural world. These nature deities and their images were false, lifeless, and immobile (see [Jer 10:1-5](ref:JER.10.1-5)). They could not communicate with people or relate to individuals. They could not even move about by their own power, because they had no power. Unfortunately, God’s people often followed the idolatrous practices of their neighbors, leading the prophets to remind the people of God’s uniqueness.\n\nIn contrast to lifeless idols, the one, true, living God relates to his specially made humans on a personal basis, despite his otherness. He reaches into the lives of individuals and reveals his will so that each person can understand his desires and respond to him. The Lord, who created all things, strikingly seeks an individual relationship with his people.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.1.1-2.4"
+        },
+        {
+          "ref": "EXO.15.11"
+        },
+        {
+          "ref": "EXO.20.2-6"
+        },
+        {
+          "ref": "DEU.4.32-39"
+        },
+        {
+          "ref": "DEU.33.26"
+        },
+        {
+          "ref": "JOB.38.1-41.34"
+        },
+        {
+          "ref": "PSA.86.8"
+        },
+        {
+          "ref": "PSA.115.4-7"
+        },
+        {
+          "ref": "PSA.139.1-18"
+        },
+        {
+          "ref": "ISA.42.8"
+        },
+        {
+          "ref": "ISA.44.9-20"
+        },
+        {
+          "ref": "JER.10.1-16"
+        }
+      ]
+    }
+  },
+  "order": 1153,
+  "book": "JER"
+}

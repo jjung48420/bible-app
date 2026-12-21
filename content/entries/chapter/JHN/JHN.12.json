@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "chapter:JHN.12",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JHN.12"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JHN"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.21"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, John 12"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "John 12",
+      "summary": "Two stories build simultaneously. A growing number of people are praising Jesus (this climaxes in 12:12-13), and the authorities are increasingly determined to arrest him and put him to death. John records three events that occurred just days prior to Passover (12:1-11, 12-19, 20-36).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "John 12:1-50",
+          "body": "Two stories build simultaneously. A growing number of people are praising Jesus (this climaxes in [12:12-13](ref:JHN.12.12-13)), and the authorities are increasingly determined to arrest him and put him to death.\nJohn records three events that occurred just days prior to Passover ([12:1-11](ref:JHN.12.1-11), [12-19](ref:JHN.12.12-19), [20-36](ref:JHN.12.20-36)). Then he explains why most of the people refused to believe and details Jesus’ final public appeal ([12:37-50](ref:JHN.12.37-50)).",
+          "refs": [
+            "JHN.12.1-50"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 12:17-19",
+          "body": "This scene describes the apex of Jesus’ popularity.",
+          "refs": [
+            "JHN.12.17-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 12:31-33",
+          "body": "*The time for judging* does not occur only on Judgment Day; it began when the light penetrated the darkness and unmasked it ([3:19](ref:JHN.3.19); [5:24](ref:JHN.5.24); [9:39](ref:JHN.9.39)).\n*Satan, the ruler of this world*, is the architect of darkness, corrupter of the world, and promoter of death. Although Satan’s final demise lies in the future, the work of Christ unraveled Satan’s domain (see [Luke 10:17-18](ref:LUK.10.17-18); [Mark 3:27](ref:MRK.3.27)). Christ is now enthroned as ruler in heaven ([Acts 7:55-56](ref:ACT.7.55-56); [Eph 1:19-22](ref:EPH.1.19-22)).",
+          "refs": [
+            "JHN.12.31-33"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 12:32-34",
+          "body": "*when I am lifted up from the earth* (see [3:14](ref:JHN.3.14); [8:28](ref:JHN.8.28)): The crowd did not understand what Jesus meant. The Greek verb refers to being exalted ([Matt 23:12](ref:MAT.23.12)) or honored ([Luke 10:15](ref:LUK.10.15)). In John, the cross was not a place of shame and disgrace for Jesus, but the place where Jesus’ true glory was shown.",
+          "refs": [
+            "JHN.12.32-34"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 12:39-40",
+          "body": "*The people couldn’t believe:* John quotes [Isa 6:10](ref:ISA.6.10) to explain Israel’s unbelief (see [Matt 13:13-15](ref:MAT.13.13-15); [Mark 4:12](ref:MRK.4.12); [Luke 8:10](ref:LUK.8.10); [Acts 28:26-27](ref:ACT.28.26-27)). When revelation comes, we must believe. If we refuse, the light disappears ([John 12:35-36](ref:JHN.12.35-36)). When God’s light departs from the world, the darkness closes over unbelieving hearts.",
+          "refs": [
+            "JHN.12.39-40"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 12:42-43",
+          "body": "*Many people did believe in him*, but they *wouldn’t admit it*. To follow Jesus involves telling others about him despite the social consequences ([1:35-51](ref:JHN.1.35-51); [4:1-42](ref:JHN.4.1-42)).",
+          "refs": [
+            "JHN.12.42-43"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 12:44-50",
+          "body": "Jesus makes a final appeal for belief. These verses summarize chs [1–12](ref:JHN.1.1-12.50). Jesus was sent by the Father, the sole source of his ministry. Jesus is the light shining in darkness to bring salvation and eternal life to all who believe in him.",
+          "refs": [
+            "JHN.12.44-50"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 12:49-50",
+          "body": "The greatest error is for people to see the light and reject it, thinking it has no connection with the *Father who sent* the light.",
+          "refs": [
+            "JHN.12.49-50"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JHN",
+  "chapter": 12
+}

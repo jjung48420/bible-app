@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:ACT.24",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ACT.24"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ACT"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CO.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CO.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2TI.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.15"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Acts 24"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Acts 24",
+      "summary": "Tertullus presented a legal case against Paul in a Roman court on behalf of the high priest (24:1-9). Then Paul cheerfully made his defense and defended his faith (24:10-21), and the governor adjourned the hearing without a decision and left Paul in prison for two years (24:22-27).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Acts 24:1-27",
+          "body": "*Tertullus* presented a legal case against Paul in a Roman court on behalf of *the high priest* ([24:1-9](ref:ACT.24.1-9)). Then Paul cheerfully made his *defense* and defended his faith ([24:10-21](ref:ACT.24.10-21)), and the governor adjourned the hearing without a decision and *left Paul in prison* for two years ([24:22-27](ref:ACT.24.22-27)).",
+          "refs": [
+            "ACT.24.1-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 24:1-4",
+          "body": "*Tertullus* presented the case for the prosecution, beginning with the customary speech of praise intended to attract the attention and sympathy of the *governor*, followed by the statement of charges ([24:5-8](ref:ACT.24.5-8)).",
+          "refs": [
+            "ACT.24.1-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 24:10-21",
+          "body": "Paul’s defense was that (1) he wasn’t in Jerusalem long enough to incite a riot; (2) none of his accusers had ever seen him stirring up a riot; and (3) he worshiped in accord with *Jewish law and everything written in the prophets*.",
+          "refs": [
+            "ACT.24.10-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 24:26-27",
+          "body": "Felix kept Paul in custody hoping for a *bribe*. When this failed and his own term ended, he left Paul in prison *to gain favor with the Jewish people*.",
+          "refs": [
+            "ACT.24.26-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 24:27–25:5",
+          "body": "Felix’s successor was *Porcius Festus*, appointed by Nero to be governor of Judea about AD 59~62. Josephus describes Festus as a conscientious, honest administrator who was not able to stem the rising tide of Jewish unrest despite his strong action against the party of the Assassins (Josephus, Antiquities 20.8.10; cp. [Acts 21:38](ref:ACT.21.38)). He resisted the Jewish leaders’ attempt to have Paul’s trial moved to Jerusalem, but he was not immune to their pressure ([25:9](ref:ACT.25.9)).",
+          "refs": [
+            "ACT.24.27-25.5"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ACT",
+  "chapter": 24
+}

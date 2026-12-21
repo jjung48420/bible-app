@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "id": "concept:dangers-of-sin",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2KI.13.1-7",
+    "GEN.18.20-21",
+    "EXO.34.7",
+    "LEV.26.14-46",
+    "NUM.15.30-31",
+    "DEU.31.16-18",
+    "1KI.8.46-51",
+    "2KI.8.18",
+    "2KI.8.27",
+    "2KI.14.23-24",
+    "2KI.17.13-23",
+    "2KI.18.9-12",
+    "2KI.21.8-16",
+    "2KI.23.25-27",
+    "2KI.24.1-3",
+    "2KI.24.19-25.21",
+    "2CH.7.14",
+    "2CH.33.12-13",
+    "PSA.119.9-11",
+    "PSA.119.33-37",
+    "JER.44.2-6",
+    "MIC.6.8",
+    "MAT.6.33",
+    "COL.3.16",
+    "2TI.3.16",
+    "2TI.4.7",
+    "REV.2.10"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:2KI.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.34"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.31"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.8"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Dangers of Sin"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Dangers of Sin",
+      "summary": "Choosing sin rather than faithfulness to the only true God invites disaster. This has been true since the very beginning, when Adam and Eve’s disobedience brought curses and banishment from their initial home (Gen 3). , Num 16; Josh 7; 2 Sam 11:1–12:19).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Choosing sin rather than faithfulness to the only true God invites disaster. This has been true since the very beginning, when Adam and Eve’s disobedience brought curses and banishment from their initial home ([Gen 3](ref:GEN.3.1-24)). And it was true throughout Israel’s history (see, e.g., [Num 16](ref:NUM.16.1-50); [Josh 7](ref:JOS.7.1-26); [2 Sam 11:1–12:19](ref:2SA.11.1-12.19)). The New Testament offers numerous warnings about the eternal consequences of unrepented sinful behavior ([1 Cor 6:9-10](ref:1CO.6.9-10); [Gal 5:19-21](ref:GAL.5.19-21); [Rev 22:15](ref:REV.22.15)).\n\nThe sinful acts of God’s people are prominent throughout the late monarchical period. Words such as sin, evil, and wicked appear frequently to assert that the kings of both Israel ([2 Kgs 3:2](ref:2KI.3.2); [13:2](ref:2KI.13.2), [11](ref:2KI.13.11); [14:24](ref:2KI.14.24); [15:9](ref:2KI.15.9), [18](ref:2KI.15.18), [24](ref:2KI.15.24), [28](ref:2KI.15.28); [17:2](ref:2KI.17.2)) and Judah ([8:18](ref:2KI.8.18), [27](ref:2KI.8.27); [21:2](ref:2KI.21.2), [16](ref:2KI.21.16), [20](ref:2KI.21.20); [23:32](ref:2KI.23.32), [37](ref:2KI.23.37); [24:9](ref:2KI.24.9), [19](ref:2KI.24.19)) did “what was evil in the Lord’s sight.”\n\nThe northern kingdom was particularly culpable. Its kings and people were uniformly condemned for their godless ways ([17:16-17](ref:2KI.17.16-17), [22](ref:2KI.17.22)); the basic sin of apostate worship, introduced by Jeroboam I, continued in Israel until the end ([10:29](ref:2KI.10.29); [17:21-23](ref:2KI.17.21-23); [23:15](ref:2KI.23.15)). God repeatedly warned the people through his prophets ([17:13](ref:2KI.17.13)) and brought the chastisement of foreign invaders ([13:3](ref:2KI.13.3), [7](ref:2KI.13.7)). Nothing moved the Israelites’ hearts, for they were set in their ways ([13:6](ref:2KI.13.6); [17:14-17](ref:2KI.17.14-17)). Eventually God allowed foreign invaders to defeat them and occupy their land, sending many into exile ([17:18](ref:2KI.17.18), [20-23](ref:2KI.17.20-23)).\n\nThe people of Judah were not innocent either. Many of their kings were guilty of gross wickedness, and Judean society grew increasingly apostate and followed “the evil practices that Israel had introduced” ([17:19](ref:2KI.17.19)). Despite God’s repeated acts of kindness (e.g., [19:32-36](ref:2KI.19.32-36)) and warnings delivered through his prophets ([21:8-15](ref:2KI.21.8-15)), the people persisted in their sin, and God’s judgment once again fell ([21:10-15](ref:2KI.21.10-15); [23:26-27](ref:2KI.23.26-27); [24:1-4](ref:2KI.24.1-4); [25:1-21](ref:2KI.25.1-21)).\n\nWhere there is genuine repentance, God will graciously forgive his people and remit the penalty. But how much better to be faithful to God’s Word ([2 Kgs 18:5-6](ref:2KI.18.5-6); [23:25](ref:2KI.23.25); [Ps 119:9-11](ref:PSA.119.9-11), [33-37](ref:PSA.119.33-37); [2 Tim 4:7](ref:2TI.4.7); [Rev 2:10](ref:REV.2.10)), so that God’s blessings ([Ps 112:1](ref:PSA.112.1); [119:1-2](ref:PSA.119.1-2); [144:15](ref:PSA.144.15)) might bring success ([2 Kgs 18:7](ref:2KI.18.7); see also [2 Chr 26:4-5](ref:2CH.26.4-5); [Prov 3:1-10](ref:PRO.3.1-10); [2 Cor 3:5](ref:2CO.3.5)). God’s people need to give God first place in their lives ([1 Kgs 18:21](ref:1KI.18.21), [36-39](ref:1KI.18.36-39); see [Deut 6:13](ref:DEU.6.13); [10:12-13](ref:DEU.10.12-13); [Mic 6:8](ref:MIC.6.8); [Matt 6:33](ref:MAT.6.33)), pray for God’s persevering grace ([Ps 19:13](ref:PSA.19.13)), and let the word of God be their guide ([Ps 119:9](ref:PSA.119.9); [Col 3:16](ref:COL.3.16); [2 Tim 3:16](ref:2TI.3.16)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.18.20-21"
+        },
+        {
+          "ref": "EXO.34.7"
+        },
+        {
+          "ref": "LEV.26.14-46"
+        },
+        {
+          "ref": "NUM.15.30-31"
+        },
+        {
+          "ref": "DEU.31.16-18"
+        },
+        {
+          "ref": "1KI.8.46-51"
+        },
+        {
+          "ref": "2KI.8.18"
+        },
+        {
+          "ref": "2KI.8.27"
+        },
+        {
+          "ref": "2KI.13.1-7"
+        },
+        {
+          "ref": "2KI.14.23-24"
+        },
+        {
+          "ref": "2KI.17.13-23"
+        },
+        {
+          "ref": "2KI.18.9-12"
+        }
+      ]
+    }
+  },
+  "order": 1076,
+  "book": "2KI"
+}

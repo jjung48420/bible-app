@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "id": "concept:servant-leader",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "NUM.12.1-8",
+    "GEN.13.8-12",
+    "GEN.14.11-24",
+    "GEN.30.31-32",
+    "EXO.14.31",
+    "NUM.12.3",
+    "NUM.12.7-8",
+    "DEU.34.10-12",
+    "1KI.12.1-7",
+    "ISA.52.13-53.12",
+    "MAT.18.4",
+    "MAT.20.24-28",
+    "MAT.23.11-12",
+    "MRK.10.35-45",
+    "JHN.10.11",
+    "JHN.12.27-28",
+    "ACT.3.1-11",
+    "ACT.4.13-22",
+    "ACT.5.12-16",
+    "ACT.9.32-42",
+    "ROM.8.17",
+    "2CO.11.23-27",
+    "GAL.5.13",
+    "PHP.2.25-30",
+    "COL.4.7",
+    "2TI.1.8",
+    "2TI.2.3",
+    "1PE.4.10-11",
+    "1PE.5.1-5"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:NUM.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.30"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.34"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.52"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Servant-Leader"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Servant-Leader",
+      "summary": "A servant-leader is characterized by an overwhelming desire to accomplish a purpose through serving others. The leader’s heart compels this person to assume a servant role.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "A servant-leader is characterized by an overwhelming desire to accomplish a purpose through serving others. The leader’s heart compels this person to assume a servant role.\n\nThe Old Testament describes Moses as the Lord’s servant ([Exod 14:31](ref:EXO.14.31); [Num 12:7-8](ref:NUM.12.7-8)). Moses did not seek power, prestige, or material gain, but assumed his leadership role reluctantly. He used his prophetic authority with humility ([Num 12:3](ref:NUM.12.3)), knowing that he was subject to God (see [Deut 34:10-12](ref:DEU.34.10-12); [Hos 12:13](ref:HOS.12.13)). Every event in Moses’ story from the time he was called by God indicates that he understood his leadership as derived from his service to God. He was submissive, selfless, and faithful. His interactions with his fellow Israelites were characterized by empathy, persuasiveness, and vision. Moses stood in the gap at a critical moment in Israelite history and repeatedly interceded on behalf of the people. Moses’ remarkably humble submission to God served as the basis for his role as a great leader.\n\nJesus of Nazareth is the ideal servant-leader. The Gospels portray Jesus as the Lord’s “Suffering Servant” (see [Isa 52:13–53:12](ref:ISA.52.13-53.12)), especially in his sacrificial death, which was his ultimate act of service ([Mark 10:45](ref:MRK.10.45)). Jesus spoke with great authority, but did so humbly, understanding his role as a shepherd who sacrifices his life for his sheep ([John 10:11](ref:JHN.10.11)). He spent time with children and used them as models for those who desire to follow God wholeheartedly ([Matt 18:4](ref:MAT.18.4)). When James and John asked him to give them an elevated rank in his Kingdom, Jesus criticized their worldly ambition ([Mark 10:35-45](ref:MRK.10.35-45)) and set their priorities straight by instructing them to follow his example of servanthood ([Matt 20:24-28](ref:MAT.20.24-28); [23:11-12](ref:MAT.23.11-12); [Mark 10:43-45](ref:MRK.10.43-45)). As a model for all who want to lead others through a life of service, Jesus understood that his purpose was to bring glory to God’s name ([John 12:27-28](ref:JHN.12.27-28)).\n\nThe apostles Paul and Peter followed Christ’s example and fulfilled his ideal of servant leadership. Paul’s life of service demonstrated humility and tireless efforts on behalf of others (see [2 Cor 11:23-28](ref:2CO.11.23-28)). He taught Christians to do the same ([Rom 8:17](ref:ROM.8.17); [Gal 5:13](ref:GAL.5.13); [2 Tim 1:8](ref:2TI.1.8); [2:3](ref:2TI.2.3)) and praised those who did so (e.g., [Phil 2:25-30](ref:PHP.2.25-30); [Col 4:7](ref:COL.4.7)). Peter also exemplified self-sacrificial service to Christ (e.g., [Acts 3:1-11](ref:ACT.3.1-11); [4:13-22](ref:ACT.4.13-22); [5:12-16](ref:ACT.5.12-16); [9:32-42](ref:ACT.9.32-42)), and his instructions define the character of a servant-leader clearly and concisely ([1 Pet 4:10-11](ref:1PE.4.10-11); [5:1-5](ref:1PE.5.1-5)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.13.8-12"
+        },
+        {
+          "ref": "GEN.14.11-24"
+        },
+        {
+          "ref": "GEN.30.31-32"
+        },
+        {
+          "ref": "EXO.14.31"
+        },
+        {
+          "ref": "NUM.12.3"
+        },
+        {
+          "ref": "NUM.12.7-8"
+        },
+        {
+          "ref": "DEU.34.10-12"
+        },
+        {
+          "ref": "1KI.12.1-7"
+        },
+        {
+          "ref": "ISA.52.13-53.12"
+        },
+        {
+          "ref": "MAT.18.4"
+        },
+        {
+          "ref": "MAT.20.24-28"
+        },
+        {
+          "ref": "MAT.23.11-12"
+        }
+      ]
+    }
+  },
+  "order": 1037,
+  "book": "NUM"
+}

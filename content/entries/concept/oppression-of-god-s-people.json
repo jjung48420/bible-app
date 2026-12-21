@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "id": "concept:oppression-of-god-s-people",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JDG.2.1-3.8",
+    "LEV.26.14-39",
+    "DEU.8.19-20",
+    "DEU.28.15-68",
+    "JDG.2.2-3",
+    "JDG.2.10-15",
+    "JDG.2.18",
+    "JDG.3.1-8",
+    "2KI.17.5-23",
+    "EZK.22.27-29",
+    "AMO.4.1",
+    "JAS.2.1-7"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:JDG.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:AMO.4"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Oppression of God’s People"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Oppression of God’s People",
+      "summary": "God does not want his people to be oppressed. From the exodus under Moses to Joshua’s conquest and David’s battles, God’s goal for Israel was complete victory over their enemies (see Josh 1:1-9). Similarly, the New Testament consistently speaks of freedom from the oppression of sin (Rom 6:1-14; Gal 5:1-15) as an inalienable blessing of a relationship with Christ.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "God does not want his people to be oppressed. From the exodus under Moses to Joshua’s conquest and David’s battles, God’s goal for Israel was complete victory over their enemies (see [Josh 1:1-9](ref:JOS.1.1-9)). Similarly, the New Testament consistently speaks of freedom from the oppression of sin ([Rom 6:1-14](ref:ROM.6.1-14); [Gal 5:1-15](ref:GAL.5.1-15)) as an inalienable blessing of a relationship with Christ.\n\nWhy, then, does oppression exist? The book of Judges suggests that it is because of human disobedience. Israel was promised victory in the conquest if they would obey God, but the reality ([Judg 1:19-36](ref:JDG.1.19-36)) was only partial obedience at best. With the rewards of victory in view, why did God’s people of old—and why does the church today—fall short?\n\nIn Judges, the answer was that “another generation” arose that had not participated in the Exodus or the conquest under Joshua, so their faith was increasingly based on stories of divine intervention “in the olden days.” They had not personally “seen all the great things the Lord had done for Israel” ([2:7](ref:JDG.2.7)). This generation failed to “acknowledge the Lord or remember the mighty things he had done for Israel” ([2:10](ref:JDG.2.10)). God had left enemies in the land to test the Israelites ([3:1-4](ref:JDG.3.1-4)), and Israel failed to drive out these enemies as God had commanded. The rest of the book of Judges illustrates the tragic results of that failure.\n\nGod only turns away from his people when they have turned away from him ([2:12-14](ref:JDG.2.12-14)); he never abandons people who truly worship him. Yet grace notes are sounded even in divine retribution as God turned his anger to a beneficial purpose: to teach his people obedience. The very foes who robbed Israel of its divine inheritance and blessing became part of God’s gracious testing. We can learn from oppression, as both physical and spiritual warfare require discipline. The experience can produce a “peaceful harvest of right living” (see [Heb 12:5-11](ref:HEB.12.5-11)).\n\nThrough Jesus Christ, God brought undeserved deliverance from the universal oppression of sin, “while we were still sinners” ([Rom 5:8](ref:ROM.5.8)). And just as the Israelites experienced deliverance from their enemies whenever they turned to the Lord, we can be rescued from the ultimate oppressive force when we turn to him in repentance.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "LEV.26.14-39"
+        },
+        {
+          "ref": "DEU.8.19-20"
+        },
+        {
+          "ref": "DEU.28.15-68"
+        },
+        {
+          "ref": "JDG.2.2-3"
+        },
+        {
+          "ref": "JDG.2.10-15"
+        },
+        {
+          "ref": "JDG.2.18"
+        },
+        {
+          "ref": "JDG.3.1-8"
+        },
+        {
+          "ref": "2KI.17.5-23"
+        },
+        {
+          "ref": "EZK.22.27-29"
+        },
+        {
+          "ref": "AMO.4.1"
+        },
+        {
+          "ref": "JAS.2.1-7"
+        }
+      ]
+    }
+  },
+  "order": 1051,
+  "book": "JDG"
+}

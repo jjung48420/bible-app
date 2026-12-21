@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "chapter:1SA.26",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1SA.26"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1SA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.137"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Samuel 26"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Samuel 26",
+      "summary": "This was the last time Saul and David were together. The Ziphites told Saul for the second time where David was hiding (see 23:19-20), and David spared Saul’s life a second time as he did in the cave at En-gedi (see ch 24).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 26:1-25",
+          "body": "This was the last time Saul and David were together. The Ziphites told Saul for the second time where David was hiding (see [23:19-20](ref:1SA.23.19-20)), and David spared Saul’s life a second time as he did in the cave at En-gedi (see ch [24](ref:1SA.24.1-22)).",
+          "refs": [
+            "1SA.26.1-25"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1SA",
+  "chapter": 26
+}

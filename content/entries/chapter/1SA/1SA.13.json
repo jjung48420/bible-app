@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:1SA.13",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1SA.13"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1SA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Samuel 13"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Samuel 13",
+      "summary": "Saul’s fall from power involved a threefold sequence, as had his rise to power (see study note on 9:1–11:15): (1) He offered the sacrifices himself and did not wait for Samuel (13:1-14); (2) he made a rash oath that put Jonathan’s life in danger (14:1-46); and (3) he failed to obey God by eliminating the Amalekites and their belongings (15:1-35).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 13:1-14",
+          "body": "Saul’s fall from power involved a threefold sequence, as had his rise to power (see study note on 9:1–11:15): (1) He offered the sacrifices himself and did not wait for Samuel ([13:1-14](ref:1SA.13.1-14)); (2) he made a rash oath that put Jonathan’s life in danger ([14:1-46](ref:1SA.14.1-46)); and (3) he failed to obey God by eliminating the Amalekites and their belongings ([15:1-35](ref:1SA.15.1-35)).",
+          "refs": [
+            "1SA.13.1-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 13:17-18",
+          "body": "Armies would send out *raiding parties* to plunder and sow panic among the enemy. These raiders embarked north (*Ophrah*), west (*Beth-horon*), and east (*Zeboim*), but not south, where Israelite strength was consolidated and where the terrain did not allow easy movement of forces (see study note on 13:23).",
+          "refs": [
+            "1SA.13.17-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 13:19-22",
+          "body": "*no blacksmiths:* The Philistines kept the Israelites unarmed by gaining a monopoly on the iron necessary to make weapons. Iron technology had not existed long in Canaan; it might have developed in the Aegean area, and metalworking skills were possibly introduced into Canaan through seafaring peoples, including the Philistines.",
+          "refs": [
+            "1SA.13.19-22"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1SA",
+  "chapter": 13
+}

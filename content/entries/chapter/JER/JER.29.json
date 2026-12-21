@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "id": "chapter:JER.29",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.29"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JER"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.18"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Jeremiah 29"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jeremiah 29",
+      "summary": "Jeremiah contacted the Hebrew exiles in Babylon by letter. To reach all the scattered Israelites, his letter would be read repeatedly from settlement to settlement.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 29:1-23",
+          "body": "Jeremiah contacted the Hebrew exiles in Babylon by letter. To reach all the scattered Israelites, his letter would be read repeatedly from settlement to settlement.",
+          "refs": [
+            "JER.29.1-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 29:5-7",
+          "body": "Jeremiah urged the exiled people to *plan to stay* in Babylon for a long time. God wanted them to become productive citizens, concerned and praying *to the* Lord for the *welfare* of the Babylonian communities in which they lived, so their population could grow. They should not listen to false prophecies such as Hananiah’s, promising that they would be coming home shortly.",
+          "refs": [
+            "JER.29.5-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 29:8-9",
+          "body": "The next divine command warned against false *prophets and fortune-tellers*.",
+          "refs": [
+            "JER.29.8-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 29:12-13",
+          "body": "Through Jeremiah, the Lord reminded the exiled people that if they would *look for* him *wholeheartedly*, they would *find* him. The Exile taught the Israelites to reject false gods and give their wholehearted devotion to the Lord ([Deut 6:4-6](ref:DEU.6.4-6)). It also gave them a new commitment to the revealed word of God.",
+          "refs": [
+            "JER.29.12-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 29:16-18",
+          "body": "To keep the exiles in *Babylon* from thinking that they were worse off than those left behind, the Lord reiterated his decree of disaster for the *bad figs* still in Jerusalem (see [24:6-10](ref:JER.24.6-10)); their time of horror was yet to come.",
+          "refs": [
+            "JER.29.16-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 29:20-22",
+          "body": "Although Jeremiah was in Jerusalem, God was able to tell him what was happening in Babylon, just as he was able to tell Ezekiel in Babylon what was happening in Jerusalem ([Ezek 8](ref:EZK.8.1-18)).\nThe Lord named two prophets who were *telling... lies* in his *name*, and sentenced them to death ([Deut 18:20-22](ref:DEU.18.20-22); cp. [Jer 26:14-15](ref:JER.26.14-15); [28:16-17](ref:JER.28.16-17)).",
+          "refs": [
+            "JER.29.20-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 29:24-32",
+          "body": "A prophet in Babylon named *Shemaiah* took issue with Jeremiah’s written advice that the exiles should accept a long exile ([29:4-23](ref:JER.29.4-23)). Shemaiah sent a letter to a leading priest in Jerusalem, urging him to take action against Jeremiah; Jeremiah responded with a letter to the exiles that condemned Shemaiah.",
+          "refs": [
+            "JER.29.24-32"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 29:30-32",
+          "body": "Since Shemaiah had no commission from the Lord, he was a liar; he tried to persuade the exiles to believe in a brief exile. With a threefold invocation of the Lord’s authority (see study note on 2:2), Shemaiah was charged, convicted, and sentenced to execution.",
+          "refs": [
+            "JER.29.30-32"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JER",
+  "chapter": 29
+}

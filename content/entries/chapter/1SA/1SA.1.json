@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "chapter:1SA.1",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1SA.1"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1SA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.16"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Samuel 1"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Samuel 1",
+      "summary": "Some people might have used the feast times at Shiloh as an occasion to get drunk rather than to worship. Eli mistakenly assumed Hannah was another drunken reveler (cp. Acts 2:13-15).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 1:13-14",
+          "body": "Some people might have used the feast times at Shiloh as an occasion to get *drunk* rather than to worship. Eli mistakenly assumed Hannah was another drunken reveler (cp. [Acts 2:13-15](ref:ACT.2.13-15)).",
+          "refs": [
+            "1SA.1.13-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 1:17-18",
+          "body": "A blessing was more than mere wishful thinking. It was often God’s means of conferring a real benefit (see, e.g., [Gen 27:1-40](ref:GEN.27.1-40); [28:1-4](ref:GEN.28.1-4); [32:22-32](ref:GEN.32.22-32); [48:1–49:28](ref:GEN.48.1-49.28)). Because this blessing from God’s high priest provided assurance that Hannah’s prayer would be answered, she was *no longer sad*.",
+          "refs": [
+            "1SA.1.17-18"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1SA",
+  "chapter": 1
+}

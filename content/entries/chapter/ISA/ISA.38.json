@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "chapter:ISA.38",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ISA.38"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ISA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.88"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.115"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CO.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.13"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Isaiah 38"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Isaiah 38",
+      "summary": "The story of Hezekiah’s healing connects Hezekiah’s extension of life with Jerusalem’s relief from the Assyrians. The events of this story took place before Jerusalem’s rescue from the Assyrians but were placed in a thematic rather than chronological order.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Isaiah 38:1-9",
+          "body": "The story of Hezekiah’s healing connects Hezekiah’s extension of life with Jerusalem’s relief from the Assyrians. The events of this story took place before Jerusalem’s rescue from the Assyrians but were placed in a thematic rather than chronological order. One theme is the importance of prayer (see [37:14-20](ref:ISA.37.14-20); [38:2-3](ref:ISA.38.2-3)). The Lord does listen! Hezekiah had learned the lesson of trust that his father, Ahaz, refused. As a result, Judah and Jerusalem were spared total destruction by the Assyrians. Yet Hezekiah was not the Messiah, the Son of David promised in [7:14](ref:ISA.7.14); [9:1-7](ref:ISA.9.1-7); [11:1-16](ref:ISA.11.1-16); [16:5](ref:ISA.16.5); [32:1](ref:ISA.32.1), [and 33:17-22](ref:ISA.33.17-22). Thus, these accounts of his failure and mortality (chs [38–39](ref:ISA.38.1-39.8)) prepare the reader for the revelation of the true Messiah that follows (chs [40–66](ref:ISA.40.1-66.24)).",
+          "refs": [
+            "ISA.38.1-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 38:9-20",
+          "body": "Hezekiah’s poem contains both lament ([38:9-14](ref:ISA.38.9-14)) and praise ([38:15-20](ref:ISA.38.15-20)), although the praise is distinctly muted until the final verse.",
+          "refs": [
+            "ISA.38.9-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 38:21-22",
+          "body": "Hezekiah received a sign, reminiscent of another sign the prophet had offered Ahaz ([7:11](ref:ISA.7.11)). Ahaz and Hezekiah were two bookends to a long story. Ahaz represented the ungodly king and Hezekiah the godly king. The former brought disaster on his people, while the latter rescued his people (but see ch [39](ref:ISA.39.1-8)).",
+          "refs": [
+            "ISA.38.21-22"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ISA",
+  "chapter": 38
+}

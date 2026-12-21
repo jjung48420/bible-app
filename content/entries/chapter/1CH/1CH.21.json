@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:1CH.21",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1CH.21"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1CH"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ZEC.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.4"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Chronicles 21"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Chronicles 21",
+      "summary": "This account of the census closely parallels 2 Sam 24:1-25 but has an entirely different focus. The Chronicler’s account provides the context for the dedication of the altar and the preparations for building the Temple (1 Chr 22).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "1 Chronicles 21:1–22:1",
+          "body": "This account of the *census* closely parallels [2 Sam 24:1-25](ref:2SA.24.1-25) but has an entirely different focus. The Chronicler’s account provides the context for the dedication of the altar and the preparations for building the Temple ([1 Chr 22](ref:1CH.22.1-19)).",
+          "refs": [
+            "1CH.21.1-22.1"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Chronicles 21:16-17",
+          "body": "These verses provide a more detailed description of the angel and of David’s response than the parallel text ([2 Sam 24:17](ref:2SA.24.17)). The sight of the angel carrying out his mission inspired David to plead on behalf of the people.",
+          "refs": [
+            "1CH.21.16-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Chronicles 21:26–22:1",
+          "body": "The census and plague led up to the dedication of *Araunah’s threshing floor* as the site for the new sanctuary. Typically, *offerings* would have been made at *Gibeon*, where *the Tabernacle* was located (see [16:39](ref:1CH.16.39); [21:29](ref:1CH.21.29); [2 Chr 1:3](ref:2CH.1.3)). The halting of the plague at the threshing floor enabled *David* to make offerings there in accordance with the word he received through Gad the seer ([1 Chr 21:18](ref:1CH.21.18)). David then designated the new location for the future *Temple of the* Lord* God*.",
+          "refs": [
+            "1CH.21.26-22.1"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1CH",
+  "chapter": 21
+}

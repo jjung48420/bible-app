@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "id": "concept:plagues",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EXO.7.3-11.10",
+    "GEN.12.15-20",
+    "GEN.20.1-18",
+    "EXO.7.3-5",
+    "EXO.7.14-11.10",
+    "EXO.12.28-33",
+    "EXO.32.35",
+    "NUM.11.33",
+    "NUM.12.1-15",
+    "NUM.16.43-50",
+    "1KI.13.4",
+    "2KI.2.24",
+    "2CH.26.16-21",
+    "ACT.5.1-11"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:EXO.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.16"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Plagues"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Plagues",
+      "summary": "Rescuing the Hebrew people from oppression by the Egyptians was not the main purpose of the plagues. If that had been the case, one climactic miracle would have been sufficient. The real purpose of the plagues was to communicate who God is—to Israel, to Egypt, and to the surrounding nations.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Rescuing the Hebrew people from oppression by the Egyptians was not the main purpose of the plagues. If that had been the case, one climactic miracle would have been sufficient. The real purpose of the plagues was to communicate who God is—to Israel, to Egypt, and to the surrounding nations.\n\nThe Israelites had likely lost sight of who God was. They had lived for hundreds of years in Egypt, one of the most polytheistic cultures the world has ever known. Whatever the Israelites may have believed about God when they arrived in Egypt, they were certainly infected with the prevailing pagan views during their sojourn there (see [Exod 32](ref:EXO.32.1-35)).\n\nThe plagues revealed the Lord’s absolute superiority over everything in creation. These cataclysmic events were specifically aimed at elements the Egyptians revered and worshiped:\n\n1. The Nile Turned to Blood ([7:14-25](ref:EXO.7.14-25)): The Nile, revered as a god who gave Egypt life and fertility, became a bloody representation of death.\n\n2. Frogs ([8:1-15](ref:EXO.8.1-15)): The Egyptians revered frogs (represented by Heqet, frog-headed goddess of fruitfulness) as having the key of life beyond death. Now frogs filled the land with the stink of death.\n\n3. Gnats ([8:16-19](ref:EXO.8.16-19)): The “finger of God” fell on the land with a plague of biting insects that came from the earth, revealing God’s power over Geb, the Egyptian god of the earth.\n\n4. Flies ([8:20-32](ref:EXO.8.20-32)): The Lord made “a clear distinction” between Israel and Egypt when swarms of biting flies (revered as embodying life from death) filled the land and tormented the Egyptians, including Pharaoh.\n\n5. Death of Livestock ([9:1-7](ref:EXO.9.1-7)): The Egyptians revered cattle as divine, having the power of life and fertility; Amon-Re, the chief god of Egypt, was pictured as a bull. The “hand of the Lord” struck them, demonstrating his sovereign power.\n\n6. Festering Boils ([9:8-12](ref:EXO.9.8-12)): God struck the Egyptians with this plague of burning sores, which the Egyptian goddess of healing, Sekhmet, was evidently powerless to ameliorate.\n\n7. Hail ([9:13-35](ref:EXO.9.13-35)): The Egyptian god Osiris, who represented vegetation, was unable to prevent the Lord from destroying it, because “the earth belongs to the Lord.”\n\n8. Locusts ([10:1-20](ref:EXO.10.1-20)): The Lord directed the wind and sent locusts to destroy the last of the vegetation, and with it any hope in Osiris to restore Egypt’s crops.\n\n9. Darkness ([10:21-29](ref:EXO.10.21-29)): The Lord demonstrated complete, sovereign control over Re, the sun god and king of the Egyptian gods, considered the father of mankind. No power in Egypt could stand against the Lord and his purposes.\n\n10. Death of the Firstborn ([11:1–12:30](ref:EXO.11.1-12.30)): The Lord took away life itself—which the Egyptians revered above all else—from the heir of every family in Egypt, while preserving and rescuing Israel through the blood sacrifice of the Lord’s Passover.\n\nThus Yahweh demonstrated to both the Egyptians and the Israelites that he alone is God.\n\nThe plagues are often referred to as “signs,” just as Jesus’ miracles were (e.g., [7:3](ref:EXO.7.3); [10:1-2](ref:EXO.10.1-2); [John 2:23](ref:JHN.2.23); [4:48](ref:JHN.4.48); [12:37](ref:JHN.12.37)). The plagues show that worshiping created things brings God’s judgment. Jesus’ miracles, on the other hand, show that all that is deadly in creation—illness, the demonic, nature run amok, and even death itself—can be overcome by God’s gift of life.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.12.15-20"
+        },
+        {
+          "ref": "GEN.20.1-18"
+        },
+        {
+          "ref": "EXO.7.3-5"
+        },
+        {
+          "ref": "EXO.7.14-11.10"
+        },
+        {
+          "ref": "EXO.12.28-33"
+        },
+        {
+          "ref": "EXO.32.35"
+        },
+        {
+          "ref": "NUM.11.33"
+        },
+        {
+          "ref": "NUM.12.1-15"
+        },
+        {
+          "ref": "NUM.16.43-50"
+        },
+        {
+          "ref": "1KI.13.4"
+        },
+        {
+          "ref": "2KI.2.24"
+        },
+        {
+          "ref": "2CH.26.16-21"
+        }
+      ]
+    }
+  },
+  "order": 1022,
+  "book": "EXO"
+}

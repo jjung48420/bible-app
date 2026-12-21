@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "id": "concept:messiah",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MAT.16.13-20",
+    "GEN.17.6",
+    "EXO.28.41",
+    "1SA.9.16",
+    "ISA.52.13-53.12",
+    "DAN.9.25-26",
+    "ZEC.9.9-10",
+    "MAT.2.4-6",
+    "MAT.11.2-6",
+    "MAT.17.10-12",
+    "MAT.22.41-46",
+    "MAT.24.23-27",
+    "MAT.26.62-65",
+    "LUK.2.8-11",
+    "LUK.2.25-35",
+    "LUK.3.15-18",
+    "LUK.23.35-43",
+    "LUK.24.26-27",
+    "LUK.24.46-47",
+    "JHN.4.21-29",
+    "JHN.7.25-27",
+    "JHN.7.31",
+    "JHN.7.40-43",
+    "JHN.12.34-50",
+    "JHN.20.30-31",
+    "ACT.2.22-36",
+    "ACT.3.17-26",
+    "ACT.4.25-28",
+    "ACT.9.22",
+    "ACT.13.23-25",
+    "ACT.17.3",
+    "ACT.26.22-23",
+    "ACT.28.17-24"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:MAT.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.52"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ZEC.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.11"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Messiah"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Messiah",
+      "summary": "The Greek term christos is equivalent to the Hebrew mashiakh (“anointed one”), and both terms can be translated as “Messiah.”",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The Greek term *christos* is equivalent to the Hebrew *mashiakh* (“anointed one”), and both terms can be translated as “Messiah.”\n\nIn Judaism, the term messiah was understood in a variety of ways. The Old Testament refers to people, not all of them honorable, who were specially anointed by God for a variety of reasons or tasks ([Exod 28:41](ref:EXO.28.41); [1 Sam 9:16](ref:1SA.9.16); [1 Kgs 19:16](ref:1KI.19.16); [Isa 45:1](ref:ISA.45.1)).The prophets expected a future Messiah who would usher in God’s Kingdom ([Dan 9:25-26](ref:DAN.9.25-26); [Zech 9:9-10](ref:ZEC.9.9-10)). The dominant expectation among Jews in Jesus’ time was that the Messiah would be a political warrior who would lead Israel to victory over its oppressors and reestablish Israel as a separate kingdom (see Psalms of Solomon 17–18). Some Jews saw the Messiah as a forerunner of the Kingdom of God. The community at Qumran, where the Dead Sea Scrolls were discovered, expected a Messiah who would function both as a priest and as a political warrior.\n\nGiven such ambiguity, it is not surprising that Jesus avoided the title. He taught his followers that he would suffer according to Isaiah’s predictions ([Isa 52:13–53:12](ref:ISA.52.13-53.12), which Jews interpreted as referring to the nation of Israel). The emphasis Jesus gave to suffering and service as the path of victory ([Matt 16:21-28](ref:MAT.16.21-28); [20:25-28](ref:MAT.20.25-28)) collided with the popular Jewish paradigm of the Messiah as a royal conqueror. It was, however, God’s means of bringing about his Kingdom (see [Luke 2:25-32](ref:LUK.2.25-32); [John 12:37-50](ref:JHN.12.37-50); [Acts 2:29-36](ref:ACT.2.29-36)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.17.6"
+        },
+        {
+          "ref": "EXO.28.41"
+        },
+        {
+          "ref": "1SA.9.16"
+        },
+        {
+          "ref": "ISA.52.13-53.12"
+        },
+        {
+          "ref": "DAN.9.25-26"
+        },
+        {
+          "ref": "ZEC.9.9-10"
+        },
+        {
+          "ref": "MAT.2.4-6"
+        },
+        {
+          "ref": "MAT.11.2-6"
+        },
+        {
+          "ref": "MAT.16.13-20"
+        },
+        {
+          "ref": "MAT.17.10-12"
+        },
+        {
+          "ref": "MAT.22.41-46"
+        },
+        {
+          "ref": "MAT.24.23-27"
+        }
+      ]
+    }
+  },
+  "order": 1195,
+  "book": "MAT"
+}

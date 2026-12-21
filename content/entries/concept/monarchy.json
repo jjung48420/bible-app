@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "id": "concept:monarchy",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1SA.8.1-10.25",
+    "DEU.17.14-20",
+    "DEU.33.5",
+    "JDG.17.6",
+    "JDG.21.25",
+    "1SA.8.5-22",
+    "1SA.10.1",
+    "1SA.10.24-25",
+    "2SA.7.8-16",
+    "PSA.89.35-37",
+    "ECC.8.2-5",
+    "ISA.33.22",
+    "MAT.21.1-11",
+    "MAT.22.42-46",
+    "MAT.27.11",
+    "1TI.1.17",
+    "1PE.2.13-14",
+    "REV.5.5",
+    "REV.11.15",
+    "REV.15.3"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:1SA.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.33"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.89"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Monarchy"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Monarchy",
+      "summary": "One reason the nation of Israel wanted a king was to be “like all the other nations.” The institution of kingship in other ancient Near Eastern nations was almost two thousand years old by the time of Saul and David, especially in the Egyptian and Babylonian empires.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "One reason the nation of Israel wanted a king was to be “like all the other nations.” The institution of kingship in other ancient Near Eastern nations was almost two thousand years old by the time of Saul and David, especially in the Egyptian and Babylonian empires. Other much smaller nations—such as Philistia, Moab, and Edom—also had kings with permanent bureaucracies and standing armies. Kings were believed to be the chosen instruments through which deities governed human affairs, so kings reigned either on behalf of the gods or as presumed gods themselves.\n\nThe Israelites envied other nations and were not interested in the long-term implications of monarchy, in spite of Samuel’s warnings ([1 Sam 8:10-18](ref:1SA.8.10-18)). Several hundred years of monarchy would prove that Samuel’s apprehensions were justified: Wicked kings eventually led God’s chosen nation into foreign domination and exile. Yet God used the monarchy to fulfill his purposes, as he would provide the Messiah through David and his dynasty, establishing an eternal kingdom (see [2 Sam 7:8-16](ref:2SA.7.8-16); [Matt 21:1-11](ref:MAT.21.1-11); [Rev 5:5](ref:REV.5.5); [11:15](ref:REV.11.15)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "DEU.17.14-20"
+        },
+        {
+          "ref": "DEU.33.5"
+        },
+        {
+          "ref": "JDG.17.6"
+        },
+        {
+          "ref": "JDG.21.25"
+        },
+        {
+          "ref": "1SA.8.5-22"
+        },
+        {
+          "ref": "1SA.10.1"
+        },
+        {
+          "ref": "1SA.10.24-25"
+        },
+        {
+          "ref": "2SA.7.8-16"
+        },
+        {
+          "ref": "PSA.89.35-37"
+        },
+        {
+          "ref": "ECC.8.2-5"
+        },
+        {
+          "ref": "ISA.33.22"
+        },
+        {
+          "ref": "MAT.21.1-11"
+        }
+      ]
+    }
+  },
+  "order": 1058,
+  "book": "1SA"
+}

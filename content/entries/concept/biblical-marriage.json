@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "concept:biblical-marriage",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GEN.2.18-25",
+    "GEN.24.65-67",
+    "PSA.45.8-15",
+    "ISA.54.5",
+    "HOS.2.19-20",
+    "MAL.2.10-16",
+    "1CO.7.1-40",
+    "2CO.6.14-16",
+    "EPH.5.21-33",
+    "HEB.13.4",
+    "1PE.3.1-7"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:GEN.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.45"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.54"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HOS.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAL.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CO.6"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Biblical Marriage"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Biblical Marriage",
+      "summary": "At the first wedding, God the Father gave the bride away to the groom and witnessed the couple’s interaction in his sanctuary-garden (Gen 2:18-25). Biblical marriage is a binding covenant commitment before God. , through adultery) is a sin against people and against God, who is a divine witness to and guarantor of the marriage covenant (see Mal 2:10-16; cp.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "At the first wedding, God the Father gave the bride away to the groom and witnessed the couple’s interaction in his sanctuary-garden ([Gen 2:18-25](ref:GEN.2.18-25)). Biblical marriage is a binding covenant commitment before God. Breaching that covenant (e.g., through adultery) is a sin against people and against God, who is a divine witness to and guarantor of the marriage covenant (see [Mal 2:10-16](ref:MAL.2.10-16); cp. [Gen 39:6-9](ref:GEN.39.6-9); [Jer 3:1](ref:JER.3.1); [1 Cor 6:9-10](ref:1CO.6.9-10); [Heb 13:4](ref:HEB.13.4)). Although marriage is exclusive, it is not private. It is legally declared in public, with community recognition, witnesses, and accountability (see [Lev 20:10-12](ref:LEV.20.10-12); [Deut 22:22](ref:DEU.22.22); [Jer 29:20-23](ref:JER.29.20-23)).\n\nMarriage is also a metaphor of the Lord’s relationship with his people, first with Israel (see [Exod 19:3-6](ref:EXO.19.3-6); [20:2-6](ref:EXO.20.2-6); [34:14](ref:EXO.34.14); [Isa 54:5](ref:ISA.54.5); [Ezek 16](ref:EZK.16.1-63); [Hos 2:19-20](ref:HOS.2.19-20)), and then with the church (see [2 Cor 11:2](ref:2CO.11.2); [Eph 5:21-33](ref:EPH.5.21-33)). A marriage points to something greater than itself—God’s people (Christ’s “bride”) await the return of Christ (the “groom”). Married Christians are called to live in unity and dignity as they anticipate the wedding feast of the Lamb ([Rev 19:6-9](ref:REV.19.6-9)). Christ will live forever with his faithful people in glory ([Rev 19:7](ref:REV.19.7); [21:2](ref:REV.21.2), [9](ref:REV.21.9)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.2.18-25"
+        },
+        {
+          "ref": "GEN.24.65-67"
+        },
+        {
+          "ref": "PSA.45.8-15"
+        },
+        {
+          "ref": "ISA.54.5"
+        },
+        {
+          "ref": "HOS.2.19-20"
+        },
+        {
+          "ref": "MAL.2.10-16"
+        },
+        {
+          "ref": "1CO.7.1-40"
+        },
+        {
+          "ref": "2CO.6.14-16"
+        },
+        {
+          "ref": "EPH.5.21-33"
+        },
+        {
+          "ref": "HEB.13.4"
+        },
+        {
+          "ref": "1PE.3.1-7"
+        }
+      ]
+    }
+  },
+  "order": 1002,
+  "book": "GEN"
+}

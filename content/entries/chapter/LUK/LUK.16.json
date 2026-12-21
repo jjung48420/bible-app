@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:LUK.16",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "LUK.16"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:LUK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.119"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1TH.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.15"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Luke 16"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Luke 16",
+      "summary": "The manager called in his master’s debtors and reduced their debts, thus making friends who would help him during his unemployment.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Luke 16:5-7",
+          "body": "The manager called in his master’s debtors and reduced their debts, thus making friends who would help him during his unemployment.",
+          "refs": [
+            "LUK.16.5-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 16:8-9",
+          "body": "Jesus seems to commend the manager’s dishonesty, but Jesus’ point is that believers need to use resources shrewdly in preparation for eternity.",
+          "refs": [
+            "LUK.16.8-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 16:19-31",
+          "body": "This parable reiterates the theme of the danger of riches introduced in [16:13-15](ref:LUK.16.13-15) and returns to the idea that the coming of God’s Kingdom will mean the reversal of fortunes. The rich, proud, and powerful will be humbled and brought low, while the poor, humble, and oppressed will be exalted.",
+          "refs": [
+            "LUK.16.19-31"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "LUK",
+  "chapter": 16
+}

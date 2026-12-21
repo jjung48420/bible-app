@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "chapter:MAT.24",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MAT.24"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:MAT"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2TH.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.9"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Matthew 24"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Matthew 24",
+      "summary": "Some believe chapter 24 pertains to the return of Christ at the end of history. Others view the chapter as a prediction of the events of AD 70, when Jerusalem and the Temple were destroyed by the Romans.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Matthew 24:1-31",
+          "body": "Some believe chapter [24](ref:MAT.24.1-51) pertains to the return of Christ at the end of history. Others view the chapter as a prediction of the events of AD 70, when Jerusalem and the Temple were destroyed by the Romans. Others believe it refers to both. See also study notes on Mark 13.",
+          "refs": [
+            "MAT.24.1-31"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 24:4-8",
+          "body": "Jesus warned the disciples not to be deceived by impostors or overwhelmed by catastrophes in hope of a premature end to history. Time must run its predestined course. The signs predicted in [24:4-8](ref:MAT.24.4-8) are not necessarily at the end; rather, they are signs prior to the end.",
+          "refs": [
+            "MAT.24.4-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 24:26-28",
+          "body": "These verses are an expansion of [24:23](ref:MAT.24.23). The place and manner of the Messiah’s appearing was disputed among Jews. The Messiah’s glorious appearance and vindication will be unmistakable.",
+          "refs": [
+            "MAT.24.26-28"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 24:27-28",
+          "body": "*Lightning* may be an allusion to the astrological phenomena attending the Messiah’s coming (see [24:29-31](ref:MAT.24.29-31); [1 Thes 4:13-18](ref:1TH.4.13-18)). It is not the suddenness of *lightning* that is in view but rather the magnitude of its visibility. Very possibly, Jesus gave these sayings to ward off premature excitement regarding *the end* ([1 Thes 4:13–5:10](ref:1TH.4.13-5.10); [2 Thes 2:1-12](ref:2TH.2.1-12)).",
+          "refs": [
+            "MAT.24.27-28"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 24:29-31",
+          "body": "These sayings form the climax of the discourse and answer the second of the disciples’ initial questions (see [24:3](ref:MAT.24.3)). Some take [24:29-31](ref:MAT.24.29-31) to refer to God’s judgment on the Jewish people in AD 70, using apocalyptic images and metaphors to describe it. Others see a reference to the second coming of Christ at the end of history.",
+          "refs": [
+            "MAT.24.29-31"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 24:37–25:46",
+          "body": "Jesus now applied his predictions ([24:1-36](ref:MAT.24.1-36)) to his followers so they will be faithful and prepared for his second coming.",
+          "refs": [
+            "MAT.24.37-25.46"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 24:37-41",
+          "body": "Jesus’ second coming, like the flood ([Gen 7](ref:GEN.7.1-24)), will come upon people unawares. The only adequate preparation is a life of consistent vigilance and obedience (cp. [Luke 17:26-27](ref:LUK.17.26-27), [34-35](ref:LUK.17.34-35)).",
+          "refs": [
+            "MAT.24.37-41"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 24:40-41",
+          "body": "The term *taken* most likely means taken in judgment, at AD 70 or at the end of history; *left* would then mean remaining to enter the new era of either the church (see [21:43](ref:MAT.21.43); [22:1-14](ref:MAT.22.1-14)) or the Millennium.",
+          "refs": [
+            "MAT.24.40-41"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 24:45-51",
+          "body": "This parable and the three that follow ([25:1-13](ref:MAT.25.1-13), [14-30](ref:MAT.25.14-30), [31-46](ref:MAT.25.31-46)) each dramatize the need for faithful obedience during the delay of Jesus’ second coming.",
+          "refs": [
+            "MAT.24.45-51"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "MAT",
+  "chapter": 24
+}

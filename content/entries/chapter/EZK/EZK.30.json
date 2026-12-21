@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:EZK.30",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EZK.30"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EZK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.37"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Ezekiel 30"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Ezekiel 30",
+      "summary": "This third message against Egypt, using the form of a lament, essentially repeats the content of the first message (29:1-16). Judgment was to be poured out on Egypt and her allies.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Ezekiel 25:1–32:32",
+          "body": "This section contains a series of oracles against surrounding nations. There are six shorter oracles against Judah’s immediate neighbors, in clockwise geographical order, followed by a climactic seventh oracle against Egypt (chs [30–32](ref:EZK.30.1-32.32)). Through their experience of God’s judgment, the nations would recognize God’s sovereignty over all things. The nations might be used to bring about God’s judgment of his people, but that would not exempt them from judgment.\nOne of the key purposes of these oracles against the nations was to affirm that the negative side of God’s covenant with Abraham (“I will... curse those who treat you with contempt,” [Gen 12:3](ref:GEN.12.3)) was in force. No one can assault God’s people and escape unscathed, even when God’s people are themselves under his judgment.",
+          "refs": [
+            "EZK.25.1-32.32"
+          ]
+        },
+        {
+          "kind": "context",
+          "heading": "Ezekiel 29:1–32:32",
+          "body": "The climactic seventh oracle against the nations is against Egypt, Israel’s old enemy and ally. This is the longest of the oracles, and like the oracle against Tyre it addresses both the land of Egypt and its ruler.\nEgypt played a central role through the centuries in tempting Israel and Judah away from their allegiance to the Lord. Israel had no sooner departed from Egypt than Egypt’s idolatry became a snare for them. Egypt caused Judah to trust in chariots and horses instead of in the Lord, but Egypt proved unreliable when the moment of truth arrived. The Lord judged Egypt for tempting his people (cp. [Luke 17:1-2](ref:LUK.17.1-2)).",
+          "refs": [
+            "EZK.29.1-32.32"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 30:1-19",
+          "body": "This third message against Egypt, using the form of a lament, essentially repeats the content of the first message ([29:1-16](ref:EZK.29.1-16)). Judgment was to be poured out on Egypt and her allies.",
+          "refs": [
+            "EZK.30.1-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 30:6-7",
+          "body": "*From Migdol to Aswan* (Hebrew to Syene): This means “from north to south.” See study note on 29:8-13.",
+          "refs": [
+            "EZK.30.6-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 30:13-14",
+          "body": "From *Memphis*, the most important city in the north, to *Thebes*, the most important city in the south, all of the cities of Egypt would be destroyed.",
+          "refs": [
+            "EZK.30.13-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 30:20-26",
+          "body": "This fourth message against Egypt shows that God had already begun to act against his old enemy.",
+          "refs": [
+            "EZK.30.20-26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 30:20-26",
+          "body": "Jerusalem was under siege by the Babylonians, but this message rules out even the faintest hope of assistance from the Egyptians.",
+          "refs": [
+            "EZK.30.20-26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 30:21-23",
+          "body": "*broken the arm of Pharaoh:* The Lord had already shattered the Egyptians’ strength in the defeat of Pharaoh Hophra by Nebuchadnezzar (see [Jer 37:5-11](ref:JER.37.5-11)). Had Hophra succeeded in his mission, the pressure on Jerusalem would have been relieved, at least temporarily; now all hope of help from Egypt was gone. There was no prospect that the broken arm would *heal* or even be temporarily *bound up* so that Pharaoh could protect Jerusalem. Egypt would be totally helpless, unable even *to hold a sword* as it awaited the final death thrust.",
+          "refs": [
+            "EZK.30.21-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 30:24-26",
+          "body": "While disabling Pharaoh ([30:22](ref:EZK.30.22)), the Lord would *strengthen the arms of Babylon’s king*, increasing the already uneven nature of the contest. The fate of the forthcoming battle of the superpowers rested entirely in the Lord’s hands, and he had already determined its outcome. Nebuchadnezzar clashed with the Egyptians on a number of occasions, ending with victory in 567 BC.",
+          "refs": [
+            "EZK.30.24-26"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EZK",
+  "chapter": 30
+}

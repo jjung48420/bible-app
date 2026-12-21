@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "person:nicodemus",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JHN.3.1-9",
+    "JHN.7.50",
+    "JHN.19.39-42"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:JHN.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.19"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Nicodemus"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Nicodemus",
+      "summary": "Nicodemus was a highly respected Jewish Pharisee (John 3:1), one of the prominent members of the high council, who appears to have become a convert of Jesus. He is mentioned only in the Gospel of John.",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "Nicodemus was a highly respected Jewish Pharisee ([John 3:1](ref:JHN.3.1)), one of the prominent members of the high council, who appears to have become a convert of Jesus. He is mentioned only in the Gospel of John.\n\nIntrigued by the authority of Jesus and the miracles he was doing, Nicodemus went to see him secretly, at night, in an attempt to discover who he really was. Jesus challenged him with the need to be born again if he wished to be in the Kingdom of God ([John 3:1-8](ref:JHN.3.1-8)). The Gospel does not give us Nicodemus’s response.\n\nLater, however, in opposition to his colleagues on the Jewish high council, he strongly argued that Jesus should be given a fair trial ([John 7:50-51](ref:JHN.7.50-51)). After Jesus was crucified, he bought seventy-five pounds of expensive perfumed ointment for his burial, took it to the tomb, and assisted Joseph of Arimathea in burying him ([John 19:39-42](ref:JHN.19.39-42)). Thus, Nicodemus appears to be an example of a Pharisee who came to believe in Jesus and was willing to express that commitment publicly after his death.",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "JHN.3.1-9"
+        },
+        {
+          "ref": "JHN.7.50"
+        },
+        {
+          "ref": "JHN.19.39-42"
+        }
+      ]
+    }
+  },
+  "order": 98,
+  "book": "JHN"
+}

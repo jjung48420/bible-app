@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "chapter:1SA.14",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1SA.14"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1SA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.6"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Samuel 14"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Samuel 14",
+      "summary": "Saul’s behavior in this chapter further justifies his dismissal as king (13:8-14; see also ch 15). Saul was alienated from both Samuel and his heroic son Jonathan. Chapter 14 anticipates the significant role that Jonathan played in the transition from Saul’s kingship to David’s.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 14:1-52",
+          "body": "Saul’s behavior in this chapter further justifies his dismissal as king ([13:8-14](ref:1SA.13.8-14); see also ch [15](ref:1SA.15.1-35)). Saul was alienated from both Samuel and his heroic son Jonathan. [Chapter 14](ref:1SA.14.1-52) anticipates the significant role that Jonathan played in the transition from Saul’s kingship to David’s.",
+          "refs": [
+            "1SA.14.1-52"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 14:1-15",
+          "body": "Jonathan again fought in his father’s battles (see also [13:2-4](ref:1SA.13.2-4); ch [31](ref:1SA.31.1-13)).",
+          "refs": [
+            "1SA.14.1-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 14:4-5",
+          "body": "The Philistines had already secured this area ([13:23](ref:1SA.13.23)), so Jonathan and his armor bearer had to move carefully.",
+          "refs": [
+            "1SA.14.4-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 14:21-22",
+          "body": "*Previously*, a large group of Israelites had gone into *hiding* out of fear ([13:6-7](ref:1SA.13.6-7)). Others might have joined *the Philistine army*. However, the statement that they *revolted* when the opportunity arose suggests they might have been taken as prisoners of war and forced into the Philistines’ service.",
+          "refs": [
+            "1SA.14.21-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 14:32-34",
+          "body": "The men were famished, so they ate meat *without draining the blood.* This act violated God’s law (see [Lev 17:10-14](ref:LEV.17.10-14)) and thus constituted *sinning against the* Lord. To prevent more sin, Saul used a large rock as a field altar so that the animals’ blood could be properly drained. The incident would never have occurred had it not been for Saul’s foolish oath.",
+          "refs": [
+            "1SA.14.32-34"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 14:37-38",
+          "body": "*God made no reply:* Neither the “no” lot nor the “yes” lot of the Urim and Thummim appeared.",
+          "refs": [
+            "1SA.14.37-38"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 14:47-52",
+          "body": "In contrast to the folly described in [14:1-46](ref:1SA.14.1-46), these verses summarize Saul’s military successes. A similar summary of achievements ends the description of each king’s reign in 1 Samuel—2 Kings.",
+          "refs": [
+            "1SA.14.47-52"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 14:49-51",
+          "body": "This information about Saul’s family, placed here rather than at the end of his reign, hints that his reign was essentially over and he would not be succeeded by one of his sons.",
+          "refs": [
+            "1SA.14.49-51"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1SA",
+  "chapter": 14
+}

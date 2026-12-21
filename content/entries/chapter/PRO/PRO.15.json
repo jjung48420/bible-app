@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "chapter:PRO.15",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PRO.15"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PRO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.40"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MIC.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.139"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JAS.1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Proverbs 15"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Proverbs 15",
+      "summary": "Moderating emotions and suiting them to the context helps others listen to what we say without reacting.",
+      "sections": []
+    }
+  },
+  "book": "PRO",
+  "chapter": 15
+}

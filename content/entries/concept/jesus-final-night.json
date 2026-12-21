@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "id": "concept:jesus-final-night",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MRK.14.12-72",
+    "MAT.26.17-56",
+    "MRK.14.12-52",
+    "LUK.22.7-46",
+    "JHN.13.1-18.11",
+    "1CO.11.23-34"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:MRK.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.11"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Jesus’ Final Night"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jesus’ Final Night",
+      "summary": "When Jesus went into Jerusalem to celebrate the Passover, he knew it was his final night. He had come to Jerusalem to “suffer many terrible things and... be killed” (Mark 8:31). His disciples had prepared the meal, but he needed to prepare them for what was coming.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "When Jesus went into Jerusalem to celebrate the Passover, he knew it was his final night. He had come to Jerusalem to “suffer many terrible things and... be killed” ([Mark 8:31](ref:MRK.8.31)). His disciples had prepared the meal, but he needed to prepare them for what was coming.\n\nSo Jesus celebrated the Passover with his disciples. At this meal, Jesus demonstrated true servanthood by washing his disciples’ feet ([John 13:1-20](ref:JHN.13.1-20)). He gave his final teachings to the disciples, informed them about the coming of the Holy Spirit, and prayed for his followers ([John 14:1–17:26](ref:JHN.14.1-17.26)). Jesus also established the new covenant ([Mark 14:22-24](ref:MRK.14.22-24)). Jesus was now the Passover Lamb—his body and blood are now the sacrifice that saves his people from judgment, fulfilling the same purpose as the lamb at the first Passover.\n\nIt was on Passover that God had struck down all the firstborn males of Egypt but had spared those of Israel. Now Jesus would be struck down so that his people could be spared—just as the prophets had predicted (e.g., [Zech 12:10](ref:ZEC.12.10); [13:7](ref:ZEC.13.7)). Jesus warned his disciples that this was about to happen and that they were about to desert him ([Mark 14:27](ref:MRK.14.27)). Jesus also warned his disciples that he would be betrayed by one of them ([Mark 14:18](ref:MRK.14.18)).\n\nAfter the meal, Jesus and his disciples walked to the Garden of Gethsemane on the Mount of Olives, where Jesus prayed in agony, submitting his will to the Father ([Mark 14:26-42](ref:MRK.14.26-42)). Judas, the disciple who betrayed Jesus, then approached with a group of soldiers, who arrested Jesus ([Mark 14:43-49](ref:MRK.14.43-49)). Jesus’ disciples fled ([Mark 14:50-52](ref:MRK.14.50-52)), and Jesus was taken to the house of the high priest for an overnight trial, during which Peter denied Jesus three times ([Mark 14:53-72](ref:MRK.14.53-72)).\n\nWhile Jesus’ final night was marked by tragedy, nothing that happened was outside of his foreknowledge. Everything occurred according to God’s plan and was necessary in order to fulfill Scripture and to usher in the events which followed (his death and resurrection).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "MAT.26.17-56"
+        },
+        {
+          "ref": "MRK.14.12-52"
+        },
+        {
+          "ref": "LUK.22.7-46"
+        },
+        {
+          "ref": "JHN.13.1-18.11"
+        },
+        {
+          "ref": "1CO.11.23-34"
+        }
+      ]
+    }
+  },
+  "order": 1205,
+  "book": "MRK"
+}

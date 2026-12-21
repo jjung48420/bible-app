@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "id": "concept:prayers-for-vengeance",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.3.7",
+    "2CH.24.22",
+    "NEH.4.5",
+    "PSA.9.19-20",
+    "PSA.10.15",
+    "PSA.12.3",
+    "PSA.41.10",
+    "PSA.55.15",
+    "PSA.69.22-28",
+    "PSA.79.6",
+    "PSA.109.6-20",
+    "PSA.110.5-6",
+    "PSA.137.1-9",
+    "ISA.61.2",
+    "JER.11.20-23",
+    "JER.18.19-23",
+    "JER.51.35",
+    "LAM.1.22",
+    "LAM.3.64-66",
+    "ACT.1.20",
+    "ROM.11.9-10",
+    "REV.6.10"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:PSA.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NEH.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.41"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.55"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Prayers for Vengeance"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Prayers for Vengeance",
+      "summary": "The psalmists sometimes asked the Lord to execute vengeance against their adversaries. It was not unusual for a psalmist to pray for the violent destruction of their enemies as a manifestation of God’s justice. How can this kind of prayer be okay?",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The psalmists sometimes asked the Lord to execute vengeance against their adversaries. It was not unusual for a psalmist to pray for the violent destruction of their enemies as a manifestation of God’s justice. How can this kind of prayer be okay?\n\nThese prayers for the destruction of the wicked arose out of concern for justice and righteousness and out of confidence in God. Divine justice is defined in [Psalm 1:6](ref:PSA.1.6): The Lord loves the righteous and destroys the wicked. The wicked are subversive, corrupt, and thoroughly committed to evil; they live in opposition to God and to everything that God does. The wicked shake the foundations of ethics, of society, and of God’s kingdom. The psalmists argued that evil is inconsistent with God’s nature and that the removal of evil is the only way for his kingdom to thrive. However, the poets of Israel did not simply invoke God’s judgment on anyone with whom they could not get along. Instead, the psalmists were guided by God’s standards of justice and righteousness, to which God holds all humans accountable.\n\nThe psalmists were intimately acquainted with grief. They had suffered and been oppressed and marginalized by bullies, leaders, and kings from inside and outside of Israel. Their prayers were full of faith and hope, asking how long the Lord would tolerate their suffering and confessing that the Lord alone could rescue them from evil. They expressed deep longing for his redemption. By the principle of retribution, they asked the Lord to inflict upon the wicked the suffering that they had endured ([Ps 5:10](ref:PSA.5.10); [6:10](ref:PSA.6.10); [7:9](ref:PSA.7.9); [9:19-20](ref:PSA.9.19-20); [28:4](ref:PSA.28.4); [56:7](ref:PSA.56.7); [104:35](ref:PSA.104.35); [137:7-9](ref:PSA.137.7-9); [139:19](ref:PSA.139.19)). Through these prayers for justice and vindication, the godly may rest in peace as they await God’s rescue.\n\nDo we truly see evil as evil, or do we perceive it merely as an inconvenience? Prayers for the end of evil are appropriate as long as we recognize God as arbiter, judge, and executor. The prayer for the coming of God’s Kingdom implies the removal of evil. But now the cruelty inflicted on the wicked has been transformed through the cruel crucifixion of Jesus Christ. This act of God informs how we pray for those who oppose us. Jesus will indeed judge and bring an ultimate end to evil (see [Rev 19:11-21](ref:REV.19.11-21)), but while Christians await that final judgment, they are to love as Christ loved ([John 13:34](ref:JHN.13.34)), pray for their enemies, and forgive them ([Matt 5:38-48](ref:MAT.5.38-48); [Col 3:13](ref:COL.3.13)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "2CH.24.22"
+        },
+        {
+          "ref": "NEH.4.5"
+        },
+        {
+          "ref": "PSA.3.7"
+        },
+        {
+          "ref": "PSA.9.19-20"
+        },
+        {
+          "ref": "PSA.10.15"
+        },
+        {
+          "ref": "PSA.12.3"
+        },
+        {
+          "ref": "PSA.41.10"
+        },
+        {
+          "ref": "PSA.55.15"
+        },
+        {
+          "ref": "PSA.69.22-28"
+        },
+        {
+          "ref": "PSA.79.6"
+        },
+        {
+          "ref": "PSA.109.6-20"
+        },
+        {
+          "ref": "PSA.110.5-6"
+        }
+      ]
+    }
+  },
+  "order": 1123,
+  "book": "PSA"
+}

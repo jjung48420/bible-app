@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "id": "chapter:ISA.10",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ISA.10"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ISA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:AMO.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.7"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Isaiah 10"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Isaiah 10",
+      "summary": "This prophecy was directed against Judah’s leaders, who used their positions to enrich themselves at the people’s expense.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Isaiah 7:1–12:6",
+          "body": "The historical context of these prophecies involved Assyria’s rise to power and the alliance between Syria and Israel as enemies of Judah ([7:1-2](ref:ISA.7.1-2); see [2 Kgs 16:5](ref:2KI.16.5)). Assyria became God’s rod to punish Syria, Israel, and Judah (Isa [7–10](ref:ISA.7.1-10.34)).",
+          "refs": [
+            "ISA.7.1-12.6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 10:1-4",
+          "body": "This prophecy was directed against Judah’s leaders, who used their positions to enrich themselves at the people’s expense.",
+          "refs": [
+            "ISA.10.1-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 10:5–11:16",
+          "body": "The primacy of the Lord’s moral law was established in [9:8–10:4](ref:ISA.9.8-10.4); this passage works out the implications of the law: (1) Assyria was only a tool in God’s hands and was therefore as liable to judgment by God as any other nation ([10:5-19](ref:ISA.10.5-19), [28-34](ref:ISA.10.28-34)); (2) those among God’s people who trusted in him and obeyed his covenant would be rescued ([10:20-27](ref:ISA.10.20-27)); and (3) God would establish his kingdom on earth (ch [11](ref:ISA.11.1-16)).",
+          "refs": [
+            "ISA.10.5-11.16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 10:5-19",
+          "body": "This judgment was pronounced on Assyria because of their ruthless destruction of nations ([10:7](ref:ISA.10.7)), blasphemous boasting ([10:12](ref:ISA.10.12)), oppression ([10:13-14](ref:ISA.10.13-14)), and self-perceived autonomy ([10:15](ref:ISA.10.15)).",
+          "refs": [
+            "ISA.10.5-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 10:20-27",
+          "body": "In the midst of Assyrian oppression, there was hope for the remnant. This passage develops more fully the meaning of Shear-jashub, *a remnant will return* ([10:21](ref:ISA.10.21); see [7:3](ref:ISA.7.3); [8:18](ref:ISA.8.18)).",
+          "refs": [
+            "ISA.10.20-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 10:24-34",
+          "body": "God assured his people of his presence and purpose.",
+          "refs": [
+            "ISA.10.24-34"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 10:28-34",
+          "body": "*Look, the Assyrians are now at Aiath:* The march described in [10:29-32](ref:ISA.10.29-32) is a poetic account of Assyria’s defeat. The places follow a route from the north down to Jerusalem. Upon arriving at Jerusalem, the Assyrians were forced to retreat. God was with Jerusalem, and eventually Assyria would be utterly destroyed. This passage might foretell Sennacherib’s invasion in 701 BC (see chs [36–37](ref:ISA.36.1-37.38)), but it could just as well describe an earlier or later invasion.",
+          "refs": [
+            "ISA.10.28-34"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ISA",
+  "chapter": 10
+}

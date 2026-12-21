@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:ISA.4",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ISA.4"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ISA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAL.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.33"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ZEC.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ZEC.6"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Isaiah 4"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Isaiah 4",
+      "summary": "In bold contrast to the desperate picture of 3:16–4:1, this prophecy of salvation and hope (see also 2:2-4) promised cleansing, consecration, and the renewal of God’s presence with the remnant. The imagery in 4:5-6 alludes to Israel’s exodus from Egypt, when a pillar of cloud and of fire guided and protected them.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Isaiah 2:5–4:1",
+          "body": "Isaiah condemned Israel’s and Judah’s arrogance and self-exaltation, warning them that only God was to be exalted. All attempts by humans to lift themselves up will actually result in humiliation.",
+          "refs": [
+            "ISA.2.5-4.1"
+          ]
+        },
+        {
+          "kind": "context",
+          "heading": "Isaiah 3:16–4:1",
+          "body": "This passage applies the prophet’s teaching on arrogance (see [2:11-12](ref:ISA.2.11-12)) to the people of Jerusalem. An alternate understanding is that this passage applies specifically to the women of Jerusalem.",
+          "refs": [
+            "ISA.3.16-4.1"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 4:2-6",
+          "body": "In bold contrast to the desperate picture of [3:16–4:1](ref:ISA.3.16-4.1), this prophecy of salvation and hope (see also [2:2-4](ref:ISA.2.2-4)) promised cleansing, consecration, and the renewal of God’s presence with the remnant. The imagery in [4:5-6](ref:ISA.4.5-6) alludes to Israel’s exodus from Egypt, when a pillar of cloud and of fire guided and protected them. Israel’s restoration from exile would be a second exodus.",
+          "refs": [
+            "ISA.4.2-6"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ISA",
+  "chapter": 4
+}

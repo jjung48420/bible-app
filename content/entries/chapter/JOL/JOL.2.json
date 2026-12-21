@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "id": "chapter:JOL.2",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOL.2"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JOL"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ZEP.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:AMO.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.51"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Joel 2"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Joel 2",
+      "summary": "Some regard this section as a second account of the locust plague described in ch 1, but in ch 1, the plague is in the past, whereas in this section, the verb tenses seem to depict it as a future event.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Joel 1:1–2:17",
+          "body": "Joel describes the devastating locust plague that afflicted Judah and Jerusalem.",
+          "refs": [
+            "JOL.1.1-2.17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joel 2:1-11",
+          "body": "Some regard this section as a second account of the locust plague described in ch [1](ref:JOL.1.1-20), but in ch [1](ref:JOL.1.1-20), the plague is in the past, whereas in this section, the verb tenses seem to depict it as a future event. Thus, others see it as a warning of yet another locust plague. Still other commentators have understood this passage as an apocalyptic description of the coming *day of the* Lord, using the language of a locust plague to describe an invading human army.",
+          "refs": [
+            "JOL.2.1-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joel 2:4-5",
+          "body": "*They look like horses:* The resemblance between locusts and horses (see also [Rev 9:7](ref:REV.9.7)) heightens the image of the locusts as an army.\n*Listen to the noise they make:* The noise made by a locust swarm can be deafening.",
+          "refs": [
+            "JOL.2.4-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joel 2:7-9",
+          "body": "The locusts would invade urban as well as agricultural areas, advancing like a disciplined, well-trained army to *scale city walls* and *swarm over the city*. Finding every means of entrance, they would even climb *like thieves through the windows*.",
+          "refs": [
+            "JOL.2.7-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joel 2:12-17",
+          "body": "Joel calls on the people to repent and throw themselves on the mercy of their compassionate God.",
+          "refs": [
+            "JOL.2.12-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joel 2:18-27",
+          "body": "God promised to restore his people’s material lives in the immediate future, replenishing their fields, orchards, vineyards, and flocks.",
+          "refs": [
+            "JOL.2.18-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joel 2:19-20",
+          "body": "*grain and new wine and olive oil:* God would restore the fruits of the land. This would again make available the elements necessary for sacrifice and worship (see [1:10](ref:JOL.1.10), [13](ref:JOL.1.13)). God would also eradicate the invading *armies from the north*.",
+          "refs": [
+            "JOL.2.19-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joel 2:21-22",
+          "body": "*Don’t be afraid:* God’s great deliverance would be full and complete.",
+          "refs": [
+            "JOL.2.21-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joel 2:26-27",
+          "body": "*and you will praise the* Lord* your God:* God’s promised restoration of their crops and food supply should lead the people of Judah and Jerusalem to praise and adoration, acknowledging that the Lord was in their midst and that he alone is God.",
+          "refs": [
+            "JOL.2.26-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joel 2:28–3:21",
+          "body": "In the more distant future, God would restore his people’s spiritual lives, pour out his Spirit on all people who respond to him in faith, and render judgment on the peoples and nations that refuse to acknowledge his lordship.",
+          "refs": [
+            "JOL.2.28-3.21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joel 2:28-32",
+          "body": "The prophet looked beyond his time to the future day of the Lord, when God would pour out his Spirit in ways never before seen and would perform signs and wonders for all humanity to see. The apostle Peter quoted this passage as being fulfilled on the day of Pentecost ([Acts 2:16-21](ref:ACT.2.16-21)).",
+          "refs": [
+            "JOL.2.28-32"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joel 2:28-29",
+          "body": "*I will pour out my Spirit upon all people:* In Israel, the empowering gift of God’s Spirit had previously been given only to select individuals such as judges ([Judg 3:10](ref:JDG.3.10); [15:14](ref:JDG.15.14)), priests ([2 Chr 24:20](ref:2CH.24.20)), kings ([1 Sam 10:10](ref:1SA.10.10)), and prophets ([Isa 61:1](ref:ISA.61.1)). A time was coming when the Spirit would be given to every one of God’s people, regardless of gender, age, or social position. In fulfillment of Moses’ wish that every Israelite might be a prophet ([Num 11:29](ref:NUM.11.29)), all would *prophesy* and *see visions*. In [Acts 2:1-47](ref:ACT.2.1-47), Peter expanded this promise to include people from all over the known world who were gathered in Jerusalem, regardless of their ethnicity ([Acts 2:39](ref:ACT.2.39); see also [Gal 3:28](ref:GAL.3.28)).",
+          "refs": [
+            "JOL.2.28-29"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joel 2:30-31",
+          "body": "The future outpouring of God’s Spirit would be accompanied by signs and *wonders*. *Blood and fire and... smoke*, together with the darkening of the *sun* and the *moon*, are indications of God’s coming in judgment (see [2:10](ref:JOL.2.10); [Mark 13:24](ref:MRK.13.24); [Rev 6:12](ref:REV.6.12)).",
+          "refs": [
+            "JOL.2.30-31"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JOL",
+  "chapter": 2
+}

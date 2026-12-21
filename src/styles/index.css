@@ -1,0 +1,149 @@
+@import 'tailwindcss';
+@import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
+@import '@fontsource-variable/source-serif-4/index.css';
+@import '@fontsource/noto-serif-kr/500.css';
+@import '@fontsource/noto-serif-kr/700.css';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Pretendard Variable', Pretendard, -apple-system, 'Apple SD Gothic Neo', system-ui, sans-serif;
+  --font-serif: 'Source Serif 4 Variable', 'Noto Serif KR', 'AppleMyungjo', Georgia, serif;
+
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-sage: var(--sage);
+  --color-sky: var(--sky);
+  --color-plum: var(--plum);
+}
+
+:root {
+  --paper: #f5f0e6;
+  --paper-2: #ece5d7;
+  --ink: #2b2520;
+  --ink-2: #4a423a;
+  --muted: #857a6c;
+  --line: #dcd2c1;
+  --accent: #a8572f;
+  --accent-soft: #f0dccd;
+  --sage: #5f7356;
+  --sky: #4d6a80;
+  --plum: #7a5470;
+  --text-scale: 1;
+  color-scheme: light;
+}
+.dark {
+  --paper: #181612;
+  --paper-2: #221f1a;
+  --ink: #ede6d9;
+  --ink-2: #cfc6b6;
+  --muted: #968b7b;
+  --line: #36312a;
+  --accent: #db8c60;
+  --accent-soft: #3a2a20;
+  --sage: #9db590;
+  --sky: #8fb0c8;
+  --plum: #c39ab9;
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+  font-size: calc(16px * var(--text-scale));
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
+:lang(ko) {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+/* full-height feed with snap; dynamic viewport so Safari's toolbars don't cut cards */
+.feed {
+  height: 100%;
+  overflow-y: auto;
+  scroll-snap-type: y mandatory;
+  overscroll-behavior-y: contain;
+  scrollbar-width: none;
+}
+.feed::-webkit-scrollbar {
+  display: none;
+}
+.feed > .snap {
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  height: 100%;
+}
+
+.safe-top {
+  padding-top: max(env(safe-area-inset-top), 0.75rem);
+}
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.serif {
+  font-family: var(--font-serif);
+}
+.prose-body p + p {
+  margin-top: 0.85em;
+}
+
+@keyframes sheet-in {
+  from {
+    transform: translateY(24px);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+.sheet-in {
+  animation: sheet-in 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+.fade-in {
+  animation: fade-in 0.35s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+button {
+  cursor: pointer;
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}

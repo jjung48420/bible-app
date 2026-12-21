@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:2SA.8",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2SA.8"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2SA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Samuel 8"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Samuel 8",
+      "summary": "The expansion of David’s empire through military victories (8:1-14) and the establishment of his royal bureaucracy (8:15-18) fulfilled God’s promise of a famous name (7:9; cp. 8:13).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 8:1-18",
+          "body": "The expansion of David’s empire through military victories ([8:1-14](ref:2SA.8.1-14)) and the establishment of his royal bureaucracy ([8:15-18](ref:2SA.8.15-18)) fulfilled God’s promise of a famous name ([7:9](ref:2SA.7.9); cp. [8:13](ref:2SA.8.13)).",
+          "refs": [
+            "2SA.8.1-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 8:11-12",
+          "body": "Captured war booty and diplomatic exchanges went into God’s treasury rather than the king’s treasury. Voluntary gifts ([8:11a](ref:2SA.8.11)) and plunder exacted from defeated foes ([8:11b-12](ref:2SA.8.11-12)) also were *dedicated... to the* Lord.",
+          "refs": [
+            "2SA.8.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 8:13-14",
+          "body": "These two verses highlight three of David’s war policies: (1) inflict heavy damage on the enemy (*18,000* casualties); (2) reduce them to vassalage (they *became David’s subjects*); (3) place *army garrisons* in the conquered territory to maintain control over them.\n*Edomites:* This name is very similar to Arameans in old Hebrew script. Edomites is more likely, however, because *the Valley of Salt* (the Dead Sea area) was adjacent to Edomite, not Aramean, territory.",
+          "refs": [
+            "2SA.8.13-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 8:15-18",
+          "body": "David’s bureaucracy included (1) military officials (*Joab*); (2) a court historian (*Jehoshaphat*); (3) priests (*Zadok* and *Ahimelech*); (4) a scribe or court secretary (*Seraiah*); and (5) a security officer (*Benaiah,* who became a commander under Solomon; see also [1 Kgs 2:25-46](ref:1KI.2.25-46)).",
+          "refs": [
+            "2SA.8.15-18"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2SA",
+  "chapter": 8
+}

@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "chapter:JOS.12",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOS.12"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JOS"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.33"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.34"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.32"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Joshua 12"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Joshua 12",
+      "summary": "This chapter summarizes Israel’s conquests on both sides of the Jordan and transitions to Joshua’s distribution of the land of Canaan among the tribes of Israel (ch 13).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Joshua 10:1–12:24",
+          "body": "This second major section of the book includes a record of Joshua’s southern and northern campaigns against two coalitions of Canaanite kings. Joshua’s victories enabled Israel to settle the hill country from Galilee in the north to the Negev in the south.",
+          "refs": [
+            "JOS.10.1-12.24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 12:1-24",
+          "body": "This chapter summarizes Israel’s conquests on both sides of the Jordan and transitions to Joshua’s distribution of the land of Canaan among the tribes of Israel (ch [13](ref:JOS.13.1-33)).",
+          "refs": [
+            "JOS.12.1-24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 12:7-24",
+          "body": "*Joshua and the Israelite armies* faithfully carried out the tasks God gave them. This summary showcases their successes, providing proper recognition for their faithfulness. God gave the Israelites their promised inheritance while bringing about the long-delayed judgment of the Canaanites. This roster of defeated kings, identified by their city-states, provides evidence of God’s accomplished purposes. A solemn yet joyful recital for Israel, the list symbolizes God’s mighty acts for his people and exalts his own great name.",
+          "refs": [
+            "JOS.12.7-24"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JOS",
+  "chapter": 12
+}

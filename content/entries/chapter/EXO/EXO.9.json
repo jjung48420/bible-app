@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "id": "chapter:EXO.9",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EXO.9"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EXO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.46"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.9"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Exodus 9"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Exodus 9",
+      "summary": "The fifth plague was against the livestock. As with the withholding of flies from the area where the Hebrews lived (8:22-23), the distinction between the livestock of the Israelites and that of the Egyptians (9:4) shows that a natural explanation of this event is insufficient, even if the previous plagues contributed.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Exodus 9:1-7",
+          "body": "The fifth plague was against the *livestock*. As with the withholding of flies from the area where the Hebrews lived ([8:22-23](ref:EXO.8.22-23)), the *distinction between the livestock of the Israelites and that of the Egyptians* ([9:4](ref:EXO.9.4)) shows that a natural explanation of this event is insufficient, even if the previous plagues contributed. The Egyptians, like many in the ancient Near East, worshiped the ram, the goat, and the bull as representing power and fertility. These animals had no power before the Lord, in whom true power resides.",
+          "refs": [
+            "EXO.9.1-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 9:5-6",
+          "body": "Prediction again played an important role. These events were being directed by the One who is sovereign over all that happens.",
+          "refs": [
+            "EXO.9.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 9:8-12",
+          "body": "The sixth plague brought *festering boils* on humans and animals. At this point the magicians, far from being able to duplicate the sign, were unable to spare themselves from it. Their defeat was complete.",
+          "refs": [
+            "EXO.9.8-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 9:13-33",
+          "body": "The seventh plague was a *hailstorm* ([9:18](ref:EXO.9.18)). It rains in Egypt only a few days each year, and hail and thunderstorms are largely unknown, so this storm would have been terrifying. That may be why there is more theological reflection associated with it. The *devastating* effect of the plague was to destroy the *flax and barley* crops ([9:31](ref:EXO.9.31)).",
+          "refs": [
+            "EXO.9.13-33"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 9:14-17",
+          "body": "God explained the purpose of the plagues to Pharaoh: They were revelatory, designed to demonstrate (especially to Pharaoh) that *there is no one like me in all the earth* ([9:14](ref:EXO.9.14); see also [Isa 46:9](ref:ISA.46.9); [Jer 10:6-7](ref:JER.10.6-7)). God had not destroyed Pharaoh and Egypt in a single blow, as he *could have* done. Rather he had *spared* them ([Exod 9:16](ref:EXO.9.16)), giving them an opportunity to submit to his power. But Pharaoh refused to humble himself and stop lording it *over* the Lord’s *people* ([9:17](ref:EXO.9.17)).",
+          "refs": [
+            "EXO.9.14-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 9:20-21",
+          "body": "*Some of Pharaoh’s officials* were beginning to make appropriate deductions from their experiences thus far and to take precautions, while others imitated their master’s refusal to submit. Pride often dominates reason.",
+          "refs": [
+            "EXO.9.20-21"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EXO",
+  "chapter": 9
+}

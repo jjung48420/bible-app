@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "id": "concept:god-s-unified-plan-of-salvation",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ROM.3.21-26",
+    "MAT.1.21-23",
+    "LUK.1.46-55",
+    "LUK.1.67-79",
+    "ACT.4.10-12",
+    "ACT.10.34-43",
+    "ACT.13.23-41",
+    "ROM.1.3-5",
+    "ROM.1.16-17",
+    "ROM.5.6-11",
+    "ROM.8.1-4",
+    "ROM.10.5-13",
+    "ROM.11.26-27",
+    "1CO.15.1-4",
+    "GAL.2.14-21",
+    "GAL.3.5-14",
+    "EPH.1.3-14",
+    "COL.1.15-22",
+    "1TI.2.3-6",
+    "2TI.1.9-10",
+    "HEB.9.27-28"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:ROM.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: God’s Unified Plan of Salvation"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "God’s Unified Plan of Salvation",
+      "summary": "God’s plan of salvation unfolds throughout Scripture, and the continuity of that plan is a central theme in Romans. In 3:21, Paul makes two important points about the new way of being “made right” with God that has been inaugurated in Jesus Christ.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "God’s plan of salvation unfolds throughout Scripture, and the continuity of that plan is a central theme in Romans. In [3:21](ref:ROM.3.21), Paul makes two important points about the new way of being “made right” with God that has been inaugurated in Jesus Christ. First, it does not depend on obeying the laws and regulations of the Old Testament. Second, it was “promised in the writings of Moses and the prophets” ([3:21](ref:ROM.3.21); see also [1:2](ref:ROM.1.2)). God has always planned to save the world through Jesus, and the Old Testament prepared his people for that climactic moment in salvation history. Paul keeps returning to this theme of continuity, especially in chs [9–11](ref:ROM.9.1-11.36), where he shows how God’s dealings with Israel fit into that single, unfolding plan.\n\nAt the same time, Paul is also concerned to help us understand the discontinuity in God’s single plan of salvation. That plan unfolds in stages. Now that the final stage in Christ has arrived, the prior stage—during which the law of Moses ruled over God’s people—has been left behind. Paul repeatedly emphasizes that our new relationship with God stands separate from the law of Moses (see [6:14](ref:ROM.6.14); [7:4-6](ref:ROM.7.4-6); [10:4](ref:ROM.10.4)). A similar point is made in [John 1:17](ref:JHN.1.17) and [Heb 10:1](ref:HEB.10.1). Paul’s recurring focus in Romans on the nature of God’s plan helps us to put the whole story of the Bible together in a way that honors all parts of his plan.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "MAT.1.21-23"
+        },
+        {
+          "ref": "LUK.1.46-55"
+        },
+        {
+          "ref": "LUK.1.67-79"
+        },
+        {
+          "ref": "ACT.4.10-12"
+        },
+        {
+          "ref": "ACT.10.34-43"
+        },
+        {
+          "ref": "ACT.13.23-41"
+        },
+        {
+          "ref": "ROM.1.3-5"
+        },
+        {
+          "ref": "ROM.1.16-17"
+        },
+        {
+          "ref": "ROM.3.21-26"
+        },
+        {
+          "ref": "ROM.5.6-11"
+        },
+        {
+          "ref": "ROM.8.1-4"
+        },
+        {
+          "ref": "ROM.10.5-13"
+        }
+      ]
+    }
+  },
+  "order": 1242,
+  "book": "ROM"
+}

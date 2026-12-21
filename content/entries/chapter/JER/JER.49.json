@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "id": "chapter:JER.49",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.49"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JER"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.120"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.27"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Jeremiah 49"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jeremiah 49",
+      "summary": "Ammon was the next nation brought to trial in the Lord’s courtroom. Ammon was the second of Lot’s descendants (see study note on 48:1-47); its territory was north of Moab and east of Israel.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Jeremiah 48:1–49:6",
+          "body": "The Lord decreed the destruction and future restoration of Moab and Ammon, the two nations descended from Lot, Abraham’s nephew ([Gen 19:36-38](ref:GEN.19.36-38)).",
+          "refs": [
+            "JER.48.1-49.6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 49:1-6",
+          "body": "Ammon was the next nation brought to trial in the Lord’s courtroom. Ammon was the second of Lot’s descendants (see study note on 48:1-47); its territory was north of Moab and east of Israel. The destruction of Ammon occurred shortly after the fall of Jerusalem.",
+          "refs": [
+            "JER.49.1-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 49:4-6",
+          "body": "The Ammonites *trusted in* their *wealth*, but it could not provide security. The Lord ensured their judgment and their future restoration.",
+          "refs": [
+            "JER.49.4-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 49:7-22",
+          "body": "The people of *Edom* were descendants of Esau, Jacob’s brother ([Gen 32:3](ref:GEN.32.3)). The land of Edom lay south of Moab, in the highlands rising east of the Arabah Valley. The divine Judge exercised his right to hold every nation accountable.",
+          "refs": [
+            "JER.49.7-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 49:7-8",
+          "body": "*Is there no wisdom:* Edom was famous for its wise men, but they would suddenly appear foolish because they were unaware of the coming doom.\n*Teman* and *Dedan* were cities of Edom.",
+          "refs": [
+            "JER.49.7-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 49:9-11",
+          "body": "Harvesters customarily left some of the crop for the poor ([Lev 19:9-10](ref:LEV.19.9-10)); *thieves* would take only those *grapes* they could get quickly and easily. The invaders would take their time and mercilessly *strip* Edom *bare*, leaving only ruin behind them. However, the Lord promised to be merciful to the defeated nation’s *orphans* and *widows*.",
+          "refs": [
+            "JER.49.9-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 49:12-22",
+          "body": "The *cup of judgment* symbolized the fulfillment of the Lord’s decrees (see [25:15-17](ref:JER.25.15-17)). This section vividly depicts the aftermath of a nation’s drinking from that cup.",
+          "refs": [
+            "JER.49.12-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 49:15-16",
+          "body": "The leaders of Edom thought themselves powerful because they stirred *fear* in those who passed through their land on the King’s Highway.\nEdom had a *rock fortress*, now called Petra; it was hard to find and could only be approached through a deep, narrow gorge. Even this remote place could not secure the Edomites against the Lord’s judgment.",
+          "refs": [
+            "JER.49.15-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 49:23-27",
+          "body": "*Damascus*, the capital of Aram (ancient Syria), and the Aramean cities of *Hamath and Arpad*, indicate Aram as the next object of the Lord’s judgment.",
+          "refs": [
+            "JER.49.23-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 49:28-33",
+          "body": "The nomads of *Kedar* roamed freely in the upper Arabian Desert east of Palestine. They were a belligerent people ([Ps 120:5-7](ref:PSA.120.5-7); [Isa 21:13-16](ref:ISA.21.13-16)) who raised flocks and herds for lucrative trade with Tyre ([Ezek 27:21](ref:EZK.27.21)).\n*Hazor* was a region east of Damascus inhabited by nomads.\nThe poem urges *King Nebuchadnezzar* to attack, and it describes the impact of the battles.",
+          "refs": [
+            "JER.49.28-33"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 49:28-29",
+          "body": "The Babylonians wanted to defeat *the warriors* of *Kedar* so they could capture their rich *household goods and camels*.",
+          "refs": [
+            "JER.49.28-29"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 49:34-39",
+          "body": "The final poetic message of this series was addressed to *Elam*. This nation, known for its ferocity, was located in the Zagros Mountains, far to the east beyond Babylon ([Ezek 32:24](ref:EZK.32.24)).",
+          "refs": [
+            "JER.49.34-39"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JER",
+  "chapter": 49
+}

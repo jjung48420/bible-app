@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.39",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.39"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.40"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 39"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 39",
+      "summary": "This prayer for rescue reflects the psalmist’s discouragement, which comes from having a limited perspective on his situation.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Psalms 39:1-13",
+          "body": "This prayer for rescue reflects the psalmist’s discouragement, which comes from having a limited perspective on his situation.",
+          "refs": [
+            "PSA.39.1-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 39:1-3",
+          "body": "Suffering in *silence* only intensifies the psalmist’s anguish, pain, and inner *turmoil*.",
+          "refs": [
+            "PSA.39.1-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 39:4-6",
+          "body": "Because of his suffering and sin, the psalmist concludes that life is meaningless and fleeting (see [Job 7:7-10](ref:JOB.7.7-10); [Isa 40:6-8](ref:ISA.40.6-8)). He had expected a wicked life to have those qualities (see [Pss 37:2](ref:PSA.37.2), [20](ref:PSA.37.20); [103:15-16](ref:PSA.103.15-16)), but now whether a person is godly or not seems to be irrelevant.",
+          "refs": [
+            "PSA.39.4-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 39:4-5",
+          "body": "*how fleeting my life is:* This perspective comes out of suffering (see [78:39](ref:PSA.78.39); [89:47-48](ref:PSA.89.47-48); [90:3-10](ref:PSA.90.3-10)). The human *lifetime* is but a *moment* to God ([90:4](ref:PSA.90.4)), as temporary as a *breath* (see [39:11](ref:PSA.39.11); [144:4](ref:PSA.144.4)).",
+          "refs": [
+            "PSA.39.4-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 39:9-11",
+          "body": "The psalmist links suffering with God’s *discipline*, assuming that it is *punishment* for his sin.",
+          "refs": [
+            "PSA.39.9-11"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 39
+}

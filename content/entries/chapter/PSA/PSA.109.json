@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.109",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.109"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.20"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 109"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 109",
+      "summary": "The psalmist begins this lament with a general charge against his accusers: They do evil in return for good (109:1-5). At the end of the psalm, he turns to the Lord in prayer, asking for his protection (109:21-25) and vengeance (109:26-31).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Psalms 109:1-31",
+          "body": "The psalmist begins this lament with a general charge against his accusers: They do evil in return for good ([109:1-5](ref:PSA.109.1-5)). At the end of the psalm, he turns to the Lord in prayer, asking for his protection ([109:21-25](ref:PSA.109.21-25)) and vengeance ([109:26-31](ref:PSA.109.26-31)).",
+          "refs": [
+            "PSA.109.1-31"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 109:4-5",
+          "body": "The psalmist’s acts of kindness and godliness (see [35:12-14](ref:PSA.35.12-14)) have only met with stubborn opposition and expressions of hatred.",
+          "refs": [
+            "PSA.109.4-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 109:6-19",
+          "body": "The NLT translates these verses as the words of the psalmist’s accusers; Hebrew lacks *They say*, which makes it unclear who is speaking.",
+          "refs": [
+            "PSA.109.6-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 109:8-11",
+          "body": "Family members of those guilty of capital crimes often died with the perpetrator ([Num 16:1-33](ref:NUM.16.1-33); [Josh 7:1-25](ref:JOS.7.1-25)) or had their property confiscated ([1 Kgs 21:13-16](ref:1KI.21.13-16)).",
+          "refs": [
+            "PSA.109.8-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 109:21-25",
+          "body": "Vulnerable and miserable, the psalmist appeals to his Lord for help. The accusations have killed his inner spirit and even his physical stamina.",
+          "refs": [
+            "PSA.109.21-25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 109:26-31",
+          "body": "These verses form a prayer for God’s presence and for vindication. The psalmist wants everyone to see that he is vindicated by the Lord, not by any human agent.",
+          "refs": [
+            "PSA.109.26-31"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 109
+}

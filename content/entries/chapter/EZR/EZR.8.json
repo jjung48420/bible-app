@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:EZR.8",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EZR.8"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EZR"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NEH.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NEH.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.9"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Ezra 8"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Ezra 8",
+      "summary": "This list of the family leaders designates those who stepped out in faith and traveled with Ezra back to Jerusalem to join the Jewish community there. It lists fifteen families represented by 1,515 men.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Ezra 8:1-14",
+          "body": "This *list of the family leaders* designates those who stepped out in faith and traveled with Ezra back to Jerusalem to join the Jewish community there. It lists fifteen families represented by 1,515 men. Including women and children, the total could have been around 5,000 people.",
+          "refs": [
+            "EZR.8.1-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezra 8:16-17",
+          "body": "The Hebrew term translated *men of discernment* refers to those who could interpret and explain the Torah. These men were probably respected because of their expertise in Scripture (cp. [Neh 8:8-9](ref:NEH.8.8-9)). Ezra commissioned them to use their influence to recruit more Levites.",
+          "refs": [
+            "EZR.8.16-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezra 8:26-27",
+          "body": "The Persians and supportive Jews had given an enormous amount of money. It was a huge risk to transport it without a royal escort.",
+          "refs": [
+            "EZR.8.26-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezra 8:31-32",
+          "body": "*We broke camp... on April 19:* It took twelve days to get organized, to encourage some Levites to join them, and to pray for God’s protection before Ezra could actually get the people moving toward Jerusalem (see [7:9](ref:EZR.7.9)).",
+          "refs": [
+            "EZR.8.31-32"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EZR",
+  "chapter": 8
+}

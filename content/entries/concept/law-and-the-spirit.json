@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "id": "concept:law-and-the-spirit",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GAL.5.16-26",
+    "NUM.11.16-17",
+    "NUM.11.24-30",
+    "JER.31.33-34",
+    "EZK.36.26-27",
+    "LUK.24.49",
+    "ACT.5.32",
+    "ROM.7.1-8.17",
+    "ROM.12.2",
+    "2CO.3.7-18",
+    "GAL.3.2-5",
+    "GAL.5.5",
+    "HEB.12.14-29"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:GAL.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.31"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.36"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CO.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Law and the Spirit"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Law and the Spirit",
+      "summary": "An enduring question of the Christian faith is, Do Christians need to keep the Old Testament law in order to become mature followers of Christ? Does following God’s law provide sanctification?",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "An enduring question of the Christian faith is, Do Christians need to keep the Old Testament law in order to become mature followers of Christ? Does following God’s law provide sanctification?\n\nWhen the Christians in Galatia had received the Good News of salvation through faith in Christ, they had also received the Holy Spirit as the guarantee of their status as believers. Not only had God given his Spirit to them, but he had also worked miracles among them ([Gal 3:5](ref:GAL.3.5)). They knew from experience that the Holy Spirit has the power to make them new people, and Paul had taught them to rely on the Spirit to guide them.\n\nShortly after Paul left Galatia, Jewish-Christian teachers arrived who taught the need to observe God’s law, both to be accepted by God and to be sanctified and become mature. They argued that Paul’s approach to sanctification by the Spirit would lead to lawlessness and sin.\n\nPaul responded that, just as God counts us as righteous by faith, so also he makes us righteous by faith, through the working of the Spirit ([Gal 5:16-26](ref:GAL.5.16-26)). Those who rely on the Spirit and follow his leading will not sin—God’s Spirit will never lead people to sin.\n\nThe real problem is not a lack of understanding regarding right and wrong. Our God-given conscience tells us when we’re doing wrong, and God’s law makes the requirements of his righteousness even clearer ([Rom 7:7-12](ref:ROM.7.7-12)). The real problem is that, by nature, our hearts are hard and sinful, and we lack the wisdom to know the right thing to do in a given situation. By nature, we are unable to apply God’s word in a way that is consistent with his intentions.\n\nThe law cannot ameliorate our condition. But when the Holy Spirit guides and controls us, he changes our hearts to do the things that please God ([Gal 5:22-23](ref:GAL.5.22-23); [Rom 8:5-14](ref:ROM.8.5-14)). God’s Spirit guides his people to fulfill his law in its true sense and intent. But fulfillment of the law must not be the goal or focus—the law is just our guardian ([Gal 3:24-25](ref:GAL.3.24-25)). Instead, we focus on trusting God, relying on the Spirit, and loving others. God’s Spirit gives us the will and the power to do these things in a way that pleases God.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "NUM.11.16-17"
+        },
+        {
+          "ref": "NUM.11.24-30"
+        },
+        {
+          "ref": "JER.31.33-34"
+        },
+        {
+          "ref": "EZK.36.26-27"
+        },
+        {
+          "ref": "LUK.24.49"
+        },
+        {
+          "ref": "ACT.5.32"
+        },
+        {
+          "ref": "ROM.7.1-8.17"
+        },
+        {
+          "ref": "ROM.12.2"
+        },
+        {
+          "ref": "2CO.3.7-18"
+        },
+        {
+          "ref": "GAL.3.2-5"
+        },
+        {
+          "ref": "GAL.5.5"
+        },
+        {
+          "ref": "GAL.5.16-26"
+        }
+      ]
+    }
+  },
+  "order": 1261,
+  "book": "GAL"
+}

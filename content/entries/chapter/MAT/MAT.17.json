@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:MAT.17",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MAT.17"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:MAT"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2PE.1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Matthew 17"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Matthew 17",
+      "summary": ", Isa 6:5; Dan 8:17; 10:9, 15-19; Rev 1:17).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Matthew 17:6-7",
+          "body": "Such a response is typical for encounters with God’s glory (e.g., [Isa 6:5](ref:ISA.6.5); [Dan 8:17](ref:DAN.8.17); [10:9](ref:DAN.10.9), [15-19](ref:DAN.10.15-19); [Rev 1:17](ref:REV.1.17)).",
+          "refs": [
+            "MAT.17.6-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 17:10-13",
+          "body": "Elijah’s presence at the transfiguration prompted a question about the view *that Elijah must return before the Messiah comes* (see [Mal 4:5-6](ref:MAL.4.5-6)). In pointing to *John the Baptist*, Jesus reinforced the unexpected idea that the Messiah must *suffer*, even as his precursor had suffered ([Matt 14:3-12](ref:MAT.14.3-12)).",
+          "refs": [
+            "MAT.17.10-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 17:25-26",
+          "body": "As an obedient Jew, Jesus would have paid the tax annually, and he did pay it. Jesus’ point was that as God’s Son, he is greater than the Temple ([12:5-6](ref:MAT.12.5-6)), and he makes a decisive break with it (see [16:18-19](ref:MAT.16.18-19); [21:33-46](ref:MAT.21.33-46)).",
+          "refs": [
+            "MAT.17.25-26"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "MAT",
+  "chapter": 17
+}

@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "history:amalekites",
+  "type": "historical_context",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1SA.14.48",
+    "1SA.30.1-31"
+  ],
+  "tags": [
+    "history"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:1SA.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.30"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: The Amalekites"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Amalekites",
+      "summary": "The Amalekites were the descendants of Amalek, a grandson of Esau (Gen 36:12; 1 Chr 1:36). They were nomadic herdsmen; their territory in the Negev ranged from south of Beersheba to the southeast as far as Elath and Ezion-geber.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The Amalekites were the descendants of Amalek, a grandson of Esau ([Gen 36:12](ref:GEN.36.12); [1 Chr 1:36](ref:1CH.1.36)). They were nomadic herdsmen; their territory in the Negev ranged from south of Beersheba to the southeast as far as Elath and Ezion-geber. They undoubtedly raided westward into the coastal plain, eastward into the Arabah wastelands, and possibly into Arabia.\n\nThe Amalekites were staunch enemies of Israel. Israel’s first encounter with the warriors of Amalek came at Rephidim near Sinai when they attacked Israel ([Exod 17:8-16](ref:EXO.17.8-16)). In this encounter, the Amalekites were defeated by Joshua and the Israelite army. The Amalekites later rebuffed Israel’s disobedient attempt to enter the Promised Land ([Num 14:39-45](ref:NUM.14.39-45)). As a result of their enmity, Moses instructed Israel to destroy them ([Deut 25:17-19](ref:DEU.25.17-19)), but the Amalekites continued to inhabit the Negev (see [Judg 3:12-14](ref:JDG.3.12-14); [6:33](ref:JDG.6.33); [1 Sam 14:47-48](ref:1SA.14.47-48); [15:1-35](ref:1SA.15.1-35)). Those who survived remained Israel’s enemies ([27:8](ref:1SA.27.8); [30:1-20](ref:1SA.30.1-20); [2 Sam 8:11-12](ref:2SA.8.11-12); [Ps 83:1-8](ref:PSA.83.1-8)). This remnant was finally destroyed during the reign of Hezekiah ([1 Chr 4:42-43](ref:1CH.4.42-43)). In the book of Esther, Haman (a descendant of King Agag) embodied their animosity to the bitter end ([Esth 3](ref:EST.3.1-15); see [1 Sam 15](ref:1SA.15.1-35)).",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "1SA.30.1-31"
+        }
+      ]
+    }
+  },
+  "order": 38,
+  "book": "1SA"
+}

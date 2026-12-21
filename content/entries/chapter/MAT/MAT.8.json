@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "chapter:MAT.8",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MAT.8"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:MAT"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GAL.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Matthew 8"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Matthew 8",
+      "summary": "Here the Kingdom of God is manifested with supernatural power (see 4:23-25; 11:2-6). It reaches people who had been excluded from the blessing of God: Gentiles, lepers, blind people, sick women, demoniacs, tax collectors, those with a chronic hemorrhage, and the dead.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Matthew 8:1–9:34",
+          "body": "Here the Kingdom of God is manifested with supernatural power (see [4:23-25](ref:MAT.4.23-25); [11:2-6](ref:MAT.11.2-6)). It reaches people who had been excluded from the blessing of God: Gentiles, lepers, blind people, sick women, demoniacs, tax collectors, those with a chronic hemorrhage, and the dead. Jesus shows compassion, but the religious leaders are provoked to opposition. Jesus calls his followers to faith and discipleship.",
+          "refs": [
+            "MAT.8.1-9.34"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 8:5-13",
+          "body": "Jesus once again ministered to the marginalized or ostracized. The centurion was a Gentile soldier, and ministry to him would have evoked strong resentment from both the nationalistic and the separatist wings of Jewish society.",
+          "refs": [
+            "MAT.8.5-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 8:8-10",
+          "body": "The centurion recognized Jesus’ *authority*. From his own experience, he knew that when he gave orders, they were quickly obeyed. He perceived that God had entrusted Jesus with authority to work miracles. The centurion’s *faith* shows that the Kingdom of God includes Gentiles ([8:11](ref:MAT.8.11)).",
+          "refs": [
+            "MAT.8.8-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 8:11-12",
+          "body": "The influx of *Gentiles* fulfills Old Testament promises ([Isa 2:2-3](ref:ISA.2.2-3)). God’s promise to *Abraham* included being a blessing to many nations ([Gen 18:18](ref:GEN.18.18)). Christ fulfills this promise ([Gal 3:8](ref:GAL.3.8), [16](ref:GAL.3.16)).",
+          "refs": [
+            "MAT.8.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 8:16-17",
+          "body": "Jesus is the authoritative Lord over every disease and demon.",
+          "refs": [
+            "MAT.8.16-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 8:18-22",
+          "body": "Jesus confronted two would-be followers with what it truly means to follow him.",
+          "refs": [
+            "MAT.8.18-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 8:23-27",
+          "body": "The episode at sea extends the theme of what true discipleship involves. The storm challenged the disciples to entrust their very lives to Jesus for protection and deliverance. Jesus even has authority over dangerous weather and the sea (see [Job 38:8-11](ref:JOB.38.8-11); [Pss 29](ref:PSA.29.1-11); [65:1-13](ref:PSA.65.1-13); [89:9](ref:PSA.89.9); [107:23-32](ref:PSA.107.23-32)).",
+          "refs": [
+            "MAT.8.23-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 8:28-34",
+          "body": "This episode focuses on Jesus’ authority as well as on the cost of following him; those who walk by faith will, like the Messiah, also experience opposition.",
+          "refs": [
+            "MAT.8.28-34"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "MAT",
+  "chapter": 8
+}

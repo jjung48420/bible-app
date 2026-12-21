@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "chapter:2KI.8",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2KI.8"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2KI"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.45"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.7"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Kings 8"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Kings 8",
+      "summary": "Gehazi, Elisha’s former servant, had gained sufficient social standing to serve the king. Although Joram had often been Elisha’s adversary, he apparently wanted to know more about the great things Elisha had done.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Kings 8:4-5",
+          "body": "*Gehazi*, Elisha’s former *servant*, had gained sufficient social standing to serve *the king*. Although Joram had often been Elisha’s adversary, he apparently wanted to know more about *the great things* Elisha had done.",
+          "refs": [
+            "2KI.8.4-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 8:28-29",
+          "body": "Once again, a king of Judah *joined* an Israelite king in battle against the Arameans at *Ramoth-gilead* (see [1 Kgs 22:1-40](ref:1KI.22.1-40)).\n*Jezreel* served as a second capital for Israel during Ahab’s reign ([1 Kgs 21:1](ref:1KI.21.1)); he retreated there after witnessing Elijah’s contest with the prophets of Baal on Mount Carmel ([1 Kgs 18:46](ref:1KI.18.46)).",
+          "refs": [
+            "2KI.8.28-29"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2KI",
+  "chapter": 8
+}

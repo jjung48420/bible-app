@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.35",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.35"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.40"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.15"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 35"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 35",
+      "summary": "In this lament, the Lord’s troubled servant calls for God to see his circumstances and vindicate him.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Psalms 35:1-28",
+          "body": "In this lament, the Lord’s troubled servant calls for God to see his circumstances and vindicate him.",
+          "refs": [
+            "PSA.35.1-28"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 35:4-10",
+          "body": "The psalmist longs for the Lord’s salvation. The language seems vindictive, but it arises from a desire for justice and for the Lord to care for the needy and oppressed.",
+          "refs": [
+            "PSA.35.4-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 35:11-18",
+          "body": "The psalmist presents the Lord with the reasons for his suffering. Evil has many faces. He is tired and worn out, and he knows that only the Lord can help him.",
+          "refs": [
+            "PSA.35.11-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 35:19-25",
+          "body": "In this prayer for vindication, the psalmist’s crisis looms so large that a resolution must be found in the Lord. The psalmist has taken the high road, believing that vengeance belongs to the Lord. God’s patience hardens the hearts of the wicked and gives them reasons to justify their evil lifestyle.",
+          "refs": [
+            "PSA.35.19-25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 35:26-28",
+          "body": "The psalmist calls on the Lord to judge the wicked and to rescue the godly and bring them joy.",
+          "refs": [
+            "PSA.35.26-28"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 35
+}

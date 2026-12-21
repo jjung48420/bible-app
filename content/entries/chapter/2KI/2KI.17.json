@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "id": "chapter:2KI.17",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2KI.17"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2KI"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.106"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.12"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Kings 17"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Kings 17",
+      "summary": "The report of the northern kingdom’s fall proceeds in two major sections: (1) events in the reign of Israel’s final king, Hoshea, and the circumstances that brought about the capture of Samaria and the deportation of Israel’s citizens (17:1-6); (2) the reasons for Israel’s collapse and conquest by Assyria—Israel’s many sins (17:7-17) that merited God’s judgment (17:18-20) and the great sin of Jeroboam I, who laid the foundation for Israel’s rampant apostasy (17:21-23).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Kings 17:1-23",
+          "body": "The report of the northern kingdom’s fall proceeds in two major sections: (1) events in the reign of Israel’s final king, Hoshea, and the circumstances that brought about the capture of Samaria and the deportation of Israel’s citizens ([17:1-6](ref:2KI.17.1-6)); (2) the reasons for Israel’s collapse and conquest by Assyria—Israel’s many sins ([17:7-17](ref:2KI.17.7-17)) that merited God’s judgment ([17:18-20](ref:2KI.17.18-20)) and the great sin of Jeroboam I, who laid the foundation for Israel’s rampant apostasy ([17:21-23](ref:2KI.17.21-23)).",
+          "refs": [
+            "2KI.17.1-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 17:3-4",
+          "body": "*King Shalmaneser* V succeeded his father Tiglath-pileser III in 726 BC. *Hoshea* may have reasoned that this leadership change would allow Israel to become independent of Assyrian vassalage. But his withholding of the *annual tribute* simply invited Shalmaneser’s reprisal.\n*by asking King So of Egypt:* Some scholars understand the name So as an abbreviation of Pharaoh Osorkon IV (730–715 BC). Others equate So with Pharaoh Piankhy (747–716 BC), viewing the biblical name So as a Hebraic rendering of one of the names in Piankhy’s titulary. Still others suggest that So refers to the city of Sais, the capital of Pharaoh Tefnakht (727–720 BC). Whatever the identity of this king, it is clear that Hoshea’s hope for help from Egypt was misplaced.",
+          "refs": [
+            "2KI.17.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 17:5-6",
+          "body": "*the king of Assyria:* Although sources identify Samaria’s conqueror as Shalmaneser V of Assyria (726–722 BC), Sargon II (who ruled Assyria 721–705 BC) claimed that he captured the city. Perhaps Sargon was the field commander when Samaria fell and then became king when Shalmaneser died during the year of the siege.\n*invaded the entire land:* Assyrian military strategy was to devastate the territory surrounding an enemy’s primary city before launching a final attack.\n*The ninth year of King Hoshea’s reign* was 722 BC.\n*the people... were exiled:* The Assyrians practiced deportation in order to defuse future rebellions. Sargon also brought other people to Israel to form a mixed population ([17:24-25](ref:2KI.17.24-25)).\n*Halah* was situated northeast of Nineveh in Assyria.\n*The Habor River* is a tributary of the Euphrates River in northwestern Assyria.\n*Gozan* was located on the *Habor River* northeast of Haran ([Gen 12:4](ref:GEN.12.4)). Assyrian documents from the area list personal names that are clearly Israelite, perhaps reflecting the deportation of the people of Samaria.",
+          "refs": [
+            "2KI.17.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 17:8-13",
+          "body": "The catalog of Israel’s sins includes numerous *pagan* rites and *practices.* Whether done in the open or *secretly*, God was aware of them all. Many were even initiated by Israel’s kings who built *pagan shrines*, *sacred pillars*, *and Asherah poles* and emulated heathen *sacrifices* and idolatry ([10:29](ref:2KI.10.29); [15:18](ref:2KI.15.18), [28](ref:2KI.15.28); [1 Kgs 12:28-33](ref:1KI.12.28-33); [15:34](ref:1KI.15.34); [16:30-33](ref:1KI.16.30-33)). All levels of Israelite society, royalty and commoner alike, persisted in such sins despite denunciation and warning by God’s *prophets*, which included the writings of Isaiah, Hosea, Amos, and Micah.",
+          "refs": [
+            "2KI.17.8-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 17:14-15",
+          "body": "Like their *ancestors* ([Deut 10:16](ref:DEU.10.16); [1 Sam 12:6-9](ref:1SA.12.6-9); [Ps 106:28](ref:PSA.106.28)), *the Israelites* persisted in their infidelity to the Lord ([Isa 65:6-7](ref:ISA.65.6-7); [Amos 2:4](ref:AMO.2.4); see [Acts 7:51-53](ref:ACT.7.51-53)).",
+          "refs": [
+            "2KI.17.14-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 17:16-17",
+          "body": "*all the commands of the* Lord*:* The narrator lists specific examples of Israel’s disobedience: the *two calves* made *from metal* erected at Dan and Bethel ([1 Kgs 12:28-30](ref:1KI.12.28-30)), the Canaanite fertility symbol known as *an Asherah pole* ([2 Kgs 13:6](ref:2KI.13.6); [17:10](ref:2KI.17.10); [1 Kgs 14:23](ref:1KI.14.23); [16:33](ref:1KI.16.33); [Mic 5:14](ref:MIC.5.14)), the persistent worship of *Baal* ([1 Kgs 16:31-33](ref:1KI.16.31-33); [Hos 2:13](ref:HOS.2.13); [13:1](ref:HOS.13.1)), and the detestable Molech rites ([2 Kgs 16:3](ref:2KI.16.3); [Ps 106:37](ref:PSA.106.37)).",
+          "refs": [
+            "2KI.17.16-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 17:18-20",
+          "body": "*the* Lord* was very angry:* God’s wrath is his righteous response to evil that demands his justice.\n*even the people of Judah refused to obey the commands of the* Lord*:* This remark foreshadows the eventual fall of the southern kingdom as well ([25:1-21](ref:2KI.25.1-21)).",
+          "refs": [
+            "2KI.17.18-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 17:21-23",
+          "body": "All of Israel’s evil and disobedience were connected to the sins of *Jeroboam* I ([1 Kgs 12:26-33](ref:1KI.12.26-33)).",
+          "refs": [
+            "2KI.17.21-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 17:24-41",
+          "body": "The writer appends information concerning later events in Israel, including the repopulation of the land with foreigners and the syncretistic worship that developed among the mixed population.",
+          "refs": [
+            "2KI.17.24-41"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 17:26-31",
+          "body": "*The king of Assyria* was Sargon II (721–705 BC).\n*the God of the land... has sent lions:* Religious belief in the ancient Near East held that the tranquility and success of a land was strongly identified with its god and the rites associated with his worship.\n*One of the priests... returned to Bethel*, though his instruction in *how to worship the* Lord was doubtless influenced by the religion of Jeroboam I and mixed with paganism.\nThe *foreigners also continued to worship their own gods.* They simply added the worship of Israel’s God to the worship of their own gods. Most of the false gods mentioned here are unknown. Their names may have been altered by Jewish scribes.\n*Nergal* was the Mesopotamian god of the underworld. *Nibhaz and Tartak* were probably Elamite deities.",
+          "refs": [
+            "2KI.17.26-31"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 17:32-34",
+          "body": "*worshiped the* Lord*, but... continued to follow their own gods:* Hebrew faith, already blended with the religion of Jeroboam I, was now mixed with many different foreign religious customs. Genuine worship of the Lord virtually disappeared. Only a handful of faithful Israelites remained to respond to Hezekiah’s later invitation to come to Judah for the Passover celebration ([2 Chr 30:10-19](ref:2CH.30.10-19)).",
+          "refs": [
+            "2KI.17.32-34"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 17:35-39",
+          "body": "According to Israel’s *covenant* with *the* Lord ([Exod 20:5](ref:EXO.20.5); [Deut 6:4-15](ref:DEU.6.4-15)), Israel was to *worship only the* Lord. He alone could provide true redemption and *rescue* them *from all... enemies*.",
+          "refs": [
+            "2KI.17.35-39"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 17:40-41",
+          "body": "*worshiped the* Lord*... worshiped their idols:* The reconstituted Samaritan religion was thoroughly syncretistic (an eclectic combination of religions), perhaps explaining why Samaritans were later regarded with suspicion and disdain (see [Neh 4:1-2](ref:NEH.4.1-2); [10:28-31](ref:NEH.10.28-31); [John 4:7-9](ref:JHN.4.7-9)).",
+          "refs": [
+            "2KI.17.40-41"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2KI",
+  "chapter": 17
+}

@@ -1,0 +1,297 @@
+{
+  "schema": 1,
+  "id": "chapter:JON.2",
+  "type": "chapter_overview",
+  "version": 2,
+  "updated": "2026-12-21",
+  "book": "JON",
+  "chapter": 2,
+  "refs": [
+    "JON.2"
+  ],
+  "tags": [
+    "prayer",
+    "thanksgiving",
+    "psalms",
+    "sheol",
+    "salvation",
+    "sign-of-jonah",
+    "irony"
+  ],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JON"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.42",
+      "note": {
+        "ko": "하나님의 파도가 자신을 덮쳤다는 요나 2:3의 표현은 시편 42:7과 거의 같다. 요나의 기도가 시편의 언어로 짜여 있음을 보여 준다.",
+        "en": "Jonah 2:3's picture of God's breakers sweeping over him closely echoes Psalm 42:7; his prayer is woven from the language of the Psalms."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.139",
+      "note": {
+        "ko": "하나님은 어디에나 계신다(시 139:7–10). 바다 밑에서도 성전을 향한 기도가 들린 까닭이다.",
+        "en": "God is present everywhere (Ps 139:7-10), so a prayer toward the Temple is heard even from the deep."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.12",
+      "note": {
+        "ko": "예수님은 물고기 뱃속의 사흘을 인자가 땅 속에 있을 사흘에 비유하셨다(마 12:40).",
+        "en": "Jesus likened Jonah's three days in the fish to the Son of Man's three days in the earth (Matt 12:40)."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.14",
+      "note": {
+        "ko": "스올을 죽은 자의 거처로 그리는 다른 본문(사 14:15).",
+        "en": "Another text picturing Sheol as the realm of the dead (Isa 14:15)."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Jonah 2:1-9",
+      "supports": "pattern of an individual song of thanksgiving; possibly composed after the event"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Jonah 2:2",
+      "supports": "recalls an earlier desperate cry; Sheol as abode of the dead; belly-of-Sheol image unique in the OT"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Jonah 2:4",
+      "supports": "irony of being driven from God's presence; two readings of looking toward the Temple"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Jonah 2:6",
+      "supports": "ancient concepts of the underworld; the pit as the place of the dead; the turn at But"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Jonah 2:7",
+      "supports": "remembering as turning to God in prayer; the Temple and God's omnipresence"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Jonah 2:8-9",
+      "supports": "sacrifices and vows parallel the sailors in 1:16"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Book introduction (Jonah) — Meaning and Message",
+      "supports": "salvation belongs to the Lord as the book's lesson"
+    },
+    {
+      "source": "bible-text",
+      "locator": "JON.2; PSA.42.7; MAT.12.40"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Jonah 2"
+    }
+  ],
+  "review": {
+    "status": "needs_review",
+    "flags": [
+      "ai_generated",
+      "needs_fact_check"
+    ],
+    "notes": "needs_fact_check: the remark that some scholars regard the psalm as a separate poem later set into the story is general knowledge, not in the Tyndale material."
+  },
+  "text": {
+    "ko": {
+      "origin": "authored",
+      "title": "깊은 물속에서 부른 감사의 노래",
+      "summary": "바다에 던져진 요나는 큰 물고기 뱃속에서 기도한다. 그런데 이 기도는 다급한 구조 요청이 아니라 이미 건짐 받은 사람이 부르는 감사 시편의 꼴을 갖추고 있다. 하나님의 낯을 피해 달아나던 사람이 이제 다시 성전을 향해 눈을 들겠다고 고백한다. 죽음의 자리까지 내려갔던 요나가 배운 것은 하나였다. 구원은 여호와께 속했다.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "물고기 뱃속의 기도",
+          "body": "요나는 고난 중에 부르짖었을 때 하나님이 응답하셨다고 회상한다(2:2). 깊은 바다에 잠기고 물풀이 머리를 휘감던 경험을 노래하고(2:3–6), 기력이 다했을 때 여호와를 생각하며 기도했더니 그 기도가 성전에 닿았다고 고백한다(2:7). 헛된 우상을 섬기는 자들과 자신을 대조한 뒤 감사의 제사와 서원을 약속하고(2:8–9), 하나님의 명령에 물고기는 요나를 육지에 토해 낸다(2:10).",
+          "basis": "scripture",
+          "refs": [
+            "JON.2.1-10"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "스올, 산의 뿌리, 구덩이",
+          "body": "스올은 죽은 자들이 머무는 곳으로 여겨졌다(사 14:15; 겔 31:15–17). 스올의 뱃속이라는 표현은 구약 어디에도 다시 나오지 않는데, 물고기 뱃속을 거쳐 죽음의 자리에서 건짐 받은 요나의 경험을 그린 것이다. 산의 뿌리, 땅의 빗장 같은 말은 죽은 자가 땅 깊은 곳에 갇혀 있다는 고대인의 지하 세계 관념을 반영한다. 구덩이로 옮긴 히브리어도 보통 죽은 자의 처소를 가리킨다. 요나는 자신이 이미 죽은 목숨이라고 느꼈다.",
+          "basis": "historical",
+          "refs": [
+            "JON.2.2",
+            "JON.2.6"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "되돌아보며 지은 감사시",
+          "body": "이 기도는 개인 감사시의 전형적인 틀을 따른다. 고난을 회상하고, 부르짖음과 응답을 말하고, 감사의 제사와 서원으로 마친다. 틴데일 주석은 이렇게 정돈된 구조로 보아 요나가 건짐 받은 뒤 당시의 감정을 되새기며 지었을 수 있다고 본다. 그렇다면 2:2가 떠올리는 것은 이보다 앞서 물에 빠져 죽어 가며 터뜨린, 다듬어지지 않았기에 더 절박한 부르짖음이다. 하나님의 파도가 자신을 덮쳤다는 표현(2:3)이 시편 42:7과 거의 같듯, 요나의 기도는 시편의 언어로 짜여 있다.",
+          "basis": "interpretation",
+          "refs": [
+            "JON.2.2-3",
+            "JON.2.9",
+            "PSA.42.7"
+          ]
+        },
+        {
+          "kind": "notes",
+          "heading": "이 시는 언제 지어졌나",
+          "body": "이 시편이 이야기 속에서 어떤 자리를 차지하는지에 대해서는 견해가 갈린다. 일부 학자는 원래 따로 있던 감사시가 나중에 이야기에 들어왔다고 본다. 틴데일 주석은 요나 자신이 구조된 뒤 지은 기도로 읽는다. 어느 쪽이든 지금의 본문에서 이 시는 1장의 도망과 3장의 두 번째 부르심을 잇는 경첩 역할을 한다.",
+          "basis": "scholarly",
+          "refs": [
+            "JON.2.1-9"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "기도 속에 숨은 아이러니",
+          "body": "요나는 하나님이 자신을 주의 목전에서 쫓아내셨다고 탄식하지만(2:4), 본래 주의 낯을 피하려 한 것은 요나 자신이었다(1:3). 그는 헛된 우상을 섬기는 자들이 하나님의 은혜를 저버린다고 말하는데(2:8), 바로 앞 장에서 여호와께 제사를 드리고 서원한 것은 우상을 섬기던 선원들이었다(1:16). 요나의 감사 제사와 서원(2:9)은 선원들의 응답을 그대로 닮았다. 이 기도에는 도망에 대한 분명한 죄 고백이 보이지 않는다는 점도 눈여겨볼 만하다. 구원은 여호와께 속했다는 그의 고백은 참되지만, 4장에서 요나는 그 구원이 니느웨에 미치는 것을 견디지 못한다.\n\n그래도 기도의 전환점은 분명하다. 땅속에 영영 갇혔다는 절망 바로 뒤에, 하나님이 자신을 구덩이에서 끌어올리셨다는 고백이 이어진다(2:6). 죽음 직전까지 내려간 사람도 하나님의 은혜가 닿지 못할 만큼 멀리 있지는 않다.",
+          "basis": "interpretation",
+          "refs": [
+            "JON.2.4",
+            "JON.1.3",
+            "JON.2.8-9",
+            "JON.1.16",
+            "JON.2.6"
+          ]
+        },
+        {
+          "kind": "people_places",
+          "heading": "바다 밑에서 바라본 성전",
+          "body": "요나는 두 번이나 주의 성전을 말한다(2:4, 7). 성전은 하나님이 이스라엘 가운데 특별히 거하시는 곳이었지만, 하나님은 언제 어디에나 계신다(시 139:7–10; 렘 23:23–24). 2:4의 다짐은 살아서 예루살렘 성전에서 다시 예배하리라는 확신일 수도 있고, 바다 속에서 성전에 계신 하나님께 부르짖는다는 뜻일 수도 있다.",
+          "basis": "interpretation",
+          "refs": [
+            "JON.2.4",
+            "JON.2.7",
+            "PSA.139.7-10"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "요나의 표적",
+          "body": "예수님은 요나가 밤낮 사흘을 큰 물고기 뱃속에 있었던 것처럼 인자도 밤낮 사흘을 땅 속에 있으리라고 말씀하셨다(마 12:40). 그리스도인 독자들은 스올의 뱃속까지 내려갔다가 다시 땅 위로 올라온 요나의 경험에서, 죽음과 부활을 미리 보여 주는 그림을 읽어 왔다.",
+          "basis": "interpretation",
+          "refs": [
+            "MAT.12.40",
+            "JON.2.6",
+            "JON.2.10"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "JON.2.2",
+          "note": "죽음의 자리에서 부르짖었고 하나님이 들으셨다. 감사시 전체가 이 회상에서 출발한다."
+        },
+        {
+          "ref": "JON.2.9",
+          "note": "요나서의 중심 고백. 구원은 받는 사람이 정하는 것이 아니라 여호와께 속한 것이다."
+        }
+      ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "A Song of Thanks from the Deep",
+      "summary": "Thrown into the sea, Jonah prays from inside a great fish. Yet his prayer is shaped not as a desperate plea but as a psalm of thanksgiving by someone already rescued. The man who fled God's presence now resolves to turn his eyes to God's temple once more. Having sunk to the brink of death, Jonah learned one thing: salvation belongs to the Lord.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "A prayer from the fish",
+          "body": "Jonah recalls crying out in distress and being answered (2:2). He sings of sinking into the deep with weeds wrapped around his head (2:3-6), and of remembering the Lord when his life was ebbing, his prayer reaching God's temple (2:7). He contrasts himself with those who cling to worthless idols, promises thanksgiving sacrifices and vows (2:8-9), and at God's command the fish vomits him onto dry land (2:10).",
+          "basis": "scripture",
+          "refs": [
+            "JON.2.1-10"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "Sheol, the mountains' roots, the pit",
+          "body": "Sheol was thought of as the abode of the dead (Isa 14:15; Ezek 31:15-17). The image of the belly of Sheol appears nowhere else in the Old Testament; it pictures Jonah's rescue from death by way of a fish's belly. Phrases like the roots of the mountains and the earth's bars reflect ancient ideas of an underworld deep in the earth, and the Hebrew word rendered pit normally denotes the place of the dead. Jonah considered himself as good as dead.",
+          "basis": "historical",
+          "refs": [
+            "JON.2.2",
+            "JON.2.6"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "A thanksgiving psalm, looking back",
+          "body": "The prayer follows the pattern of an individual song of thanksgiving: recalling distress, telling of the cry and God's answer, and closing with sacrifice and vows. Tyndale suggests that its careful shape means Jonah may have composed it after his rescue, recalling what he felt. Verse 2 then looks back to an earlier, unpolished and all the more desperate cry as he was drowning. Just as his picture of God's breakers sweeping over him (2:3) closely matches Psalm 42:7, Jonah's prayer is woven from the language of the Psalms.",
+          "basis": "interpretation",
+          "refs": [
+            "JON.2.2-3",
+            "JON.2.9",
+            "PSA.42.7"
+          ]
+        },
+        {
+          "kind": "notes",
+          "heading": "When was the psalm written?",
+          "body": "Views differ on how this psalm relates to the story. Some scholars think an independent thanksgiving psalm was later set into the narrative. Tyndale reads it as Jonah's own prayer composed after his rescue. Either way, in the text as we have it, the psalm is the hinge between the flight of chapter 1 and the second call of chapter 3.",
+          "basis": "scholarly",
+          "refs": [
+            "JON.2.1-9"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "Irony inside the prayer",
+          "body": "Jonah laments that God drove him from his sight (2:4), yet it was Jonah who set out to flee God's presence (1:3). He says that those who cling to worthless idols forsake God's mercy (2:8), but in the previous chapter it was idol-worshiping sailors who sacrificed to the Lord and made vows (1:16), and Jonah's own sacrifice and vows (2:9) mirror theirs. Notice too that the prayer contains no clear confession of running away. His confession that salvation belongs to the Lord is true, but in chapter 4 he cannot bear that salvation reaching Nineveh.\n\nStill, the turning point is unmistakable. Right after the despair of being locked in the earth for good comes the confession that God lifted him out of the pit (2:6). No one who has sunk to the edge of death is beyond the reach of God's grace.",
+          "basis": "interpretation",
+          "refs": [
+            "JON.2.4",
+            "JON.1.3",
+            "JON.2.8-9",
+            "JON.1.16",
+            "JON.2.6"
+          ]
+        },
+        {
+          "kind": "people_places",
+          "heading": "Facing the temple from the sea floor",
+          "body": "Jonah mentions God's holy temple twice (2:4, 7). The Temple was God's special dwelling place in Israel, though God is present everywhere (Ps 139:7-10; Jer 23:23-24). Jonah's resolve in 2:4 may express confidence that he would live to worship in Jerusalem again, or it may mean he was calling from the sea to the God enthroned in his temple.",
+          "basis": "interpretation",
+          "refs": [
+            "JON.2.4",
+            "JON.2.7",
+            "PSA.139.7-10"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "The sign of Jonah",
+          "body": "Jesus said that as Jonah was three days and three nights in the great fish, so the Son of Man would be three days and three nights in the heart of the earth (Matt 12:40). Christian readers have long seen in Jonah's descent to the belly of Sheol and return to dry land a picture that points ahead to death and resurrection.",
+          "basis": "interpretation",
+          "refs": [
+            "MAT.12.40",
+            "JON.2.6",
+            "JON.2.10"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "JON.2.2",
+          "note": "He cried from the place of death and God heard; the whole psalm grows from this memory."
+        },
+        {
+          "ref": "JON.2.9",
+          "note": "The book's central confession: salvation is not the receiver's to control but belongs to the Lord."
+        }
+      ],
+      "translatedFrom": "ko"
+    }
+  }
+}

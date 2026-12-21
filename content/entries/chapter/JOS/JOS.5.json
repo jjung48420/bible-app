@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:JOS.5",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOS.5"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JOS"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:RUT.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Joshua 5"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Joshua 5",
+      "summary": "This unexpected detour in the narrative provides an important reminder of Israel’s earlier refusal to believe that God would bring them safely into the land of Canaan (Num 14).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Joshua 5:4-7",
+          "body": "This unexpected detour in the narrative provides an important reminder of Israel’s earlier refusal to believe that God would bring them safely into the land of Canaan ([Num 14](ref:NUM.14.1-45)). This summary of God’s judgment upon their fathers reminded the present generation that trusting in God was still necessary if they were to occupy the land their ancestors had forfeited. Further, it signaled the completion of God’s judgment upon the earlier generation.",
+          "refs": [
+            "JOS.5.4-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 5:11-12",
+          "body": "God’s daily provision of *manna* ([Exod 16:31](ref:EXO.16.31); [Num 11:9](ref:NUM.11.9)) could cease because the produce from the land was now available.",
+          "refs": [
+            "JOS.5.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 5:13-15",
+          "body": "*The commander of the* Lord*’s army* gave Joshua instructions for conducting the siege of Jericho ([6:2-5](ref:JOS.6.2-5)). Like God’s earlier message to Joshua ([1:1-9](ref:JOS.1.1-9)), this encounter was to encourage Joshua on the eve of action against the enemy.",
+          "refs": [
+            "JOS.5.13-15"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JOS",
+  "chapter": 5
+}

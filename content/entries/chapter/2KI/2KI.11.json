@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:2KI.11",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2KI.11"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2KI"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.7"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Kings 11"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Kings 11",
+      "summary": "Athaliah, the mother of King Ahaziah of Judah, was the daughter of Ahab and Jezebel and the wife of King Jehoram of Judah (8:18, 26). As queen mother, she wielded powerful influence.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Kings 11:1-16",
+          "body": "*Athaliah, the mother of King Ahaziah of Judah*, was the daughter of Ahab and Jezebel and the wife of King Jehoram of Judah ([8:18](ref:2KI.8.18), [26](ref:2KI.8.26)). As queen mother, she wielded powerful influence. Unfortunately, it was for evil ([8:18](ref:2KI.8.18), [27](ref:2KI.8.27); [2 Chr 22:3-4](ref:2CH.22.3-4)) and included her plans to *destroy the rest of the royal family* (see [2 Chr 22:10](ref:2CH.22.10)). The demise of Ahab’s family in Samaria was complete, but Athaliah seized power in Judah in a slaughter that mirrored Jehu’s slaughter of her family in Samaria.",
+          "refs": [
+            "2KI.11.1-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 11:5-8",
+          "body": "*Jehoiada* divided the royal guard into distinctive units: some to guard the young king; others to take up posts at the *palace*, the *Sur Gate* (or Foundation Gate, [2 Chr 23:5](ref:2CH.23.5)), and positions *behind the palace guard*; and still others to *stand guard... at the* Lord*’s Temple*. All care was taken to secure the king and the site for his anointing.",
+          "refs": [
+            "2KI.11.5-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 11:11-12",
+          "body": "With all the *palace guards* in place and *their weapons ready*,... *Jehoiada brought out Joash* before the populace and crowned him *king*. He also presented him *a copy of God’s laws*. The king was to receive a copy of the law and make a copy for himself and “read it daily as long as he lives” ([Deut 17:18-19](ref:DEU.17.18-19)). Jehoiada provides a strong contrast with Athaliah’s pagan reign.",
+          "refs": [
+            "2KI.11.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 11:13-14",
+          "body": "The *pillar* may be one of the two pillars that Solomon erected at the *Temple* entrance ([1 Kgs 7:15-22](ref:1KI.7.15-22); [2 Chr 23:13](ref:2CH.23.13)), or the Hebrew term could mean a raised platform set in place for the occasion so that the new king could be seen by all.\nAthaliah’s cry of *treason* is ironic, considering her own treasonous murders to seize the throne ([2 Kgs 11:1](ref:2KI.11.1)).",
+          "refs": [
+            "2KI.11.13-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 11:19-20",
+          "body": "*The city was peaceful*—a mark of the kingdom where God and his law are honored ([Isa 35:10](ref:ISA.35.10); [65:18-24](ref:ISA.65.18-24); [Jer 33:6-16](ref:JER.33.6-16)).",
+          "refs": [
+            "2KI.11.19-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 11:21–12:21",
+          "body": "The reign of Joash is recorded in standard format: accession ([11:21–12:3](ref:2KI.11.21-12.3)), royal activities ([12:4-18](ref:2KI.12.4-18)), and closing notice ([12:19-21](ref:2KI.12.19-21)). Particular focus is on Joash’s efforts to repair the Temple ([12:4-16](ref:2KI.12.4-16)) and his subsequent stripping of the Temple’s treasures in the face of an Aramean invasion ([12:17-18](ref:2KI.12.17-18)).",
+          "refs": [
+            "2KI.11.21-12.21"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2KI",
+  "chapter": 11
+}

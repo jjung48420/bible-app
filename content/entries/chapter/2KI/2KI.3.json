@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "chapter:2KI.3",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2KI.3"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2KI"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.21"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Kings 3"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Kings 3",
+      "summary": "The joint war of Israel and Judah against Moab was the setting for one of Elisha’s miracles.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Kings 3:4-27",
+          "body": "The joint war of Israel and Judah against Moab was the setting for one of Elisha’s miracles.",
+          "refs": [
+            "2KI.3.4-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 3:4-5",
+          "body": "The Moabite rebellion (see [1:1](ref:2KI.1.1)) began with the withholding of the *annual tribute.* The Moabite Stone (Mesha Stela) records details of Israel’s domination of northern Moab in the days of Omri and Ahab, a subservience that continued into the reigns of Ahaziah and Joram.",
+          "refs": [
+            "2KI.3.4-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 3:6-7",
+          "body": "*Jehoshaphat*’s ready compliance with *Joram*’s appeal was typical of his participation in the undertakings of the northern kings ([1 Kgs 22:4](ref:1KI.22.4); [2 Chr 20:35-37](ref:2CH.20.35-37)). The marriage of Jehoshaphat’s son Jehoram to Ahab’s daughter Athaliah ([2 Chr 18:1](ref:2CH.18.1); [21:6](ref:2CH.21.6)) heightened Jehoshaphat’s entanglement with Israel.",
+          "refs": [
+            "2KI.3.6-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 3:8-9",
+          "body": "*The king of Edom... joined them:* Edom was apparently a vassal kingdom to Judah at this time. Later, in the days of Jehoshaphat’s son Jehoram, Edom successfully rebelled against Judah ([8:20-22](ref:2KI.8.20-22)). The southern route through Edom avoided strong Moabite fortifications, but it was dangerous because *water* was scarce.",
+          "refs": [
+            "2KI.3.8-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 3:11-12",
+          "body": "*Is there no prophet of the* Lord* with us?* Diviners or prophets often traveled with armies to perceive the divine will. *Jehoshaphat* again desired an oracle from a true prophet to learn the Lord’s intentions for the battle (cp. [1 Kgs 22:7](ref:1KI.22.7)). However, this time he waited until the campaign had begun before inquiring of the Lord.",
+          "refs": [
+            "2KI.3.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 3:13-14",
+          "body": "Elisha participated because of Jehoshaphat’s presence, despite his entanglement with the *pagan* Joram.",
+          "refs": [
+            "2KI.3.13-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 3:18-20",
+          "body": "The supply of *water*—*a simple thing for the* Lord—was a harbinger of God’s enabling the allies to defeat the *army of Moab.*",
+          "refs": [
+            "2KI.3.18-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 3:24-25",
+          "body": "*The army of Israel... destroyed the towns.* Elisha’s prophecy was fulfilled, although *Kir-hareseth* escaped total destruction.",
+          "refs": [
+            "2KI.3.24-25"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2KI",
+  "chapter": 3
+}

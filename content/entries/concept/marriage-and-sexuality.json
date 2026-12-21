@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "id": "concept:marriage-and-sexuality",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PRO.2.16-22",
+    "GEN.2.18-25",
+    "PRO.5.15-20",
+    "PRO.6.20-35",
+    "PRO.7.1-27",
+    "JER.5.7-11",
+    "HOS.2.20",
+    "MAL.2.14-16",
+    "MAT.19.4-6",
+    "MAT.22.30",
+    "1CO.6.15-20",
+    "HEB.13.4"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:PRO.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HOS.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAL.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Marriage and Sexuality"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Marriage and Sexuality",
+      "summary": "From the beginning of Scripture, marriage is considered sacred, and appropriate sexual expression is an important part of marriage (Gen 2:23-25). The Fall created a rupture in all relationships, first between God and humans, and then between husband and wife (Gen 3).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "From the beginning of Scripture, marriage is considered sacred, and appropriate sexual expression is an important part of marriage ([Gen 2:23-25](ref:GEN.2.23-25)). The Fall created a rupture in all relationships, first between God and humans, and then between husband and wife ([Gen 3](ref:GEN.3.1-24)). The division between Adam and Eve was expressed in terms of their sexuality; they could no longer stand naked in the garden without feeling shame.\n\nIn Proverbs, the wise teacher frequently warns naive young men to avoid the temptations of sexual expression outside of marriage ([Prov 2:16-22](ref:PRO.2.16-22); [5:1-23](ref:PRO.5.1-23); [6:20–7:27](ref:PRO.6.20-7.27)). While a young man might find other women physically attractive and seductive, the consequences of acting on these temptations are dire: His family and professional aspirations might be destroyed. Proverbs teaches young men to cultivate a strong relationship with their own wives. They are counseled to have healthy marital sex rather than sleeping with other women ([5:15-20](ref:PRO.5.15-20)).\n\nAlthough this section of Proverbs was originally written to instruct young men, all readers can reflect on these issues of marriage and sexuality. Proverbs urges men and women to recognize the sanctity and beauty of marital love as God, the wise Creator, intended it.\n\nThe New Testament reaffirms the sacredness of sexuality and its proper expression in marriage. Jesus appeals to the creation narrative in Genesis as a way of highlighting the intended permanency of the marriage relationship. After quoting [Genesis 2:24](ref:GEN.2.24), he states, “Since they are no longer two but one, let no one split apart what God has joined together” ([Matt 19:3-6](ref:MAT.19.3-6)). Paul discusses the importance of maintaining sexual intimacy in marriage, lest Satan be afforded an opportunity to tempt ([1 Cor 7:3-5](ref:1CO.7.3-5)). God’s desire is that those who join in marriage would remain faithful to one another, avoiding sexual activity that is destructive to the sacred relationship they have entered (see [Heb 13:4](ref:HEB.13.4)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.2.18-25"
+        },
+        {
+          "ref": "PRO.2.16-22"
+        },
+        {
+          "ref": "PRO.5.15-20"
+        },
+        {
+          "ref": "PRO.6.20-35"
+        },
+        {
+          "ref": "PRO.7.1-27"
+        },
+        {
+          "ref": "JER.5.7-11"
+        },
+        {
+          "ref": "HOS.2.20"
+        },
+        {
+          "ref": "MAL.2.14-16"
+        },
+        {
+          "ref": "MAT.19.4-6"
+        },
+        {
+          "ref": "MAT.22.30"
+        },
+        {
+          "ref": "1CO.6.15-20"
+        },
+        {
+          "ref": "HEB.13.4"
+        }
+      ]
+    }
+  },
+  "order": 1127,
+  "book": "PRO"
+}

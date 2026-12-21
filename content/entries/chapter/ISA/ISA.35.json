@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "chapter:ISA.35",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ISA.35"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ISA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HEB.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.7"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Isaiah 35"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Isaiah 35",
+      "summary": "God will come to vindicate and transform his people. Instead of being deaf, blind, and lame (see 6:10), the people will be pure, holy, and redeemed.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Isaiah 35:1-10",
+          "body": "God will come to vindicate and transform his people. Instead of being deaf, blind, and lame (see [6:10](ref:ISA.6.10)), the people will be pure, holy, and redeemed.",
+          "refs": [
+            "ISA.35.1-10"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ISA",
+  "chapter": 35
+}

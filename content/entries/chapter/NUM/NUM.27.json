@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:NUM.27",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "NUM.27"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:NUM"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.34"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.34"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Numbers 27"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Numbers 27",
+      "summary": "Zelophehad’s lack of male heirs created an opportunity to refine the inheritance laws, which would later be refined even further (cp. 36:1-13).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Numbers 27:1-11",
+          "body": "Zelophehad’s lack of male heirs created an opportunity to refine the inheritance laws, which would later be refined even further (cp. [36:1-13](ref:NUM.36.1-13)).",
+          "refs": [
+            "NUM.27.1-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 27:3-4",
+          "body": "Zelophehad had not been part of *Korah’s* rebellion ([16:1-50](ref:NUM.16.1-50)); if he had been, his property rights would apparently have been voided (see [15:30](ref:NUM.15.30); cp. [1 Kgs 21:7-16](ref:1KI.21.7-16)). Israelite society was patriarchal and patrilineal, tracing ancestry and property through the male line. Zelophehad had no sons, but his daughters wanted his family *property* rights to continue. Zelophehad’s daughters thus made a reasonable appeal for property rights equal to those of males.",
+          "refs": [
+            "NUM.27.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 27:5-11",
+          "body": "Moses took their case *before the* Lord, who accepted the women’s appeal and established their case as a principle in order to preserve property within families.",
+          "refs": [
+            "NUM.27.5-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 27:12-23",
+          "body": "Israel would need leadership when they entered the land of Canaan. Joshua was commissioned to succeed Moses.",
+          "refs": [
+            "NUM.27.12-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 27:15-17",
+          "body": "Israel was on the threshold of a long battle for Canaan; Moses did not want them to flounder without a leader or lose their way *like sheep without a shepherd* (cp. [1 Kgs 22:17](ref:1KI.22.17); [Ezek 34:5](ref:EZK.34.5); [Matt 9:36](ref:MAT.9.36)).",
+          "refs": [
+            "NUM.27.15-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 27:18-19",
+          "body": "*Joshua* had a solid background for the role (cp. [Exod 17:8-16](ref:EXO.17.8-16)). He had been Moses’ assistant for a long time ([Num 11:28](ref:NUM.11.28); cp. [Exod 33:11](ref:EXO.33.11)). He was also one of the faithful spies ([Num 13–14](ref:NUM.13.1-14.45)) who knew the people of Israel well. Joshua possessed *the Spirit* and recognized the special presence of God in his life (cp. [11:25-29](ref:NUM.11.25-29)). His relationship with God also gave him wisdom for the tasks ahead (e.g., [Deut 34:9](ref:DEU.34.9)).\n*lay your hands on him:* This act symbolized the transfer of authority from an elder statesman to his assistant (cp. [Num 8:10-14](ref:NUM.8.10-14)). Moses did this *publicly* so that Joshua’s leadership would be incontestable.",
+          "refs": [
+            "NUM.27.18-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 27:20-21",
+          "body": "Joshua assumed only *some* of Moses’ *authority*. Moses had face-to-face contact with God ([12:6-8](ref:NUM.12.6-8); [Deut 34:10-12](ref:DEU.34.10-12)), but Joshua had only indirect access to revelation, since he had to consult with *Eleazar the priest* on important matters ([Num 27:21](ref:NUM.27.21); cp. [Exod 28:30](ref:EXO.28.30); [Lev 8:8](ref:LEV.8.8)). Israel would keep military and spiritual leadership separate hereafter.",
+          "refs": [
+            "NUM.27.20-21"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "NUM",
+  "chapter": 27
+}

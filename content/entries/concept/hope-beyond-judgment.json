@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "id": "concept:hope-beyond-judgment",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.3.11-4.2",
+    "ISA.2.3-4",
+    "ISA.4.2",
+    "ISA.11.1-16",
+    "ISA.35.1-10",
+    "ISA.52.11-12",
+    "JER.16.14-15",
+    "JER.23.3-8",
+    "JER.29.10-14",
+    "JER.30.1-33.26",
+    "JER.46.27",
+    "HOS.3.4-5",
+    "AMO.9.11-15",
+    "HEB.9.13-15",
+    "HEB.12.22-24"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:JER.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.35"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.52"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.23"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Hope beyond Judgment"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Hope beyond Judgment",
+      "summary": "The prophets contain many messages of judgment and doom, but rays of hope occasionally shine through.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The prophets contain many messages of judgment and doom, but rays of hope occasionally shine through.\n\nIn Jeremiah, the first ray of hope is found in the Lord’s appeal to Israel to turn from idolatry back to the Lord God and the Sinai covenant ([Jer 3:11–4:2](ref:JER.3.11-4.2)). A positive response would open a bright future for the people. They could know the salvation that heals hearts ([3:22-23](ref:JER.3.22-23)), and Israel would become a blessing to all nations ([4:1-2](ref:JER.4.1-2)). The people’s repentance would bring God’s anger to an end, and the nation would not be destroyed. Even in times of crisis before the fall of Jerusalem, promises of a wonderful future offered hope for the nation (see [16:15](ref:JER.16.15); [23:3-8](ref:JER.23.3-8); [29:10-14](ref:JER.29.10-14); [30:1–33:26](ref:JER.30.1-33.26)).\n\nEven after the fall of Jerusalem, the Lord again offered hope to the exiles in Babylon. After seventy years, the exiles who turned to the Lord would return to the Promised Land to rebuild the Temple and the city of Jerusalem. A functioning community would know peace and prosperity (see [46:27-28](ref:JER.46.27-28); chs [50–51](ref:JER.50.1-51.64)). Babylon would be conquered, and the exiles would return to Judah. These events occurred in 539–538 BC.\n\nHope for the people of God extended well into the future, as God promised a righteous descendant of King David who would rule over his people ([Isa 11:1-5](ref:ISA.11.1-5); [Jer 23:5-6](ref:JER.23.5-6); [33:15-17](ref:JER.33.15-17)). Jesus Christ is that righteous descendant; through his death on the cross, he became the mediator of a new covenant ([Heb 9:13-15](ref:HEB.9.13-15); [12:22-24](ref:HEB.12.22-24)). Those who trust in him now hope for his eternal kingdom beyond God’s judgments in the present age.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "ISA.2.3-4"
+        },
+        {
+          "ref": "ISA.4.2"
+        },
+        {
+          "ref": "ISA.11.1-16"
+        },
+        {
+          "ref": "ISA.35.1-10"
+        },
+        {
+          "ref": "ISA.52.11-12"
+        },
+        {
+          "ref": "JER.3.11-4.2"
+        },
+        {
+          "ref": "JER.16.14-15"
+        },
+        {
+          "ref": "JER.23.3-8"
+        },
+        {
+          "ref": "JER.29.10-14"
+        },
+        {
+          "ref": "JER.30.1-33.26"
+        },
+        {
+          "ref": "JER.46.27"
+        },
+        {
+          "ref": "HOS.3.4-5"
+        }
+      ]
+    }
+  },
+  "order": 1158,
+  "book": "JER"
+}

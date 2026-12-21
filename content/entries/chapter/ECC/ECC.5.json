@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:ECC.5",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ECC.5"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ECC"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.8"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Ecclesiastes 5"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Ecclesiastes 5",
+      "summary": "Keep all the promises you make to him: This is virtually a direct quote from the law (Deut 23:21-23; see also Prov 12:22; 20:25). Vows to God were voluntary, but once they were made, it was obligatory to keep them.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Ecclesiastes 3:16–5:7",
+          "body": "This section comments on a variety of topics, including justice, humans and animals, oppression, moderation, companionship, politics, and worship.",
+          "refs": [
+            "ECC.3.16-5.7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ecclesiastes 5:4-5",
+          "body": "*Keep all the promises you make to him:* This is virtually a direct quote from the law ([Deut 23:21-23](ref:DEU.23.21-23); see also [Prov 12:22](ref:PRO.12.22); [20:25](ref:PRO.20.25)). Vows to God were voluntary, but once they were made, it was obligatory to keep them.",
+          "refs": [
+            "ECC.5.4-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ecclesiastes 5:8-9",
+          "body": "*For every official is under orders from higher up, and matters of justice get lost in red tape and bureaucracy. Even the king milks the land for his own profit!* Or For one official watches over another, and higher officials are over them. The land benefits from a king who cultivates the field. The NLT understands these verses to mean that bureaucracy brings oppression rather than justice, all the way up to the king (see also [1 Sam 8:11-18](ref:1SA.8.11-18)). This should not be surprising because that is how bureaucracies tend to function. Others interpret the verses along the lines of the alternate translation above: The king and his officials provide oversight to restrain injustice and oppression. The former view is more in keeping with the realistic perspective of the Teacher.",
+          "refs": [
+            "ECC.5.8-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ecclesiastes 5:13-14",
+          "body": "*Hoarding riches... everything is lost:* Possessions are transitory and can be lost for any number of reasons.",
+          "refs": [
+            "ECC.5.13-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ecclesiastes 5:16-17",
+          "body": "Working simply to gain possessions is *like working for the wind*; it leads to being *frustrated, discouraged, and angry*.",
+          "refs": [
+            "ECC.5.16-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ecclesiastes 5:18-20",
+          "body": "The prescription for enjoying life is repeated: We should enjoy our food, drink, and work and appreciate them as gifts from God.",
+          "refs": [
+            "ECC.5.18-20"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ECC",
+  "chapter": 5
+}

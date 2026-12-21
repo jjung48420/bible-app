@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:2CO.13",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2CO.13"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2CO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1PE.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EPH.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PHP.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Corinthians 13"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Corinthians 13",
+      "summary": "Announcing his intention to return to Corinth the third time (see study note on 12:14-15), Paul found confirmation of his plan in the Scriptures.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "2 Corinthians 10:1–13:13",
+          "body": "In this section, Paul defends his ministry as an apostle.\nThese chapters pose several problems arising from a distinct change of tone and style. Chapters [1–9](ref:2CO.1.1-9.15) are full of joy stemming from the reconciliation of sinners with God and of the Corinthians with Paul. Yet from this point on, Paul is on the defensive. These chapters are full of harsh words, bitter recriminations, passionate irony, and rebuke. The remarkable break at [10:1](ref:2CO.10.1) has inspired a number of explanations: (1) These chapters might be a separate letter, perhaps the “severe letter” sent earlier to Corinth ([2:3-4](ref:2CO.2.3-4); [7:8-9](ref:2CO.7.8-9)). (2) It might be that, while the majority of the church members were obedient to the appeal for reconciliation, there was still a rebellious minority to whom Paul addressed these four chapters. (3) More likely, a new situation had arisen since Titus first brought back his glowing report of restored harmony ([7:5-16](ref:2CO.7.5-16)). In this scenario, some anti-Paul missionaries had arrived in Corinth and launched a virulent campaign against the apostolic message of good news (see [11:4](ref:2CO.11.4), [13-15](ref:2CO.11.13-15)). They claimed that Paul was no real apostle or even a true Christian ([10:7](ref:2CO.10.7)) and that he had no right to come to Corinth with the gospel message since it was territory that belonged to them ([10:15-16](ref:2CO.10.15-16)). They brought an alien message ([11:4](ref:2CO.11.4)) and exercised a domineering spirit. In short, they were doing Satan’s work ([11:13-15](ref:2CO.11.13-15)). Paul, concerned upon hearing of this new situation, reasserts his apostolic authority and engages in a form of writing that is distasteful to him ([11:1](ref:2CO.11.1), [16-17](ref:2CO.11.16-17); [12:1](ref:2CO.12.1)) by boasting of his weaknesses and trials. Paul’s apostolic authority is real and powerful, yet it is conditioned and controlled by the love exhibited by the crucified Jesus ([10:1](ref:2CO.10.1); [13:4-10](ref:2CO.13.4-10)).",
+          "refs": [
+            "2CO.10.1-13.13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Corinthians 13:1-2",
+          "body": "Announcing his intention to return to Corinth *the third time* (see study note on 12:14-15), Paul found confirmation of his plan in *the Scriptures*. The reason for this quotation is not clear, but perhaps, given the context of [Deut 19:15](ref:DEU.19.15), Paul wanted to *warn them* that every transgression (listed in [2 Cor 12:20-21](ref:2CO.12.20-21)) would be judged on his arrival. The *two or three witnesses* against the Corinthian offenders were Paul’s letters or visits and the promise of his coming the third time.",
+          "refs": [
+            "2CO.13.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Corinthians 13:3-4",
+          "body": "*Christ speaks through me:* Paul represented Christ to the Corinthian congregation, and he would exercise *God’s power* in dealing with them.\nPaul’s weakness was patterned on the humiliation of Christ, who *was crucified in weakness* (see [8:9](ref:2CO.8.9)). Paul’s judgment on the sinners would be tempered by the constraint of Christ’s love ([5:14-21](ref:2CO.5.14-21)).\n*We, too, are weak:* Paul’s humanity was frail, yet he could draw on Christ’s strength ([12:10](ref:2CO.12.10)).",
+          "refs": [
+            "2CO.13.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Corinthians 13:5-6",
+          "body": "The issue is clear cut: If they cannot recognize that *Jesus Christ* is living *among* them, they are the ones who *have failed the test of genuine faith* (literally are disproved). There is a play on words here: They were looking for “proof” of Paul’s apostolic authority, but Paul urges them, *Test yourselves* (or Prove yourselves). The lack of Christ’s presence would disprove their authenticity as Christians. But Paul himself has demonstrated that he has *not failed the test of apostolic authority* (literally not been disproved).",
+          "refs": [
+            "2CO.13.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Corinthians 13:7-10",
+          "body": "Whatever the problems Paul faced at Corinth, there is no doubt about his chief desire. He cherished the highest good for these people, that they would *become mature* and *strong*. Paul was always concerned to promote the welfare of his people, even when rebuking them.",
+          "refs": [
+            "2CO.13.7-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Corinthians 13:11-14",
+          "body": "The letter’s conclusion includes Paul’s final appeal ([13:11](ref:2CO.13.11)), greetings ([13:12-13](ref:2CO.13.12-13)), and a blessing ([13:14](ref:2CO.13.14)).",
+          "refs": [
+            "2CO.13.11-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Corinthians 13:12-13",
+          "body": "*a sacred kiss:* The kiss was a common Jewish form of salutation, not only a sign of personal affection. Common in the New Testament church ([Rom 16:16](ref:ROM.16.16); [1 Cor 16:20](ref:1CO.16.20); [1 Thes 5:26](ref:1TH.5.26); [1 Pet 5:14](ref:1PE.5.14)), it may have a significance in worship services in uniting fellow believers (the “kiss of peace”). The word for sacred (Greek *hagiō*) is the same word that is translated *God’s people* (literally the saints; Greek *hagioi*) in the next sentence.\n*God’s people here* were the believers in the place from which Paul was writing in Macedonia.",
+          "refs": [
+            "2CO.13.12-13"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2CO",
+  "chapter": 13
+}

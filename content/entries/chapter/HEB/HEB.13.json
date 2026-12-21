@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "chapter:HEB.13",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "HEB.13"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:HEB"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.31"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1PE.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:TIT.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Hebrews 13"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Hebrews 13",
+      "summary": "This series of practical guidelines is similar to other ethics lists in the New Testament. It describes how to love others in the community of faith, a strong ethical foundation for all of life.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Hebrews 13:1-6",
+          "body": "This series of practical guidelines is similar to other ethics lists in the New Testament. It describes how to love others in the community of faith, a strong ethical foundation for all of life.",
+          "refs": [
+            "HEB.13.1-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 13:7-19",
+          "body": "This middle section of Ch 13 is bracketed by references to the community’s leaders ([13:7](ref:HEB.13.7), [17-19](ref:HEB.13.17-19)). Rabbis often used this technique, called inclusio, in which similar words or phrases were used to mark the beginning and ending of a unit, much as we would use a subheading in a book today. This section hints at several difficulties in the church to which Hebrews was originally addressed.",
+          "refs": [
+            "HEB.13.7-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 13:9-10",
+          "body": "Since Jesus does not change ([13:8](ref:HEB.13.8)), it is unwise for a believer to be *attracted by strange, new ideas*. The false teachings in view seemed to involve *rules about food*. In some branches of Judaism, certain ritual meals were understood as providing God’s grace to those participating. Some in the community might have been tempted to abandon the Christian community by participating in Jewish fellowship meals. These Jewish meals at times encouraged participants to focus on the Jerusalem altar. The author reminds his hearers that *we have an altar* of which those under the old covenant have no part—Christ’s sacrifice ([7:27-28](ref:HEB.7.27-28); [8:13](ref:HEB.8.13); [9:11-14](ref:HEB.9.11-14); [10:11-14](ref:HEB.10.11-14)).",
+          "refs": [
+            "HEB.13.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 13:11-12",
+          "body": "The author describes the sacrifice on the Day of Atonement ([Lev 16:1-28](ref:LEV.16.1-28)), in which *animals were burned outside the camp* ([Lev 16:27](ref:LEV.16.27)). By analogy, *Jesus suffered and died outside the city gates* of Jerusalem. He was the supreme Day of Atonement sacrifice ([Heb 9:11-14](ref:HEB.9.11-14), [24-28](ref:HEB.9.24-28); [10:1-4](ref:HEB.10.1-4)).",
+          "refs": [
+            "HEB.13.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 13:15-16",
+          "body": "In light of Jesus’ decisive, sacrificial work on our behalf, we still have *sacrifices* to offer: *praise* and obedience. Because Christ has eradicated the sacrificial system of the old covenant through the sacrifice of himself ([7:27-28](ref:HEB.7.27-28); [8:13](ref:HEB.8.13); [9:11-14](ref:HEB.9.11-14); [10:11-14](ref:HEB.10.11-14)), *these are the sacrifices that please God*.",
+          "refs": [
+            "HEB.13.15-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 13:18-19",
+          "body": "*Pray for us:* The author asks for prayer for himself using the “authorial plural” (see also [5:11](ref:HEB.5.11); [6:9](ref:HEB.6.9)).\n*our conscience is clear:* Cp. [2 Cor 1:11-12](ref:2CO.1.11-12); [4:2](ref:2CO.4.2).",
+          "refs": [
+            "HEB.13.18-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 13:20-21",
+          "body": "Benedictions were an important element of letters, speeches, and sermons. The author of Hebrews weaves a number of important themes from the book into his benediction.\nThe image of *our Lord Jesus* as *the great Shepherd of the sheep* (cp. [Ps 23](ref:PSA.23.1-6)) communicates God’s provision for and protection of his people (see also [John 10:11-18](ref:JHN.10.11-18); [1 Pet 2:25](ref:1PE.2.25)) and is specifically tied here to *an eternal covenant*.",
+          "refs": [
+            "HEB.13.20-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 13:24-25",
+          "body": "The book closes with a formal greeting and a blessing.\n*The believers from Italy:* The author is probably writing back to Rome from elsewhere in the Mediterranean world; some scholars, however, have thought that the author was writing from Rome.",
+          "refs": [
+            "HEB.13.24-25"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "HEB",
+  "chapter": 13
+}

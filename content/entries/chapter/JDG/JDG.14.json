@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "chapter:JDG.14",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JDG.14"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JDG"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.18"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Judges 14"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Judges 14",
+      "summary": "Samson, who receives more attention in the book of Judges than any other judge, is even more of an enigma than Jephthah. Samson reflects a high level of inspiration as a leader. He also personifies the inexorable march toward chaos that highlights the need for a more centralized society under a godly ruler.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Judges 14:1–16:31",
+          "body": "*Samson*, who receives more attention in the book of Judges than any other judge, is even more of an enigma than Jephthah. Samson reflects a high level of inspiration as a leader. He also personifies the inexorable march toward chaos that highlights the need for a more centralized society under a godly ruler.",
+          "refs": [
+            "JDG.14.1-16.31"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Judges 14:1–15:17",
+          "body": "Samson’s choice to marry a Philistine woman was the Lord’s means ([14:4](ref:JDG.14.4)) of beginning to confront the Philistine challenge (see [13:5](ref:JDG.13.5)). One thing led to another, punctuated by three occasions when the Spirit *came powerfully upon him* ([14:6](ref:JDG.14.6), [19](ref:JDG.14.19); [15:14](ref:JDG.15.14)). Throughout these events, Samson was a powerful but flawed hero.",
+          "refs": [
+            "JDG.14.1-15.17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Judges 14:5-6",
+          "body": "Samson was first explicitly empowered by *the Spirit* (cp. [13:25](ref:JDG.13.25)) when he was *attacked* by a *lion*.",
+          "refs": [
+            "JDG.14.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Judges 14:14-19",
+          "body": "Israel’s hero, like Sisera, was defeated by a woman ([4:21](ref:JDG.4.21); see study note on 8:20-21).",
+          "refs": [
+            "JDG.14.14-19"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JDG",
+  "chapter": 14
+}

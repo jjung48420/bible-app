@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:2JN.1",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2JN.1"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2JN"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1JN.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1JN.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 John 1"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 John 1",
+      "summary": "John begins with a standard introduction for a personal letter. John mentions truth four times in this brief introduction and once in 1:4. John wanted his readers to know and live out the truths about Jesus Christ and their relationship with him and not to be led astray by false teachers.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 John 1:1-3",
+          "body": "John begins with a standard introduction for a personal letter.\nJohn mentions *truth* four times in this brief introduction and once in [1:4](ref:2JN.1.4). John wanted his readers to know and live out the truths about *Jesus Christ* and their relationship with him and not to be led astray by false teachers.",
+          "refs": [
+            "2JN.1.1-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 John 1:4-11",
+          "body": "John now applies the truth and love that he mentioned in the introduction ([1:1-3](ref:2JN.1.1-3)) to the readers’ situation. Living in truth and love means maintaining fellowship with true Christians ([1:4-6](ref:2JN.1.4-6)), but also discerning false teachers and refusing to listen to them or help them ([1:7-11](ref:2JN.1.7-11)).",
+          "refs": [
+            "2JN.1.4-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 John 1:10-11",
+          "body": "Believers should not *invite that person*, who does not teach the truth about Christ, into their homes. The early churches met in homes (see [Acts 2:46](ref:ACT.2.46); [5:42](ref:ACT.5.42); [8:3](ref:ACT.8.3); [12:5](ref:ACT.12.5), [12](ref:ACT.12.12); [Col 4:15](ref:COL.4.15); [Phlm 1:2](ref:PHM.1.2)), so this could refer to inviting false teachers to a meeting of the church. It could also refer to giving any form of hospitality to false teachers, which would help their mission. The only way to deal with them was to not accept them into the fellowship.",
+          "refs": [
+            "2JN.1.10-11"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2JN",
+  "chapter": 1
+}

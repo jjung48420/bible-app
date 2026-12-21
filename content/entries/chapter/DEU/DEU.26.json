@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "chapter:DEU.26",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "DEU.26"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:DEU"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.31"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.46"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Deuteronomy 26"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Deuteronomy 26",
+      "summary": "Under the terms of the covenant, the Great King required that his subjects render him tribute annually or even more frequently. Since Israel was an agrarian society, God required offerings of animal, vegetable, or grain products.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Deuteronomy 26:1-15",
+          "body": "Under the terms of the covenant, the Great King required that his subjects render him tribute annually or even more frequently. Since Israel was an agrarian society, God required offerings of animal, vegetable, or grain products. This tribute specifically celebrated the mighty Exodus redemption.",
+          "refs": [
+            "DEU.26.1-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Deuteronomy 26:16-19",
+          "body": "Having laid out the great covenant principles (chs [5–11](ref:DEU.5.1-11.32)) and clarified their application (chs [12–26](ref:DEU.12.1-26.19)), Moses urged the people to obey the covenant with all their hearts. The Lord had called them into a special relationship with himself, a privilege that required obedience to the covenant prescriptions. The result of this submission was holiness, a state that reflected God’s character and that would flow naturally from unbroken fellowship with him.",
+          "refs": [
+            "DEU.26.16-19"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "DEU",
+  "chapter": 26
+}

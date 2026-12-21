@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:2CH.36",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2CH.36"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2CH"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.52"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Chronicles 36"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Chronicles 36",
+      "summary": "Jehoahaz, also known as Shallum (see Jer 22:11), was not Josiah’s oldest son (1 Chr 3:15), and the reason he was chosen as king is not explained. Pharaoh Neco immediately intervened and established Jehoahaz’s older brother Eliakim in his place and renamed him Jehoiakim.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 36:1-4",
+          "body": "*Jehoahaz*, also known as Shallum (see [Jer 22:11](ref:JER.22.11)), was not Josiah’s oldest son ([1 Chr 3:15](ref:1CH.3.15)), and the reason he was chosen as king is not explained. Pharaoh Neco immediately intervened and established Jehoahaz’s older brother *Eliakim* in his place and renamed him *Jehoiakim*.",
+          "refs": [
+            "2CH.36.1-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 36:9-10",
+          "body": "The Chronicler limits his record of Jehoiachin’s short reign to his exile and payment of tribute from the Temple instruments. The capture of Jehoiachin is described in the Babylonian Chronicle: “In the seventh year (of Nebuchadnezzar), the month of Kislev, the king of Akkad mustered his troops, marched to [the land west of the Jordan], and encamped against the city of Judah, and on the second day of the month of Adar he seized the city and captured the king.” Jehoiachin was thus taken captive on March 16, 597 BC. He was taken to Babylon about a month later.\nJehoiachin remained a captive in Babylon for thirty-seven years (see [2 Kgs 25:27](ref:2KI.25.27); [Jer 52:31](ref:JER.52.31)).",
+          "refs": [
+            "2CH.36.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 36:11-14",
+          "body": "Although *Jeremiah* repeatedly urged *Zedekiah* to submit to the Babylonians rather than look for help from Egypt ([Jer 25:1-11](ref:JER.25.1-11); [27:1-22](ref:JER.27.1-22); [34:1-22](ref:JER.34.1-22); [37:1–38:28](ref:JER.37.1-38.28)), Zedekiah *refused to humble himself* and *rebelled*, violating his oath.",
+          "refs": [
+            "2CH.36.11-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 36:22-23",
+          "body": "Chronicles concludes with the verses that form the introduction to Ezra. *King Cyrus of Persia* permitted the community of Judah to experience a new exodus, as proclaimed by the prophet Isaiah ([Isa 40:1-11](ref:ISA.40.1-11)).",
+          "refs": [
+            "2CH.36.22-23"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2CH",
+  "chapter": 36
+}

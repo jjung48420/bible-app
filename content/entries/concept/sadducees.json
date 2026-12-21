@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "id": "concept:sadducees",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MAT.16.1-12",
+    "MAT.3.7",
+    "MAT.22.23-33",
+    "MRK.12.18-27",
+    "LUK.20.27-40",
+    "ACT.4.1-2",
+    "ACT.5.17-18",
+    "ACT.23.6-10"
+  ],
+  "tags": [
+    "groups-and-ideas"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:MAT.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.23"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: The Sadducees"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Sadducees",
+      "summary": "The Sadducees were made up of the priestly class (in contrast to the lay movement of the Pharisees). The Sadducees probably lived in the vicinity of Jerusalem and controlled the Temple system (Acts 4:1-2; 5:17). 5).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The Sadducees were made up of the priestly class (in contrast to the lay movement of the Pharisees). The Sadducees probably lived in the vicinity of Jerusalem and controlled the Temple system ([Acts 4:1-2](ref:ACT.4.1-2); [5:17](ref:ACT.5.17)). They were powerful aristocrats and mediators between Rome and Israel (see Josephus, Antiquities 13.10.6; War 2.10.5). They did not have great favor or influence with the people (Josephus, Antiquities 18.1.4). The term Sadducee probably derives from Zadok, the high priest during the reigns of David ([2 Sam 8:17](ref:2SA.8.17); [15:24](ref:2SA.15.24); [1 Kgs 1:8](ref:1KI.1.8)) and Solomon ([1 Kgs 1:32-48](ref:1KI.1.32-48)); both words have the same Hebrew root. The earliest historical reference to the Sadducees occurs during the reign of John Hyrcanus (135–104 BC), a descendant of the Maccabees (Josephus, Antiquities 13.10.6), but it is clear from this account that they had already existed for some time.\n\nTheir theological views are often contrasted with those of the Pharisees ([Acts 23:8](ref:ACT.23.8); see also [Acts 4:1-2](ref:ACT.4.1-2)). The Pentateuch had primary authority for the Sadducees. They rejected the oral tradition so cherished by the Pharisees. Also in contrast with the Pharisees, the Sadducees did not believe in the resurrection of the dead (see [Matt 22:23-33](ref:MAT.22.23-33)), angelic beings (see [Acts 23:8](ref:ACT.23.8)), or the concept of final judgment. The Pharisees, by contrast, were so committed to belief in the resurrection that they sided with Paul against the Sadducees when he was on trial for disturbing the Temple ([Acts 23:6-10](ref:ACT.23.6-10)).\n\nDespite their differences, the Pharisees and Sadducees united with a single front against Jesus. If the Pharisees opposed Jesus because he made light of their oral traditions, the Sadducees opposed Jesus because he affirmed the supernatural world of angels and demons and appealed to a final judgment and resurrection.\n\nWith the destruction of the Temple in AD 70, the Sadducees disappeared from the scene. They left no written records. Since all our information about the Sadducees comes from their opponents, we have a limited idea of what they were really like."
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "MAT.3.7"
+        },
+        {
+          "ref": "MAT.16.1-12"
+        },
+        {
+          "ref": "MAT.22.23-33"
+        },
+        {
+          "ref": "MRK.12.18-27"
+        },
+        {
+          "ref": "LUK.20.27-40"
+        },
+        {
+          "ref": "ACT.4.1-2"
+        },
+        {
+          "ref": "ACT.5.17-18"
+        },
+        {
+          "ref": "ACT.23.6-10"
+        }
+      ]
+    }
+  },
+  "order": 88,
+  "book": "MAT"
+}

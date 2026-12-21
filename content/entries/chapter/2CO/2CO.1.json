@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "id": "chapter:2CO.1",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2CO.1"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2CO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GAL.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EPH.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.145"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.19"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Corinthians 1"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Corinthians 1",
+      "summary": "Letters in the first century usually began by mentioning the writer’s name and that of the person(s) addressed, followed by a greeting (see Acts 15:23; 23:25-26). Paul follows this pattern. Paul highlights his calling as an apostle; his status as God’s appointed agent for establishing the church had been challenged at Corinth.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Corinthians 1:1-2",
+          "body": "Letters in the first century usually began by mentioning the writer’s name and that of the person(s) addressed, followed by a greeting (see [Acts 15:23](ref:ACT.15.23); [23:25-26](ref:ACT.23.25-26)). Paul follows this pattern.\nPaul highlights his calling as an *apostle*; his status as God’s appointed agent for establishing the church had been challenged at Corinth.",
+          "refs": [
+            "2CO.1.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Corinthians 1:3-11",
+          "body": "Paul now breaks into a jubilant thanksgiving. He is glad that, in spite of many troubles that have weighed upon him, he has had special *comfort* from God ([1:4-7](ref:2CO.1.4-7)) and has been rescued from death in the province of Asia ([1:8-11](ref:2CO.1.8-11)).",
+          "refs": [
+            "2CO.1.3-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Corinthians 1:4-6",
+          "body": "One purpose of suffering is to qualify Christ’s servants to enter sympathetically into the experience of others. Paul is not an aloof pastor, remote from the people to whom he ministers.",
+          "refs": [
+            "2CO.1.4-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Corinthians 1:8-11",
+          "body": "*dear brothers and sisters:* Greek *adelphoi*. This traditional term of affection is used to address members of the same family, both male and female.\n*The trouble we went through in the province of Asia* is not easy to identify. One suggestion is the riot in Ephesus ([Acts 19:23-41](ref:ACT.19.23-41)). Another is that Paul was tried in a civil court and faced the prospect of execution in Ephesus ([2 Cor 1:9](ref:2CO.1.9); see [1 Cor 15:32](ref:1CO.15.32)). Less likely is that he suffered an acute life-threatening illness. Paul was no stranger to *mortal danger* ([2 Cor 1:10](ref:2CO.1.10); see also [4:10-12](ref:2CO.4.10-12); [6:9](ref:2CO.6.9); [11:23](ref:2CO.11.23)), but he was marvelously rescued by divine assistance ([1:11](ref:2CO.1.11)).",
+          "refs": [
+            "2CO.1.8-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Corinthians 1:12-14",
+          "body": "Paul’s travel plans and his unfulfilled promise of a visit to Corinth were criticized; he was charged with being fickle like persons of the world “who say ‘Yes’ when they really mean ‘No’” ([1:17](ref:2CO.1.17)). Before responding to that charge, he clarifies his motives in his ministry and in his letters.",
+          "refs": [
+            "2CO.1.12-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Corinthians 1:15–2:2",
+          "body": "Paul had *changed* his travel *plan*. In [1 Cor 16:5](ref:1CO.16.5), he expressed the hope of visiting Corinth after passing through *Macedonia*. Then he evidently promised to visit Corinth earlier (perhaps in his “severe letter,” [2 Cor 7:8](ref:2CO.7.8))—on his way north. Now he would have to go back to the original plan, and that earlier visit, bringing *a double blessing*, would not be happening after all.",
+          "refs": [
+            "2CO.1.15-2.2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Corinthians 1:18-22",
+          "body": "It was bad enough that Paul’s enemies at Corinth had attacked his character as unreliable and shifty ([1:17](ref:2CO.1.17)). It was worse when they charged that his entire message was just as uncertain. In these verses Paul answers that allegation.",
+          "refs": [
+            "2CO.1.18-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Corinthians 1:18-20",
+          "body": "*As surely as God is faithful:* God can be trusted, as can his promises in Christ and his ministry through the apostles.",
+          "refs": [
+            "2CO.1.18-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Corinthians 1:21-22",
+          "body": "Paul’s ministry was enabled, *commissioned* (literally anointed), and endorsed by God, who equipped him for his work.\n*along with you:* All believers are *identified... as his own* (literally sealed) by the Holy Spirit, who is God’s gift to his people (see [Rom 8:1-27](ref:ROM.8.1-27); [Gal 3:2-7](ref:GAL.3.2-7); [5:5-6](ref:GAL.5.5-6), [16-26](ref:GAL.5.16-26); [Eph 1:13-14](ref:EPH.1.13-14)).\n*First installment* is a commercial term for a deposit or down payment, guaranteeing full possession (see [2 Cor 5:5](ref:2CO.5.5); [Eph 1:14](ref:EPH.1.14)).",
+          "refs": [
+            "2CO.1.21-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Corinthians 1:23–2:2",
+          "body": "*God as my witness:* This mild oath indicates that he is telling the truth (see [1 Sam 12:5](ref:1SA.12.5); [20:12](ref:1SA.20.12); [Job 16:19](ref:JOB.16.19); cp. [Ruth 1:17](ref:RUT.1.17); [1 Sam 14:44](ref:1SA.14.44); [2 Sam 3:35](ref:2SA.3.35); [1 Kgs 2:23](ref:1KI.2.23); [Jer 42:5](ref:JER.42.5)). The real reason for Paul’s change of travel plans was *to spare* them *from a severe rebuke* ([2 Cor 1:23](ref:2CO.1.23)) and not inflict *another painful visit* on them ([2:1](ref:2CO.2.1)).",
+          "refs": [
+            "2CO.1.23-2.2"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2CO",
+  "chapter": 1
+}

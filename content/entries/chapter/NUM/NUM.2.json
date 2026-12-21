@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "chapter:NUM.2",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "NUM.2"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:NUM"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Numbers 2"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Numbers 2",
+      "summary": "Israel’s camps were to be organized by tribal groupings. This arrangement may have reflected concerns for social status, access to water, and security for the Tabernacle, which represented the Lord’s presence. The Egyptian army from approximately this same era camped in a similar defensive formation to protect the sacred objects that accompanied their field campaigns.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Numbers 2:1-34",
+          "body": "Israel’s camps were to be organized by tribal groupings. This arrangement may have reflected concerns for social status, access to water, and security for the Tabernacle, which represented the Lord’s presence. The Egyptian army from approximately this same era camped in a similar defensive formation to protect the sacred objects that accompanied their field campaigns.",
+          "refs": [
+            "NUM.2.1-34"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 2:3-9",
+          "body": "The tribes of *Judah, Issachar, and Zebulun* camped in the most prestigious place *on the east side of the Tabernacle* and led the way when Israel was on the move. This largest of the tribal groups (*186,400*) could provide adequate protection for the sacred tent and its attendants.",
+          "refs": [
+            "NUM.2.3-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 2:10-16",
+          "body": "The tribes of *Reuben, Simeon, and Gad* camped *on the south*. With their *151,450* warriors, they took second place in the line of march.",
+          "refs": [
+            "NUM.2.10-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 2:18-24",
+          "body": "The tribes of *Ephraim, Manasseh, and Benjamin* marched behind the Tabernacle and the Levites.",
+          "refs": [
+            "NUM.2.18-24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 2:25-31",
+          "body": "The tribes of *Dan, Asher, and Naphtali* brought up the rear.",
+          "refs": [
+            "NUM.2.25-31"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "NUM",
+  "chapter": 2
+}

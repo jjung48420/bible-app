@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "person:priscilla-and-aquila",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ACT.18.1-3",
+    "ACT.18.18-19",
+    "ACT.18.24-28",
+    "ROM.16.3-5",
+    "1CO.16.19",
+    "2TI.4.19"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:ACT.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2TI.4"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Priscilla and Aquila"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Priscilla and Aquila",
+      "summary": "Priscilla and Aquila were a Christian couple with whom Paul lived and worked during his early days in Corinth. They were later active in Christian ministry and instrumental in bringing Apollos to a true understanding of Christ.",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "Priscilla and Aquila were a Christian couple with whom Paul lived and worked during his early days in Corinth. They were later active in Christian ministry and instrumental in bringing Apollos to a true understanding of Christ. They made a habit of opening their home in hospitality to other Christians.\n\nPaul first met Priscilla and Aquila in Corinth, where they had recently arrived as a result of Claudius Caesar’s deportation of all Jews from Rome (AD 49). Paul became acquainted with them and, because they were tentmakers (or possibly leatherworkers) like he was, Paul lived and worked with them during his first year and a half in Corinth (AD 50–52; [18:1-3](ref:ACT.18.1-3)).\n\nWhen Paul left Corinth, he took Priscilla and Aquila with him and left them in Ephesus ([18:18-19](ref:ACT.18.18-19)) while he returned to Jerusalem and Antioch. Later, when Apollos came through Ephesus, enthusiastically preaching about Jesus in the synagogues, Priscilla and Aquila took him aside and explained to him more fully the truth of Christ. As a result of their training, Apollos went on to become a powerful evangelist and Christian apologist ([18:24-28](ref:ACT.18.24-28)).\n\nLater, Paul speaks of their home as a meeting place for Christians in Ephesus, and he sends their greeting with his own to the church in Corinth ([1 Cor 16:19](ref:1CO.16.19); cp. [2 Tim 4:19](ref:2TI.4.19)). Still later, it seems they returned to Rome (presumably after the relaxation of Claudius’s edict), for they are the first of many to whom Paul sends his greetings when he writes to the church in Rome ([Rom 16:3-5](ref:ROM.16.3-5)). Here, too, their home became a meeting place. It is clear that Paul felt a close bond of friendship with them and that he regarded their work for Christ highly—he speaks of them as “my coworkers in the ministry of Christ,” and he refers to a time when they even risked their lives for him.\n\nPriscilla and Aquila are examples of early Christians who, in the course of their daily work, were bold in bearing witness to Christ and active in ministering to his people—in this case, as a married couple dedicated to the service of Christ. The fact that Priscilla’s name often occurs first (which was unusual for the time) might say something about the strong role she played in the couple’s witness and ministry.",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "ACT.18.1-3"
+        },
+        {
+          "ref": "ACT.18.18-19"
+        },
+        {
+          "ref": "ACT.18.24-28"
+        },
+        {
+          "ref": "ROM.16.3-5"
+        },
+        {
+          "ref": "1CO.16.19"
+        },
+        {
+          "ref": "2TI.4.19"
+        }
+      ]
+    }
+  },
+  "order": 112,
+  "book": "ACT"
+}

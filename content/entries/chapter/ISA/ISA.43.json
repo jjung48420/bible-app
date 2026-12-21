@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "chapter:ISA.43",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ISA.43"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ISA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1TI.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HEB.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1PE.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.21"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Isaiah 43"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Isaiah 43",
+      "summary": "In this promise of salvation, the Lord addressed his plundered people in the first person.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Isaiah 43:1-7",
+          "body": "In this promise of salvation, the Lord addressed his plundered people in the first person.",
+          "refs": [
+            "ISA.43.1-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 43:8-13",
+          "body": "The Lord here called on Israel, his blind servant, to be his star witness in a mock trial against idols and false gods. Israel knew that the Lord alone is God, and the people had experienced his salvation.",
+          "refs": [
+            "ISA.43.8-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 43:14-21",
+          "body": "The Lord assured Israel of its coming redemption from Babylon; the redemption would be modeled on Israel’s past redemption from Egypt and would be greater in some ways ([43:18](ref:ISA.43.18)).",
+          "refs": [
+            "ISA.43.14-21"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ISA",
+  "chapter": 43
+}

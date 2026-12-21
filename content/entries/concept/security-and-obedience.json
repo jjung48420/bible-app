@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "id": "concept:security-and-obedience",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "REV.2.1-3.22",
+    "GEN.15.1",
+    "GEN.15.13-16",
+    "1SA.12.22-25",
+    "1KI.9.4-9",
+    "JER.18.7-10",
+    "JHN.10.27-30",
+    "JHN.15.6",
+    "ROM.11.13-32",
+    "1CO.10.6-12",
+    "HEB.6.4-8",
+    "HEB.6.18-20",
+    "HEB.13.6",
+    "JAS.1.25",
+    "REV.2.5",
+    "REV.2.10-11",
+    "REV.2.16-17",
+    "REV.3.5",
+    "REV.3.10-12",
+    "REV.18.4",
+    "REV.20.12",
+    "REV.21.7-8",
+    "REV.22.11-12"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:REV.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.10"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Security and Obedience"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Security and Obedience",
+      "summary": "The thought of one’s name being erased from the Book of Life (Rev 3:5) may raise questions about the security of salvation: Doesn’t the New Testament assure believers that their salvation is secure?",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The thought of one’s name being erased from the Book of Life ([Rev 3:5](ref:REV.3.5)) may raise questions about the security of salvation: Doesn’t the New Testament assure believers that their salvation is secure?\n\nThe New Testament is filled with words of assurance (e.g., [John 10:27-30](ref:JHN.10.27-30); [1 Cor 10:13](ref:1CO.10.13); [Heb 6:18-20](ref:HEB.6.18-20)), but it also contains stern warnings (e.g., [John 15:6](ref:JHN.15.6); [1 Cor 10:6-12](ref:1CO.10.6-12); [Heb 6:4-8](ref:HEB.6.4-8); [Rev 2:4-5](ref:REV.2.4-5); [3:11](ref:REV.3.11)). We often dislike and avoid the warnings because they threaten our sense of security. Yet this concern for security is the precise reason that the New Testament writers issued their warnings. They stressed the importance of obedience, faithfulness, and endurance.\n\nThis call to obedience was nothing new. God repeatedly called the people of Israel to be faithful (e.g., [Gen 12:1-2](ref:GEN.12.1-2); [15:1-18](ref:GEN.15.1-18); [22:16-18](ref:GEN.22.16-18); [28:13-14](ref:GEN.28.13-14); [1 Sam 12:19-25](ref:1SA.12.19-25); [15:10-11](ref:1SA.15.10-11); [28:16-19](ref:1SA.28.16-19); [2 Sam 7:11-16](ref:2SA.7.11-16); [1 Kgs 9:4-9](ref:1KI.9.4-9)). All the promises and predictions of God are conditioned upon faithfulness and obedience (see especially [Jer 18:7-10](ref:JER.18.7-10)). Paul realized that the disobedience of Israel had led to some of them being “broken off” ([Rom 11:17](ref:ROM.11.17)), and he clearly warned Gentile Christians not to become overconfident of their position ([Rom 11:13-32](ref:ROM.11.13-32)). The promise of God is unchanged, but human disobedience brings judgment. Humble obedience and dependence on God are the basis for genuine security.\n\nAt the time when the New Testament was written, it was costly and threatening to be a Christian. The book of Revelation promises a secure hope for believers in Christ despite the threat of death, but this hope is set clearly within the context of warnings about judgment ([Rev 21:8](ref:REV.21.8), [27](ref:REV.21.27); [22:15](ref:REV.22.15)). The call to faithfulness and obedience is a major theme in Revelation (see [2:5](ref:REV.2.5), [10-11](ref:REV.2.10-11), [16-17](ref:REV.2.16-17), [26-29](ref:REV.2.26-29); [3:2](ref:REV.3.2), [12](ref:REV.3.12), [17-19](ref:REV.3.17-19), [21-22](ref:REV.3.21-22); [7:14](ref:REV.7.14); [13:9-10](ref:REV.13.9-10), [12](ref:REV.13.12); [16:15](ref:REV.16.15); [18:4](ref:REV.18.4); [20:12](ref:REV.20.12); [21:7](ref:REV.21.7); [22:3](ref:REV.22.3), [7](ref:REV.22.7), [11-12](ref:REV.22.11-12)). The New Testament clearly affirms that with God’s help, faithful Christians will persevere to the end (see [Heb 13:6](ref:HEB.13.6); [Jas 1:25](ref:JAS.1.25); [Rev 3:10](ref:REV.3.10)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.15.1"
+        },
+        {
+          "ref": "GEN.15.13-16"
+        },
+        {
+          "ref": "1SA.12.22-25"
+        },
+        {
+          "ref": "1KI.9.4-9"
+        },
+        {
+          "ref": "JER.18.7-10"
+        },
+        {
+          "ref": "JHN.10.27-30"
+        },
+        {
+          "ref": "JHN.15.6"
+        },
+        {
+          "ref": "ROM.11.13-32"
+        },
+        {
+          "ref": "1CO.10.6-12"
+        },
+        {
+          "ref": "HEB.6.4-8"
+        },
+        {
+          "ref": "HEB.6.18-20"
+        },
+        {
+          "ref": "HEB.13.6"
+        }
+      ]
+    }
+  },
+  "order": 1292,
+  "book": "REV"
+}

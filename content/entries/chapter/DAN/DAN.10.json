@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:DAN.10",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "DAN.10"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:DAN"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.36"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZR.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.9"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Daniel 10"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Daniel 10",
+      "summary": "This final vision reaches historically from 536 BC to a distant future when Daniel would be raised from the dead and receive his inheritance. All earthly kingdoms would be destroyed, the eternal kingdom of the Son of Man would arise, God’s people would finally be rescued, and death—the ultimate enemy—would be defeated.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Daniel 10:1–12:13",
+          "body": "This final vision reaches historically from 536 BC to a distant future when Daniel would be raised from the dead and receive his inheritance. All earthly kingdoms would be destroyed, the eternal kingdom of the Son of Man would arise, God’s people would finally be rescued, and death—the ultimate enemy—would be defeated.",
+          "refs": [
+            "DAN.10.1-12.13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Daniel 10:2-3",
+          "body": "*Daniel* was apparently *in mourning* because of his previous visions ([10:14](ref:DAN.10.14), [16](ref:DAN.10.16)).",
+          "refs": [
+            "DAN.10.2-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Daniel 10:5-6",
+          "body": "The *man dressed in linen clothing* is an unidentified messenger of the Lord (cp. [10:16](ref:DAN.10.16), [18](ref:DAN.10.18); [12:6-7](ref:DAN.12.6-7); see also [Ezek 9:3](ref:EZK.9.3)).",
+          "refs": [
+            "DAN.10.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Daniel 10:7-9",
+          "body": "Daniel’s response was typical for humans in the presence of heavenly beings (cp. [Josh 5:14](ref:JOS.5.14); [Isa 6:5](ref:ISA.6.5); [Acts 9:7-9](ref:ACT.9.7-9); [Rev 1:17](ref:REV.1.17)).",
+          "refs": [
+            "DAN.10.7-9"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "DAN",
+  "chapter": 10
+}

@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:REV.17",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "REV.17"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:REV"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.51"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.34"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HOS.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.25"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Revelation 17"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Revelation 17",
+      "summary": "The great drama in this section focuses on the powers that are hostile to God and responsible for the persecution and suffering of God’s people. Rome’s power was captivating to many (17:6); John purposely defines Rome’s sins and provides God’s assessment (17:3-18) before outlining its fall (18:1-24) and heaven’s response (19:1-10).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Revelation 17:1–18:24",
+          "body": "The great drama in this section focuses on the powers that are hostile to God and responsible for the persecution and suffering of God’s people. Rome’s power was captivating to many ([17:6](ref:REV.17.6)); John purposely defines Rome’s sins and provides God’s assessment ([17:3-18](ref:REV.17.3-18)) before outlining its fall ([18:1-24](ref:REV.18.1-24)) and heaven’s response ([19:1-10](ref:REV.19.1-10)).",
+          "refs": [
+            "REV.17.1-18.24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 17:3-4",
+          "body": "John is carried *in the Spirit into the wilderness*, his way of describing a visionary experience (see [1:10](ref:REV.1.10); [4:2](ref:REV.4.2)). He sees a depiction of Rome’s moral corruption and excessive luxury (see [18:12-13](ref:REV.18.12-13), [16](ref:REV.18.16)) that illustrates how such wealth can become an abomination to God.\nThe *beast* here is like the second figure in the evil trinity (see [13:1-4](ref:REV.13.1-4)).\n*blasphemies against God:* See [13:5-6](ref:REV.13.5-6).\n*purple and scarlet:* Clothing in these two colors indicated royalty and carnality, respectively.\n*a gold goblet:* See [Jer 51:7](ref:JER.51.7).",
+          "refs": [
+            "REV.17.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 17:8-11",
+          "body": "The destruction within this vision contrasts with the destiny of the people of God in the new heaven and earth (see [21:1-4](ref:REV.21.1-4)).",
+          "refs": [
+            "REV.17.8-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 17:10-11",
+          "body": "*Five kings have already fallen:* If these kings represent Roman emperors, and the starting point for numbering them is the switch from a republic to an empire with Augustus (29 BC–AD 14), then the fifth in line would be Nero (AD 54–68), *the sixth* would be Vespasian, and *the seventh* would be Titus. *The eighth king* would then be Domitian.\n*that was, but is no longer:* Early commentators argued that Domitian was an embodiment of Nero’s spirit (see study note on 17:8).\n*like the other seven:* This apparently invincible ruler was also *headed for destruction*.",
+          "refs": [
+            "REV.17.10-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 17:12-13",
+          "body": "The *ten horns*, symbolic of the world kingdoms that follow *the beast*, rule simultaneously under his direction. While these verses have caused speculation concerning a ten-nation confederacy (from the client kingdoms of Rome, to the states opposed to the Holy Roman Empire, to the European Union), these conjectures are beside the point, which is that all nations opposed to God will be defeated ([17:14](ref:REV.17.14)).",
+          "refs": [
+            "REV.17.12-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 17:15-16",
+          "body": "While *the prostitute* rules over the *masses*, it does not bring her victory. Instead, the *beast* hates and kills the great prostitute. Satan strikes even those he uses for his evil purposes.",
+          "refs": [
+            "REV.17.15-16"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "REV",
+  "chapter": 17
+}

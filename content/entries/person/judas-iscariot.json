@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "id": "person:judas-iscariot",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MRK.14.10-11",
+    "MAT.10.4",
+    "MAT.26.14-16",
+    "MAT.26.23-25",
+    "MAT.26.46-50",
+    "MAT.27.3-10",
+    "MRK.3.19",
+    "MRK.14.18-21",
+    "MRK.14.43-45",
+    "LUK.6.16",
+    "LUK.22.3-6",
+    "LUK.22.22",
+    "LUK.22.47-48",
+    "JHN.6.70-71",
+    "JHN.12.4-6",
+    "JHN.13.2",
+    "JHN.13.18",
+    "JHN.13.21-30",
+    "JHN.17.12",
+    "JHN.18.2-5",
+    "ACT.1.16-26"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:MRK.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.27"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.6"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Judas Iscariot"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Judas Iscariot",
+      "summary": "Judas Iscariot is infamous for betraying Jesus to the authorities (Matt 10:4; Mark 3:19; Luke 6:16).",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "Judas Iscariot is infamous for betraying Jesus to the authorities ([Matt 10:4](ref:MAT.10.4); [Mark 3:19](ref:MRK.3.19); [Luke 6:16](ref:LUK.6.16)).\n\nThe meaning of the name “Iscariot” is uncertain; it might refer to a village named Kerioth. He is not the same person as Judas son of James ([Luke 6:16](ref:LUK.6.16); [John 14:22](ref:JHN.14.22)).\n\nAmong the apostles, Judas Iscariot came to be known as greedy; he carried the money bag and had the reputation of stealing from it ([John 12:4-6](ref:JHN.12.4-6)). The money offered him as a bribe by the leading priests later convinced him to betray Jesus ([Matt 26:14-16](ref:MAT.26.14-16); [Mark 14:10-11](ref:MRK.14.10-11); [Luke 22:3-6](ref:LUK.22.3-6)).\n\nJesus called Judas himself a devil ([John 6:70-71](ref:JHN.6.70-71)) and predicted the betrayal ([Mark 14:18-21](ref:MRK.14.18-21)). The devil put the idea of betrayal into Judas’s mind, and Satan “entered” him at the time of the betrayal ([Luke 22:3-4](ref:LUK.22.3-4); [John 13:2](ref:JHN.13.2), [27](ref:JHN.13.27)). Judas led a group of soldiers and officers to the garden of Gethsemane in the middle of the night, where he found Jesus and betrayed him with a prearranged signal, a kiss of greeting ([Mark 14:43-46](ref:MRK.14.43-46)). Later, Judas was apparently overcome by remorse for betraying an innocent man, and he hanged himself ([Matt 27:3-10](ref:MAT.27.3-10); [Acts 1:18-19](ref:ACT.1.18-19)).\n\nJesus clearly understood Judas’s betrayal as part of God’s plan for redemption: It brought about the death of the Messiah as the ultimate sacrifice for sin ([Matt 26:24](ref:MAT.26.24), [53-54](ref:MAT.26.53-54); [Mark 14:21](ref:MRK.14.21); [Luke 22:22](ref:LUK.22.22); [John 17:12](ref:JHN.17.12)). Even though Judas served God’s plan, his tragic end was clearly deserved ([Acts 1:24-25](ref:ACT.1.24-25)). It would have been better for Judas if he had never been born ([Matt 26:24](ref:MAT.26.24); [Mark 14:21](ref:MRK.14.21)). Judas’s fate soberly warns those who are apparently followers of Jesus but have never committed themselves to him personally (cp. [Heb 6:4-6](ref:HEB.6.4-6)).",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "MAT.10.4"
+        },
+        {
+          "ref": "MAT.26.14-16"
+        },
+        {
+          "ref": "MAT.26.23-25"
+        },
+        {
+          "ref": "MAT.26.46-50"
+        },
+        {
+          "ref": "MAT.27.3-10"
+        },
+        {
+          "ref": "MRK.3.19"
+        },
+        {
+          "ref": "MRK.14.10-11"
+        },
+        {
+          "ref": "MRK.14.18-21"
+        },
+        {
+          "ref": "MRK.14.43-45"
+        },
+        {
+          "ref": "LUK.6.16"
+        },
+        {
+          "ref": "LUK.22.3-6"
+        },
+        {
+          "ref": "LUK.22.22"
+        }
+      ]
+    }
+  },
+  "order": 92,
+  "book": "MRK"
+}

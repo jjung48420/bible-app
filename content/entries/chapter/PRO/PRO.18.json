@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "chapter:PRO.18",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PRO.18"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PRO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JAS.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.27"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.18"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Proverbs 18"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Proverbs 18",
+      "summary": "In a troubled world, only the Lord can save. The rich might believe their wealth is a strong defense, but the power of money is limited (11:4; 13:8).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Proverbs 18:10-11",
+          "body": "In a troubled world, only *the* Lord can save. The rich might believe *their wealth* is *a strong defense*, but the power of money is limited ([11:4](ref:PRO.11.4); [13:8](ref:PRO.13.8)).",
+          "refs": [
+            "PRO.18.10-11"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PRO",
+  "chapter": 18
+}

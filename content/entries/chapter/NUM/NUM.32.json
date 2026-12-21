@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "id": "chapter:NUM.32",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "NUM.32"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:NUM"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.36"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.4"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Numbers 32"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Numbers 32",
+      "summary": "From the time that Israel occupied the central part of the area east of the Jordan—during the military encounters described in ch 21—Israel had been preparing to invade Canaan. At a moment when the Hebrews needed to safeguard their unity, two tribes asked to settle east of the Jordan River.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Numbers 32:1-5",
+          "body": "From the time that Israel occupied the central part of the area east of the Jordan—during the military encounters described in ch [21](ref:NUM.21.1-35)—Israel had been preparing to invade Canaan. At a moment when the Hebrews needed to safeguard their unity, two tribes asked to settle east of the Jordan River.",
+          "refs": [
+            "NUM.32.1-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 32:6-15",
+          "body": "Moses assumed that Reuben and Gad wanted to stay east of the Jordan River to avoid the dangers that awaited the other tribes in Canaan (cp. chs [13–14](ref:NUM.13.1-14.45)).",
+          "refs": [
+            "NUM.32.6-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 32:16-19",
+          "body": "The Reubenites and Gadites assured Moses that they would not discourage their fellow Israelites and would support the war to its very end. There were still dangers east of the Jordan River, so they wanted to safeguard their livestock and families.",
+          "refs": [
+            "NUM.32.16-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 32:20-24",
+          "body": "Moses accepted the terms offered by Reuben and Gad. If they joined their kindred in fighting the Canaanites, they would fulfill their end of the agreement and could then return to their settlements east of the Jordan ([32:22](ref:NUM.32.22)). If they failed to keep their promise, it would be a serious sin against God ([32:23](ref:NUM.32.23)).",
+          "refs": [
+            "NUM.32.20-24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 32:25-27",
+          "body": "Reuben and Gad did in fact fulfill the agreement ([Josh 4:12-13](ref:JOS.4.12-13); [22:1-9](ref:JOS.22.1-9)).",
+          "refs": [
+            "NUM.32.25-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 32:28-30",
+          "body": "Israel’s leaders—*Eleazar, Joshua,* and the heads of *clans*—would help enforce Moses’ terms (cp. [Josh 22:1-2](ref:JOS.22.1-2)) since his death was imminent.",
+          "refs": [
+            "NUM.32.28-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 32:31-32",
+          "body": "*Gad and Reuben* reaffirmed their pledge before all of Israel’s leaders.",
+          "refs": [
+            "NUM.32.31-32"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 32:33-42",
+          "body": "The tribes of *Gad* and *Reuben*, along with *half the tribe of Manasseh*, settled east of the Jordan (e.g., [Deut 3:12-13](ref:DEU.3.12-13); [4:43](ref:DEU.4.43); [29:7-8](ref:DEU.29.7-8)). These tribes occupied territory and towns taken from *King Sihon* the Amorite and *King Og of Bashan* ([Num 32:33](ref:NUM.32.33); see [21:21-35](ref:NUM.21.21-35)).\n*Half the tribe of Manasseh* suddenly appears in the discussion of territorial distribution. Part of Manasseh settled east of the Jordan River, while another part of the tribe settled in Canaan, west of the Jordan (cp. [Josh 17:1-12](ref:JOS.17.1-12); [22:7](ref:JOS.22.7)).",
+          "refs": [
+            "NUM.32.33-42"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 32:34-36",
+          "body": "The precise locations of *Atroth-shophan*, *Jogbehah*, and *Beth-haran* are unknown. *Aroer* was located on the northern rim of the Arnon canyon.",
+          "refs": [
+            "NUM.32.34-36"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 32:37-38",
+          "body": "If *names of some of the towns* were *changed* to avoid pagan associations (e.g., “Baal,” the well-known Canaanite god, or “Nebo,” a Babylonian deity; see [Isa 46:1](ref:ISA.46.1)), the alternate designations are not provided here.",
+          "refs": [
+            "NUM.32.37-38"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 32:39-42",
+          "body": "Three clans of Manasseh conquered part of Gilead and Bashan (cp. [Deut 3:13-15](ref:DEU.3.13-15); [Josh 13:29-31](ref:JOS.13.29-31)). The location of *Nobah* remains uncertain (cp. [Judg 8:11](ref:JDG.8.11)).\n*Towns of Jair:* Hebrew Havvoth-jair (cp. [Deut 3:14](ref:DEU.3.14); [Josh 13:30](ref:JOS.13.30); [Judg 10:4](ref:JDG.10.4); [1 Kgs 4:13](ref:1KI.4.13); [1 Chr 2:21-23](ref:1CH.2.21-23)).",
+          "refs": [
+            "NUM.32.39-42"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "NUM",
+  "chapter": 32
+}

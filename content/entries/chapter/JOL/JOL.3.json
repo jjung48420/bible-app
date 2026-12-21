@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:JOL.3",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOL.3"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JOL"
+    },
+    {
+      "type": "related",
+      "target": "chapter:AMO.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.27"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MIC.4"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Joel 3"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Joel 3",
+      "summary": "Joel here foretold divine judgment on the nations, particularly those that had oppressed God’s people.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Joel 2:28–3:21",
+          "body": "In the more distant future, God would restore his people’s spiritual lives, pour out his Spirit on all people who respond to him in faith, and render judgment on the peoples and nations that refuse to acknowledge his lordship.",
+          "refs": [
+            "JOL.2.28-3.21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joel 3:1-16",
+          "body": "Joel here foretold divine judgment on the nations, particularly those that had oppressed God’s people.",
+          "refs": [
+            "JOL.3.1-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joel 3:2-3",
+          "body": "The Lord would assemble the *armies of the world* (literally all the nations) in the *valley of Jehoshaphat*. This valley was not connected with King Jehoshaphat of Judah ([1 Kgs 22:41](ref:1KI.22.41)); rather, this description, which means “the valley where the Lord judges,” identifies the site as the place where God would render his decision (see [Joel 3:14](ref:JOL.3.14)) regarding the fate of the nations.\nThe sins of the nations include exiling God’s covenant people and victimizing helpless *boys* and *girls* in an inhuman slave trade (cp. [Ezek 27:13](ref:EZK.27.13); [Rev 18:13](ref:REV.18.13)).",
+          "refs": [
+            "JOL.3.2-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joel 3:4-6",
+          "body": "The Phoenician cities of *Tyre and Sidon* and the *cities of Philistia* were guilty of looting the *precious treasures* of Jerusalem and selling its people as slaves *to the Greeks* (see [Amos 1:6](ref:AMO.1.6), [9](ref:AMO.1.9)).",
+          "refs": [
+            "JOL.3.4-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joel 3:7-8",
+          "body": "The people of Tyre, Sidon, and Philistia had enslaved Israelites, so the Lord would punish them by selling their *sons and daughters* into slavery.",
+          "refs": [
+            "JOL.3.7-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joel 3:20-21",
+          "body": "The conclusion of Joel’s prophecy is the antithesis of its beginning. In [1:1-20](ref:JOL.1.1-20), Judah’s future seemed in grave doubt. Plague and drought, the signs of divine judgment, threatened Judah’s existence. Now Joel ends with the divine assurance that *Judah... and Jerusalem will endure through all generations*. God’s people in every generation rest secure in the hope that his kingdom will reign over heaven and earth (see also [Isa 9:6-7](ref:ISA.9.6-7); [Dan 2:44](ref:DAN.2.44); [7:13-14](ref:DAN.7.13-14)).",
+          "refs": [
+            "JOL.3.20-21"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JOL",
+  "chapter": 3
+}

@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "id": "concept:lord-of-nations",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.12.14-17",
+    "EXO.8.20-22",
+    "EXO.9.29",
+    "2KI.19.22-37",
+    "JER.18.5-11",
+    "JER.25.15-29",
+    "JER.46.1-51.64",
+    "DAN.2.19-21",
+    "DAN.4.34-37",
+    "HAG.2.7",
+    "MAT.28.18-20",
+    "ACT.12.21-23",
+    "ROM.13.1-7"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:JER.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.46"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.4"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Lord of Nations"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Lord of Nations",
+      "summary": "Both the Old Testament and the New Testament affirm that the Lord is the one true God and that God is supreme over all nations and all peoples in all ages, even when rulers in those nations do not believe in or acknowledge him.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Both the Old Testament and the New Testament affirm that the Lord is the one true God and that God is supreme over all nations and all peoples in all ages, even when rulers in those nations do not believe in or acknowledge him. Kings and emperors might believe that they control all events in their realms, but they are wrong. The Lord God is ultimately in control.\n\nThe Old Testament prophets declared that the Lord God of Israel decided who would become king or emperor of each nation. Rulers were held accountable before God concerning the morality of their policies and how they were carried out. This claim is apparent in [Jeremiah 18](ref:JER.18.1-23), [25](ref:JER.25.1-38), and [46–51](ref:JER.46.1-51.64).\n\nNations that failed to recognize the reality of the one true God would suffer severe judgment. For selected nations, God softened the judgment by promising that a remnant would remain (see [Jer 46–51](ref:JER.46.1-51.64)).\n\nThe Lord desires every nation on earth to be converted to sincere devotion and commitment to him. He has always wanted all people to live righteous lives and to experience the joy of truly worshiping him. The book of Revelation envisions the future worship of God by people “from every nation and tribe and people and language” ([Rev 7:9-10](ref:REV.7.9-10)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "EXO.8.20-22"
+        },
+        {
+          "ref": "EXO.9.29"
+        },
+        {
+          "ref": "2KI.19.22-37"
+        },
+        {
+          "ref": "JER.18.5-11"
+        },
+        {
+          "ref": "JER.25.15-29"
+        },
+        {
+          "ref": "JER.46.1-51.64"
+        },
+        {
+          "ref": "DAN.2.19-21"
+        },
+        {
+          "ref": "DAN.4.34-37"
+        },
+        {
+          "ref": "HAG.2.7"
+        },
+        {
+          "ref": "MAT.28.18-20"
+        },
+        {
+          "ref": "ACT.12.21-23"
+        },
+        {
+          "ref": "ROM.13.1-7"
+        }
+      ]
+    }
+  },
+  "order": 1155,
+  "book": "JER"
+}

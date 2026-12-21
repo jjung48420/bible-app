@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "id": "chapter:JER.19",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.19"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JER"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.30"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.106"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.28"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Jeremiah 19"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jeremiah 19",
+      "summary": "Jeremiah acted out another parable (see 13:1-14) that demonstrated to the leaders of Judah that the Lord would utterly destroy their idolatrous and murderous nation.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 19:1-15",
+          "body": "Jeremiah acted out another parable (see [13:1-14](ref:JER.13.1-14)) that demonstrated to the leaders of Judah that the Lord would utterly destroy their idolatrous and murderous nation.",
+          "refs": [
+            "JER.19.1-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 19:4-5",
+          "body": "*The people burn incense:* According to the Sinai covenant, offering incense while worshiping the Lord was to be an act of the priests ([Exod 30:8](ref:EXO.30.8)). Offering incense to idols was a terrible affront to the Lord.\n*the blood of innocent children:* Child sacrifice was practiced in Baal worship, and sometimes by *the kings of Judah* ([2 Kgs 17:17](ref:2KI.17.17); [Ps 106:37-38](ref:PSA.106.37-38)).",
+          "refs": [
+            "JER.19.4-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 19:10-13",
+          "body": "*Judah*, the nation that these leaders represented, would be utterly *shattered* and broken *beyond all hope of repair*. Never again would Judah be a sovereign nation with a Davidic king (see [33:17-18](ref:JER.33.17-18)), and the city of Jerusalem would be *defiled like Topheth*, the unclean valley (see study note on 7:30-34).",
+          "refs": [
+            "JER.19.10-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 19:14-15",
+          "body": "Jeremiah concluded his message at *the Temple of the* Lord, where the common people could hear him.",
+          "refs": [
+            "JER.19.14-15"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JER",
+  "chapter": 19
+}

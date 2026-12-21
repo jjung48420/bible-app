@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "id": "concept:wisdom",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PRO.1.1-7",
+    "DEU.1.13-18",
+    "DEU.4.5-8",
+    "1KI.3.1-28",
+    "JOB.12.12",
+    "JOB.28.20-28",
+    "PSA.90.12",
+    "PSA.119.98",
+    "PRO.1.7",
+    "PRO.2.1-22",
+    "PRO.30.24-28",
+    "ECC.2.12-16",
+    "ECC.7.4-19",
+    "ISA.11.1-2",
+    "JER.9.23-24",
+    "JER.10.12",
+    "HOS.14.9",
+    "LUK.7.35",
+    "1CO.3.18-20",
+    "JAS.1.5",
+    "JAS.3.13-17",
+    "REV.7.12"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:PRO.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.90"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.119"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Wisdom"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Wisdom",
+      "summary": "Wisdom helps us know how to speak and act in different situations. It provides the ability to avoid problems as well as the skill to handle them when they arise. Wisdom goes beyond simple intelligence. Proverbs notes that even animals such as ants, hyraxes, locusts, and lizards (Prov 30:24-28) are wise.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Wisdom helps us know how to speak and act in different situations. It provides the ability to avoid problems as well as the skill to handle them when they arise. Wisdom goes beyond simple intelligence. Proverbs notes that even animals such as ants, hyraxes, locusts, and lizards ([Prov 30:24-28](ref:PRO.30.24-28)) are wise. This is not because they have great intelligence but because they know how to navigate life skillfully.\n\nThe foundation of wisdom is God himself. No wisdom exists apart from fear of the Lord ([1:7](ref:PRO.1.7)). Wisdom is closely connected to righteousness and remains distant from evil. According to Proverbs, wisdom is gained through observation and experience ([6:6-8](ref:PRO.6.6-8)), from instruction based on tradition ([22:17-21](ref:PRO.22.17-21)), in learning from mistakes ([12:1](ref:PRO.12.1)), and finally, but most importantly, through divine revelation (see [1:7](ref:PRO.1.7)).\n\nIn [1 Corinthians 1–2](ref:1CO.1.1-2.16), Paul contrasts the “wisdom” of the world (which he calls foolishness) with the wisdom of Christ. Paul also says of Jesus, “In him lie hidden all the treasures of wisdom and knowledge” ([Col 2:3](ref:COL.2.3)). The wisdom that comes from God is evidenced in the lives of believers by their goodness, humility, purity, and peace ([Jas 3:13-18](ref:JAS.3.13-18)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "DEU.1.13-18"
+        },
+        {
+          "ref": "DEU.4.5-8"
+        },
+        {
+          "ref": "1KI.3.1-28"
+        },
+        {
+          "ref": "JOB.12.12"
+        },
+        {
+          "ref": "JOB.28.20-28"
+        },
+        {
+          "ref": "PSA.90.12"
+        },
+        {
+          "ref": "PSA.119.98"
+        },
+        {
+          "ref": "PRO.1.7"
+        },
+        {
+          "ref": "PRO.2.1-22"
+        },
+        {
+          "ref": "PRO.30.24-28"
+        },
+        {
+          "ref": "ECC.2.12-16"
+        },
+        {
+          "ref": "ECC.7.4-19"
+        }
+      ]
+    }
+  },
+  "order": 1126,
+  "book": "PRO"
+}

@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:2CH.1",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2CH.1"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2CH"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.29"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.11"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Chronicles 1"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Chronicles 1",
+      "summary": "Solomon’s journey to Gibeon, reported in 1 Kgs 3:4, is here elaborated. This great public venture was closely associated with Solomon taking the throne. The event included military commanders and clan leaders. It took place in Gibeon because the Tabernacle was there, as was the great bronze altar where sacrifices were regularly offered.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 1:2-6",
+          "body": "Solomon’s journey to *Gibeon*, reported in [1 Kgs 3:4](ref:1KI.3.4), is here elaborated. This great public venture was closely associated with Solomon taking the throne. The event included military commanders and *clan leaders*. It took place in Gibeon because the Tabernacle was there, as was the great *bronze altar* where sacrifices were regularly offered.",
+          "refs": [
+            "2CH.1.2-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 1:7-12",
+          "body": "See “Solomon’s Wisdom” Theme Note.",
+          "refs": [
+            "2CH.1.7-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 1:14-17",
+          "body": "The illustration of Solomon’s wealth and power (expanded on in [9:25-28](ref:2CH.9.25-28)) comes from the summary of his kingdom in [1 Kgs 10:26-29](ref:1KI.10.26-29). In Kings, the summary of Solomon’s wealth provided a transition to the negative aspects of Solomon’s rule ([1 Kgs 11](ref:1KI.11.1-43)). Here, Solomon’s amassing of wealth showed the fulfillment of God’s promise ([2 Chr 1:12](ref:2CH.1.12)).",
+          "refs": [
+            "2CH.1.14-17"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2CH",
+  "chapter": 1
+}

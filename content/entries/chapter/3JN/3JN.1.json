@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:3JN.1",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "3JN.1"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:3JN"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2JN.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1JN.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.20"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 3 John 1"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "3 John 1",
+      "summary": "John begins his letter with a conventional greeting, which includes the identification of the author and addressee, a salutation (dear friend), a wish for the recipient’s welfare, and gratitude for some aspect of the friendship.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "3 John 1:1-4",
+          "body": "John begins his *letter* with a conventional greeting, which includes the identification of the author and addressee, a salutation (*dear friend*), a wish for the recipient’s welfare, and gratitude for some aspect of the friendship.",
+          "refs": [
+            "3JN.1.1-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "3 John 1:5-8",
+          "body": "John now encourages Gaius to continue supporting the traveling teachers whom John had sent out ([1:3](ref:3JN.1.3)).",
+          "refs": [
+            "3JN.1.5-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "3 John 1:7-8",
+          "body": "*for the Lord* (literally on behalf of the Name): John did not need to identify whose name this was because all the early Christians knew that the Name represented Jesus Christ (see [Acts 5:41](ref:ACT.5.41)).\nThe traveling teachers had chosen to *accept nothing* offered to them *from people who are not believers*, but to rely fully on the churches for their support. Christians who support legitimate traveling teachers become *their partners as they teach the truth* (see [Matt 10:41-42](ref:MAT.10.41-42); [Phil 4:15-19](ref:PHP.4.15-19)).",
+          "refs": [
+            "3JN.1.7-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "3 John 1:9-12",
+          "body": "In these verses, John condemns Diotrephes and presents Demetrius as the model of a faithful Christian who lives according to the truth. Gaius is urged to emulate Demetrius.",
+          "refs": [
+            "3JN.1.9-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "3 John 1:13-15",
+          "body": "As in 2 John, the conclusion of 3 John shows John’s desire to make a personal visit and see to the instructions of this letter.",
+          "refs": [
+            "3JN.1.13-15"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "3JN",
+  "chapter": 1
+}

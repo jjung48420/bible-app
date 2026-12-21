@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "id": "chapter:ECC.4",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ECC.4"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ECC"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.23"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Ecclesiastes 4"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Ecclesiastes 4",
+      "summary": "Fools do not even try to succeed and end up impoverished. Others frantically devote two handfuls—all their time and effort—to hard work in pursuit of fleeting wealth that they will have no time to enjoy (cp.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Ecclesiastes 3:16–5:7",
+          "body": "This section comments on a variety of topics, including justice, humans and animals, oppression, moderation, companionship, politics, and worship.",
+          "refs": [
+            "ECC.3.16-5.7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ecclesiastes 4:5-6",
+          "body": "*Fools* do not even try to succeed and end up impoverished. Others frantically devote *two handfuls*—all their time and effort—to *hard work* in pursuit of fleeting wealth that they will have no time to enjoy (cp. [Prov 23:4-5](ref:PRO.23.4-5)). Wise people practice moderation and contentment (*quietness*).",
+          "refs": [
+            "ECC.4.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ecclesiastes 4:7-8",
+          "body": "This solitary man is a case study of the principle expressed in [4:6](ref:ECC.4.6).",
+          "refs": [
+            "ECC.4.7-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ecclesiastes 4:9-12",
+          "body": "*Two people are better off than one:* The solitary man ([4:8](ref:ECC.4.8)) brings to mind the advantages of partnerships for business and for personal well-being.",
+          "refs": [
+            "ECC.4.9-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ecclesiastes 4:13-14",
+          "body": "*It is better to be... wise:* Wisdom is valuable for its practical benefits.",
+          "refs": [
+            "ECC.4.13-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ecclesiastes 4:15-16",
+          "body": "As with everything else, a ruler’s popularity is only temporary and fleeting, like *the wind*.",
+          "refs": [
+            "ECC.4.15-16"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ECC",
+  "chapter": 4
+}

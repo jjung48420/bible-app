@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:JOB.9",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOB.9"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JOB"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.29"
+    },
+    {
+      "type": "related",
+      "target": "chapter:AMO.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Job 9"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Job 9",
+      "summary": "Job responded to Bildad by describing God’s cosmic and judicial power. His speech sounds like a complicated legal case, with a summons and response (9:3, 14-16, 19b, 32), the possibility of self-incrimination (9:20), an arbiter (9:33-34), an accusatory question (9:12), a legal sentence (9:22), and a declaration of guilt (9:28-30).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Job 9:1-35",
+          "body": "Job responded to Bildad by describing God’s cosmic and judicial power. His speech sounds like a complicated legal case, with a summons and response ([9:3](ref:JOB.9.3), [14-16](ref:JOB.9.14-16), [19b](ref:JOB.9.19), [32](ref:JOB.9.32)), the possibility of self-incrimination ([9:20](ref:JOB.9.20)), an arbiter ([9:33-34](ref:JOB.9.33-34)), an accusatory question ([9:12](ref:JOB.9.12)), a legal sentence ([9:22](ref:JOB.9.22)), and a declaration of guilt ([9:28-30](ref:JOB.9.28-30)).",
+          "refs": [
+            "JOB.9.1-35"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 9:5-6",
+          "body": "When God *moves the mountains* and when the *foundations* of the earth *tremble*, it is a sign of his presence as lawgiver ([Exod 19:18](ref:EXO.19.18)), judge ([Jer 4:24](ref:JER.4.24)), or rescuer ([Ps 18:7](ref:PSA.18.7); [Isa 13:13](ref:ISA.13.13); [29:6](ref:ISA.29.6)).",
+          "refs": [
+            "JOB.9.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 9:32-33",
+          "body": "A *mediator* would not judge God and man but would work to *bring* them *together* (see [16:19-21](ref:JOB.16.19-21)).",
+          "refs": [
+            "JOB.9.32-33"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JOB",
+  "chapter": 9
+}

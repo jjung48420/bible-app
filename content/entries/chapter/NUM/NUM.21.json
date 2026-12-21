@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "id": "chapter:NUM.21",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "NUM.21"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:NUM"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.34"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Numbers 21"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Numbers 21",
+      "summary": "In the march toward the Promised Land, Israel moved from Mount Hor to the plains of Moab (22:1). The account of Israel’s march is punctuated by the book’s emphasis on the Lord’s patient plan to lead Israel into Canaan despite their frailties.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Numbers 21:1–22:1",
+          "body": "In the march toward the Promised Land, Israel moved from Mount Hor to the plains of Moab ([22:1](ref:NUM.22.1)). The account of Israel’s march is punctuated by the book’s emphasis on the Lord’s patient plan to lead Israel into Canaan despite their frailties.\nAlthough the general direction of travel is clear, the exact route taken by the Hebrews remains unknown. Many of the places are hard to identify, and the archaeological evidence from some sites does not fit the time frame usually associated with the wilderness period. An honest appraisal of the wilderness itinerary is still beset by significant geographical and historical uncertainties.",
+          "refs": [
+            "NUM.21.1-22.1"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 21:2-3",
+          "body": "*completely destroy* (Hebrew *kharam*): Israel was instructed to completely destroy their enemies and their enemies’ property (see [Lev 27:28-29](ref:LEV.27.28-29); [Deut 7:2](ref:DEU.7.2); [20:17](ref:DEU.20.17); [Josh 6–7](ref:JOS.6.1-7.26); [10:1–11:23](ref:JOS.10.1-11.23)).\nThis battle reflects a play on words between *kharam* and *Hormah* (Hebrew *khormah*, [Num 21:3](ref:NUM.21.3)). It marks a turning point in Israel’s interaction with the Canaanites, who remained a formidable enemy throughout the period of the conquest.",
+          "refs": [
+            "NUM.21.2-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 21:4-9",
+          "body": "The “vow to the Lord” and consequent victory ([21:2-3](ref:NUM.21.2-3)) did not eliminate Israel’s criticisms *against God and Moses,* even though the *long journey* was punishment for the same kind of complaining ([14:26-35](ref:NUM.14.26-35)).",
+          "refs": [
+            "NUM.21.4-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 21:7-9",
+          "body": "Jesus alluded to this incident when discussing his identity and mission ([John 3:14-15](ref:JHN.3.14-15)).\nBy Hezekiah’s day (around 700 BC), this *bronze snake* had become an object of worship in Jerusalem ([2 Kgs 18:4](ref:2KI.18.4)).",
+          "refs": [
+            "NUM.21.7-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 21:11-12",
+          "body": "The Israelites made their way along the east side of Edom.\n*Iye-abarim* (“ruins of Abarim” or “ruins of the region beyond”) was probably near the northern bank of *Zered Brook* (cp. [Deut 2:13-14](ref:DEU.2.13-14)) which separated ancient Edom from *Moab* ([Deut 2:8-25](ref:DEU.2.8-25)).",
+          "refs": [
+            "NUM.21.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 21:14-15",
+          "body": "*The Book of the Wars of the* Lord*,* analogous to The Book of Jashar ([Josh 10:13](ref:JOS.10.13); [2 Sam 1:18](ref:2SA.1.18)), is otherwise unknown.\n*Waheb* (a town) and *Suphah* (a region) are otherwise unknown. *Ar* was one of the major Moabite settlements of that day (cp. [21:28](ref:NUM.21.28); [Deut 2:18](ref:DEU.2.18); [Isa 15:1](ref:ISA.15.1)).",
+          "refs": [
+            "NUM.21.14-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 21:16-18",
+          "body": "The location of *Beer* is unknown (cp. [Isa 15:8](ref:ISA.15.8)). The poetic fragment describes the excavation of a new well and reflects the joy that this occasioned in a semiarid region. That the laborers were *princes* and *leaders* and the tools were *scepters and staffs* may indicate that digging the well included a festive ceremony.",
+          "refs": [
+            "NUM.21.16-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 21:18-20",
+          "body": "After moving north of the Arnon, the Hebrews *left the wilderness* on the eastern side of Moab and the recently conquered Amorite territory (see study note on 21:21-35). They turned westward toward the ridgeline that rises up from the Jordan Rift Valley, then traveled north to *Pisgah Peak* (see also [23:14](ref:NUM.23.14); [Deut 3:17](ref:DEU.3.17), [27](ref:DEU.3.27); [34:1](ref:DEU.34.1), [5](ref:DEU.34.5)).",
+          "refs": [
+            "NUM.21.18-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 21:21-35",
+          "body": "The Israelite victories over King Sihon of Heshbon and King Og of Bashan were previews of the Hebrew conquest of Canaan and came to represent God’s promise to assist his people in their time of need (cp. [13:10-12](ref:NUM.13.10-12); [Deut 2:24–3:7](ref:DEU.2.24-3.7); [Josh 2:10](ref:JOS.2.10); [9:10](ref:JOS.9.10); [12:1-6](ref:JOS.12.1-6); [Judg 11:19-22](ref:JDG.11.19-22); [Neh 9:22](ref:NEH.9.22); [Pss 135:10-12](ref:PSA.135.10-12); [136:17-22](ref:PSA.136.17-22); [Jer 48:45-46](ref:JER.48.45-46)).\nBecause Israel had left the wilderness (cp. [Num 21:18](ref:NUM.21.18), [23](ref:NUM.21.23)) before arriving at Pisgah ([21:20](ref:NUM.21.20)), this account is probably a flashback of something that took place before the movement described in [21:18-20](ref:NUM.21.18-20).",
+          "refs": [
+            "NUM.21.21-35"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 21:21-24",
+          "body": "The territory of *King Sihon* was sandwiched between Moab and Ammon. The Israelites were not to invade Ammon ([Deut 2:19](ref:DEU.2.19)), Edom, or Moab ([Deut 2:4-9](ref:DEU.2.4-9)) because they were kin ([Gen 19:30-38](ref:GEN.19.30-38); [32:3](ref:GEN.32.3)), but Israel needed to cross Transjordan to enter Canaan. Sihon’s territory was the natural route.",
+          "refs": [
+            "NUM.21.21-24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 21:21-22",
+          "body": "Cp. [20:14-17](ref:NUM.20.14-17).",
+          "refs": [
+            "NUM.21.21-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 21:27-30",
+          "body": "This ancient ballad was apparently an old Amorite song focusing on the exploits of King Sihon. Other interpreters assume that Israelite balladeers created it as a taunt song to ridicule Sihon’s defeat and celebrate Israel’s victory. The logical flow of thought from [21:26](ref:NUM.21.26) to [21:27](ref:NUM.21.27) would favor the former interpretation, with Israel applying the song to their own victory: Sihon and the Amorites had defeated Moab; now Israel had defeated them! Cp. [Judg 11:12-28](ref:JDG.11.12-28).",
+          "refs": [
+            "NUM.21.27-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 21:33-35",
+          "body": "Ancient *Bashan* was located east of the Sea of Galilee.\n*King Og,* like Sihon, was an Amorite (see study note on 21:13). This brief account of Israel’s defeat of Og is expanded in [Deut 3:1-11](ref:DEU.3.1-11).",
+          "refs": [
+            "NUM.21.33-35"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "NUM",
+  "chapter": 21
+}

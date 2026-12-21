@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:EXO.1",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EXO.1"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EXO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.42"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.46"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.41"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Exodus 1"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Exodus 1",
+      "summary": "The need for deliverance was obviously related to the Israelites’ condition (the Egyptians worked the people of Israel without mercy, 1:13); it also was related to promises God had made to the patriarchs years earlier.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Exodus 1:1-22",
+          "body": "The need for deliverance was obviously related to the Israelites’ condition (*the Egyptians worked the people of Israel without mercy*, [1:13](ref:EXO.1.13)); it also was related to promises God had made to the patriarchs years earlier. The Lord had promised Abraham that his descendants would be a great nation, living in freedom in the land of Canaan. At this point, Abraham’s descendants were slaves in Egypt under a pharaoh determined to decimate them as a people. God would have to rescue the people if his promises were to be kept.",
+          "refs": [
+            "EXO.1.1-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 1:2-4",
+          "body": "For the births of Jacob’s sons, see [Gen 29:31–30:24](ref:GEN.29.31-30.24); [35:16-18](ref:GEN.35.16-18).",
+          "refs": [
+            "EXO.1.2-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 1:6-7",
+          "body": "The long sojourn of Jacob’s family in Egypt was part of a divine design. God had told Abraham that his descendants could not receive the land of Canaan for 400 years—until the sin of the Canaanites had come to its full fruition ([Gen 15:13-16](ref:GEN.15.13-16)). Even in Egypt, God’s promises were at work, and the *descendants* of aged Abraham and barren Sarah *multiplied... greatly* as God had said ([Gen 15:5](ref:GEN.15.5)), because God blessed them ([Ps 105:24](ref:PSA.105.24)).",
+          "refs": [
+            "EXO.1.6-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 1:8-10",
+          "body": "From about 1650 until about 1550 BC, the northern part of Egypt, where the Israelites lived, was ruled by Semitic invaders that the Egyptians called “shepherd kings,” or Hyksos. Many scholars believe that these kings were sympathetic to the Israelites and that the Israelites may even have been allied with them. It is easy to imagine that, when these invaders were finally expelled about 1540 BC, the new rulers (Egypt’s 18th Dynasty) were very suspicious of any Semites, including the Israelites, who remained in the country.",
+          "refs": [
+            "EXO.1.8-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 1:20-21",
+          "body": "*he gave them families:* For most of history, children have had the worthy goal of growing up to raise a family. God graciously granted the universal wish of these women who served him courageously and faithfully.",
+          "refs": [
+            "EXO.1.20-21"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EXO",
+  "chapter": 1
+}

@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.92",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.92"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.40"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 92"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 92",
+      "summary": "Thanksgiving and praise open this psalm. The Lord—the Most High—is faithful and just in discerning between the godly and the wicked. The godly will enjoy a glorious, vigorous future, while the wicked will perish.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Psalms 92:1-15",
+          "body": "Thanksgiving and praise open this psalm. The Lord—the Most High—is faithful and just in discerning between the godly and the wicked. The godly will enjoy a glorious, vigorous future, while the wicked will perish. The wise see and understand the Lord’s works as they reveal his justice ([92:6-7](ref:PSA.92.6-7), [11](ref:PSA.92.11), [15](ref:PSA.92.15)). The wicked, like grass, are quickly destroyed ([92:7-10](ref:PSA.92.7-10)).",
+          "refs": [
+            "PSA.92.1-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 92:1-3",
+          "body": "The psalmist offers praise and thanksgiving for God’s unfailing love and faithfulness.",
+          "refs": [
+            "PSA.92.1-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 92:4-7",
+          "body": "Fools perish because they do not understand the Lord’s marvelous works and eternal plans.",
+          "refs": [
+            "PSA.92.4-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 92:4-5",
+          "body": "The Lord acts and the psalmist responds in praise ([92:4](ref:PSA.92.4)). God’s actions spring from his thoughts ([92:5](ref:PSA.92.5)).",
+          "refs": [
+            "PSA.92.4-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 92:5-6",
+          "body": "The Lord’s *thoughts* do not make sense to the *simpleton* or the *fool*, the immoral person who desires no wisdom ([Prov 1:22](ref:PRO.1.22); [10:23](ref:PRO.10.23)).",
+          "refs": [
+            "PSA.92.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 92:8-10",
+          "body": "The glory of the Lord provides the reason for the poet’s renewed strength and glory, and for the imminent defeat of the enemy.",
+          "refs": [
+            "PSA.92.8-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 92:11-15",
+          "body": "The psalmist understands the Lord’s mighty acts. He shares in the glory of the wise of heart.",
+          "refs": [
+            "PSA.92.11-15"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 92
+}

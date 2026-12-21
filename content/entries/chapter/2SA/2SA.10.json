@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "chapter:2SA.10",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2SA.10"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2SA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.31"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.4"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Samuel 10"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Samuel 10",
+      "summary": "Following the interlude of ch 9, the narrative returns to David’s military feats. The Ammonites were likely the dominant political power in Transjordan (the area east of the Jordan) during Saul’s reign and the early years of David’s reign.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 10:1-19",
+          "body": "Following the interlude of ch [9](ref:2SA.9.1-13), the narrative returns to David’s military feats. The Ammonites were likely the dominant political power in Transjordan (the area east of the Jordan) during Saul’s reign and the early years of David’s reign.",
+          "refs": [
+            "2SA.10.1-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 10:1-5",
+          "body": "The king of Ammon insulted David’s ambassadors, which led to two battles between Israel and Ammon ([10:6–12:31](ref:2SA.10.6-12.31)).",
+          "refs": [
+            "2SA.10.1-5"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2SA",
+  "chapter": 10
+}

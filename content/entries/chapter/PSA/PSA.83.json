@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.83",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.83"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.36"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.4"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 83"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 83",
+      "summary": "This community lament asks God for rescue and victory. The terse poetry suggests difficult times. A powerful coalition desires to destroy Israel (83:1-4) and allies itself against God (83:5-8).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Psalms 83:1-18",
+          "body": "This community lament asks God for rescue and victory. The terse poetry suggests difficult times. A powerful coalition desires to destroy Israel ([83:1-4](ref:PSA.83.1-4)) and allies itself against God ([83:5-8](ref:PSA.83.5-8)). Recalling the fate of others who came against Israel ([83:9-12](ref:PSA.83.9-12)), the psalmist prays that the same will happen to these enemies ([83:13-16](ref:PSA.83.13-16)) so that God will receive honor among them ([83:17-18](ref:PSA.83.17-18)). It is unclear whether this psalm arose out of a specific historical instance of opposition by these nations, or if it is a poetic collage of nations representing Israel’s enemies.",
+          "refs": [
+            "PSA.83.1-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 83:1-4",
+          "body": "The enemy has successfully intimidated God’s people, so the poet prays that the Lord will hear and act.",
+          "refs": [
+            "PSA.83.1-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 83:5-8",
+          "body": "*signed a treaty:* The *allies* agreed to fight against God and his people. The nations that are named in the alliance were situated around Israel and Judah.",
+          "refs": [
+            "PSA.83.5-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 83:6-7",
+          "body": "The *Edomites*, descendants of Esau, were located to the southeast of Judah (see [Gen 25:30](ref:GEN.25.30); [32:3](ref:GEN.32.3); [36:1-8](ref:GEN.36.1-8)).\n*Ishmaelites* were desert-dwelling descendants of Hagar.\n*Moabites* and *Ammonites* descended from Lot; both were located to the east of Israel and Judah.\nThe *Hagrites* were possibly located north of the Ammonites ([1 Chr 5:10](ref:1CH.5.10)).",
+          "refs": [
+            "PSA.83.6-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 83:9-18",
+          "body": "The psalmist prays that God will miraculously destroy the new coalition as he did three other enemies; doing so would bring him glory.",
+          "refs": [
+            "PSA.83.9-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 83:9-11",
+          "body": "The *Midianites*, ruled by *Zebah* and *Zalmunna* and led by *Oreb and Zeeb*, were Israel’s enemy in the days of Gideon ([Judg 7:1–8:5](ref:JDG.7.1-8.5)). Barak’s coalition defeated *Sisera and Jabin* ([Judg 4](ref:JDG.4.1-24)).",
+          "refs": [
+            "PSA.83.9-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 83:14-15",
+          "body": "*fire... fierce storm... tempest:* These are images of God’s manifestation in judgment (see [Isa 29:6](ref:ISA.29.6)).",
+          "refs": [
+            "PSA.83.14-15"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 83
+}

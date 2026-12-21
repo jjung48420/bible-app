@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "id": "chapter:JER.17",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.17"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JER"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.27"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.27"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.47"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.73"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Jeremiah 17"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jeremiah 17",
+      "summary": "The families of Judah were committed to Baal worship; once again, the Lord listed the sins that justified their judgment.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 17:1-4",
+          "body": "The families of Judah were committed to Baal worship; once again, the Lord listed the sins that justified their judgment.",
+          "refs": [
+            "JER.17.1-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 17:5-10",
+          "body": "This meditation on the folly of trusting in humans is contrasted with the wisdom of trusting in the Lord.",
+          "refs": [
+            "JER.17.5-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 17:7-8",
+          "body": "*Those who trust in the* Lord, like *trees planted along a riverbank*, will have abundant resources and be well prepared to meet the vicissitudes of life.\n*Water* represents the law of the Lord (cp. [Ps 1](ref:PSA.1.1-6); [Ezek 47:1-12](ref:EZK.47.1-12); [Rev 2:1-2](ref:REV.2.1-2)).",
+          "refs": [
+            "JER.17.7-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 17:9-10",
+          "body": "By nature, the *human heart* is *deceitful* and *desperately wicked*. Only the Lord *really knows how bad it is*.",
+          "refs": [
+            "JER.17.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 17:11-18",
+          "body": "Jeremiah affirmed that he had learned this lesson and did indeed trust in the Lord.",
+          "refs": [
+            "JER.17.11-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 17:11-13",
+          "body": "Jeremiah commended the Lord’s faithfulness to his people, in contrast to the fate awaiting those who turned away from the Lord.",
+          "refs": [
+            "JER.17.11-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 17:14-18",
+          "body": "Jeremiah asked that since he had been faithful to the Lord, the Lord would rescue him from his persecutors and give him healing, salvation, and vindication.",
+          "refs": [
+            "JER.17.14-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 17:19-27",
+          "body": "Motivated by greed, the people of *Jerusalem* were violating the sanctity of the *Sabbath day* (see [Exod 20:8-11](ref:EXO.20.8-11); [Deut 5:12-15](ref:DEU.5.12-15)). If they observed the Sabbath, they would lose income from trade. The Lord spelled out the reasons why they should keep the Sabbath *holy*.",
+          "refs": [
+            "JER.17.19-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 17:19-20",
+          "body": "The Lord instructed Jeremiah to go from gate to gate where business was transacted and confront the offenders face to face, beginning with *the king*.",
+          "refs": [
+            "JER.17.19-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 17:21-22",
+          "body": "Trading on *the Sabbath* was wrong and had to be stopped. The Sabbath was not a time to buy and sell, but was established in the Sinai covenant as *a holy day* ([Exod 29:8-11](ref:EXO.29.8-11); [31:12-17](ref:EXO.31.12-17)) when the people of Israel were to rest and honor the Lord.",
+          "refs": [
+            "JER.17.21-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 17:24-25",
+          "body": "The Lord was willing to give the people a chance to change their ways. By choosing to *obey* God, the people could enjoy unending peace and the continuation of the kingdom and the city of *Jerusalem*.\nThe promise of *chariots* and *horses* represented the Lord’s blessing.",
+          "refs": [
+            "JER.17.24-25"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JER",
+  "chapter": 17
+}

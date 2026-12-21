@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "id": "chapter:EZK.5",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EZK.5"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EZK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.6"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Ezekiel 5"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Ezekiel 5",
+      "summary": "The prophet was required to perform two further sign acts. First, he used a sharp sword... as a razor to shave his head and beard, tangibly demonstrating the destruction described in ch 4 (cp.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Ezekiel 4:1–7:27",
+          "body": "These chapters focus on words and actions that proclaimed doom to the city of Jerusalem (chs [4–5](ref:EZK.4.1-5.17)) and to the surrounding land of Judah (chs [6–7](ref:EZK.6.1-7.27)).",
+          "refs": [
+            "EZK.4.1-7.27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 5:1-4",
+          "body": "The prophet was required to perform two further sign acts. First, he used *a sharp sword... as a razor* to *shave* his *head and beard*, tangibly demonstrating the destruction described in ch [4](ref:EZK.4.1-17) (cp. [Isa 7:20](ref:ISA.7.20)). Shaving off a man’s hair implied the loss of his manhood and was a gesture of dishonor (see [2 Sam 10:4-5](ref:2SA.10.4-5)). Second, Ezekiel weighed *the hair* he had shaved off *into three equal parts* to show that God’s measured judgment would take three different forms.",
+          "refs": [
+            "EZK.5.1-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 5:3-4",
+          "body": "Ezekiel was to tie *just a bit of the hair* in his *robe* to show that a *remnant* would be safe, but even *some* of them would die in *the fire* of exile. Few would survive the multiple catastrophes about to befall God’s people.",
+          "refs": [
+            "EZK.5.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 5:5-6",
+          "body": "The reason for God’s judgment on his people is made abundantly clear: Israel had broken its covenant relationship with God.",
+          "refs": [
+            "EZK.5.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 5:7-13",
+          "body": "The covenant between God and his people underlies Ezekiel’s messages. In stating the charges against his fellow Israelites, Ezekiel explicitly draws from the language of the covenant that was made on Mount Sinai and renewed in Deuteronomy. Israel’s refusal *to obey* God’s *decrees and regulations*, especially in their worship of *detestable idols* that *defiled* the Lord’s *Temple*, contravened God’s requirements (cp. [Lev 26:1-2](ref:LEV.26.1-2), [14-15](ref:LEV.26.14-15)). Consequently, the curses for disobeying the Lord ([Lev 26:16-43](ref:LEV.26.16-43); [Deut 28:15-68](ref:DEU.28.15-68)) would now come into effect.",
+          "refs": [
+            "EZK.5.7-13"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EZK",
+  "chapter": 5
+}

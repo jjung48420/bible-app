@@ -1,0 +1,154 @@
+{
+  "schema": 1,
+  "id": "person:satan",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOB.1.6-2.7",
+    "NUM.22.22",
+    "NUM.22.32",
+    "1CH.21.1",
+    "ZEC.3.1-4",
+    "MAT.4.1-10",
+    "MAT.12.24",
+    "MAT.13.19",
+    "MAT.13.38-39",
+    "MAT.16.23",
+    "MRK.1.13",
+    "MRK.4.15",
+    "LUK.4.6",
+    "LUK.10.17-20",
+    "LUK.11.15",
+    "LUK.22.3",
+    "LUK.22.31",
+    "JHN.8.44",
+    "JHN.12.31",
+    "JHN.13.2",
+    "JHN.13.27",
+    "JHN.16.11",
+    "ACT.13.9-10",
+    "ACT.26.17-18",
+    "ROM.16.20",
+    "1CO.7.5",
+    "2CO.2.10-11",
+    "2CO.4.4",
+    "2CO.6.15",
+    "2CO.11.13-15",
+    "1TH.3.5",
+    "2TH.2.2-12",
+    "HEB.2.14",
+    "JAS.4.7",
+    "1PE.5.8",
+    "1JN.2.13-14",
+    "1JN.3.12",
+    "1JN.5.18",
+    "REV.12.3",
+    "REV.12.9",
+    "REV.20.2",
+    "REV.20.10"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:JOB.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ZEC.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.16"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Satan"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Satan",
+      "summary": "The book of Job includes “the satan” among the heavenly court (Job 1:6; 2:1). The Hebrew word satan refers to an adversary or an accuser in court (see Job 1–2; Zech 3:1). , Num 22:22, 32, where the term satan is often translated “block”; see also 1 Kgs 22:19-23).",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "The book of Job includes “the satan” among the heavenly court ([Job 1:6](ref:JOB.1.6); [2:1](ref:JOB.2.1)). The Hebrew word *satan* refers to an adversary or an accuser in court (see [Job 1–2](ref:JOB.1.1-2.13); [Zech 3:1](ref:ZEC.3.1)). God sometimes appoints angels as adversaries for righteous judgment and opposition to evildoers (e.g., [Num 22:22](ref:NUM.22.22), [32](ref:NUM.22.32), where the term *satan* is often translated “block”; see also [1 Kgs 22:19-23](ref:1KI.22.19-23)). The Old Testament hints at the accuser’s demonic character, but it was between the times of the Old Testament and the New Testament that Satan became identified with the serpent in Eden (see Wisdom of Solomon 2:24). The New Testament refers to the chief demon as “(the) Satan” ([Rev 20:2](ref:REV.20.2)), along with numerous other names such as the devil ([Matt 4:1-11](ref:MAT.4.1-11)), the tempter ([1 Thes 3:5](ref:1TH.3.5)), Beelzeboul, the ruler of demons (see textual notes at [Matt 12:24](ref:MAT.12.24); [Luke 11:15](ref:LUK.11.15)), the evil one ([Matt 13:19](ref:MAT.13.19), [38](ref:MAT.13.38); [1 Jn 2:13-14](ref:1JN.2.13-14); [3:12](ref:1JN.3.12); [5:18](ref:1JN.5.18)), Beliar (see textual note at [2 Cor 6:15](ref:2CO.6.15)), the deceiver ([Rev 12:9](ref:REV.12.9)), the great seven-headed dragon and serpent of old ([Rev 12:3](ref:REV.12.3), [9](ref:REV.12.9); [20:2](ref:REV.20.2)), a murderer, and the father of lies ([John 8:44](ref:JHN.8.44)).\n\nSatan incited David’s census ([1 Chr 21:1](ref:1CH.21.1); cp. [2 Sam 24:1](ref:2SA.24.1)), tempted and betrayed Jesus ([Mark 1:12-13](ref:MRK.1.12-13); [John 13:27](ref:JHN.13.27)), desired to test Peter as he had tested Job ([Luke 22:31](ref:LUK.22.31)), enslaved sinners ([Acts 26:17-18](ref:ACT.26.17-18)), and deceitfully opposed God’s people ([1 Cor 7:5](ref:1CO.7.5); [2 Cor 11:14](ref:2CO.11.14)). The adversary of God’s people will be overcome in the end, when God defeats and imprisons him ([Rev 12:9](ref:REV.12.9); [20:2](ref:REV.20.2), [10](ref:REV.20.10)).",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "NUM.22.22"
+        },
+        {
+          "ref": "NUM.22.32"
+        },
+        {
+          "ref": "1CH.21.1"
+        },
+        {
+          "ref": "JOB.1.6-2.7"
+        },
+        {
+          "ref": "ZEC.3.1-4"
+        },
+        {
+          "ref": "MAT.4.1-10"
+        },
+        {
+          "ref": "MAT.12.24"
+        },
+        {
+          "ref": "MAT.13.19"
+        },
+        {
+          "ref": "MAT.13.38-39"
+        },
+        {
+          "ref": "MAT.16.23"
+        },
+        {
+          "ref": "MRK.1.13"
+        },
+        {
+          "ref": "MRK.4.15"
+        }
+      ]
+    }
+  },
+  "order": 71,
+  "book": "JOB"
+}

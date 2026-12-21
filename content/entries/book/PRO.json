@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "id": "book:PRO",
+  "type": "book_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PRO.1-31"
+  ],
+  "tags": [
+    "old-testament"
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "BookIntroSummaries & BookIntros — Proverbs"
+    },
+    {
+      "source": "tyndale-osn-ko",
+      "locator": "PRO"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed",
+      "needs_translation_review"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Proverbs",
+      "summary": "Each day, life confronts us with many decisions. The book of Proverbs is a compass that helps us navigate the murky waters of life. It provides wisdom, instructions for living, and guidance for achieving strong character. Proverbs tells us how to succeed in any situation by remaining calm-headed in a crisis, patient when pressed, gentle when challenged, and firm when confronted with temptation.",
+      "facts": [
+        {
+          "key": "testament",
+          "label": "Testament",
+          "value": "Old Testament"
+        },
+        {
+          "key": "purpose",
+          "label": "Purpose",
+          "value": "To offer practical wisdom for making decisions and ordering life"
+        },
+        {
+          "key": "author",
+          "label": "Author",
+          "value": "Various; many are attributed to Solomon"
+        },
+        {
+          "key": "date",
+          "label": "Date",
+          "value": "Written and compiled over the course of several centuries, beginning during Solomon’s reign (971–931 BC) and continuing until at least the reign of Hezekiah (728–686 BC)"
+        },
+        {
+          "key": "setting",
+          "label": "Setting",
+          "value": "Part is directed to a young man; other parts hint at diverse settings",
+          "basis": "historical"
+        }
+      ],
+      "sections": [
+        {
+          "kind": "overview",
+          "body": "Each day, life confronts us with many decisions. The book of Proverbs is a compass that helps us navigate the murky waters of life. It provides wisdom, instructions for living, and guidance for achieving strong character. Proverbs tells us how to succeed in any situation by remaining calm-headed in a crisis, patient when pressed, gentle when challenged, and firm when confronted with temptation. Above all, Proverbs shows us that the source of all wisdom is a right relationship with God."
+        },
+        {
+          "kind": "setting",
+          "heading": "Setting",
+          "body": "Proverbs is a collection of sayings from various times and social contexts. Many individual proverbs find their primary setting in the royal court, addressing matters such as how to act in front of a king. Some proverbs have a family setting and best fit an agricultural context. Others pertain to the world of commerce, trade, and business. Much of Proverbs is directed toward a young man who seems to be at the age of beginning a profession. Proverbs offers wisdom and guidance for success in all the spheres of life that a person in ancient Israel might face. Yet it is also timeless, with significant application to readers today.",
+          "basis": "historical"
+        },
+        {
+          "kind": "summary",
+          "heading": "Summary",
+          "body": "Proverbs is ancient Israel’s anthology of wise sayings, advice, instructions, and warnings. The book has two major sections: It begins with talks that a father gives to his son ([chs 1–9](ref:PRO.1.1-9.18)). These are followed by collections of wise sayings ([chs 10–31](ref:PRO.10.1-31.31)) from a variety of authors on a wide range of topics; most frequently mentioned are wealth and poverty, planning, laziness, prostitutes, hard work, relationships, pride, and humility."
+        },
+        {
+          "kind": "notes",
+          "heading": "Genre and Style",
+          "body": "Wise Sayings. In the ancient Near East, wise sayings were collected into anthologies for people to consult for guidance on a correct course of action. In Israel, as in neighboring nations, the purpose of these collections was to educate the young and give them direction for living well. Evidence suggests that Babylonian and Egyptian wisdom collections were incorporated in the curriculum of schools.\n\nA proverb expresses an insight, observation, or piece of advice that has been popularly accepted as general truth. Often, uttering the right proverb at the appropriate time is all it takes to resolve a discussion.\n\nHebrew Poetry. Proverbs is also poetry. Its compact language holds a lot of content in few words. It is literature that rewards reflective time and meditation on its rich nuances. Many proverbs teach through poetic imagery. For example, laziness is discouraged through the use of a comparison with common irritants:\n\nLazy people irritate their employers,\n\nlike vinegar to the teeth or smoke in the eyes ([10:26](ref:PRO.10.26)).\n\nOne important characteristic of Hebrew poetry is parallelism. Many proverbs use synonymous parallelism—the second part continues and sharpens the thought of the first part:\n\nThe king is pleased with words from righteous lips;\n\nhe loves those who speak honestly ([16:13](ref:PRO.16.13)).\n\nOther proverbs are antithetical, meaning that the first and second parts are opposites:\n\nA wise woman builds her home,\n\nbut a foolish woman tears it down with her own hands ([14:1](ref:PRO.14.1)).\n\nStill other proverbs make comparisons:\n\nBetter to have little, with fear for the Lord,\n\nthan to have great treasure and inner turmoil ([15:16](ref:PRO.15.16)).\n\nAwareness of these elements of Hebrew poetry enhances one’s ability to understand and interpret the proverbs."
+        },
+        {
+          "kind": "authorship",
+          "heading": "Authorship",
+          "body": "Proverbs was begun by Solomon ([1:1](ref:PRO.1.1)), a wise king ([1 Kgs 3:5-15](ref:1KI.3.5-15)) who collected wise sayings and composed his own ([1 Kgs 4:29-32](ref:1KI.4.29-32)). Material written or edited by later teachers was then added. For example, two hundred years after Solomon, “the advisers of King Hezekiah of Judah” collected additional proverbs of Solomon and added them to the anthology ([Prov 25:1](ref:PRO.25.1)). Other composers or editors mentioned in Proverbs include Agur ([30:1](ref:PRO.30.1)), Lemuel ([31:1](ref:PRO.31.1)), and “the wise” ([22:17](ref:PRO.22.17); [24:23](ref:PRO.24.23)).\n\nSome of the sayings are influenced by neighboring nations, such as the “thirty sayings” of the wise ([22:17–24:22](ref:PRO.22.17-24.22)), which appear to have borrowed heavily from an Egyptian writing called The Instruction of Amenemope (around 1100 BC). Proverbs was edited to its final form several hundred years after Solomon’s time."
+        },
+        {
+          "kind": "notes",
+          "heading": "Readers",
+          "body": "[Proverbs 1:8–9:18](ref:PRO.1.8-9.18) contains a series of discourses from a father to a son. There is some debate as to whether this was a biological son or an apprentice since the recipient of the Egyptian Instruction of Amenemope was an apprentice. However, the presence of the “mother” in Proverbs (e.g., [1:8](ref:PRO.1.8)) suggests a biological son.\n\nMuch of the material is more appropriate for young males than for women (such as warnings to avoid immoral women), yet Proverbs has a much broader audience than just young men. Its purpose is to teach wisdom to people ([1:2](ref:PRO.1.2)), both to the simple ([1:4](ref:PRO.1.4)) and to the wise ([1:5](ref:PRO.1.5)). Proverbs is addressed to everyone—but not everyone will receive it ([1:7](ref:PRO.1.7))."
+        },
+        {
+          "kind": "message",
+          "heading": "Meaning and Message",
+          "body": "Proverbs is a book of practical wisdom for life. It often takes the form of a father teaching his son. As the son walks the path of life, he will come to crossroads where he must make decisions about which way to go.\n\nThe book of Proverbs helps us to make right choices today. It teaches that there are rewards for wise behavior and punishments for foolish behavior. But while these rewards motivate us to heed instruction, they are not universal promises. Proverbs offers principles that are generally true, but these principles do not always guarantee a favorable outcome. For example, a person who works hard and has integrity is likely to have more material resources than a lazy and shiftless person. However, a lazy person might inherit wealth, and a hard worker might lose wealth when exploited by a corrupt government official. (This disjunction between righteousness and material reward is a major theme of Job and Ecclesiastes.)\n\nThe advice of Proverbs sometimes seems to contradict itself, but wisdom and careful reading reveal the circumstances to which each piece of advice applies. Should we answer a fool’s arguments? Or should we be silent when we realize that we are arguing with a fool ([26:4-5](ref:PRO.26.4-5))? It depends. We find the same thing with English aphorisms. On some occasions “Look before you leap” applies; other times we are reminded that “He who hesitates is lost.” Contradictory sayings might both be true in different situations. The truly wise person knows when to apply a particular proverb and when not to.\n\nThe wisdom of Proverbs is practical, but the sayings contain much more than good advice. Real wisdom is based on a reverent, faith-filled relationship with God, who is the true source of all wisdom. This message is expressed in [1:7](ref:PRO.1.7): “Fear of the Lord is the foundation of true knowledge.” Proverbs invokes a fundamental spiritual choice, because there is no true wisdom apart from a living relationship with God.",
+          "basis": "interpretation"
+        }
+      ]
+    },
+    "ko": {
+      "origin": "source_translation",
+      "translatedFrom": "en",
+      "title": "잠언",
+      "summary": "삶은 날마다 수많은 결정을 우리 앞에 놓는다. 잠언은 그 흐릿한 물길을 헤쳐 가도록 돕는 나침반이다. 잠언은 지혜와 삶의 지침과 굳건한 인격에 이르는 길을 준다. 위기에서 냉정을 지키고, 눌릴 때 참으며, 도전받을 때 부드럽고, 유혹 앞에서 단호함으로써 어떤 형편에서도 잘 서는 법을 일러 준다. 무엇보다 잠언은 모든 지혜의 근원이 하나님과의 바른 관계임을 보여 준다.",
+      "facts": [
+        {
+          "key": "testament",
+          "label": "구분",
+          "value": "구약"
+        },
+        {
+          "key": "purpose",
+          "label": "목적",
+          "value": "결정을 내리고 삶을 정돈하는 데 필요한 실제적 지혜를 주려는 것"
+        },
+        {
+          "key": "author",
+          "label": "저자",
+          "value": "여럿. 다수가 솔로몬의 것으로 전해진다"
+        },
+        {
+          "key": "date",
+          "label": "기록 연대",
+          "value": "솔로몬의 치세(주전 971~931년)에 시작하여 적어도 히스기야의 치세(주전 728~686년)까지, 여러 세기에 걸쳐 기록되고 엮임"
+        },
+        {
+          "key": "setting",
+          "label": "배경",
+          "value": "일부는 젊은이를 향해 말하며, 다른 부분은 다양한 정황을 내비친다",
+          "basis": "historical"
+        }
+      ],
+      "sections": []
+    }
+  },
+  "book": "PRO"
+}

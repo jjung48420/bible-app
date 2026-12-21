@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:EXO.12",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EXO.12"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EXO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NEH.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EST.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1PE.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.17"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Exodus 12"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Exodus 12",
+      "summary": "The Lord gave Moses instructions for the Passover meal and the Festival of Unleavened Bread (12:14-20), and Moses and the people observed the first Passover (12:21-30).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Exodus 12:1-30",
+          "body": "The Lord gave Moses instructions for the Passover meal and the Festival of Unleavened Bread ([12:14-20](ref:EXO.12.14-20)), and Moses and the people observed the first Passover ([12:21-30](ref:EXO.12.21-30)).",
+          "refs": [
+            "EXO.12.1-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 12:26-27",
+          "body": "In the future, the *Passover* celebration would be a memorial reminding future generations of Israelites of God’s grace in providing them a way of escape from death. For more than 3,000 years the Jewish people have celebrated this great formative event in their history.",
+          "refs": [
+            "EXO.12.26-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 12:28-30",
+          "body": "The predicted plague was fulfilled. Just as death exempts no one, so no one in Egypt, from *Pharaoh* to the lowest *prisoner*, escaped the effects of Pharaoh’s pride.",
+          "refs": [
+            "EXO.12.28-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 12:31-42",
+          "body": "The Lord delivered on his promises and rescued Israel, bringing them out of Egypt.",
+          "refs": [
+            "EXO.12.31-42"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 12:31-33",
+          "body": "The same Pharaoh who had said that Moses would never again see his face and live (see [10:28](ref:EXO.10.28)) now asked for Moses to come and see him. Just as God had predicted, Pharaoh then ordered the Israelites to leave his land. He implicitly recognized the Lord’s power as he asked Moses to *bless* him. He never formally admitted that the Lord is God and that he, Pharaoh, was not.",
+          "refs": [
+            "EXO.12.31-33"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 12:43-50",
+          "body": "These additional instructions for the observance of Passover relate primarily to *outsiders* ([12:43](ref:EXO.12.43)) and *foreigners* ([12:48](ref:EXO.12.48)). Perhaps the presence of the non-Israelite rabble ([12:38](ref:EXO.12.38)) in the community prompted these instructions. The key factor was whether or not the person was willing to become fully identified with Israel and with the Lord by submitting to circumcision.",
+          "refs": [
+            "EXO.12.43-50"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EXO",
+  "chapter": 12
+}

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "chapter:EST.6",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EST.6"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EST"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Esther 6"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Esther 6",
+      "summary": "Just as the king was pondering what to do to honor Mordecai, Haman arrived to seek Mordecai’s death. With great irony, the narrator recounts the king’s consulting with him about how to reward Mordecai.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Esther 6:4-6",
+          "body": "Just as the king was pondering what to do to honor Mordecai, *Haman* arrived to seek Mordecai’s death. With great irony, the narrator recounts the king’s consulting with him about how to reward Mordecai.",
+          "refs": [
+            "EST.6.4-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Esther 6:7-9",
+          "body": "Haman delighted in public acclaim and recognition. He wanted to be honored as the king, to wear kingly attire, and to ride the king’s horse; in other words, he wanted to be king for a day.\nHaman thought another *one of the king’s most noble officials* would honor him through the streets of Susa. Instead, Haman himself would fill that role for Mordecai ([6:10](ref:EST.6.10)).",
+          "refs": [
+            "EST.6.7-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Esther 6:10-12",
+          "body": "*do just as you have said for Mordecai the Jew:* With utter shock at this complete reversal, Haman could do nothing but obey the king’s command, right down to the last detail.",
+          "refs": [
+            "EST.6.10-12"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EST",
+  "chapter": 6
+}

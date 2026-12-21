@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "id": "chapter:2KI.4",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2KI.4"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2KI"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.11"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Kings 4"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Kings 4",
+      "summary": "Elisha was absent during the miracle so the woman and her son would recognize that the provision was by the Lord’s power.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Kings 4:5-6",
+          "body": "Elisha was absent during the miracle so the woman and her son would recognize that the provision was by the Lord’s power.",
+          "refs": [
+            "2KI.4.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 4:8-37",
+          "body": "Elisha’s dealings with the *woman* from *Shunem* are presented in two parallel sections ([4:8-20](ref:2KI.4.8-20), [21-37](ref:2KI.4.21-37)). *Shunem* was a border town in the tribal allotment to Issachar ([Josh 19:18](ref:JOS.19.18)).",
+          "refs": [
+            "2KI.4.8-37"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 4:9-10",
+          "body": "Because the Shunemite woman recognized that Elisha was a true prophet—*a holy man of God*—she wished to provide hospitality for him during his frequent travels (see [Isa 58:7](ref:ISA.58.7); [Heb 13:2](ref:HEB.13.2); [3 Jn 1:5](ref:3JN.1.5)).\n*A small room... on the roof*, reached by an outside stairway, assured privacy for both Elisha and his hosts.",
+          "refs": [
+            "2KI.4.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 4:11-14",
+          "body": "*Elisha* wanted to return some favor to his host.\n*his servant Gehazi:* Gehazi served as an apprentice, as Elisha had served with Elijah ([1 Kgs 19:21](ref:1KI.19.21)). It would not be unusual for a prophet to consult with his attendant.",
+          "refs": [
+            "2KI.4.11-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 4:15-16",
+          "body": "Cp. similar promises and responses at [Gen 18:9-15](ref:GEN.18.9-15); [Luke 1:6-20](ref:LUK.1.6-20).",
+          "refs": [
+            "2KI.4.15-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 4:18-20",
+          "body": "*“My head hurts!”* The boy probably suffered a brain aneurysm. The woman’s faith and character were put to the test with the sudden death of her son *on her lap.*",
+          "refs": [
+            "2KI.4.18-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 4:24-26",
+          "body": "*Mount Carmel* lay about twenty miles northwest of Shunem. The length of the trip and the woman’s obvious haste aroused Elisha’s suspicion that some tragedy concerning the *child* had occurred.\n*“everything is fine”:* The woman brushed off Gehazi’s inquiries; she was resolved to deal with no one but Elisha.",
+          "refs": [
+            "2KI.4.24-26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 4:34-35",
+          "body": "*lay down on the child’s body:* Elisha’s actions and faith in the Lord were similar to Elijah’s ([1 Kgs 17:17-24](ref:1KI.17.17-24)).",
+          "refs": [
+            "2KI.4.34-35"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 4:36-37",
+          "body": "Again, *Gehazi* summoned the woman ([4:12](ref:2KI.4.12), [15](ref:2KI.4.15)), and again, she *fell at* Elisha’s *feet* ([4:27](ref:2KI.4.27)), this time *overwhelmed with gratitude* rather than anguish.",
+          "refs": [
+            "2KI.4.36-37"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 4:39-41",
+          "body": "The men immediately recognized that the young man’s *wild gourds* were *poisonous*; they did not want to be poisoned or to waste the stew during a famine, so they turned to Elisha for help. The *flour* was a tangible symbol of God’s miraculous provision of food.",
+          "refs": [
+            "2KI.4.39-41"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 4:42-44",
+          "body": "*grain... loaves of barley... first grain:* This offering was similar to the first of the crops that were normally presented to God ([Lev 23:20](ref:LEV.23.20)) and to the priests ([Deut 18:4-5](ref:DEU.18.4-5)) as their portion. Because of the famine, Elisha shared the offering with all the *people*.\nElisha’s feeding *a hundred people* with *a sack of fresh grain and twenty loaves of barley bread* anticipated the miraculous ministry of Jesus ([Matt 14:15-21](ref:MAT.14.15-21); [15:32-38](ref:MAT.15.32-38)). Nothing is impossible for God ([Matt 19:26](ref:MAT.19.26); [Luke 1:37](ref:LUK.1.37); [18:27](ref:LUK.18.27)).",
+          "refs": [
+            "2KI.4.42-44"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2KI",
+  "chapter": 4
+}

@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "id": "concept:endurance",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "HEB.6.12",
+    "ROM.5.3-4",
+    "1CO.4.12",
+    "2TH.1.4",
+    "HEB.12.1-10",
+    "JAS.1.2-4",
+    "JAS.5.11",
+    "1PE.2.20"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:HEB.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2TH.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HEB.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JAS.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JAS.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1PE.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Endurance"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Endurance",
+      "summary": "As Jesus was approaching his suffering and death, he informed his followers that they, too, would experience immense hardship (see Matt 24:9). In that context, he underlines the role of endurance: “The one who endures to the end will be saved” (Matt 24:13).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "As Jesus was approaching his suffering and death, he informed his followers that they, too, would experience immense hardship (see [Matt 24:9](ref:MAT.24.9)). In that context, he underlines the role of endurance: “The one who endures to the end will be saved” ([Matt 24:13](ref:MAT.24.13)). Sure enough, many of the writings of the New Testament were directed toward believers who were experiencing suffering for their faith in Christ (see, e.g., [2 Thes 1:4](ref:2TH.1.4); [1 Pet 4:12-19](ref:1PE.4.12-19)). These believers needed encouragement in order to persevere in the face of hardship while maintaining their commitment to Christ and their witness to others (see [2 Tim 4:5](ref:2TI.4.5); [1 Pet 4:1](ref:1PE.4.1)). Through endurance, believers experience growth in their character and develop spiritual maturity ([Rom 5:3-4](ref:ROM.5.3-4); [Jas 1:2-4](ref:JAS.1.2-4)).\n\nThe book of Hebrews was written to a group of believers who had experienced a number of difficulties in the past including harassment, loss of property, and imprisonment ([Heb 10:32-34](ref:HEB.10.32-34)). At the time of writing, they were experiencing similar circumstances. Thus they needed to “hold firmly” to what they believed “without wavering” ([4:14](ref:HEB.4.14); [10:23](ref:HEB.10.23)) and to endure while anticipating the fulfillment of God’s promises ([6:12](ref:HEB.6.12); [10:36](ref:HEB.10.36)). Like runners in a race, they needed to stay on the path of obedience ([12:1](ref:HEB.12.1)). And like true children of a loving father, they were to receive the Lord’s discipline in order to grow in holiness ([12:5-13](ref:HEB.12.5-13)).\n\nAll believers can look to the great examples of endurance in Scripture, including Job and the prophets ([Heb 11:35-40](ref:HEB.11.35-40); [Jas 5:10-11](ref:JAS.5.10-11)). Christ, our ultimate model of endurance, “endured the cross,” knowing the “joy awaiting him” ([12:1-3](ref:HEB.12.1-3)). Our endurance is fueled by that same hope for the future.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "ROM.5.3-4"
+        },
+        {
+          "ref": "1CO.4.12"
+        },
+        {
+          "ref": "2TH.1.4"
+        },
+        {
+          "ref": "HEB.6.12"
+        },
+        {
+          "ref": "HEB.12.1-10"
+        },
+        {
+          "ref": "JAS.1.2-4"
+        },
+        {
+          "ref": "JAS.5.11"
+        },
+        {
+          "ref": "1PE.2.20"
+        }
+      ]
+    }
+  },
+  "order": 1283,
+  "book": "HEB"
+}

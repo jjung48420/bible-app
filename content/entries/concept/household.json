@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "id": "concept:household",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1TI.2.8-15",
+    "EPH.5.21-6.9",
+    "COL.3.18-4.1",
+    "1TI.3.5",
+    "1TI.3.12",
+    "1TI.3.15",
+    "1TI.5.1-2",
+    "1TI.5.8",
+    "1TI.6.1-2",
+    "TIT.2.1-3.8",
+    "1PE.2.13-3.7",
+    "1PE.4.17",
+    "1PE.5.1-5"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:1TI.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EPH.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:COL.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1TI.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1TI.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1TI.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:TIT.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1PE.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Household"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Household",
+      "summary": "The household was the basic unit of Greco-Roman society; it was believed that the stability of the state rested upon the stability of the household. Roles and responsibilities were well defined and deeply ingrained. The central concern was to maintain the “natural” ordering of authority and subordination, the violation of which would lead to degradation and corruption.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The household was the basic unit of Greco-Roman society; it was believed that the stability of the state rested upon the stability of the household. Roles and responsibilities were well defined and deeply ingrained. The central concern was to maintain the “natural” ordering of authority and subordination, the violation of which would lead to degradation and corruption. In this framework, the husband-father-master was over all. The public space of society and government belonged to men, the private space of the home belonged to women. It was not uncommon for Greco-Roman orators to accuse new foreign cults (as Christianity was perceived) of corrupting and destabilizing society, precisely by threatening the structure of the household.\n\nThe New Testament household codes (see [Eph 5:21–6:9](ref:EPH.5.21-6.9); [Col 3:18–4:1](ref:COL.3.18-4.1); [1 Tim 2:8-15](ref:1TI.2.8-15); [5:1-2](ref:1TI.5.1-2); [6:1-2](ref:1TI.6.1-2); [Titus 2:1–3:8](ref:TIT.2.1-3.8); [1 Pet 2:18–3:7](ref:1PE.2.18-3.7)) were therefore not innovations, even if these catalogs were adapted by the apostles to fit the Christian faith and to address particular needs. In practice, the Christian faith would result in the significant modification of cultural norms. Yet wisdom and loving restraint were needed, because heedlessly violating cultural norms created destructive upheaval and threatened to bring disrepute, disgrace, and shame on the entire household—including Christ, its head. This seems to be the effect of certain false teachers in Ephesus, as discussed in 1 Timothy. In this context, the New Testament household codes guided Christian communities toward a life that (1) silenced the accusations of unbelievers that Christianity was a threat to the state; and (2) served as a compelling, winsome witness to the truth.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "EPH.5.21-6.9"
+        },
+        {
+          "ref": "COL.3.18-4.1"
+        },
+        {
+          "ref": "1TI.2.8-15"
+        },
+        {
+          "ref": "1TI.3.5"
+        },
+        {
+          "ref": "1TI.3.12"
+        },
+        {
+          "ref": "1TI.3.15"
+        },
+        {
+          "ref": "1TI.5.1-2"
+        },
+        {
+          "ref": "1TI.5.8"
+        },
+        {
+          "ref": "1TI.6.1-2"
+        },
+        {
+          "ref": "TIT.2.1-3.8"
+        },
+        {
+          "ref": "1PE.2.13-3.7"
+        },
+        {
+          "ref": "1PE.4.17"
+        }
+      ]
+    }
+  },
+  "order": 1274,
+  "book": "1TI"
+}

@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "id": "chapter:JHN.18",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JHN.18"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JHN"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.6"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, John 18"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "John 18",
+      "summary": "After completing his farewell in the upper room (13:31–17:26), Jesus left the city and entered a garden just east of Jerusalem to pray. Here he was arrested, taken under guard into the city, and interrogated by the Jewish leaders.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "John 18:1-40",
+          "body": "After completing his farewell in the upper room ([13:31–17:26](ref:JHN.13.31-17.26)), Jesus left the city and entered a garden just east of Jerusalem to pray. Here he was arrested, taken under guard into the city, and interrogated by the Jewish leaders. The climactic “time” that Jesus referred to repeatedly throughout the Gospel (see [2:4](ref:JHN.2.4); see also study note on 12:23) was now at hand.",
+          "refs": [
+            "JHN.18.1-40"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 18:1-2",
+          "body": "*Jesus crossed the Kidron Valley*, a dry river valley (a wadi) outside Jerusalem’s walls on the city’s east edge.\nThe Garden of Gethsemane ([Mark 14:32](ref:MRK.14.32)) was *a grove of olive trees* that grew along the west shoulder of the Mount of Olives (gath shemaney means “olive press” in Aramaic). Jesus liked this place and frequently prayed there (see [John 8:1](ref:JHN.8.1); [Luke 21:37](ref:LUK.21.37); [22:39](ref:LUK.22.39)).",
+          "refs": [
+            "JHN.18.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 18:10-11",
+          "body": "*Simon Peter drew* a short *sword* or a long knife that was generally worn with everyday garments.\nThe Hebrew name *Malchus* means “king,” a detail that John might have included for its wordplay on Jesus’ true identity (see [18:36-37](ref:JHN.18.36-37); [19:19](ref:JHN.19.19)).\n*Put your sword back:* Jesus’ mission was not to fight for his life, but to die for ours.",
+          "refs": [
+            "JHN.18.10-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 18:12-14",
+          "body": "Jesus was bound by the soldiers and returned to Jerusalem.\n*First they took him to Annas*, who had been the high priest and remained highly influential (five of his sons also became high priests). *Caiaphas*, his son-in-law, was the official *high priest at that time* (see [18:24](ref:JHN.18.24)).",
+          "refs": [
+            "JHN.18.12-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 18:16-17",
+          "body": "During Jesus’ interrogation by Annas ([18:12-14](ref:JHN.18.12-14), [19-24](ref:JHN.18.19-24)), *the woman watching at the gate* asked *Peter* if he was *one of that man’sdisciples*. In contrast to Jesus, who stood up to his questioners and denied nothing, Peter quickly denied his link to Jesus three times ([18:17](ref:JHN.18.17), [25](ref:JHN.18.25), [27](ref:JHN.18.27)).",
+          "refs": [
+            "JHN.18.16-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 18:20-21",
+          "body": "Jesus’ sharp answer, reminding Annas that everything was in the public record, unmasked the priest’s attempt to follow Roman practice.",
+          "refs": [
+            "JHN.18.20-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 18:22-23",
+          "body": "When Jesus reminded Annas of correct judicial procedure, one of the *Temple guards* viewed it as insolence and *slapped Jesus*. However, Jesus knew the law and represented it truthfully. No witnesses were accusing him, and no evidence was being presented.",
+          "refs": [
+            "JHN.18.22-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 18:25-27",
+          "body": "*He denied it:* Peter’s three denials were later echoed when Jesus invited him three times to reaffirm his love ([21:15-17](ref:JHN.21.15-17)).",
+          "refs": [
+            "JHN.18.25-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 18:31-32",
+          "body": "Pilate found the charges unsatisfying and told the Sanhedrin, *judge him by your own law*. Pilate saw this as a Jewish squabble, which he refused to investigate. The Jewish leaders, however, insisted that an execution was necessary.\n*fulfilled Jesus’ prediction about the way he would die* (see [12:32-33](ref:JHN.12.32-33)): The Jews would have employed stoning; the Romans used crucifixion. If Pilate delivered Jesus’ sentence, he would be crucified.",
+          "refs": [
+            "JHN.18.31-32"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 18:34-35",
+          "body": "Jesus’ reply forced the governor to show the origin of his *question*. The Temple leadership was behind these charges. Pilate only wanted to know if Jesus was a rebel who might threaten Roman interests.",
+          "refs": [
+            "JHN.18.34-35"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 18:36-37",
+          "body": "Jesus was willing to accept the title of *king*, but he made it clear that he did not govern an *earthly kingdom* that might rival Rome. Jesus’ kingship is *not of this world*. Rather than being a political ruler, he rules through the devotion and obedience of his followers.",
+          "refs": [
+            "JHN.18.36-37"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 18:38-39",
+          "body": "*What is truth?* Truth was not a foreign idea to Pilate, but he did not wait for an answer to his question because he did not believe there was one.\nPilate returned to the council members waiting outside and delivered his verdict: *not guilty*. Although he referred to Jesus as *“King of the Jews”* (see also [19:19](ref:JHN.19.19)), the title meant nothing more to Pilate than a mocking expression of contempt. Pilate’s offer of amnesty revealed his desire to let Jesus go.",
+          "refs": [
+            "JHN.18.38-39"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JHN",
+  "chapter": 18
+}

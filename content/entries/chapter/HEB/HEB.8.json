@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:HEB.8",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "HEB.8"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:HEB"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.31"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.19"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Hebrews 8"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Hebrews 8",
+      "summary": "This passage on Jesus’ superior offering argues that his ministry as the heavenly High Priest is superior to that of earthly priests.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Hebrews 8:1–10:18",
+          "body": "This passage on Jesus’ superior offering argues that his ministry as the heavenly High Priest is superior to that of earthly priests.",
+          "refs": [
+            "HEB.8.1-10.18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 8:1-2",
+          "body": "The first two verses of ch [8](ref:HEB.8.1-13) transition from the discussion just completed and anticipate the discussion to come.\n*Here is the main point:* The author is referring back to the appointment of Jesus as a superior High Priest ([5:1-10](ref:HEB.5.1-10); [7:1-28](ref:HEB.7.1-28)).\n*he ministers in the heavenly Tabernacle* (or tent; also in [8:5](ref:HEB.8.5)): This anticipates the theme of Jesus’ superior offering that is covered in the rest of this section ([8:3–10:18](ref:HEB.8.3-10.18)). Unlike the Levitical priests who served in an earthly tent or building, Jesus’ sacrifice is superior because he serves in *the true place of worship*, the very presence of God in heaven ([8:5](ref:HEB.8.5); [9:11](ref:HEB.9.11), [24](ref:HEB.9.24); [10:12](ref:HEB.10.12)).",
+          "refs": [
+            "HEB.8.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 8:7-13",
+          "body": "The author quotes [Jer 31:31-34](ref:JER.31.31-34), an Old Testament prophecy concerning the new covenant that includes a number of striking promises. Establishing the superiority of the new covenant lays a foundation for the argument in [Heb 9:1–10:18](ref:HEB.9.1-10.18) that the Son’s offering under the new covenant was superior to the offerings of the old covenant.",
+          "refs": [
+            "HEB.8.7-13"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "HEB",
+  "chapter": 8
+}

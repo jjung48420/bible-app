@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "person:hagar",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GEN.16.1-16",
+    "GEN.21.9-21",
+    "GEN.25.12",
+    "GAL.4.22-31"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:GEN.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GAL.4"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Hagar"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Hagar",
+      "summary": "Hagar was the Egyptian servant of Sarai, Abram’s wife. When God commanded Abram to leave Mesopotamia, he promised him a multitude of descendants who would be given a new land (Gen 12:2, 7).",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "Hagar was the Egyptian servant of Sarai, Abram’s wife. When God commanded Abram to leave Mesopotamia, he promised him a multitude of descendants who would be given a new land ([Gen 12:2](ref:GEN.12.2), [7](ref:GEN.12.7)). After ten childless years in Canaan, Sarai followed a customary Mesopotamian practice by giving Hagar to Abram as his concubine; any son born of the union of husband and concubine was considered the wife’s child (cp. [30:1-8](ref:GEN.30.1-8)).\n\nHagar got pregnant and became disrespectful to Sarai during her pregnancy. Sarai responded by dealing harshly with her, and Hagar fled into the desert ([16:4-6](ref:GEN.16.4-6)). The angel of the Lord appeared to her at a desert well, telling her to return to Abram’s house and submit to Sarai.\n\nHagar bore a son, Ishmael, when Abram was eighty-six years old ([16:1-16](ref:GEN.16.1-16)).\n\nFourteen years later, God gave Abraham and Sarah their promised son, Isaac. When Isaac was weaned (at about three years), a traditional feast was held. At this event, Ishmael mocked Isaac ([21:9](ref:GEN.21.9)), so Sarah insisted that Abraham send Hagar and Ishmael away. God affirmed this action ([21:12](ref:GEN.21.12)), so Hagar and Ishmael were sent away to wander in the wilderness of Beersheba. When their water was gone, God miraculously rescued them and assured Hagar that Ishmael would father a great nation ([21:17-19](ref:GEN.21.17-19)).\n\nPaul made an analogy ([Gal 4:22-31](ref:GAL.4.22-31)) in which Hagar represents Mount Sinai, where the old covenant was formed, while Sarah represents the heavenly Jerusalem, the community of those who receive salvation by faith in Christ. As Isaac was Abraham’s son by faith in the divine promise, Christians who are free of the law are spiritual children of Sarah.",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.16.1-16"
+        },
+        {
+          "ref": "GEN.21.9-21"
+        },
+        {
+          "ref": "GEN.25.12"
+        },
+        {
+          "ref": "GAL.4.22-31"
+        }
+      ]
+    }
+  },
+  "order": 3,
+  "book": "GEN"
+}

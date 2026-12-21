@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "id": "concept:misunderstanding-in-the-gospel-of-john",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JHN.7.32-36",
+    "ISA.6.8-13",
+    "ISA.56.10-11",
+    "MAT.13.11-17",
+    "JHN.1.10-11",
+    "JHN.3.19-20",
+    "JHN.9.40-41",
+    "JHN.12.40",
+    "ROM.1.21",
+    "2CO.3.13-18",
+    "2CO.4.3-4",
+    "1JN.2.9-11",
+    "REV.3.17"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:JHN.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.56"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.12"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Misunderstanding in the Gospel of John"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Misunderstanding in the Gospel of John",
+      "summary": "Throughout John’s Gospel, people encountering Jesus misunderstood him (see John 3:4; 4:11, 33; 7:35; 11:12-13). They were divided over the question of Jesus’ identity. When they perceived what he was really saying, some wanted to arrest him while others wanted to become his followers (7:40-44).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Throughout John’s Gospel, people encountering Jesus misunderstood him (see [John 3:4](ref:JHN.3.4); [4:11](ref:JHN.4.11), [33](ref:JHN.4.33); [7:35](ref:JHN.7.35); [11:12-13](ref:JHN.11.12-13)). They were divided over the question of Jesus’ identity. When they perceived what he was really saying, some wanted to arrest him while others wanted to become his followers ([7:40-44](ref:JHN.7.40-44)). Only later, when Jesus’ disciples had received the Spirit, did they really understand his significance (see [16:12-13](ref:JHN.16.12-13)).\n\nThe world still lives in darkness and cannot understand the realities of life or of God ([1:5](ref:JHN.1.5), [10](ref:JHN.1.10)). Divine revelation is inaccessible to the world. In fact, when the light of God penetrates the darkness, exposing the ugliness of the world, many people flee deeper into the darkness because they prefer it to the light ([3:19-20](ref:JHN.3.19-20)). Only the transforming power of God’s Spirit can provide understanding and help people see clearly as children of God ([3:21](ref:JHN.3.21); [8:12](ref:JHN.8.12); [12:35-36](ref:JHN.12.35-36), [46](ref:JHN.12.46)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "ISA.6.8-13"
+        },
+        {
+          "ref": "ISA.56.10-11"
+        },
+        {
+          "ref": "MAT.13.11-17"
+        },
+        {
+          "ref": "JHN.1.10-11"
+        },
+        {
+          "ref": "JHN.3.19-20"
+        },
+        {
+          "ref": "JHN.7.32-36"
+        },
+        {
+          "ref": "JHN.9.40-41"
+        },
+        {
+          "ref": "JHN.12.40"
+        },
+        {
+          "ref": "ROM.1.21"
+        },
+        {
+          "ref": "2CO.3.13-18"
+        },
+        {
+          "ref": "2CO.4.3-4"
+        },
+        {
+          "ref": "1JN.2.9-11"
+        }
+      ]
+    }
+  },
+  "order": 1219,
+  "book": "JHN"
+}

@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "id": "concept:god-s-covenant-with-david",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2SA.7.4-17",
+    "2SA.7.5-16",
+    "1KI.8.20-24",
+    "1KI.11.9-13",
+    "1KI.15.1-5",
+    "2KI.8.18-19",
+    "2CH.7.17-22",
+    "PSA.89.3-4",
+    "PSA.89.18-51",
+    "PSA.132.10-12",
+    "ISA.9.6-7",
+    "ISA.11.1-10",
+    "JER.33.20-26",
+    "MAT.1.1",
+    "MAT.20.30-31",
+    "MAT.21.1-9",
+    "LUK.1.30-33",
+    "LUK.1.67-79",
+    "ACT.2.22-36",
+    "REV.22.16"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:2SA.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.89"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.132"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: God’s Covenant with David"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "God’s Covenant with David",
+      "summary": "God made covenants with his people five times in the Old Testament: (1) when he promised Noah that humanity would never again be destroyed by a flood (Gen 6:18; 9:1-17); (2) when he promised Abraham that he would inherit the land of Canaan and establish a great nation (Gen 15:1-21; 17:1-27); (3) when he formed a unique relationship with Israel…",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "God made covenants with his people five times in the Old Testament: (1) when he promised Noah that humanity would never again be destroyed by a flood ([Gen 6:18](ref:GEN.6.18); [9:1-17](ref:GEN.9.1-17)); (2) when he promised Abraham that he would inherit the land of Canaan and establish a great nation ([Gen 15:1-21](ref:GEN.15.1-21); [17:1-27](ref:GEN.17.1-27)); (3) when he formed a unique relationship with Israel at Mount Sinai through Moses ([Exod 19–23](ref:EXO.19.1-23.33)); (4) when he promised a priestly dynasty to Phinehas ([Num 25:10-13](ref:NUM.25.10-13)); and (5) when he promised a royal dynasty to David ([2 Sam 7:4-17](ref:2SA.7.4-17)). In addition, God promised through Jeremiah to make a “new covenant” in the future ([Jer 31:31-34](ref:JER.31.31-34)).\n\nGod’s promise to David is not explicitly identified as a covenant in [2 Samuel 7](ref:2SA.7.1-29). However, other passages do identify the event as a covenant (see [23:5](ref:2SA.23.5); [2 Chr 7:18](ref:2CH.7.18); [21:7](ref:2CH.21.7); [Pss 89:3-4](ref:PSA.89.3-4), [28-29](ref:PSA.89.28-29); [132:11-12](ref:PSA.132.11-12); [Isa 55:3](ref:ISA.55.3); [Jer 33:20-21](ref:JER.33.20-21)). God’s promise to David that his “favor will not be taken from him” ([2 Sam 7:15](ref:2SA.7.15)) speaks of a covenant relationship. Like God’s promise to Abraham, his covenant with David is unconditional: It does not depend on human obedience or faithfulness but only on God’s unchanging love.\n\nAt the heart of this covenant is God’s promise to raise up David’s successors forever and to be a father to them (cp. [1 Kgs 11:36](ref:1KI.11.36); [15:4](ref:1KI.15.4); [2 Kgs 8:19](ref:2KI.8.19)). God’s blessing on Solomon’s reign is a partial fulfillment of this promise (cp. [2 Sam 7:10-11](ref:2SA.7.10-11) with [1 Kgs 8:56](ref:1KI.8.56); see also [1 Kgs 8:20](ref:1KI.8.20), [24](ref:1KI.8.24)). God’s patience with the kings of Judah even when they turned away from him was the result of his covenant promise to David (see [1 Kgs 11:12-13](ref:1KI.11.12-13); [15:3-5](ref:1KI.15.3-5)).\n\nThe complete and final fulfillment of God’s covenant with David is found in the Messiah, Jesus Christ, the “son of David” (e.g., see [Matt 9:27](ref:MAT.9.27); [20:30-31](ref:MAT.20.30-31); [21:9](ref:MAT.21.9), [15](ref:MAT.21.15)). Isaiah foretold of one who would rule “from the throne of his ancestor David for all eternity” ([Isa 9:7](ref:ISA.9.7)) and called him the “shoot” growing “out of the stump of David’s family” ([Isa 11:1](ref:ISA.11.1)). Both of these references point to the coming Messiah. Four passages in the New Testament teach that Jesus is the ultimate fulfillment of the promises made to David by referring directly to [2 Sam 7:1-29](ref:2SA.7.1-29) ([Luke 1:32-33](ref:LUK.1.32-33); [Acts 2:29-31](ref:ACT.2.29-31); [13:22-23](ref:ACT.13.22-23); [Heb 1:5](ref:HEB.1.5)). The New Testament opens ([Matt 1:1](ref:MAT.1.1)) and closes ([Rev 22:16](ref:REV.22.16)) with reference to Jesus as the son of David, the successor to his throne.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "2SA.7.5-16"
+        },
+        {
+          "ref": "1KI.8.20-24"
+        },
+        {
+          "ref": "1KI.11.9-13"
+        },
+        {
+          "ref": "1KI.15.1-5"
+        },
+        {
+          "ref": "2KI.8.18-19"
+        },
+        {
+          "ref": "2CH.7.17-22"
+        },
+        {
+          "ref": "PSA.89.3-4"
+        },
+        {
+          "ref": "PSA.89.18-51"
+        },
+        {
+          "ref": "PSA.132.10-12"
+        },
+        {
+          "ref": "ISA.9.6-7"
+        },
+        {
+          "ref": "ISA.11.1-10"
+        },
+        {
+          "ref": "JER.33.20-26"
+        }
+      ]
+    }
+  },
+  "order": 1066,
+  "book": "2SA"
+}

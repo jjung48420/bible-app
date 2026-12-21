@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "id": "chapter:NUM.31",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "NUM.31"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:NUM"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.37"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.60"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.25"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Numbers 31"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Numbers 31",
+      "summary": "The Lord ordered Moses to lead Israel in a war of retaliation against the Midianites, who had joined the Moabites in leading the Hebrews into idolatry (ch 25).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Numbers 31:1-2",
+          "body": "The Lord ordered Moses to lead Israel in a war of retaliation against the Midianites, who had joined the Moabites in leading the Hebrews into idolatry (ch [25](ref:NUM.25.1-18)). The *Midianites* were a tribal people who inhabited the arid and semiarid regions south and east of Palestine and east of the Jordan River; they were counted among the “people of the east” ([Judg 6:3](ref:JDG.6.3), [33](ref:JDG.6.33); [7:12](ref:JDG.7.12)). They lived in camps or settlements and were famous for their knowledge of desert transportation (cp. [Gen 37:28](ref:GEN.37.28), [36](ref:GEN.37.36); [Isa 60:6](ref:ISA.60.6)). While they were descended from Abraham ([Gen 25:1-2](ref:GEN.25.1-2)) and had been friendly toward Moses ([Exod 2:15–3:1](ref:EXO.2.15-3.1); cp. [Num 10:29](ref:NUM.10.29)), the elders of Midian had joined Balak in hiring Balaam to curse Israel ([22:4](ref:NUM.22.4), [7](ref:NUM.22.7)), whose presence threatened the peoples of Transjordan (the region east of the Jordan).",
+          "refs": [
+            "NUM.31.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 31:3-5",
+          "body": "*Each tribe* contributed *1,000 men* for the *battle*, which enabled all of them to gain experience in combat and share in the victory.",
+          "refs": [
+            "NUM.31.3-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 31:9-13",
+          "body": "After the battle, the Hebrews began the practice that they sometimes followed throughout the period of conquest and beyond (e.g., [Josh 6](ref:JOS.6.1-27); [8](ref:JOS.8.1-35); [10–11](ref:JOS.10.1-11.23)). They destroyed their enemies (sometimes the total population), burned towns, and set aside spoils for their own use or as dedicated to the Lord.",
+          "refs": [
+            "NUM.31.9-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 31:14-16",
+          "body": "*Moses was furious:* God had commanded total destruction, but the Midianite *women* who had *followed Balaam’s advice* and were largely responsible for the apostasy of Baal-peor had wrongly been given clemency.",
+          "refs": [
+            "NUM.31.14-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 31:17-18",
+          "body": "Only young virgin women were to be spared, since they had not participated in the incident at Baal-peor.",
+          "refs": [
+            "NUM.31.17-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 31:19-24",
+          "body": "Israelite warriors who had contact with corpses subjected themselves and their equipment to routine, but important, purification rituals (see [5:1-4](ref:NUM.5.1-4); [19:1-22](ref:NUM.19.1-22)).",
+          "refs": [
+            "NUM.31.19-24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 31:25-31",
+          "body": "The *plunder* was divided *into two* equal *parts*, with half going to those who fought against the Midianites and half going to the Israelites who stayed behind (cp. [1 Sam 30:21-25](ref:1SA.30.21-25)). In this sense, everyone participated in the armed conflict, but the relatively small number of warriors each received a larger portion than the much larger number of those who stayed behind.",
+          "refs": [
+            "NUM.31.25-31"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 31:32-35",
+          "body": "The total number of animals and young girls who were not killed was quite large, which indicates that Israel fought against many Midianites.",
+          "refs": [
+            "NUM.31.32-35"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 31:36-47",
+          "body": "The *plunder* was distributed according to the principles established in [31:25-30](ref:NUM.31.25-30).",
+          "refs": [
+            "NUM.31.36-47"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 31:48-49",
+          "body": "Though it is unusual for no soldiers from an army to be killed in battle, it is not impossible. Classical authors also reported battles in which few or no Roman soldiers were killed. If the Israelites had the advantages of preparation, surprise, and overwhelming force, they could have defeated the Midianites and lost no troops, especially in light of God’s blessing.",
+          "refs": [
+            "NUM.31.48-49"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 31:50-54",
+          "body": "The commanders gladly offered *gold* objects in gratitude for a great victory that resulted in no loss of life (cp. [Exod 30:12](ref:EXO.30.12)). Ancient art and literature indicate that the Midianites and other desert peoples, both males and females, wore gold jewelry as adornment and as a form of portable wealth (e.g., [Judg 8:24-26](ref:JDG.8.24-26)). *Moses and Eleazar* brought this large collection *to the Tabernacle* as a memorial of this special event (cp. [Num 16:39-40](ref:NUM.16.39-40); [Zech 6:14](ref:ZEC.6.14)).",
+          "refs": [
+            "NUM.31.50-54"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "NUM",
+  "chapter": 31
+}

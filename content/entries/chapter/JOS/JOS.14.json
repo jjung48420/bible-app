@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "chapter:JOS.14",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOS.14"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JOS"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.15"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Joshua 14"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Joshua 14",
+      "summary": "The allotment of land to the tribes on the west side of the Jordan describes what God intended for each tribe to possess. The narrator frames this section with the assignment of land to Caleb at the beginning (14:6-15) and to Joshua at the end (19:49-51).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Joshua 13:8–21:45",
+          "body": "As he had promised, God brought Israel into the land. Joshua next turned his attention to the allotment of the land to Israel’s tribes.\nThe tribal allotments gave geographical reality to the Israelites’ covenant with God and expressed the fulfillment of God’s promise to Abraham, Isaac, and Jacob. Because God owned the land, the apportionment to the tribes was a gift. God gave them the land to dwell in and directed its distribution.\nIn these lists of tribal allotments, the author describes some borders in such detail that they can be plotted on a map while others were far less well defined.",
+          "refs": [
+            "JOS.13.8-21.45"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 14:1–19:51",
+          "body": "The allotment of land to the tribes on the west side of the Jordan describes what God intended for each tribe to possess.\nThe narrator frames this section with the assignment of land to Caleb at the beginning ([14:6-15](ref:JOS.14.6-15)) and to Joshua at the end ([19:49-51](ref:JOS.19.49-51)). Only Caleb and Joshua had expressed faith in God that Israel could conquer the land ([Num 13:30](ref:NUM.13.30); [14:6-9](ref:NUM.14.6-9)).",
+          "refs": [
+            "JOS.14.1-19.51"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JOS",
+  "chapter": 14
+}

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "chapter:JOB.28",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOB.28"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JOB"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Job 28"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Job 28",
+      "summary": "This section is a self-contained speech. No speaker is listed, so it could be a continuation of the preceding words. However, some consider this a poetic interlude by the author of Job that sums up the argument to this point, emphasizes the failure of human wisdom, and lays the foundation for the Lord’s speeches.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Job 28:1-28",
+          "body": "This section is a self-contained speech. No speaker is listed, so it could be a continuation of the preceding words. However, some consider this a poetic interlude by the author of Job that sums up the argument to this point, emphasizes the failure of human wisdom, and lays the foundation for the Lord’s speeches.",
+          "refs": [
+            "JOB.28.1-28"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 28:16-19",
+          "body": "The metals, gemstones, and glass listed here were precious in the ancient world, but the speaker says that wisdom is much more precious than wealth.",
+          "refs": [
+            "JOB.28.16-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 28:23-27",
+          "body": "When God *looks throughout the whole earth* ([28:23](ref:JOB.28.23)), he sees his own wisdom expressed in his creation. God later showcased his wisdom for Job when he took him on a cosmic tour (chs [38–41](ref:JOB.38.1-41.34)).",
+          "refs": [
+            "JOB.28.23-27"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JOB",
+  "chapter": 28
+}

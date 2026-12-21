@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "concept:exodus-as-history",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EXO.14.15-15.21",
+    "EXO.18.8-12",
+    "JDG.11.12-27",
+    "ACT.7.1-56"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:EXO.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.7"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Exodus as History"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Exodus as History",
+      "summary": "Israel’s understanding of reality was radically different from that of all other ancient cultures. All of the other major cultures surrounding Israel—from Sumer in southern Mesopotamia in 2000 BC to Rome in AD 200—reached their view of reality by observing nature.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Israel’s understanding of reality was radically different from that of all other ancient cultures. All of the other major cultures surrounding Israel—from Sumer in southern Mesopotamia in 2000 BC to Rome in AD 200—reached their view of reality by observing nature. They concluded that there were many gods and that all events go in unending cycles. Ancient Israel, by contrast, believed that there is one God who is distinct from the world, who made the world with purpose, and who is guiding its events to realize his purposes. How did the Israelites come to their unique concept of reality? Was it not through encounters with the true God in actual events of history? The most reasonable explanation for the distinctiveness of Israel’s understanding is that, as the Bible describes, God broke into their experience and showed himself to them in events that have been recorded as history.\n\nThere is no report in Egyptian texts of the events the Bible describes, which has raised suspicions for many. But it would have been highly unusual at that time for a world power to report on their defeat at the hands of a group of slaves. The Bible’s historical reporting, with its inclusion of stories of Israel’s own disasters, is unlike anything else found in the ancient Near East.\n\nArchaeology cannot prove that certain events happened, but it can demonstrate that conditions would have permitted the events to occur, and that is true of the book of Exodus and of the Bible in general. Egyptian records and archaeology neither confirm nor contradict the Bible’s record. However, the text of Exodus shows an intimate familiarity with Egyptian thought and culture, just as a historical record would.\n\nThe writers of the Bible believed they were reporting actual events, and they expected their readers to understand them as such. [Exodus 18:8-12](ref:EXO.18.8-12) gives the first example of someone who put his faith in God because of a testimony to what had actually happened. Faith in God and in his inspired word, the Bible, has a strong historical basis. God has entered into history to act for the salvation of humanity. His acts include Israel’s exodus from Egypt and climax in the life, death, and resurrection of Jesus Christ.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "EXO.14.15-15.21"
+        },
+        {
+          "ref": "EXO.18.8-12"
+        },
+        {
+          "ref": "JDG.11.12-27"
+        },
+        {
+          "ref": "ACT.7.1-56"
+        }
+      ]
+    }
+  },
+  "order": 1018,
+  "book": "EXO"
+}

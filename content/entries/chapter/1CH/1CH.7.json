@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "chapter:1CH.7",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1CH.7"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1CH"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.46"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.15"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Chronicles 7"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Chronicles 7",
+      "summary": "In this chapter, the genealogies of the remaining tribes of Israel are given. The sections on the tribes of Issachar, Benjamin, and Asher might have been derived from a military census; the lists are of nearly equal length, emphasize military terminology, record the father’s houses, and provide no information on settlements.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "1 Chronicles 7:1-40",
+          "body": "In this chapter, the genealogies of the remaining tribes of Israel are given.\nThe sections on the tribes of *Issachar*, *Benjamin*, and *Asher* might have been derived from a military census; the lists are of nearly equal length, emphasize military terminology, record the father’s houses, and provide no information on settlements.\nThe tribes of Zebulun and Dan are omitted entirely, and *Naphtali* has a very brief record.",
+          "refs": [
+            "1CH.7.1-40"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Chronicles 7:14-19",
+          "body": "Several difficulties in these verses might indicate that the Hebrew text was damaged: (1) *Maacah* is listed as the sister of *Makir* as well as his wife ([7:15-16](ref:1CH.7.15-16)). (2) *Huppim and Shuppim* were listed earlier with Benjamin ([7:12](ref:1CH.7.12)), not *Manasseh.* (3) Those *considered Gileadites* ([7:16-17](ref:1CH.7.16-17)) are rather ambiguously linked to *Gilead*, whose direct descendants are not listed (cp. [Num 26:30-33](ref:NUM.26.30-33)). (4) *The sons of Shemida* are not connected to the genealogy ([1 Chr 7:19](ref:1CH.7.19)); Shemida was one of Gilead’s descendants ([Num 26:32](ref:NUM.26.32)).",
+          "refs": [
+            "1CH.7.14-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Chronicles 7:20-27",
+          "body": "The genealogy of *the descendants of Ephraim* includes a story illustrating the circumstances of the tribe’s settlement in Canaan ([7:21-24](ref:1CH.7.21-24)). The genealogy ends with *Joshua* son of *Nun*, who led Israel into the Promised Land.",
+          "refs": [
+            "1CH.7.20-27"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1CH",
+  "chapter": 7
+}

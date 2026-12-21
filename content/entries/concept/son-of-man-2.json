@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "id": "concept:son-of-man-2",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MAT.8.20",
+    "EZK.2.1-8",
+    "EZK.3.1",
+    "EZK.3.4",
+    "EZK.3.10",
+    "EZK.3.17",
+    "EZK.3.25",
+    "EZK.4.1",
+    "DAN.7.13-14",
+    "DAN.8.17",
+    "MAT.8.18-22",
+    "MAT.9.6",
+    "MAT.10.23",
+    "MAT.11.19",
+    "MAT.12.8",
+    "MAT.12.32",
+    "MAT.12.40",
+    "MAT.13.37",
+    "MAT.13.41",
+    "MAT.16.13",
+    "MAT.16.27-28",
+    "MAT.17.9",
+    "MAT.17.12",
+    "MAT.17.22",
+    "MAT.19.28",
+    "MAT.20.18",
+    "MAT.20.28",
+    "MAT.24.27",
+    "MAT.24.30",
+    "MAT.24.37-39",
+    "MAT.24.44",
+    "MAT.25.31",
+    "MAT.26.2",
+    "MAT.26.24",
+    "MAT.26.45",
+    "MAT.26.64",
+    "MRK.2.10",
+    "JHN.1.51",
+    "JHN.3.13-14",
+    "JHN.5.27",
+    "JHN.6.27",
+    "JHN.6.53",
+    "JHN.6.62",
+    "JHN.8.28",
+    "JHN.9.35",
+    "JHN.12.23",
+    "JHN.12.34",
+    "JHN.13.31",
+    "ACT.7.56",
+    "HEB.2.6",
+    "REV.1.13",
+    "REV.14.14"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:MAT.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.10"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: The Son of Man"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Son of Man",
+      "summary": "“Son of Man” was Jesus’ favorite way to refer to himself. , Ezek 2:1-8). One reason Jesus preferred this name was because it was not an inflammatory title such as “Christ” or “Messiah.”",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "“Son of Man” was Jesus’ favorite way to refer to himself. The phrase is just as odd in Greek as in English: It translates the Hebrew phrase *ben ’adam,* an idiom that means “human being” or “person” (see, e.g., [Ezek 2:1-8](ref:EZK.2.1-8)). One reason Jesus preferred this name was because it was not an inflammatory title such as “Christ” or “Messiah.” The expression is used in three ways in the Gospels:\n\n(1) The background to Jesus’ use of the title is [Dan 7:13-14](ref:DAN.7.13-14), where an exalted messianic figure “like a son of man” (that is, having human form) comes with the clouds of heaven and is given great glory and power. Jesus understood himself as the one who would return to earth in the clouds of heaven (see [Mark 8:38](ref:MRK.8.38); [13:26](ref:MRK.13.26); [14:62](ref:MRK.14.62)). Sometimes Jesus used “Son of Man” in this sense, to refer to his role as judge, deliverer, savior, and vindicator ([Matt 10:23](ref:MAT.10.23); [13:41](ref:MAT.13.41); [16:27](ref:MAT.16.27); [19:28](ref:MAT.19.28); [24:27](ref:MAT.24.27), [30](ref:MAT.24.30), [37](ref:MAT.24.37), [44](ref:MAT.24.44); [25:31](ref:MAT.25.31); [26:64](ref:MAT.26.64)).\n\n(2) Often Jesus used “Son of Man” to describe himself as a suffering redeemer ([12:40](ref:MAT.12.40); [17:9](ref:MAT.17.9), [12](ref:MAT.17.12), [22](ref:MAT.17.22); [20:18](ref:MAT.20.18), [28](ref:MAT.20.28); [26:2](ref:MAT.26.2), [24](ref:MAT.26.24), [45](ref:MAT.26.45)). This sense is rooted in [Isa 52:13–53:12](ref:ISA.52.13-53.12).\n\n(3) At times, Jesus apparently used “Son of Man” to refer to himself as the representative of humans ([Matt 8:20](ref:MAT.8.20); [11:19](ref:MAT.11.19); [12:8](ref:MAT.12.8), [32](ref:MAT.12.32); [13:37](ref:MAT.13.37)). The book of Ezekiel uses “son of man” in a similar sense (e.g., [Ezek 2:1-8](ref:EZK.2.1-8)).\n\nJesus did not use “Son of Man” to distinguish his humanity from his deity (“Son of God”). By using this title, Jesus could define himself as Messiah on his own terms. He used “Son of Man” to describe his total identity and as a veiled suggestion that those who watched and heard him should pay attention to who he is.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "EZK.2.1-8"
+        },
+        {
+          "ref": "EZK.3.1"
+        },
+        {
+          "ref": "EZK.3.4"
+        },
+        {
+          "ref": "EZK.3.10"
+        },
+        {
+          "ref": "EZK.3.17"
+        },
+        {
+          "ref": "EZK.3.25"
+        },
+        {
+          "ref": "EZK.4.1"
+        },
+        {
+          "ref": "DAN.7.13-14"
+        },
+        {
+          "ref": "DAN.8.17"
+        },
+        {
+          "ref": "MAT.8.18-22"
+        },
+        {
+          "ref": "MAT.9.6"
+        },
+        {
+          "ref": "MAT.10.23"
+        }
+      ]
+    }
+  },
+  "order": 1191,
+  "book": "MAT"
+}

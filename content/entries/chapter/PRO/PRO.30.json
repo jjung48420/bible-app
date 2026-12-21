@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:PRO.30",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PRO.30"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PRO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.73"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Proverbs 30"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Proverbs 30",
+      "summary": "Agur expresses his ignorance (cp. Ps 73:22, where the psalmist calls himself a senseless animal). The first step toward wisdom is acknowledging what we do not know.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Proverbs 30:1-3",
+          "body": "Agur expresses his ignorance (cp. [Ps 73:22](ref:PSA.73.22), where the psalmist calls himself a senseless animal). The first step toward wisdom is acknowledging what we do not know.",
+          "refs": [
+            "PRO.30.1-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 30:4-6",
+          "body": "In contrast to Agur’s ignorance and powerlessness stands the strength and wisdom of *God* (cp. [Ps 18:30](ref:PSA.18.30)). This is good news to Agur, who understands that God is *a shield to all who come to him for protection*.",
+          "refs": [
+            "PRO.30.4-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 30:7-9",
+          "body": "Agur requests *two favors* from God: that God will help him not to *lie* (cp. [6:16-19](ref:PRO.6.16-19); [14:5](ref:PRO.14.5), [25](ref:PRO.14.25); [25:18](ref:PRO.25.18); [26:18-19](ref:PRO.26.18-19)) and that he not be given too much or too little. It is not sinful to be rich ([3:9-10](ref:PRO.3.9-10), [15-16](ref:PRO.3.15-16); [10:15](ref:PRO.10.15), [22](ref:PRO.10.22)) or poor ([3:27](ref:PRO.3.27); [11:24](ref:PRO.11.24); [28:27](ref:PRO.28.27); [29:7](ref:PRO.29.7), [14](ref:PRO.29.14)), but Agur wisely wanted to avoid the pitfalls of both.",
+          "refs": [
+            "PRO.30.7-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 30:11-14",
+          "body": "These verses summarize the character traits that wise people despise. Fools dishonor their parents ([10:1](ref:PRO.10.1); [20:20](ref:PRO.20.20); [Exod 20:12](ref:EXO.20.12); [Deut 5:16](ref:DEU.5.16)), deceive themselves ([Prov 8:7](ref:PRO.8.7)), think they are *pure* when they are *filthy* ([20:9](ref:PRO.20.9)), are proud ([6:17-18](ref:PRO.6.17-18); [11:2](ref:PRO.11.2); [13:10](ref:PRO.13.10); [15:33](ref:PRO.15.33); [16:18](ref:PRO.16.18); [18:12](ref:PRO.18.12); [19:20](ref:PRO.19.20); [29:23](ref:PRO.29.23)), wound others with their words (*teeth like swords*, see [25:18](ref:PRO.25.18)), and harm the poor ([3:27](ref:PRO.3.27); [11:24](ref:PRO.11.24); [28:27](ref:PRO.28.27); [29:7](ref:PRO.29.7), [14](ref:PRO.29.14)).",
+          "refs": [
+            "PRO.30.11-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 30:15-16",
+          "body": "The number parallelism (*three... no, four*) is a device for presenting a list of poetic examples. This list shows powers that are insatiable and often dangerous. See also [30:18-19](ref:PRO.30.18-19), [21-23](ref:PRO.30.21-23), [29-31](ref:PRO.30.29-31).\nThe *grave*, which stands for death itself, never seems to have enough—people keep dying ([27:20](ref:PRO.27.20)).\n*barren womb:* Women who are unable to have children often long to have them, like Sarah until she gave birth to Isaac, Rebekah until the birth of Esau and Jacob, and Hannah until the birth of Samuel.\nThe *thirsty desert* and a *fire* consume anything in their path.",
+          "refs": [
+            "PRO.30.15-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 30:18-19",
+          "body": "The writer stands amazed at how one thing moves on another.",
+          "refs": [
+            "PRO.30.18-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 30:21-23",
+          "body": "This proverb lists *four* things that *make the earth tremble* because they overturn the order of things.\n*who prospers* (literally who is full of bread): In the ancient Near East as in much of the non-industrialized world today, having adequate food (bread) was a sign of prosperity.",
+          "refs": [
+            "PRO.30.21-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 30:24-28",
+          "body": "Another example of number parallelism. Here, small, insignificant animals are surprisingly powerful and resourceful.",
+          "refs": [
+            "PRO.30.24-28"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PRO",
+  "chapter": 30
+}

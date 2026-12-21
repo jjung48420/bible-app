@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:GEN.6",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GEN.6"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:GEN"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1PE.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2PE.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.38"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Genesis 6"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Genesis 6",
+      "summary": "Human wickedness reached a climax, prompting God to send the flood to destroy all living things. A glimmer of hope appears in God’s favor toward Noah (6:8).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Genesis 6:1-8",
+          "body": "Human wickedness reached a climax, prompting God to send the flood to destroy all living things. A glimmer of hope appears in God’s favor toward Noah ([6:8](ref:GEN.6.8)).",
+          "refs": [
+            "GEN.6.1-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 6:1-2",
+          "body": "The *sons of God* have generally been understood as fallen angels (cp. the same Hebrew phrase in [Job 1:6](ref:JOB.1.6); [2:1](ref:JOB.2.1); [38:7](ref:JOB.38.7); [Pss 29:1](ref:PSA.29.1); [89:7](ref:PSA.89.7)). This interpretation is prominent in ancient Jewish and Christian literature (e.g., 1 Enoch 6:1–7:6; Justin Martyr, Apology 2.5) and is apparently supported by the New Testament (see [1 Pet 3:18-20](ref:1PE.3.18-20); [2 Pet 2:4](ref:2PE.2.4); [Jude 1:6-7](ref:JUD.1.6-7)). Some interpreters do not believe that God would permit angels to procreate with humans and doubt that the above New Testament texts should be read in this way. Another possibility is that sons of God refers to the righteous descendants of Seth, while the *beautiful women* were female descendants of Cain’s wicked line. This interpretation is in harmony with [Gen 4:17–5:32](ref:GEN.4.17-5.32) but is weakened by the language of [6:1-2](ref:GEN.6.1-2), which seems to refer to the daughters of humanity in general, not the daughters of Cain specifically. Others believe that sons of God refers to tyrannical human kings (possibly demon-possessed) who took Lamech’s polygamy ([4:19](ref:GEN.4.19)) to a new height of wickedness by seizing the daughters of the righteous. Language reminiscent of [3:6](ref:GEN.3.6) (*saw... took*) shows the rebellious nature of this act.",
+          "refs": [
+            "GEN.6.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 6:11-13",
+          "body": "See [6:5-7](ref:GEN.6.5-7).\n*violence* (Hebrew *khamas*): Murder had especially corrupted the line of Cain ([4:8](ref:GEN.4.8), [23-24](ref:GEN.23.1-24.67)).",
+          "refs": [
+            "GEN.6.11-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 6:19-20",
+          "body": "God’s instructions to Noah repeat the language of creation (*every kind*, cp. [1:24](ref:GEN.1.24)).\n*a male and a female:* These animals would procreate and repopulate the earth after the flood.",
+          "refs": [
+            "GEN.6.19-20"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "GEN",
+  "chapter": 6
+}

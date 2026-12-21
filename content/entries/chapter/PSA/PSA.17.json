@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.17",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.17"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.32"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 17"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 17",
+      "summary": "The psalmist pleads for God’s protection and vindication, affirms his own integrity, and prays that the Lord will prevail against his fierce enemies.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Psalms 15:1–19:14",
+          "body": "The psalms in this section affirm integrity and purity ([17:15](ref:PSA.17.15); [18:20-26](ref:PSA.18.20-26); [19:13-14](ref:PSA.19.13-14)). They refer to people as dwelling in God’s presence ([16:9-11](ref:PSA.16.9-11); [17:15](ref:PSA.17.15)) and as not being shaken ([15:5](ref:PSA.15.5); [16:8](ref:PSA.16.8)).",
+          "refs": [
+            "PSA.15.1-19.14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 17:1-15",
+          "body": "The psalmist pleads for God’s protection and vindication, affirms his own integrity, and prays that the Lord will prevail against his fierce enemies.",
+          "refs": [
+            "PSA.17.1-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 17:3-5",
+          "body": "The psalmist declares his innocence ([17:1](ref:PSA.17.1)) and commits himself to integrity by being open to God’s examination.",
+          "refs": [
+            "PSA.17.3-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 17:6-9",
+          "body": "This prayer for God’s care returns to the petition begun in [17:1-2](ref:PSA.17.1-2) for redemption from evil.",
+          "refs": [
+            "PSA.17.6-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 17:13-14",
+          "body": "The psalmist confidently prays for the Lord’s victory, knowing that God possesses more power than the evildoers. The psalmist finds his joy in the Lord’s inheritance ([16:5](ref:PSA.16.5)), whereas the wicked search for joy in this world.",
+          "refs": [
+            "PSA.17.13-14"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 17
+}

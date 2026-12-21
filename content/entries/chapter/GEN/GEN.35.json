@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "chapter:GEN.35",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GEN.35"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:GEN"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.16"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Genesis 35"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Genesis 35",
+      "summary": "This chapter highlights God’s promises, Jacob’s vow, and the transition to Jacob’s sons’ carrying on the covenant. Deborah, Rachel, and Isaac all died, marking the end of an era and of the account of Isaac’s family (25:19–35:29).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Genesis 35:1-29",
+          "body": "This chapter highlights God’s promises, Jacob’s vow, and the transition to Jacob’s sons’ carrying on the covenant. Deborah, Rachel, and Isaac all died, marking the end of an era and of the account of Isaac’s family ([25:19–35:29](ref:GEN.25.19-35.29)).\nIdols were removed ([35:1-4](ref:GEN.35.1-4)) and pure worship was established ([35:6-7](ref:GEN.35.6-7)). During this transition, the faith had to be revitalized so that the covenant could be carried forward by Jacob’s sons.",
+          "refs": [
+            "GEN.35.1-29"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 35:1-7",
+          "body": "*Jacob* returned *to Bethel*, about fifteen miles south of Shechem, to complete the vows he had made there ([28:20-22](ref:GEN.28.20-22)).",
+          "refs": [
+            "GEN.35.1-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 35:2-4",
+          "body": "Jacob had vowed wholehearted devotion to the Lord ([28:20-22](ref:GEN.28.20-22)); establishing this required that his family remove all *pagan idols* and cease their devotion to other gods. God permits no rivals; only the Lord was to be their God (cp. [Josh 5:1-9](ref:JOS.5.1-9)).",
+          "refs": [
+            "GEN.35.2-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 35:6-7",
+          "body": "Jacob *built an altar* at *Bethel* as God had instructed ([35:1](ref:GEN.35.1); cp. [12:8](ref:GEN.12.8)).",
+          "refs": [
+            "GEN.35.6-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 35:9-15",
+          "body": "At *Bethel*, God confirmed the promise he had made there earlier; he reiterated Jacob’s change of *name* from *Jacob* to *Israel* as proof that the blessing had been given.",
+          "refs": [
+            "GEN.35.9-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 35:11-12",
+          "body": "God’s reference to himself as *God Almighty* assured Jacob that his promise could and would be fulfilled. At Bethel, God had promised that Jacob would have descendants in the land (cp. [28:13-14](ref:GEN.28.13-14)); here he added that his descendants would include *kings* (see [17:6](ref:GEN.17.6)).",
+          "refs": [
+            "GEN.35.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 35:14-15",
+          "body": "In fulfilling his vow ([28:20-22](ref:GEN.28.20-22)), Jacob’s actions were almost identical to his actions in the earlier experience at Bethel (cp. [28:16-19](ref:GEN.28.16-19)).",
+          "refs": [
+            "GEN.35.14-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 35:16-20",
+          "body": "Benjamin’s birth completed the family, but it was a sorrowful event because *Rachel died* in childbirth (see study note on 31:32).",
+          "refs": [
+            "GEN.35.16-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 35:23-26",
+          "body": "The twelve sons became leaders of the twelve tribes of Israel. Their names are the firstfruits of the nation.",
+          "refs": [
+            "GEN.35.23-26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 35:27-29",
+          "body": "*Esau and Jacob* (listed here in ordinary birth order) came together—probably for the first time since they had reconciled ([33:16-17](ref:GEN.33.16-17))—to bury *Isaac* in *Hebron* (see [13:18](ref:GEN.13.18); [23:1-2](ref:GEN.23.1-2), [17-19](ref:GEN.23.17-19)).",
+          "refs": [
+            "GEN.35.27-29"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "GEN",
+  "chapter": 35
+}

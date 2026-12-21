@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "chapter:JOS.15",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOS.15"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JOS"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.34"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.35"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.49"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.33"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.18"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Joshua 15"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Joshua 15",
+      "summary": "Judah’s tribal allotment is described in greater detail than that of the other tribes. The failures of Judah’s elder brothers (Gen 34:25-31; 35:22) put him in line to receive the mantle of leadership.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Joshua 13:8–21:45",
+          "body": "As he had promised, God brought Israel into the land. Joshua next turned his attention to the allotment of the land to Israel’s tribes.\nThe tribal allotments gave geographical reality to the Israelites’ covenant with God and expressed the fulfillment of God’s promise to Abraham, Isaac, and Jacob. Because God owned the land, the apportionment to the tribes was a gift. God gave them the land to dwell in and directed its distribution.\nIn these lists of tribal allotments, the author describes some borders in such detail that they can be plotted on a map while others were far less well defined.",
+          "refs": [
+            "JOS.13.8-21.45"
+          ]
+        },
+        {
+          "kind": "context",
+          "heading": "Joshua 14:1–19:51",
+          "body": "The allotment of land to the tribes on the west side of the Jordan describes what God intended for each tribe to possess.\nThe narrator frames this section with the assignment of land to Caleb at the beginning ([14:6-15](ref:JOS.14.6-15)) and to Joshua at the end ([19:49-51](ref:JOS.19.49-51)). Only Caleb and Joshua had expressed faith in God that Israel could conquer the land ([Num 13:30](ref:NUM.13.30); [14:6-9](ref:NUM.14.6-9)).",
+          "refs": [
+            "JOS.14.1-19.51"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 15:1-63",
+          "body": "Judah’s tribal allotment is described in greater detail than that of the other tribes. The failures of Judah’s elder brothers ([Gen 34:25-31](ref:GEN.34.25-31); [35:22](ref:GEN.35.22)) put him in line to receive the mantle of leadership. Thus, *the tribe of Judah* received a central geographical position among the tribes, guaranteeing its leadership in the nation ([Gen 49:8-12](ref:GEN.49.8-12); [Deut 33:7](ref:DEU.33.7)).",
+          "refs": [
+            "JOS.15.1-63"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 15:2-4",
+          "body": "Judah’s *southern boundary* extended well into the desert of the Negev, which had little if any settled population throughout the Old Testament period.",
+          "refs": [
+            "JOS.15.2-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 15:5-11",
+          "body": "Although Judah’s *northern boundary* is described in great detail, some sections of this border cannot be determined with certainty.",
+          "refs": [
+            "JOS.15.5-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 15:18-19",
+          "body": "*What’s the matter?* No water source existed for the town Othniel conquered. *Negev* means “dry land.”\n*The upper and lower springs* were close together but too far from Debir to belong to it naturally, so *Acsah* asked for the rights to the water.",
+          "refs": [
+            "JOS.15.18-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 15:20-63",
+          "body": "Not all of these locations can be identified with certainty. Many are unknown except for their occurrence in this and other lists. Some receive passing reference in other texts.",
+          "refs": [
+            "JOS.15.20-63"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 15:45-47",
+          "body": "The fourth district of the western foothills included most of the territory soon to be occupied by the Philistines—*the tribe of Judah* held it only briefly.",
+          "refs": [
+            "JOS.15.45-47"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JOS",
+  "chapter": 15
+}

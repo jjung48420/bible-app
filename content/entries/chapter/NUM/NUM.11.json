@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "id": "chapter:NUM.11",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "NUM.11"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:NUM"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.78"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.10"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Numbers 11"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Numbers 11",
+      "summary": "This is one of many occasions in the wilderness when Israel was disobedient to the Lord.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Numbers 11:1-35",
+          "body": "This is one of many occasions in the wilderness when Israel was disobedient to the Lord.",
+          "refs": [
+            "NUM.11.1-35"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 11:2-3",
+          "body": "The people sought Moses’ intercession again (cp. [Exod 15:25](ref:EXO.15.25); [32:11-14](ref:EXO.32.11-14)), which brought an end to the fire of God’s judgment.\n*Taberah:* Cp. [Num 11:34-35](ref:NUM.11.34-35); see [Deut 9:22](ref:DEU.9.22).",
+          "refs": [
+            "NUM.11.2-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 11:4-15",
+          "body": "Israel had not relinquished the attitude that brought about the judgment at Taberah ([11:1-3](ref:NUM.11.1-3)), so they readily joined the *foreign rabble* in craving the delicacies of Egypt, forgetting the misery of slavery there.",
+          "refs": [
+            "NUM.11.4-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 11:4-6",
+          "body": "*Oh, for some meat!* The Israelites had flocks and herds (e.g., [32:1](ref:NUM.32.1); [Exod 12:32](ref:EXO.12.32), [38](ref:EXO.12.38); [17:3](ref:EXO.17.3); [34:3](ref:EXO.34.3)), but the animals were more valuable for their dairy products and other benefits produced while alive and were only butchered for meat on a selective basis. The Hebrews would not have had enough meat to feed such a large population regularly (cp. [Num 11:21-22](ref:NUM.11.21-22)).",
+          "refs": [
+            "NUM.11.4-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 11:7-9",
+          "body": "*The manna* has often been explained as one of various edible substances that occur naturally (but see [Deut 8:3](ref:DEU.8.3)); even so, its quantity and duration were miraculous.",
+          "refs": [
+            "NUM.11.7-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 11:10-15",
+          "body": "The Israelites’ persistent *whining* led a frustrated Moses to register his own complaints with God. With biting sarcasm, Moses reminded God that he had not wanted this job in the first place (cp. [Exod 4:10](ref:EXO.4.10)). Israel became such a burden that Moses wished that God would do him the favor of killing him (cp. [Job 6:9](ref:JOB.6.9)).\nMoses’ complaint was acceptable, unlike the complaints of the people, because he was seeking the Lord rather than pining for the delights of Egypt.",
+          "refs": [
+            "NUM.11.10-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 11:16-30",
+          "body": "When Jethro proposed a judicial hierarchy ([Exod 18:13-26](ref:EXO.18.13-26)), he was concerned with practical matters, as were the tribal leaders who helped Moses with the registration ([Num 1:5-15](ref:NUM.1.5-15)). By contrast, this group of *seventy... elders* would provide Israel with spiritual guidance. They needed a share of God’s *Spirit* that already rested upon Moses and made him the Lord’s special spokesman. Their capacity as leaders depended on the presence of God’s Spirit (cp. [1 Sam 10:6](ref:1SA.10.6); [19:20](ref:1SA.19.20); [Joel 2:28](ref:JOL.2.28); [Acts 2:16-18](ref:ACT.2.16-18); [1 Cor 12:10](ref:1CO.12.10); [2 Pet 1:20-21](ref:2PE.1.20-21)).",
+          "refs": [
+            "NUM.11.16-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 11:28-29",
+          "body": "Joshua’s zealous protest was prompted by his jealousy in a worthy but immature desire to safeguard his master’s status. Moses was humble ([Num 12:3](ref:NUM.12.3)) and was not threatened by Eldad and Medad’s prophecy. Instead, he was magnanimous about sharing the spotlight and happy to learn that God was working through others in such special ways. Moses had leadership qualities that the younger Joshua had not yet acquired (cp. [Mark 9:38-40](ref:MRK.9.38-40)).",
+          "refs": [
+            "NUM.11.28-29"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 11:31-35",
+          "body": "God responded to the people’s complaints by sending a storm of quail and a plague. God had provided *quail* along with manna in [Exod 16:13](ref:EXO.16.13), but here they expressed God’s judgment in their sickeningly overabundant supply.",
+          "refs": [
+            "NUM.11.31-35"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 11:34-35",
+          "body": "The precise locations of *Kibroth-hattaavah* and *Hazeroth* are unknown.",
+          "refs": [
+            "NUM.11.34-35"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "NUM",
+  "chapter": 11
+}

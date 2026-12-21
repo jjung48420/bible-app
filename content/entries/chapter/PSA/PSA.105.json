@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.105",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.105"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.37"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.39"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 105"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 105",
+      "summary": "This hymn praises the Lord’s faithfulness to Abraham and his descendants in all their journeys—from Ur to Canaan (105:12), to Egypt (105:17, 23), through the wilderness (105:37, 41), and back to Canaan (105:44).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Psalms 105:1-45",
+          "body": "This hymn praises the Lord’s faithfulness to Abraham and his descendants in all their journeys—from Ur to Canaan ([105:12](ref:PSA.105.12)), to Egypt ([105:17](ref:PSA.105.17), [23](ref:PSA.105.23)), through the wilderness ([105:37](ref:PSA.105.37), [41](ref:PSA.105.41)), and back to Canaan ([105:44](ref:PSA.105.44)). All of this fulfilled the Lord’s promise to Abraham ([105:9](ref:PSA.105.9), [42](ref:PSA.105.42)), which was the basis for Israel’s very existence. Joseph, whose suffering was changed into glory, is a paradigm of encouragement for Israel ([105:16-25](ref:PSA.105.16-25)).\n[Psalm 105:1-15](ref:PSA.105.1-15) (along with 96; [106:1](ref:PSA.106.1), [47-48](ref:PSA.106.47-48)) is included in David’s song of praise recorded in [1 Chr 16](ref:1CH.16.1-43).",
+          "refs": [
+            "PSA.105.1-45"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 105:1-5",
+          "body": "The poet begins with the exhortation *Give thanks* (see also [106:1](ref:PSA.106.1); [107:1](ref:PSA.107.1); [118:1](ref:PSA.118.1); [136:1](ref:PSA.136.1)). The other psalms continue with the refrain “for he is good!” The rest of [Ps 105](ref:PSA.105.1-45) tells of God’s goodness.",
+          "refs": [
+            "PSA.105.1-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 105:6-11",
+          "body": "The story of Israel is based on the Lord’s commitment to Abraham. Even when a question arises about the future of God’s covenant with David ([Ps 89](ref:PSA.89.1-52)), God’s covenant with Abraham stands, as does the spiritual bond between God and Israel, Abraham’s descendants.",
+          "refs": [
+            "PSA.105.6-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 105:12-15",
+          "body": "The Lord protected Israel’s patriarchs.",
+          "refs": [
+            "PSA.105.12-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 105:16-22",
+          "body": "These verses tell the story of Joseph (see [Gen 37–41](ref:GEN.37.1-41.57)).",
+          "refs": [
+            "PSA.105.16-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 105:23-25",
+          "body": "These verses tell the story of Israel’s affliction in Egypt (see [Exod 1:1-14](ref:EXO.1.1-14)).",
+          "refs": [
+            "PSA.105.23-25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 105:26-36",
+          "body": "The psalmist recounts the story of Moses and the plagues in Egypt ([Exod 7:20–12:30](ref:EXO.7.20-12.30)).",
+          "refs": [
+            "PSA.105.26-36"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 105:37-45",
+          "body": "The Exodus and the conquest of Canaan fulfilled God’s promise to Abraham, Isaac, and Jacob ([105:9-10](ref:PSA.105.9-10)). Unlike [Ps 78](ref:PSA.78.1-72), the poet recites the Lord’s goodness without commenting on Israel’s history of rebellion (cp. [Ps 106](ref:PSA.106.1-48)).",
+          "refs": [
+            "PSA.105.37-45"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 105:42-45",
+          "body": "The story of redemption is also the story of the Lord’s faithfulness.",
+          "refs": [
+            "PSA.105.42-45"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 105
+}

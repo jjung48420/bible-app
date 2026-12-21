@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "id": "chapter:1KI.7",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1KI.7"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1KI"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.30"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.36"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Kings 7"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Kings 7",
+      "summary": "Before describing the Temple’s furnishings, the writer mentions the construction of Solomon’s palace complex. The multiple buildings within this complex took nearly twice as long to build (thirteen years) as the Temple (seven years, 6:38).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "1 Kings 6:1–8:66",
+          "body": "The building of the Temple and palace complex and the celebration of the Temple dedication are central to the 1 Kings account of Solomon’s era. The Temple, erected to glorify God, was Israel’s most important building, so the writer of 1 Kings carefully recorded details of its construction.",
+          "refs": [
+            "1KI.6.1-8.66"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 7:1-12",
+          "body": "Before describing the Temple’s furnishings, the writer mentions the construction of Solomon’s *palace* complex. The multiple buildings within this complex took nearly twice as long to build (*thirteen years*) as the Temple (*seven years*, [6:38](ref:1KI.6.38)). The entire building project took twenty years ([9:10](ref:1KI.9.10)). Although construction details are brief, archaeological discovery of two of Solomon’s buildings provides an idea of how this palace might have looked. Despite its grandeur, Solomon’s palace is not the author’s focus; his interest is in the Temple, God’s dwelling place.",
+          "refs": [
+            "1KI.7.1-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 7:2-5",
+          "body": "*The Palace of the Forest of Lebanon* was named for the abundant use of *cedar* in its construction. It would house 300 gold shields ([10:16-17](ref:1KI.10.16-17)) and possibly served as both treasury and armory (see [12:25-28](ref:1KI.12.25-28); [Isa 22:8](ref:ISA.22.8)). The Egyptian pharaoh Shishak later carried away the shields as booty ([1 Kgs 14:27](ref:1KI.14.27)).",
+          "refs": [
+            "1KI.7.2-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 7:6-8",
+          "body": "The *Hall of Pillars* was apparently a colonnaded entry to the *Hall of Justice*, where Solomon *sat to hear legal matters* (see also [10:18-20](ref:1KI.10.18-20)). Similar throne rooms have been found in Syria and Mesopotamia.\nSolomon erected separate *living quarters for Pharaoh’s daughter* (see [3:1](ref:1KI.3.1); [9:24](ref:1KI.9.24); [2 Chr 8:11](ref:2CH.8.11)).",
+          "refs": [
+            "1KI.7.6-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 7:9-11",
+          "body": "As with the Temple, the *stones* for Solomon’s palace complex were *high-quality stone, cut... and trimmed to exact* specifications. Similar stonework has been found at Megiddo. *Cedar beams* between the courses of the wall provided better protection against earthquakes.",
+          "refs": [
+            "1KI.7.9-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 7:13-14",
+          "body": "*Huram:* Like his father, he was a master *craftsman in bronze* and other materials ([2 Chr 2:12-14](ref:2CH.2.12-14)). His skillful *metal work* is detailed in the following verses ([1 Kgs 7:15-50](ref:1KI.7.15-50)).\n*skillful and talented* (literally filled with wisdom and understanding and knowledge): The Israelites placed great emphasis on practical skills and considered them a form of wisdom ([Prov 22:29](ref:PRO.22.29)).",
+          "refs": [
+            "1KI.7.13-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 7:15-22",
+          "body": "The *two bronze pillars* were probably free-standing since the narrator describes them here rather than in the earlier discussion of the Temple structure ([6:3-6](ref:1KI.6.3-6)).",
+          "refs": [
+            "1KI.7.15-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 7:23-26",
+          "body": "The giant bronze basin *called the Sea* replaced the smaller bronze washbasin used in the Tabernacle service (see [Exod 30:17-21](ref:EXO.30.17-21)). The Sea was cast as one solid piece, excluding the *twelve bronze oxen* on which it sat. The oxen were placed so that *three faced* each direction, perhaps to remind priests that they served God on behalf of all twelve tribes of Israel. Ahaz later replaced the oxen with a stone base ([2 Kgs 16:17](ref:2KI.16.17)). The priests used the Sea, like the bronze washbasin before it, for ceremonial washing ([2 Chr 4:6](ref:2CH.4.6)) as they prepared to minister before God (see [Exod 30:17-21](ref:EXO.30.17-21)). The apparent discrepancy in the volume of water it could hold (see [2 Chr 4:5](ref:2CH.4.5)) is probably due to standards of measurement that varied according to place and time.",
+          "refs": [
+            "1KI.7.23-26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 7:27-39",
+          "body": "The *ten bronze water carts* each held a basin for rinsing burnt offerings ([2 Chr 4:6](ref:2CH.4.6)). *Five* stood on either side of the *Temple.* Because they had *wheels,* they could be moved as needed.",
+          "refs": [
+            "1KI.7.27-39"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 7:40-45",
+          "body": "*Huram* had great skill in casting items of varying size and complexity. He also made the bronze altar for the inner court that was used for burnt offerings ([2 Chr 4:1](ref:2CH.4.1)).",
+          "refs": [
+            "1KI.7.40-45"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 7:46-47",
+          "body": "*between Succoth and Zarethan:* This area east of the Jordan River (see [Josh 3:16](ref:JOS.3.16); [Judg 8:4-5](ref:JDG.8.4-5)) was known for metallurgy. Abundant clay for molds, wood for fuel, and a prevailing north wind facilitated the casting process.",
+          "refs": [
+            "1KI.7.46-47"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 7:48-49",
+          "body": "*The gold altar* replaced the altar for burning incense used in the Tabernacle ([Exod 30:1-10](ref:EXO.30.1-10)). The one table and one lampstand used in the Tabernacle ([Exod 25:23-40](ref:EXO.25.23-40)) were replaced by ten such sets in the Temple. Although the author lists a single *gold table for the Bread of the Presence,* the Chronicler reports ten tables, five on each side of the Temple’s main room (cp. [2 Chr 4:8](ref:2CH.4.8)), along with ten *lampstands of solid gold*. The bread represented God’s provision for his people, and the lampstand characterized God as the source of life and truth. Both symbols pointed to Christ, the bread of life ([John 6:35](ref:JHN.6.35)) and the light of the world ([John 8:12](ref:JHN.8.12)).",
+          "refs": [
+            "1KI.7.48-49"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 7:50-51",
+          "body": "The writer emphasizes Solomon’s abundant use of gold in furnishing the Temple. David and the people had collected an enormous amount of gold to be used for the Temple ([1 Chr 29:1-9](ref:1CH.29.1-9)), and Solomon also amassed gold annually ([1 Kgs 10:14](ref:1KI.10.14)), so he had a ready supply (see [10:21](ref:1KI.10.21)).",
+          "refs": [
+            "1KI.7.50-51"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1KI",
+  "chapter": 7
+}

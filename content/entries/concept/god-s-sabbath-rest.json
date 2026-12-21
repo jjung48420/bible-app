@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "id": "concept:god-s-sabbath-rest",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "HEB.3.7-4.11",
+    "GEN.2.1-3",
+    "EXO.16.21-29",
+    "EXO.20.8-11",
+    "EXO.31.13-16",
+    "LEV.16.29-31",
+    "ISA.52.7",
+    "ISA.54.13-14",
+    "ISA.56.2",
+    "ISA.56.4",
+    "ISA.57.2",
+    "ISA.57.21",
+    "ISA.58.13",
+    "EZK.20.20",
+    "MAT.11.28-30",
+    "MRK.2.23-28",
+    "LUK.8.48",
+    "JHN.14.27",
+    "ACT.10.36",
+    "ROM.5.1",
+    "ROM.15.13",
+    "2CO.5.19-21",
+    "EPH.2.17",
+    "COL.1.20",
+    "COL.2.16",
+    "COL.3.15",
+    "HEB.4.1-11",
+    "2PE.1.2"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:HEB.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.31"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.52"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.54"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.56"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: God’s Sabbath Rest"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "God’s Sabbath Rest",
+      "summary": "The concept of God’s Sabbath rest, as found in Hebrews 4:1-11, has been a theological puzzle for commentators. The notion carries various connotations from the Old Testament, including the Promised Land as a place to rest from slavery and wandering and the Sabbath day as a weekly day of rest.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The concept of God’s Sabbath rest, as found in [Hebrews 4:1-11](ref:HEB.4.1-11), has been a theological puzzle for commentators. The notion carries various connotations from the Old Testament, including the Promised Land as a place to rest from slavery and wandering and the Sabbath day as a weekly day of rest. In [Hebrews 3:7-19](ref:HEB.3.7-19), the author expounds on [Psalm 95:7-11](ref:PSA.95.7-11) and offers the wilderness wanderers as an example of those who failed to enter God’s rest because of their disobedience.\n\nBut what is this “rest” they failed to enter, which still remains for the people of God ([Heb 4:1-3](ref:HEB.4.1-3))? The author of Hebrews clearly had more in mind than the physical land of Canaan as the place of “special rest” ([4:8-9](ref:HEB.4.8-9)). [Genesis 2:2](ref:GEN.2.2) speaks of God’s rest as something that he prepared from the foundation of the world ([Heb 4:3-4](ref:HEB.4.3-4)). God’s rest relates to ceasing from one’s own work as God did from his ([4:10](ref:HEB.4.10)). This rest can be entered by those who “hear his voice,” don’t harden their hearts, and believe the Good News ([4:1-3](ref:HEB.4.1-3), [7](ref:HEB.4.7)).\n\nIn the Old Testament, the Day of Atonement is called a “Sabbath day of complete rest” ([Lev 16:29-31](ref:LEV.16.29-31)). On that day, people ceased completely from their own work. In the new covenant, Jesus as our Great High Priest has offered a once-for-all sacrifice that decisively dealt with sin ([9:7-28](ref:HEB.9.7-28)). He has provided the ultimate atoning sacrifice, and he thus offers people a spiritual rest, which they enter by believing this Good News.\n\nGod’s rest that is available through Jesus has two aspects. First, those who believe in him have ceased from their own works—that is, they no longer work for God’s acceptance, but they trust in Christ’s finished work ([Eph 2:8-9](ref:EPH.2.8-9)) and enjoy the blessings of peace with God ([John 14:27](ref:JHN.14.27); [Acts 10:36](ref:ACT.10.36); [Rom 5:1](ref:ROM.5.1); [2 Cor 5:19-21](ref:2CO.5.19-21)). Second, they look forward to an eternal life of rest and enjoyment in God’s presence ([Isa 26:19](ref:ISA.26.19); [Rev 14:13](ref:REV.14.13)). Jesus Christ gives complete and perfect rest ([Matt 11:28-30](ref:MAT.11.28-30)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.2.1-3"
+        },
+        {
+          "ref": "EXO.16.21-29"
+        },
+        {
+          "ref": "EXO.20.8-11"
+        },
+        {
+          "ref": "EXO.31.13-16"
+        },
+        {
+          "ref": "LEV.16.29-31"
+        },
+        {
+          "ref": "ISA.52.7"
+        },
+        {
+          "ref": "ISA.54.13-14"
+        },
+        {
+          "ref": "ISA.56.2"
+        },
+        {
+          "ref": "ISA.56.4"
+        },
+        {
+          "ref": "ISA.57.2"
+        },
+        {
+          "ref": "ISA.57.21"
+        },
+        {
+          "ref": "ISA.58.13"
+        }
+      ]
+    }
+  },
+  "order": 1280,
+  "book": "HEB"
+}

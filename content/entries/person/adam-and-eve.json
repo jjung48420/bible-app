@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "id": "person:adam-and-eve",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GEN.2.7-4.2",
+    "GEN.1.26-31",
+    "GEN.2.4-3.24",
+    "GEN.4.25-5.5",
+    "HOS.6.6-7",
+    "LUK.3.38",
+    "ROM.5.12-21",
+    "1CO.15.22",
+    "1CO.15.45-49",
+    "1TI.2.13-14"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:GEN.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HOS.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1TI.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Adam and Eve"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Adam and Eve",
+      "summary": "Adam was the first man, the father of the human race. God created the first couple in his image to populate the earth and rule the created order (Gen 1:26-31).",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "Adam was the first man, the father of the human race. God created the first couple in his image to populate the earth and rule the created order ([Gen 1:26-31](ref:GEN.1.26-31)). God made Adam from the earth and breathed life into him ([2:7](ref:GEN.2.7)); he was to cultivate the garden in which God placed him ([2:15](ref:GEN.2.15)), name the animals ([2:19-20](ref:GEN.2.19-20)), and follow God’s instructions ([1:28](ref:GEN.1.28); [2:16-17](ref:GEN.2.16-17)).\n\nGod created the first woman as a companion and helper for Adam ([2:18-22](ref:GEN.2.18-22)). Eve’s creation from Adam’s rib portrays the unity that God intended for man and woman in marriage ([2:23-25](ref:GEN.2.23-25)). She is honored as “the mother of all who live” ([3:20](ref:GEN.3.20)).\n\nAfter the serpent deceived Eve into rejecting God’s rule, Adam also rebelled ([3:1-6](ref:GEN.3.1-6)). Their willful disobedience disrupted their relationship ([3:7](ref:GEN.3.7)) and separated them from God. God looked for Adam after his rebellion; he and Eve were hiding among the trees, already aware of the alienation ([3:8](ref:GEN.3.8)). When God questioned him, Adam blamed Eve and, by implication, God ([3:12](ref:GEN.3.12)). Their rebellion brought pain, strained relationships, hardship in governing the earth, and death—physical and spiritual ([3:16-19](ref:GEN.3.16-19), [22-24](ref:GEN.3.22-24)). Nonetheless, God provided animal skins to cover Adam and Eve ([3:21](ref:GEN.3.21)), and promised that Eve’s offspring would defeat Satan ([3:15](ref:GEN.3.15); see [Rom 16:20](ref:ROM.16.20); [Rev 12:1-9](ref:REV.12.1-9); [20:1-10](ref:REV.20.1-10)).\n\nAdam was a historical individual ([Gen 4:25](ref:GEN.4.25); [5:1-5](ref:GEN.5.1-5); [1 Chr 1:1](ref:1CH.1.1); [Hos 6:7](ref:HOS.6.7); [Luke 3:38](ref:LUK.3.38); [Rom 5:14](ref:ROM.5.14); [1 Cor 15:22](ref:1CO.15.22), [45](ref:1CO.15.45); [1 Tim 2:13-14](ref:1TI.2.13-14); [Jude 1:14](ref:JUD.1.14)) who also represents humanity as a whole. God’s mandates ([Gen 1:26-30](ref:GEN.1.26-30)) and curses ([3:16-19](ref:GEN.3.16-19)) affected not only Adam and Eve, but the entire human race. Adam represents separation from God, which all humanity experiences.\n\nThe apostle Paul contrasted those represented by Adam, the first man, with those who follow Christ, the “last Adam” ([Rom 5:12-21](ref:ROM.5.12-21); [1 Cor 15:45-50](ref:1CO.15.45-50); see also [Rom 8:5-11](ref:ROM.8.5-11), [20-22](ref:ROM.8.20-22)). Those represented by Adam live only after his example—they partake of his sin, his alienation from God and God’s creation, and his spiritual death. By contrast, those who follow Christ live by faith in him. They are recreated in Christ’s image and become “new people” who partake of a new creation (see [Rom 8:29](ref:ROM.8.29); [1 Cor 15:49](ref:1CO.15.49); [2 Cor 5:17](ref:2CO.5.17); [Gal 6:15](ref:GAL.6.15)). The barriers Adam and Eve raised are removed by Christ ([Rom 5:1](ref:ROM.5.1); [2 Cor 5:19](ref:2CO.5.19); [Gal 3:27-28](ref:GAL.3.27-28); [Eph 2:14-16](ref:EPH.2.14-16)); Christ restores what they lost.",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.1.26-31"
+        },
+        {
+          "ref": "GEN.2.4-3.24"
+        },
+        {
+          "ref": "GEN.4.25-5.5"
+        },
+        {
+          "ref": "HOS.6.6-7"
+        },
+        {
+          "ref": "LUK.3.38"
+        },
+        {
+          "ref": "ROM.5.12-21"
+        },
+        {
+          "ref": "1CO.15.22"
+        },
+        {
+          "ref": "1CO.15.45-49"
+        },
+        {
+          "ref": "1TI.2.13-14"
+        }
+      ]
+    }
+  },
+  "order": 0,
+  "book": "GEN"
+}

@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "concept:jesus-prayers",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "LUK.11.1-13",
+    "MAT.6.9-13",
+    "LUK.3.21",
+    "LUK.6.12",
+    "LUK.9.28",
+    "LUK.18.1-8",
+    "LUK.22.32",
+    "LUK.22.39-46",
+    "LUK.23.34",
+    "LUK.23.46",
+    "JHN.17.1-26"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:LUK.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.23"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Jesus’ Prayers"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jesus’ Prayers",
+      "summary": "In Luke’s Gospel, Jesus prayed at critical events in his life: at his baptism (3:21), before calling the Twelve (6:12), at the Transfiguration (9:28-29), for Peter before his denial (22:32), and for his murderers from the cross (23:34).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "In Luke’s Gospel, Jesus prayed at critical events in his life: at his baptism ([3:21](ref:LUK.3.21)), before calling the Twelve ([6:12](ref:LUK.6.12)), at the Transfiguration ([9:28-29](ref:LUK.9.28-29)), for Peter before his denial ([22:32](ref:LUK.22.32)), and for his murderers from the cross ([23:34](ref:LUK.23.34)). At times, Jesus withdrew from others so that he could pray alone ([Matt 14:23](ref:MAT.14.23); [Mark 1:35](ref:MRK.1.35); [Luke 5:16](ref:LUK.5.16)). He also taught the disciples to pray ([Luke 11:1-4](ref:LUK.11.1-4); see also [Matt 6:5-13](ref:MAT.6.5-13)) and told parables about the need for persistent prayer ([Luke 11:5-13](ref:LUK.11.5-13); [18:1-8](ref:LUK.18.1-8)).\n\nJesus’ prayers are part of Luke’s emphasis on the intimacy between the Father and the Son. Jesus lived in communion with the Father, followed the Father’s purpose, and remained faithful to the Father’s will. In Gethsemane, Jesus agonized over the suffering that lay ahead, but he prayed, “I want your will to be done, not mine” ([Luke 22:42](ref:LUK.22.42)). On the cross, he expressed total dependence on the Father, uttering as his last words, “Father, I entrust my spirit into your hands!” ([Luke 23:46](ref:LUK.23.46)). Jesus modeled for us a life of trust and dependence on our heavenly Father.\n\nJohn records a prayer of Jesus on his final night with the disciples, often referred to as the High Priestly Prayer ([John 17:1-26](ref:JHN.17.1-26)). In this prayer, Jesus intercedes for his followers, praying for their protection, understanding, holiness, and unity.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "MAT.6.9-13"
+        },
+        {
+          "ref": "LUK.3.21"
+        },
+        {
+          "ref": "LUK.6.12"
+        },
+        {
+          "ref": "LUK.9.28"
+        },
+        {
+          "ref": "LUK.11.1-13"
+        },
+        {
+          "ref": "LUK.18.1-8"
+        },
+        {
+          "ref": "LUK.22.32"
+        },
+        {
+          "ref": "LUK.22.39-46"
+        },
+        {
+          "ref": "LUK.23.34"
+        },
+        {
+          "ref": "LUK.23.46"
+        },
+        {
+          "ref": "JHN.17.1-26"
+        }
+      ]
+    }
+  },
+  "order": 1210,
+  "book": "LUK"
+}

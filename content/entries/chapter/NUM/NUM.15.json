@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "chapter:NUM.15",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "NUM.15"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:NUM"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.31"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.29"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.20"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Numbers 15"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Numbers 15",
+      "summary": ", Deut 8:2-6; 29:5-6; Josh 5:4-8; Ezek 20:10-26; Amos 5:25-26; Acts 7:42-43). During this period, Moses continued to deliver legislation to govern Israelite society, especially for that day when survivors of the wilderness would finally enter the Promised Land.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Numbers 15:1-41",
+          "body": "Chapters [1–14](ref:NUM.1.1-14.45) took place in a relatively short period of time, but ch [15](ref:NUM.15.1-41) describes the beginning of a long period—the bulk of the forty years in the wilderness—about which relatively little is known, though there are references to events that took place during the wilderness wanderings (e.g., [Deut 8:2-6](ref:DEU.8.2-6); [29:5-6](ref:DEU.29.5-6); [Josh 5:4-8](ref:JOS.5.4-8); [Ezek 20:10-26](ref:EZK.20.10-26); [Amos 5:25-26](ref:AMO.5.25-26); [Acts 7:42-43](ref:ACT.7.42-43)). During this period, Moses continued to deliver legislation to govern Israelite society, especially for that day when survivors of the wilderness would finally enter the Promised Land. This chapter deals with three categories of legal matters. Presented in the middle of stories about a stubborn and disobedient Israel, [Num 15](ref:NUM.15.1-41) raises hope that the Promised Land still awaited Israel’s descendants.",
+          "refs": [
+            "NUM.15.1-41"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 15:1-3",
+          "body": "The implication of these *instructions* is that the Israelites would someday settle in the Promised Land ([14:31](ref:NUM.14.31); [15:18](ref:NUM.15.18)).",
+          "refs": [
+            "NUM.15.1-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 15:12-16",
+          "body": "All inhabitants of the land, Israelite and foreign-born, were to be *equal before the* Lord in all matters (see also [Lev 24:22](ref:LEV.24.22)).",
+          "refs": [
+            "NUM.15.12-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 15:17-21",
+          "body": "These gifts, signs of gratitude to God for agricultural bounty, were expected to begin after the Hebrews reached the Promised Land and had begun planting crops.",
+          "refs": [
+            "NUM.15.17-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 15:22-29",
+          "body": "Unintentional sins were treated differently than intentional sins ([15:30-31](ref:NUM.15.30-31)), and the actions of the community were distinguished from those of an individual (see also [Lev 4–5](ref:LEV.4.1-5.19)).",
+          "refs": [
+            "NUM.15.22-29"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 15:30-31",
+          "body": "While atonement could be made for unwitting or inadvertent sins ([15:22-29](ref:NUM.15.22-29)), anyone who *brazenly* (literally with a high hand; cp. [Exod 14:8](ref:EXO.14.8)) violated *the* Lord*’s will* was guilty of blasphemy and suffered the consequences (cp. [Lev 24:10-16](ref:LEV.24.10-16); see also [Deut 17:2-6](ref:DEU.17.2-6); [Heb 10:26-31](ref:HEB.10.26-31)).\n*cut off from the community:* See study notes on Exod 31:14-15; Lev 7:20-21.",
+          "refs": [
+            "NUM.15.30-31"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 15:32-36",
+          "body": "This case illustrates [15:30-31](ref:NUM.15.30-31). *The Sabbath* was the Lord’s holy day, which was not to be disregarded ([Exod 20:8-11](ref:EXO.20.8-11); [31:14-15](ref:EXO.31.14-15); [35:1-3](ref:EXO.35.1-3)).",
+          "refs": [
+            "NUM.15.32-36"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 15:37-41",
+          "body": "Had the Hebrews remembered their special relationship with the Lord, they might have avoided the problems reported in Numbers. The *tassels* reminded Israel of their special relationship with a holy God and his demands. He had redeemed his people from Egypt, and in keeping with his call to covenant relationship with himself he expected them to observe the law (cp. [Deut 6:6-9](ref:DEU.6.6-9); [Matt 9:20](ref:MAT.9.20); [14:36](ref:MAT.14.36); [23:5](ref:MAT.23.5)).\nThe color *blue* signified royalty and reflected God’s holiness.",
+          "refs": [
+            "NUM.15.37-41"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "NUM",
+  "chapter": 15
+}

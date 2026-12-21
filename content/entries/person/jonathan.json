@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "id": "person:jonathan",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1SA.13.2-14.49",
+    "1SA.13.1-14.46",
+    "1SA.18.1-4",
+    "1SA.20.1-42",
+    "1SA.23.16-18",
+    "1SA.31.2",
+    "2SA.1.1-27",
+    "2SA.4.4"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:1SA.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.31"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.4"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Jonathan"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jonathan",
+      "summary": "Jonathan, the oldest son of King Saul, was in line to be the next king. Yet when God rejected Saul and chose David, Jonathan welcomed and supported David’s rise to power (1 Sam 18:1-4; 19:1-7).",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "Jonathan, the oldest son of King Saul, was in line to be the next king. Yet when God rejected Saul and chose David, Jonathan welcomed and supported David’s rise to power ([1 Sam 18:1-4](ref:1SA.18.1-4); [19:1-7](ref:1SA.19.1-7)).\n\nJonathan was a magnificent military leader. He led his father’s army to victory over the Philistine garrison at Geba ([13:3-4](ref:1SA.13.3-4)). In another daring move, Jonathan and his armor bearer attacked a Philistine outpost by themselves; the ensuing confusion threw the Philistine army into disarray, allowing the main Israelite army to attack and win the day ([14:1-23](ref:1SA.14.1-23); see also David’s eulogy of Jonathan, [2 Sam 1:22](ref:2SA.1.22)). Saul had unwisely taken an oath that no one should eat until victory had been won. Jonathan did not know of the vow and ate some honey. When he learned of Saul’s vow, Jonathan criticized it harshly, and Saul would have executed Jonathan after the battle he had helped to win if the people had not intervened.\n\nWhen Jonathan and David met, they quickly became friends ([1 Sam 18:1-4](ref:1SA.18.1-4)). Jonathan expressed his deep love for David by giving him his robe, tunic, sword, bow, and belt, which may have represented Jonathan’s belief that David should be the next ruler. When Saul tried to have David killed, Jonathan interceded for David and helped him slip away unharmed.\n\nJonathan remained with his father even after the Lord had made it clear that he had abandoned Saul. As a result, Jonathan died with Saul as they fought the Philistines ([31:2](ref:1SA.31.2); [1 Chr 10:2](ref:1CH.10.2)). Jonathan was a virtuous, daring, and selfless man who always spoke and acted with integrity. His love and courage helped David survive the demented attacks of King Saul.",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "1SA.13.1-14.46"
+        },
+        {
+          "ref": "1SA.18.1-4"
+        },
+        {
+          "ref": "1SA.20.1-42"
+        },
+        {
+          "ref": "1SA.23.16-18"
+        },
+        {
+          "ref": "1SA.31.2"
+        },
+        {
+          "ref": "2SA.1.1-27"
+        },
+        {
+          "ref": "2SA.4.4"
+        }
+      ]
+    }
+  },
+  "order": 35,
+  "book": "1SA"
+}

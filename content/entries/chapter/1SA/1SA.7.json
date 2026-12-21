@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "chapter:1SA.7",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1SA.7"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1SA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.35"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EST.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.6"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Samuel 7"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Samuel 7",
+      "summary": "The change in the people’s standing with God, not the presence of the Ark (see 4:3-11), led Israel to victory against the Philistines.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 7:3-10",
+          "body": "The change in the people’s standing with God, not the presence of the Ark (see [4:3-11](ref:1SA.4.3-11)), led Israel to victory against the Philistines.",
+          "refs": [
+            "1SA.7.3-10"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1SA",
+  "chapter": 7
+}

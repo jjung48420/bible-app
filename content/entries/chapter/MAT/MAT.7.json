@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "chapter:MAT.7",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MAT.7"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:MAT"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GAL.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.30"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JAS.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JAS.1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Matthew 7"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Matthew 7",
+      "summary": "Jesus exhorts his disciples to minister to others rather than condemning them. Reference to a speck (speck of dust, chip of wood) versus a log in the eye is hyperbolic imagery, intended to heighten the contrast (see 5:29; 23:23-24; cp.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Matthew 7:3-5",
+          "body": "Jesus exhorts his disciples to minister to others rather than condemning them. Reference to a *speck* (speck of dust, chip of wood) versus a *log* in the *eye* is hyperbolic imagery, intended to heighten the contrast (see [5:29](ref:MAT.5.29); [23:23-24](ref:MAT.23.23-24); cp. [Mic 6:6-8](ref:MIC.6.6-8)).",
+          "refs": [
+            "MAT.7.3-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 7:7-8",
+          "body": "This passage teaches persistence in prayer, but Jesus does not teach that God will grant extravagant desires. God’s people are to seek daily provision and spiritual blessing ([6:10-11](ref:MAT.6.10-11)).",
+          "refs": [
+            "MAT.7.7-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 7:13-27",
+          "body": "The Sermon on the Mount closes with a call to decide about Jesus and his teaching (see [4:23](ref:MAT.4.23); [9:35](ref:MAT.9.35)). Those who hear Jesus’ message regarding the Kingdom must follow him to obtain eternal life or disown him and experience God’s condemnation. There is no middle way ([Deut 30:15-20](ref:DEU.30.15-20); [Ps 1](ref:PSA.1.1-6); [Prov 12:28](ref:PRO.12.28); [Jer 21:8](ref:JER.21.8)).",
+          "refs": [
+            "MAT.7.13-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 7:15-20",
+          "body": "*False prophets* speak what people want to hear rather than calling people to live according to God’s will. [Deuteronomy 13:1-5](ref:DEU.13.1-5) and [18:21-22](ref:MAT.18.21-22) set standards for evaluating a prophet’s truthfulness: His words must conform to God’s word, and his predictions must come true. Jesus unpacks the first requirement: A prophet’s actions must match his words in order to be believable; accordingly, a true prophet’s actions will also match God’s word. Just as the *fruit* indicates the nature of a *tree*, so one’s life indicates either a regenerate or unregenerate heart. False prophets are expected at the end of the age (see [Matt 24:11](ref:MAT.24.11), [24](ref:MAT.24.24); [Acts 20:28-35](ref:ACT.20.28-35); [Rev 13:11-18](ref:REV.13.11-18); [16:13](ref:REV.16.13); [19:20](ref:REV.19.20); [20:10](ref:REV.20.10)). In order not to be deceived, Christians must be discerning (see [1 Cor 12:10](ref:1CO.12.10); [14:29](ref:1CO.14.29); [1 Thes 5:21](ref:1TH.5.21); [1 Jn 4:1-3](ref:1JN.4.1-3); [Rev 2:20](ref:REV.2.20)).",
+          "refs": [
+            "MAT.7.15-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 7:16-17",
+          "body": "*Good* and *bad fruit* refers to moral behavior (see [3:8](ref:MAT.3.8), [10](ref:MAT.3.10); [12:33-37](ref:MAT.12.33-37); [13:8](ref:MAT.13.8); [21:43](ref:MAT.21.43); [Gal 5:19-23](ref:GAL.5.19-23)).",
+          "refs": [
+            "MAT.7.16-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 7:24-27",
+          "body": "The emphasis in this whole sermon ([5:3–7:27](ref:MAT.5.3-7.27)) is on doing what Jesus teaches by walking in righteousness ([5:20](ref:MAT.5.20)). To hear and not obey is to choose the wide gate and the broad highway that lead to destruction ([Jas 1:22-25](ref:JAS.1.22-25); [2:14-26](ref:JAS.2.14-26)). Decision is necessary in light of what has been revealed. See [Lev 26](ref:LEV.26.1-46); [Deut 28](ref:DEU.28.1-68), [30](ref:DEU.30.1-20).",
+          "refs": [
+            "MAT.7.24-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 7:25-27",
+          "body": "The storm is a metaphor for God’s all-knowing judgment (see [Jer 23:19](ref:JER.23.19); [Ezek 1:4](ref:EZK.1.4)).",
+          "refs": [
+            "MAT.7.25-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 7:28-29",
+          "body": "Jesus began teaching only his disciples ([5:1](ref:MAT.5.1)), but *crowds* had followed up the mountainside as well.\nUnlike the *teachers of religious law*, whose authority was derived from the Scriptures they quoted or from the teachings of previous scholars, Jesus taught *with real*—that is, direct—*authority*. He quoted Scripture in the Sermon, but his teaching was based on his own authority as the Messiah.",
+          "refs": [
+            "MAT.7.28-29"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "MAT",
+  "chapter": 7
+}

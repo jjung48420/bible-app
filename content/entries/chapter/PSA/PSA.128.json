@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.128",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.128"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.31"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HAG.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 128"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 128",
+      "summary": "The godly, who fear the Lord, will know true happiness (128:1-2). The Lord is with them (see 127:1-2), building their home life (128:3-4) and blessing them across the generations (128:5-6).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Psalms 120:1–134:3",
+          "body": "These short, appealing songs were sung during pilgrims’ journeys to Jerusalem for the national festivals three times per year ([Deut 16:16](ref:DEU.16.16)). The title of these psalms includes the Hebrew word for stairs, which some take to mean “ascending to Jerusalem.” These psalms (sometimes called the Songs of Ascents) take the reader on a pilgrimage to Jerusalem to praise God for his goodness to Israel throughout history.",
+          "refs": [
+            "PSA.120.1-134.3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 128:1-6",
+          "body": "The godly, who fear the Lord, will know true happiness ([128:1-2](ref:PSA.128.1-2)). The Lord is with them (see [127:1-2](ref:PSA.127.1-2)), building their home life ([128:3-4](ref:PSA.128.3-4)) and blessing them across the generations ([128:5-6](ref:PSA.128.5-6)).",
+          "refs": [
+            "PSA.128.1-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 128:1-2",
+          "body": "Enjoying *the fruit* of one’s *labor* means gaining benefit from whatever work one does.",
+          "refs": [
+            "PSA.128.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 128:4-6",
+          "body": "God will *continually bless* all who fear him ([133:3](ref:PSA.133.3)) from his dwelling in *Zion* ([20:2](ref:PSA.20.2); [50:2](ref:PSA.50.2); [110:2](ref:PSA.110.2)), no matter where they live.\n*grandchildren:* God’s blessings extend from generation to generation for the faithful ([79:12-13](ref:PSA.79.12-13); [89:1](ref:PSA.89.1); [100:4-5](ref:PSA.100.4-5); [103:17-19](ref:PSA.103.17-19)).",
+          "refs": [
+            "PSA.128.4-6"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 128
+}

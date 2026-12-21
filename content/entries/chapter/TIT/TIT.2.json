@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:TIT.2",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "TIT.2"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:TIT"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1TI.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1TI.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1TI.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1TI.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.20"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Titus 2"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Titus 2",
+      "summary": "Wholesome teaching was especially urgent on account of the false teachers, who had wreaked havoc on “whole families” (1:11). In 2:1-10, Paul addresses different groups within the household of faith, showing his concern for the public testimony of the church (2:5, 8, 10; see also 1 Tim 5:1–6:2).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Titus 2:1-15",
+          "body": "*Wholesome teaching* was especially urgent on account of the false teachers, who had wreaked havoc on “whole families” ([1:11](ref:TIT.1.11)). In [2:1-10](ref:TIT.2.1-10), Paul addresses different groups within the household of faith, showing his concern for the public testimony of the church ([2:5](ref:TIT.2.5), [8](ref:TIT.2.8), [10](ref:TIT.2.10); see also [1 Tim 5:1–6:2](ref:1TI.5.1-6.2)). Paul then elaborates on the coming of Christ ([Titus 2:11-14](ref:TIT.2.11-14)) before giving a direct charge to Titus ([2:15](ref:TIT.2.15)).",
+          "refs": [
+            "TIT.2.1-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Titus 2:9-10",
+          "body": "The purpose of these commands is to *make the teaching about God*... *attractive* (see [1 Tim 6:1-2](ref:1TI.6.1-2)).",
+          "refs": [
+            "TIT.2.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Titus 2:11-15",
+          "body": "*For:* The commands of [2:1-10](ref:TIT.2.1-10) are here grounded in the past and future coming of Christ. God’s grace is a model for the church’s own conduct, even as salvation by grace makes a good life possible and creates people devoted to good works (see also [3:3-7](ref:TIT.3.3-7)).",
+          "refs": [
+            "TIT.2.11-15"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "TIT",
+  "chapter": 2
+}

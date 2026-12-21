@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.11",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.11"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.19"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 11"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 11",
+      "summary": "The psalmist affirms his faith in the righteous God. Even though the world appears hopelessly chaotic, both the godly and the wicked can count on God’s justice. The godly can depend on him as a refuge and shelter.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Psalms 11:1-7",
+          "body": "The psalmist affirms his faith in the righteous God. Even though the world appears hopelessly chaotic, both the godly and the wicked can count on God’s justice. The godly can depend on him as a refuge and shelter.",
+          "refs": [
+            "PSA.11.1-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 11:2-3",
+          "body": "In the inevitable battle between the evil and the godly, the wicked cannot tolerate the righteous, so they victimize them. This seems to leave the godly with nothing but questions.",
+          "refs": [
+            "PSA.11.2-3"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 11
+}

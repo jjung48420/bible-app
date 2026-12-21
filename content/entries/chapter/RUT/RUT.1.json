@@ -1,0 +1,404 @@
+{
+  "schema": 1,
+  "id": "chapter:RUT.1",
+  "type": "chapter_overview",
+  "version": 2,
+  "updated": "2026-12-21",
+  "book": "RUT",
+  "chapter": 1,
+  "refs": [
+    "RUT.1"
+  ],
+  "tags": [
+    "famine",
+    "moab",
+    "loyalty",
+    "widowhood",
+    "lament",
+    "providence"
+  ],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:RUT"
+    },
+    {
+      "type": "background",
+      "target": "chapter:JDG.21",
+      "note": {
+        "ko": "사사기는 왕이 없어 저마다 제 소견대로 행하던 혼란으로 끝난다. 룻기는 같은 시대의 한 평범한 가정에서 시작해 다윗 왕에게로 이어진다.",
+        "en": "Judges ends in the chaos of a time with no king. Ruth opens in that same era with one ordinary family and ends with King David."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.19",
+      "note": {
+        "ko": "모압 민족의 기원(롯의 후손).",
+        "en": "The origin of the Moabites as descendants of Lot."
+      }
+    },
+    {
+      "type": "background",
+      "target": "chapter:DEU.23",
+      "note": {
+        "ko": "모압 사람의 총회 출입을 금한 규정(23:3). 모압 여인 룻이 이스라엘에 들어오는 이야기를 더욱 놀랍게 만드는 배경이다.",
+        "en": "The law barring Moabites from the assembly (23:3), which makes Ruth's welcome into Israel all the more striking."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.3",
+      "note": {
+        "ko": "사사 시대에 모압 왕 에글론이 이스라엘을 압제한 일.",
+        "en": "Eglon king of Moab oppressing Israel during the judges period."
+      }
+    },
+    {
+      "type": "background",
+      "target": "chapter:DEU.25",
+      "note": {
+        "ko": "죽은 형제의 대를 잇게 하는 수혼 관습(25:5-10). 나오미가 며느리들에게 줄 아들이 없다고 말하는 배경이다.",
+        "en": "The levirate custom (25:5-10) behind Naomi's point that she has no more sons to give her daughters-in-law."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.2",
+      "note": {
+        "ko": "룻이 나오미를 붙좇았다는 동사는 남자가 아내와 연합한다(2:24)는 말과 같은 단어다.",
+        "en": "The verb for Ruth clinging to Naomi is the one used of a man being joined to his wife (2:24)."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.10",
+      "note": {
+        "ko": "여호와께 붙어 떠나지 말라는 명령(10:20)에도 같은 동사가 쓰인다.",
+        "en": "The same verb describes holding fast to the LORD (10:20)."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.35",
+      "note": {
+        "ko": "에브랏과 베들레헴(35:19).",
+        "en": "Ephrath and Bethlehem (35:19)."
+      }
+    },
+    {
+      "type": "mentions",
+      "target": "person:ruth"
+    },
+    {
+      "type": "mentions",
+      "target": "history:moab-and-ammon"
+    },
+    {
+      "type": "mentions",
+      "target": "concept:famine"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Book introduction — Ruth: Setting",
+      "supports": "contrast with Judges; hill-country rainfall and famine"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 1:1",
+      "supports": "dates of the judges period; drought as cause of famine; Bethlehem; rainfall in Moab"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 1:2",
+      "supports": "Ephrathites as a clan centered in Bethlehem"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 1:5",
+      "supports": "Naomi's emotional, economic and family loss"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 1:6",
+      "supports": "same verb in 1:6 and 4:13 framing the story"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 1:9",
+      "supports": "first of the book's blessings"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 1:14",
+      "supports": "meaning of the verb for clinging"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 1:15",
+      "supports": "belief in territorial gods"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 1:16-17",
+      "supports": "Ruth's oath in the LORD's name"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 1:20",
+      "supports": "meaning of shadday; Naomi's complaint answered in 4:14-17"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 1:22",
+      "supports": "timing of the barley harvest"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 2:21",
+      "supports": "Ruth called the Moabite five times"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 4:5",
+      "supports": "levirate marriage (Deut 25:5-10)"
+    },
+    {
+      "source": "bible-text",
+      "locator": "RUT.1"
+    },
+    {
+      "source": "bible-text",
+      "locator": "JDG.21.25"
+    },
+    {
+      "source": "bible-text",
+      "locator": "GEN.19.36-37; DEU.23.3; JDG.3.12-14"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Ruth 1"
+    }
+  ],
+  "review": {
+    "status": "needs_review",
+    "flags": [
+      "ai_generated",
+      "needs_fact_check"
+    ],
+    "notes": "Check general-knowledge name meanings not in the brief: Bethlehem = house of bread; Naomi = pleasant."
+  },
+  "text": {
+    "ko": {
+      "origin": "authored",
+      "title": "빈손의 귀향, 끝까지 붙좇은 사랑",
+      "summary": "흉년을 피해 모압으로 간 나오미는 남편과 두 아들을 잃고 빈손으로 베들레헴에 돌아온다. 그 곁에는 돌아가라는 권유를 끝내 거절한 모압 며느리 룻이 있었다. 룻의 결단은 시어머니를 향한 정을 넘어 이스라엘의 하나님을 자기 하나님으로 삼는 고백이었다. 나오미가 가장 비었다고 느낀 그 순간, 회복의 씨앗은 이미 곁에 와 있었다.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "왕이 없던 시대의 한 가정",
+          "body": "룻기는 사사들이 다스리던 때라는 말로 시작한다. 바로 앞의 사사기는 이스라엘에 왕이 없어 사람마다 자기 소견에 옳은 대로 행했다는 말로 끝난다. 사사기가 전쟁과 배교와 내분을 그린다면, 룻기는 같은 시대에 베들레헴의 한 평범한 가정이 겪은 일을 따라간다. 그리고 이 작은 가정 이야기는 마지막 장에서 다윗의 이름으로 끝난다.",
+          "basis": "scripture",
+          "refs": [
+            "JDG.21.25",
+            "RUT.1.1",
+            "RUT.4.17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "잃음과 귀향",
+          "body": "유다 베들레헴의 엘리멜렉은 흉년을 피해 아내 나오미와 두 아들 말론과 기룐을 데리고 모압으로 간다. 그곳에서 엘리멜렉이 죽고, 모압 여인 오르바와 룻을 아내로 맞은 두 아들도 십 년쯤 지나 모두 죽는다. 여호와께서 자기 백성에게 양식을 주셨다는 소식을 들은 나오미는 고향으로 향하며 두 며느리에게 친정으로 돌아가라고 권한다. 오르바는 울며 돌아가지만 룻은 나오미를 붙좇는다. 베들레헴에 이르자 나오미는 자기를 마라라 부르라고 말한다.",
+          "basis": "scripture",
+          "refs": [
+            "RUT.1.1-5",
+            "RUT.1.6-18",
+            "RUT.1.19-22"
+          ]
+        },
+        {
+          "kind": "background",
+          "heading": "흉년, 베들레헴, 그리고 모압",
+          "body": "이스라엘 산지의 흉년은 대개 가뭄 때문이었다. 산지는 비옥했지만 강우가 고르지 않아 두어 해만 비가 적어도 기근이 들 수 있었다. 베들레헴은 유다 산지 북쪽의 작은 성읍이다. 그 이름은 히브리어로 떡집이라는 뜻이어서, 떡집에 흉년이 들었다는 역설이 담겨 있다. 모압은 유다의 남동쪽 땅으로, 유다에 비가 오지 않을 때에도 비가 넉넉히 내리는 해가 있었다. 에브랏 사람은 베들레헴을 중심으로 한 에브랏 족속을 가리킨다(창 35:19; 대상 4:4).\n\n사건의 시기는 주전 1100년경으로 추정된다. 사사 시대 전체는 여호수아의 죽음(주전 1376년경 또는 1200년경)부터 사울의 즉위(주전 1050년경)까지로 보는데, 출발점을 두고는 견해가 갈린다.",
+          "basis": "historical",
+          "refs": [
+            "RUT.1.1-2"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "아들 없는 과부의 자리",
+          "body": "남편과 두 아들을 모두 잃은 나오미가 겪은 것은 감정의 상실만이 아니었다. 과부에게는 경제적 버팀목이 없었고, 상속자가 끊기면 가문의 미래도 사라졌다. 나오미가 내 태중에 아직 너희 남편 될 아들이 있느냐고 묻는 대목은, 남편이 아들 없이 죽으면 그 형제가 과부와 결혼해 죽은 이의 대를 잇게 하던 수혼 관습을 배경으로 한다(신 25:5-10). 나이 든 나오미는 며느리들에게 줄 미래가 없었다. 그래서 그는 며느리들이 친정으로 돌아가 새 남편의 집에서 평안을 얻기를 빈다. 이것이 룻기에 여러 번 나오는 축복 가운데 첫 번째다.",
+          "basis": "historical",
+          "refs": [
+            "RUT.1.5",
+            "RUT.1.8-13"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "붙좇음과 맹세",
+          "body": "고대에는 나라마다 자기 땅의 신이 있다고 믿었다. 그래서 나오미는 오르바처럼 룻도 모압의 신에게 돌아가리라 여겼다. 그러나 룻이 나오미를 붙좇았다고 할 때 쓰인 히브리어 동사는, 남자가 아내와 연합한다(창 2:24)거나 사람이 여호와께 붙어 떠나지 않는다(신 10:20)고 할 때 쓰이는 말이다. 룻은 여기서 그치지 않고 여호와의 이름으로 맹세하여 이스라엘의 하나님과 나오미를 향한 결심을 봉인한다. 모압 여인이 모압의 신이 아니라 여호와의 이름을 걸었다는 점이 중요하다.",
+          "basis": "historical",
+          "refs": [
+            "RUT.1.14-17"
+          ]
+        },
+        {
+          "kind": "people_places",
+          "heading": "모압 여인이라는 꼬리표",
+          "body": "모압은 롯의 후손으로 소개되는 민족이다(창 19:36-37). 모세의 율법은 모압 사람이 여호와의 총회에 들어오지 못한다고 규정했고(신 23:3), 사사 시대에는 모압 왕 에글론이 이스라엘을 압제하기도 했다(삿 3:12-14). 룻기는 룻을 다섯 번이나 모압 여인이라고 부른다(1:22; 2:2, 21; 4:5, 10). 독자가 그녀가 이방인이라는 사실을 잊지 않게 하려는 것이다. 이런 배경 때문에 모압 며느리가 이스라엘 백성 속으로 들어오는 이 이야기는 더욱 놀랍게 읽힌다.",
+          "basis": "scripture",
+          "refs": [
+            "GEN.19.36-37",
+            "DEU.23.3",
+            "JDG.3.12-14",
+            "RUT.1.22"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "마라라 부르라: 정직한 탄식, 숨은 섭리",
+          "body": "기쁨이라는 뜻의 이름을 가진 나오미는 이제 괴로움이라는 뜻의 마라로 불러 달라고 한다. 그녀가 부른 하나님의 이름 전능자(샷다이)는 하나님의 힘과 공급을 그리는 말인데, 나오미는 바로 그 전능자가 자신을 괴롭게 했다고 말한다. 성경은 이 탄식을 꾸짖지 않고 그대로 기록한다.\n\n그러나 독자는 나오미가 보지 못한 것을 본다. 여호와께서 자기 백성을 돌보아 양식을 주셨고(1:6), 나오미 곁에는 룻이 있다. 1:6에서 주셨다고 할 때 쓰인 동사는 4:13에서 여호와께서 룻에게 잉태를 주셨다고 할 때 다시 쓰여 이야기 전체를 감싸는 틀이 된다. 하나님은 나오미가 가장 비었다고 고백한 순간에도 일상의 평범한 흐름 속에서 일하고 계셨다. 룻의 선택 역시 아무것도 보장되지 않은 가운데 내린 신앙의 모험이었다.",
+          "basis": "interpretation",
+          "refs": [
+            "RUT.1.6",
+            "RUT.1.20-21",
+            "RUT.4.13-17"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "보리 추수가 시작될 때",
+          "body": "두 사람이 베들레헴에 도착한 때는 보리 추수가 시작될 무렵, 오늘날 달력으로 3월 말에서 4월 중순 사이였다. 이 시점은 단순한 배경 정보가 아니다. 추수 때는 가난한 이들이 남겨진 이삭을 주울 수 있는 때였고, 바로 이 사실이 2장에서 룻을 보아스의 밭으로 이끈다. 빈손으로 돌아왔다는 나오미의 고백 바로 뒤에 추수의 계절이 놓여 있다.",
+          "basis": "historical",
+          "refs": [
+            "RUT.1.22",
+            "RUT.2.2-3"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "RUT.1.16-17",
+          "note": "모압 여인 룻이 이스라엘의 하나님을 자기 하나님으로 고백하는, 룻기의 중심 결단이다."
+        },
+        {
+          "ref": "RUT.1.20-21",
+          "note": "하나님 앞에서의 정직한 탄식. 이 빈자리는 4:14-15에서 채워진다."
+        },
+        {
+          "ref": "RUT.1.6",
+          "note": "여호와께서 양식을 주셨다는 소식이 귀향의 계기가 된다. 같은 동사가 4:13에서 다시 쓰인다."
+        }
+      ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "Coming Home Empty, Held by Loyalty",
+      "summary": "Fleeing famine, Naomi goes to Moab, loses her husband and both sons, and returns to Bethlehem empty. Beside her is Ruth, the Moabite daughter-in-law who refuses to turn back. Ruth's decision is more than affection for her mother-in-law; she takes Israel's God as her own. At the very moment Naomi feels most empty, the seed of her restoration is already walking beside her.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "One family in a time without a king",
+          "body": "Ruth opens in the days when the judges ruled. The book of Judges, just before it, closes by saying there was no king in Israel and everyone did what was right in his own eyes. Where Judges records war, apostasy and civil strife, Ruth follows one ordinary family in Bethlehem during the same era. And this small family story ends, in its last chapter, with the name of David.",
+          "basis": "scripture",
+          "refs": [
+            "JDG.21.25",
+            "RUT.1.1",
+            "RUT.4.17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Loss and return",
+          "body": "Elimelech of Bethlehem in Judah takes his wife Naomi and their sons Mahlon and Chilion to Moab to escape a famine. Elimelech dies there; his sons marry the Moabite women Orpah and Ruth, and about ten years later both sons die too. Hearing that the LORD has given his people food, Naomi sets out for home and urges her daughters-in-law to go back to their mothers' houses. Orpah turns back in tears, but Ruth clings to Naomi. In Bethlehem, Naomi asks to be called Mara.",
+          "basis": "scripture",
+          "refs": [
+            "RUT.1.1-5",
+            "RUT.1.6-18",
+            "RUT.1.19-22"
+          ]
+        },
+        {
+          "kind": "background",
+          "heading": "Famine, Bethlehem and Moab",
+          "body": "Famine in Israel's hill country was usually caused by drought. The hills were fertile, but rainfall varied, and a couple of dry years could bring famine. Bethlehem was a small town in the hill country of northern Judah; its name means house of bread in Hebrew, so a famine there carries a note of irony. Moab, southeast of Judah, sometimes received enough rain when Judah did not. Ephrathites belonged to the clan of Ephrathah, centered in Bethlehem (Gen 35:19; 1 Chr 4:4).\n\nThe events are placed around 1100 BC. The judges period as a whole ran from Joshua's death (about 1376 or about 1200 BC, depending on the view taken) to the start of Saul's reign (about 1050 BC).",
+          "basis": "historical",
+          "refs": [
+            "RUT.1.1-2"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "A widow without sons",
+          "body": "Naomi's loss was not only emotional. A widow had no economic support, and with no heirs, the family had no future. When Naomi asks whether she still has sons in her womb to be their husbands, she is alluding to the levirate custom, in which a dead man's brother married his childless widow to carry on his line (Deut 25:5-10). Naomi, now old, had no such future to offer. So she prays that each daughter-in-law will find rest in a new husband's home. It is the first of the book's many blessings.",
+          "basis": "historical",
+          "refs": [
+            "RUT.1.5",
+            "RUT.1.8-13"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "Clinging and an oath",
+          "body": "Ancient peoples believed each nation had its own territorial god, so Naomi assumed Ruth would return to Moab's gods as Orpah did. But the Hebrew verb used for Ruth clinging to Naomi is the one used of a man being joined to his wife (Gen 2:24) and of a person holding fast to the LORD (Deut 10:20). Ruth then seals her commitment to Naomi and to Israel's God with an oath in the LORD's name. A Moabite woman staking her life on the name of the LORD, not on Moab's god, is the point.",
+          "basis": "historical",
+          "refs": [
+            "RUT.1.14-17"
+          ]
+        },
+        {
+          "kind": "people_places",
+          "heading": "Labeled a Moabite",
+          "body": "Moab is presented as descended from Lot (Gen 19:36-37). The law of Moses barred Moabites from the assembly of the LORD (Deut 23:3), and during the judges period Eglon king of Moab oppressed Israel (Judg 3:12-14). The book calls Ruth the Moabite five times (1:22; 2:2, 21; 4:5, 10) so that readers never forget she is a foreigner. Against that background, the story of a Moabite daughter-in-law joining the people of Israel is all the more remarkable.",
+          "basis": "scripture",
+          "refs": [
+            "GEN.19.36-37",
+            "DEU.23.3",
+            "JDG.3.12-14",
+            "RUT.1.22"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "Call me Mara: honest lament, hidden providence",
+          "body": "Naomi, whose name means pleasant, asks to be called Mara, bitter. The divine name she uses, the Almighty (shadday), pictures God's strength and provision, yet she says that very Almighty has made her life bitter. Scripture records her lament without rebuking it.\n\nYet the reader sees what Naomi cannot. The LORD has visited his people with food (1:6), and Ruth is at Naomi's side. The verb for giving in 1:6 returns in 4:13, where the LORD gives Ruth conception, framing the whole story. Even when Naomi confessed she was empty, God was at work in the ordinary course of life. Ruth's choice, too, was a step of faith taken with nothing guaranteed.",
+          "basis": "interpretation",
+          "refs": [
+            "RUT.1.6",
+            "RUT.1.20-21",
+            "RUT.4.13-17"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "At the start of the barley harvest",
+          "body": "The two women reached Bethlehem as the barley harvest began, between late March and mid-April by our calendar. This is more than scenery. Harvest was when the poor could glean leftover grain, and that is exactly what brings Ruth to Boaz's field in chapter 2. Right after Naomi says she came home empty, the season of harvest begins.",
+          "basis": "historical",
+          "refs": [
+            "RUT.1.22",
+            "RUT.2.2-3"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "RUT.1.16-17",
+          "note": "The heart of the book: a Moabite woman takes Israel's God as her own."
+        },
+        {
+          "ref": "RUT.1.20-21",
+          "note": "An honest lament before God; this emptiness is filled in 4:14-15."
+        },
+        {
+          "ref": "RUT.1.6",
+          "note": "News that the LORD has given food prompts the return; the same verb reappears in 4:13."
+        }
+      ],
+      "translatedFrom": "ko"
+    }
+  }
+}

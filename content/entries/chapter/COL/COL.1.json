@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:COL.1",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "COL.1"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:COL"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EPH.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EPH.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EPH.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EPH.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PHM.1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Colossians 1"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Colossians 1",
+      "summary": "This opening section begins with a thanksgiving, typical of New Testament letters. Paul thanks God for the Colossians’ progress in the faith and prays that they might understand it even better. With this prayer, Paul hints at his concern about the influence of false teachers.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Colossians 1:3-14",
+          "body": "This opening section begins with a thanksgiving, typical of New Testament letters. Paul thanks God for the Colossians’ progress in the faith and prays that they might understand it even better. With this prayer, Paul hints at his concern about the influence of false teachers.",
+          "refs": [
+            "COL.1.3-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Colossians 1:9-10",
+          "body": "Paul prays that God would grant his readers deeper understanding of the Good News and its full expression in their lives. Spiritual growth yields a clearer and deeper comprehension of Christian truth and conduct that pleases the Lord, through which a believer will have the endurance and patience to stand firm against evil ([1:11](ref:COL.1.11)).",
+          "refs": [
+            "COL.1.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Colossians 1:12-13",
+          "body": "*always thanking the Father:* Humble gratitude to God for salvation is a powerful antidote to the lure of false teaching (see also [2:7](ref:COL.2.7); [3:17](ref:COL.3.17); [4:2](ref:COL.4.2)).\nThe *inheritance* is what God has promised his people (e.g., see [Deut 3:28](ref:DEU.3.28); [Ps 33:12](ref:PSA.33.12); [Ezek 44:28](ref:EZK.44.28)). In the New Testament, the inheritance consists of salvation and final deliverance (see also [Eph 1:11](ref:EPH.1.11); [Titus 3:7](ref:TIT.3.7); [Heb 9:15](ref:HEB.9.15)).",
+          "refs": [
+            "COL.1.12-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Colossians 1:15-20",
+          "body": "Paul presents Jesus as the supreme creator ([1:15-17](ref:COL.1.15-17)) and redeemer ([1:18-20](ref:COL.1.18-20)). The series of short statements, the exalted conceptions of Christ, and the parallelism in language and thought strongly suggest that these verses quote an early Christian hymn about Jesus that Paul applied to the situation of the Colossian Christians.",
+          "refs": [
+            "COL.1.15-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Colossians 1:21-23",
+          "body": "Paul applies the truth of [1:15-20](ref:COL.1.15-20) to the Colossian Christians. As people who have been reconciled to God, they enjoy a new spiritual status and need to stand firm in the truth they have been taught.",
+          "refs": [
+            "COL.1.21-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Colossians 1:24–2:5",
+          "body": "Paul considers his own role in the widespread preaching of the Good News ([1:23](ref:COL.1.23)).",
+          "refs": [
+            "COL.1.24-2.5"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "COL",
+  "chapter": 1
+}

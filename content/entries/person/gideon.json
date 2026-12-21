@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "id": "person:gideon",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JDG.6.11-9.57",
+    "JDG.6.1-8.35",
+    "1SA.12.11",
+    "ISA.10.26",
+    "HEB.11.32"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:JDG.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HEB.11"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Gideon"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Gideon",
+      "summary": "Gideon, an Israelite judge, was the son of Joash, from the tribe of Manasseh. Gideon described his clan as the least powerful in Manasseh and himself as the least important in the clan. His story tells how God can take a weak person and use them for great purposes.",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "Gideon, an Israelite judge, was the son of Joash, from the tribe of Manasseh. Gideon described his clan as the least powerful in Manasseh and himself as the least important in the clan. His story tells how God can take a weak person and use them for great purposes.\n\nAt the time, Israel was being oppressed by Midian and had cried out to God for relief ([Judg 6:6](ref:JDG.6.6)). In response, God sent a prophet to chastise them for neglecting him and worshiping other gods. He also sent his angel to call Gideon to rescue Israel.\n\nGideon’s first appearance is not promising. He was threshing wheat in the bottom of a winepress because he did not want the Midianites to know what he was doing. When the angel of the Lord appeared to Gideon in the winepress, Gideon questioned why God had not rescued his people as at the Exodus. God said that Gideon was chosen to be Israel’s deliverer, and that God himself would be with him. Gideon was slow to believe, and he requested a sign. He brought an offering, and when the angel touched the sacrifice, fire came from the rock beneath it.\n\nThis sign gave Gideon enough faith to act locally. God told him to knock down his father’s altar to Baal, cut down the Asherah pole, and build an altar to the Lord instead. Gideon did what God had commanded, becoming a warrior for God against false gods.\n\nThen the Spirit of God came on Gideon, and he raised an army to fight the Midianites and their allies. Gideon was still cautious, and he asked God to give him another sign to confirm his calling. He put out a fleece on two separate nights and asked God to reveal his power by having the dew settle on the fleece and/or the ground in miraculous ways. God did so and Gideon was now prepared to follow God’s plan.\n\nGideon had great success as an army recruiter as 32,000 men responded to his call. Yet God directed him to pare down the numbers to 300 men. Gideon led these 300 men against an overwhelming force and defeated them.\n\nGideon rightly resisted the people’s call to be their ruler, but then he made an ephod from the earrings of the defeated soldiers, and the ephod became an idol ([8:22-27](ref:JDG.8.22-27)). Gideon, weak in faith and dependent on visible signs, eventually turned away from worshiping the invisible God and worshiped idols. Israel enjoyed peace during his time, but his lack of faith bore bitter fruit after his death ([8:33–9:57](ref:JDG.8.33-9.57)).",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "JDG.6.1-8.35"
+        },
+        {
+          "ref": "1SA.12.11"
+        },
+        {
+          "ref": "ISA.10.26"
+        },
+        {
+          "ref": "HEB.11.32"
+        }
+      ]
+    }
+  },
+  "order": 30,
+  "book": "JDG"
+}

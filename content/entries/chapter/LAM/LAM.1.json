@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "chapter:LAM.1",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "LAM.1"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:LAM"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.52"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.37"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.36"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.14"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Lamentations 1"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Lamentations 1",
+      "summary": "Chapter 1 mourns the destruction and desolation of Jerusalem, recognizing that this was God’s well-deserved judgment on Israel’s sins.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Lamentations 1:1-22",
+          "body": "Chapter 1 mourns the destruction and desolation of Jerusalem, recognizing that this was God’s well-deserved judgment on Israel’s sins.",
+          "refs": [
+            "LAM.1.1-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Lamentations 1:8-9",
+          "body": "*Jerusalem* was *stripped* of everything of physical and spiritual value that the people cherished.",
+          "refs": [
+            "LAM.1.8-9"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "LAM",
+  "chapter": 1
+}

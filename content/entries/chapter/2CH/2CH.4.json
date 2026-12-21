@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "chapter:2CH.4",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2CH.4"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2CH"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.51"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.30"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.38"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Chronicles 4"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Chronicles 4",
+      "summary": "The Temple, the house of God, depicted Eden, the garden of God (cp. Isa 51:3). The massive Sea that rested on the backs of the twelve bronze oxen represented either cosmic pre-creation waters or the waters of life that emanated from the Garden of Eden.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 4:2-5",
+          "body": "The Temple, the house of God, depicted Eden, the garden of God (cp. [Isa 51:3](ref:ISA.51.3)). The massive *Sea* that rested on the backs of the *twelve bronze oxen* represented either cosmic pre-creation waters or the waters of life that emanated from the Garden of Eden. Divine forces subdue the waters of chaos ([Gen 1:2](ref:GEN.1.2)) so that they provide life-giving nourishment for plant, animal, and human life (see [Rev 21:1](ref:REV.21.1), where the sea is removed forever).",
+          "refs": [
+            "2CH.4.2-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 4:11-18",
+          "body": "Cp. [1 Kgs 7:40b-47](ref:1KI.7.40-47), which the Chronicler follows almost verbatim.",
+          "refs": [
+            "2CH.4.11-18"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2CH",
+  "chapter": 4
+}

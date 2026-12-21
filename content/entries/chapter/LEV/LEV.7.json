@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:LEV.7",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "LEV.7"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:LEV"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.29"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.33"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.65"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.19"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Leviticus 7"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Leviticus 7",
+      "summary": "The guilt offering required the sacrifice of a ram (5:18). fat... tail... organs: The parts of the guilt offering to be burned were the same as those for the peace offering (3:3-4, 9-10, 14-15) and the sin offering (4:8-9, 26, 31, 35).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Leviticus 7:3-4",
+          "body": "The guilt offering required the sacrifice of a ram ([5:18](ref:LEV.5.18)).\n*fat... tail... organs:* The parts of the guilt offering to be burned were the same as those for the peace offering ([3:3-4](ref:LEV.3.3-4), [9-10](ref:LEV.3.9-10), [14-15](ref:LEV.3.14-15)) and the sin offering ([4:8-9](ref:LEV.4.8-9), [26](ref:LEV.4.26), [31](ref:LEV.4.31), [35](ref:LEV.4.35)).",
+          "refs": [
+            "LEV.7.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Leviticus 7:12-15",
+          "body": "The *peace offering* could be presented as an expression of thanks (as here), as payment of a vow ([7:16](ref:LEV.7.16)), or as a voluntary offering (see [3:1-7](ref:LEV.3.1-7)). A worshiper made it an *expression of thanksgiving* by presenting a grain offering along with the peace offering ([2:1-16](ref:LEV.2.1-16)). A grain offering consisted of unleavened cakes, wafers, or cakes of fine flour, all mixed or spread with olive oil. A representative portion was set aside to be burned ([2:9](ref:LEV.2.9)). The grain offering was to be accompanied by loaves of yeast bread ([7:13](ref:LEV.7.13)).",
+          "refs": [
+            "LEV.7.12-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Leviticus 7:16-18",
+          "body": "In contrast to the “peace offering of thanksgiving,” which was presented as an expression of thanks to the Lord ([7:12-15](ref:LEV.7.12-15)), the *offering to fulfill a vow* related to a vow made by a worshiper. The festive meal that followed was more relaxed and could extend into the next day. However, because the vow offering involved a vow made to God, it was still more restrictive than the voluntary offering, which could even use a deformed animal ([22:23](ref:LEV.22.23)).",
+          "refs": [
+            "LEV.7.16-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Leviticus 7:19-21",
+          "body": "Anything that was *ceremonially unclean* could not come into contact with what was holy ([7:20](ref:LEV.7.20)). Although uncleanness was not sinful in itself, it symbolized what was unholy (see [Exod 19:10](ref:EXO.19.10)).",
+          "refs": [
+            "LEV.7.19-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Leviticus 7:20-21",
+          "body": "*cut off:* Three interpretations are possible for this expression, all of them very grave: (1) The person was subject to God’s judgment and faced an early death by natural causes ([17:10-14](ref:LEV.17.10-14)). (2) The person was to be executed by the community (cp. [Exod 31:14](ref:EXO.31.14)). (3) The person lost communal membership in Israel, either by banishment (such as by excommunication) or by shunning the person and treating him or her as unclean ([Lev 18:24-30](ref:LEV.18.24-30); cp. [23:29-30](ref:LEV.23.29-30), where “cut off” seems distinct from “destroy”).",
+          "refs": [
+            "LEV.7.20-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Leviticus 7:22-27",
+          "body": "In the sacrificial system, the *fat* and *blood* of all altar offerings belonged to God. They were offered before any of the sacrifice could be eaten. Consuming blood was specifically forbidden because it represented the very life of the animal ([17:10-16](ref:LEV.17.10-16)). The injunction against eating fat might have been because fat, considered to be the best part of the offering, belonged to God.",
+          "refs": [
+            "LEV.7.22-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Leviticus 7:26-27",
+          "body": "The prohibition against consuming blood was so important that the Council at Jerusalem included it in the instructions for Gentile believers ([Acts 15:29](ref:ACT.15.29)).",
+          "refs": [
+            "LEV.7.26-27"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "LEV",
+  "chapter": 7
+}

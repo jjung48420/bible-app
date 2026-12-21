@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "chapter:PRO.14",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PRO.14"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PRO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.103"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.63"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NAM.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.19"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Proverbs 14"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Proverbs 14",
+      "summary": "Building or tearing down the home is a metaphor for strengthening or weakening one’s family.",
+      "sections": []
+    }
+  },
+  "book": "PRO",
+  "chapter": 14
+}

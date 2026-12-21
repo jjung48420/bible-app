@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "id": "chapter:ACT.22",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ACT.22"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ACT"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1JN.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.53"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.4"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Acts 22"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Acts 22",
+      "summary": "Paul’s premier defense of his life and faith before his own people in Jerusalem illustrates his flexibility as a missionary, just as his speech to the Greek philosophers in Athens had done (17:22-31; see 1 Cor 9:20-23).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Acts 22:1-21",
+          "body": "Paul’s premier defense of his life and faith before his own people in Jerusalem illustrates his flexibility as a missionary, just as his speech to the Greek philosophers in Athens had done ([17:22-31](ref:ACT.17.22-31); see [1 Cor 9:20-23](ref:1CO.9.20-23)). Paul begins by recognizing his kinship with his people, explaining his Jewish background and training under the noted rabbi *Gamaliel* the Elder and describing his zealous desire *to honor God in everything*, which they shared ([Acts 22:1-3](ref:ACT.22.1-3)). Paul then describes his persecution of Christians ([22:4-5](ref:ACT.22.4-5)), the revelation of Jesus to him on the way to *Damascus* ([22:6-10](ref:ACT.22.6-10)), and his conversion ([22:11-16](ref:ACT.22.11-16)). Paul ends his speech by describing his conversation with the Lord in the Temple. The Lord had predicted the Jews’ rejection of the message and had sent Paul to the *Gentiles* ([22:17-21](ref:ACT.22.17-21)).",
+          "refs": [
+            "ACT.22.1-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 22:12-16",
+          "body": "*Ananias:* See study note on 9:17.",
+          "refs": [
+            "ACT.22.12-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 22:17-22",
+          "body": "While Paul was praying *in the Temple*, he *saw a vision of Jesus* telling him that the *people* of *Jerusalem* would not *accept* his *testimony*. The Lord then sent him *to the Gentiles*. The crowd’s response to this report ([22:22-23](ref:ACT.22.22-23)) proved the point.",
+          "refs": [
+            "ACT.22.17-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 22:25-29",
+          "body": "Paul claimed his status as a *Roman citizen* at this critical time when he was about to be tortured to make him confess his supposed crime. Roman citizenship was a valuable asset, and claiming it falsely was a capital offense. Its principal benefits were the prohibition of scourging and the right to appeal to the emperor ([25:11](ref:ACT.25.11)). *The commander was frightened* at having nearly violated Roman law (cp. [16:35-39](ref:ACT.16.35-39)).",
+          "refs": [
+            "ACT.22.25-29"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ACT",
+  "chapter": 22
+}

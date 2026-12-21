@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "id": "chapter:EZK.3",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EZK.3"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EZK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.119"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.56"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HOS.9"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Ezekiel 3"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Ezekiel 3",
+      "summary": "Although the scroll looked bitter, Ezekiel found it as sweet as honey when he ate it. Adam’s disobedience turned bitter, but Ezekiel’s obedience became pleasant and satisfying. Psalm 119:103 also describes God’s words as “sweeter than honey.”",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Ezekiel 1:1–3:27",
+          "body": "Old Testament prophetic books often begin with a “call narrative” that gives details of the prophet’s commissioning to his office (e.g., [Jer 1:4-19](ref:JER.1.4-19)). The prophetic call narrative demonstrated that the prophet’s words were legitimate, showing that he spoke as the Lord’s ambassador. It often introduced themes that his prophecy would address in greater detail, just as the overture to a symphony introduces the musical motifs that form the basis for the composition that follows. The focus of Ezekiel’s call narrative is the Lord’s impending judgment of his people.",
+          "refs": [
+            "EZK.1.1-3.27"
+          ]
+        },
+        {
+          "kind": "context",
+          "heading": "Ezekiel 2:9–3:1",
+          "body": "There was so much judgment on the *scroll* that *both sides were covered* with writing. Ezekiel had to declare the curses for covenant breaking ([Deut 28:15-68](ref:DEU.28.15-68)) to a rebellious people (cp. [Zech 5:2-4](ref:ZEC.5.2-4)). The scroll covered with messages of judgment is an apt image of the content of [Ezek 1–24](ref:EZK.1.1-24.27).",
+          "refs": [
+            "EZK.2.9-3.1"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 3:2-3",
+          "body": "Although the scroll looked bitter, Ezekiel found it *as sweet as honey* when he ate it. Adam’s disobedience turned bitter, but Ezekiel’s obedience became pleasant and satisfying. [Psalm 119:103](ref:PSA.119.103) also describes God’s words as “sweeter than honey.”",
+          "refs": [
+            "EZK.3.2-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 3:4-7",
+          "body": "Ezekiel was sent to God’s people, *the people of Israel*, whom one would expect to be eager to listen to the Lord. However, it would have been easier for the prophet if he had been sent to *people with strange and difficult speech* who could not understand him. This *hard-hearted* community refused to obey the Lord.",
+          "refs": [
+            "EZK.3.4-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 3:8-9",
+          "body": "God would make Ezekiel as thoroughly persistent in presenting God’s message as the people were in rejecting it.",
+          "refs": [
+            "EZK.3.8-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 3:14-15",
+          "body": "*The Spirit lifted me up:* Ezekiel was brought back from his visionary experience to the ordinary world of the exiles. Ezekiel regularly experienced the powerful impact of the Spirit’s transporting him to another location (see also [8:3](ref:EZK.8.3); [11:1](ref:EZK.11.1), [24](ref:EZK.11.24); [40:1-3](ref:EZK.40.1-3); [43:5](ref:EZK.43.5)).\nAfter the Spirit departed from him, Ezekiel experienced the conflicting emotions associated with his commission. As a prophet who spoke for God, he began to feel the *bitterness and turmoil* of God’s anger against the sins of his people.",
+          "refs": [
+            "EZK.3.14-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 3:16-19",
+          "body": "Ezekiel was called to be a *watchman*, a familiar image for Old Testament prophets (see [Isa 56:10](ref:ISA.56.10); [Jer 6:17](ref:JER.6.17); [Hos 9:8](ref:HOS.9.8)). The watchman was a lookout for the community. He was responsible for providing advance warning of approaching enemies so that the people could take refuge in time. In this case, the enemy they had to fear was not a human invader but God. As difficult as his task was, the blood of those he failed to warn would be on his head if he remained silent.",
+          "refs": [
+            "EZK.3.16-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 3:20-21",
+          "body": "The prophet spoke to two classes of people, the *righteous* and the wicked. Ezekiel was to express his message indiscriminately, for both the righteous and the wicked would be judged on the basis of their response to his words (cp. [Matt 13:3-9](ref:MAT.13.3-9), [18-23](ref:MAT.13.18-23)). Those who heeded him would receive life; those who rejected his message would receive death, even if they had previously been righteous. Faith in the Lord’s word through his prophet was the sole criterion that divided those who would live from those who would die.",
+          "refs": [
+            "EZK.3.20-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 3:22-23",
+          "body": "The Lord summoned Ezekiel *out into the valley*, into a wilderness that was away from other people.\nAlthough this was the second time he had seen *the glory of the* Lord, it was not something to which Ezekiel had grown accustomed. Its awesome magnificence prostrated him.",
+          "refs": [
+            "EZK.3.22-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 3:24-25",
+          "body": "Ezekiel was God’s prisoner, *shut... in* his house and *tied with ropes*. It is not clear whether these were literal ropes used to express the hostility of his fellow exiles toward the prophet, or a vivid image of their opposition and his restricted mobility among them. His complete captivity was striking, including the limitation placed on his speech ([3:26-27](ref:EZK.3.26-27)); it would be a sign to the people.",
+          "refs": [
+            "EZK.3.24-25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 3:26-27",
+          "body": "Even Ezekiel’s *tongue* was under arrest, bound to the *roof* of his *mouth* except when God freed it to speak his words of judgment. He was not physiologically incapable of speaking, but his communication was so restricted by God that he could only deliver the message of disaster that God gave him; all other speech was prohibited. This made Ezekiel’s role more limited than that of most prophets, who were free to intercede for and mediate between God and his people. Ezekiel could not speak on their behalf because the time for dialogue between God and his people had passed. No further appeal was possible against the coming judgment. Ezekiel’s speech would be restricted until the news of Jerusalem’s fall arrived ([24:27](ref:EZK.24.27)). At that point, with the completion of God’s judgment on his people, the prophet’s tongue would be freed to intercede for them again.",
+          "refs": [
+            "EZK.3.26-27"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EZK",
+  "chapter": 3
+}

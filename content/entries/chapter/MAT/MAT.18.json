@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:MAT.18",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MAT.18"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:MAT"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GAL.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1TI.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:COL.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HEB.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.19"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Matthew 18"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Matthew 18",
+      "summary": "This fourth major discourse in Matthew (see study note on Matt 5:1–7:29) focuses on responses to the Messiah—acceptance by the disciples and rejection by the Jewish leaders and most of the populace. In light of this growing polarization, Jesus began to instruct his followers on the nature of community life.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Matthew 18:1-35",
+          "body": "This fourth major discourse in Matthew (see study note on Matt 5:1–7:29) focuses on responses to the Messiah—acceptance by the disciples and rejection by the Jewish leaders and most of the populace. In light of this growing polarization, Jesus began to instruct his followers on the nature of community life. For a community to live according to Jesus’ standards, it must live with humility ([18:1-5](ref:MAT.18.1-5)), sensitivity ([18:6-9](ref:MAT.18.6-9)), compassion ([18:10-14](ref:MAT.18.10-14)), discipline ([18:15-18](ref:MAT.18.15-18)), and forgiveness ([18:21-35](ref:MAT.18.21-35)). As with the other discourses, a concluding formula ([19:1-2](ref:MAT.19.1-2)) bridges to the next section.",
+          "refs": [
+            "MAT.18.1-35"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 18:8-9",
+          "body": "Concern shifts to the individual: Get rid of whatever *causes you to sin* (see [5:29-30](ref:MAT.5.29-30); [Col 3:5-17](ref:COL.3.5-17)).",
+          "refs": [
+            "MAT.18.8-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 18:15-35",
+          "body": "The believing community must not be fractured into rival parties and unreconciled relationships. Its members are to pursue reconciliation ([18:15-20](ref:MAT.18.15-20)) and forgive willingly ([18:21-35](ref:MAT.18.21-35)). At times, however, stern discipline may be necessary ([18:17](ref:MAT.18.17)).",
+          "refs": [
+            "MAT.18.15-35"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 18:15-20",
+          "body": "Restoration begins privately and should be made public only as a last resort.",
+          "refs": [
+            "MAT.18.15-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 18:18-20",
+          "body": "These sayings provide the basis for a process of discipline and restoration in the community of disciples.",
+          "refs": [
+            "MAT.18.18-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 18:21-35",
+          "body": "Peter’s suggestion of *seven times* was generous, so Jesus’ answer was startling. The disciple’s willingness to forgive should be like God’s forgiving grace, limitless and free (see [18:10-14](ref:MAT.18.10-14)). Those who do not forgive in this way cannot themselves have experienced God’s forgiveness ([18:35](ref:MAT.18.35); see [6:12](ref:MAT.6.12)).",
+          "refs": [
+            "MAT.18.21-35"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "MAT",
+  "chapter": 18
+}

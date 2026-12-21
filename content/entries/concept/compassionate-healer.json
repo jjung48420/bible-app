@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "id": "concept:compassionate-healer",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MAT.9.35-36",
+    "DEU.13.18",
+    "DEU.30.3",
+    "1KI.8.50-51",
+    "PRO.28.13",
+    "ISA.14.1",
+    "ISA.49.10",
+    "ISA.49.13",
+    "ISA.54.7-10",
+    "ISA.55.7",
+    "ISA.60.10",
+    "JER.12.14-15",
+    "JER.33.26",
+    "EZK.39.25",
+    "MIC.7.18-20",
+    "HAB.3.2",
+    "ZEC.1.16",
+    "ZEC.10.6",
+    "MAT.14.14",
+    "MAT.15.32",
+    "MAT.18.23-30",
+    "MAT.20.29-34",
+    "LUK.10.33-37",
+    "LUK.15.20-32"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:MAT.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.30"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.49"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.54"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.55"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Compassionate Healer"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Compassionate Healer",
+      "summary": "Jesus is frequently described as one who “had compassion.”",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Jesus is frequently described as one who “had compassion.” This expression (sometimes translated “felt sorry” or “took pity”) is used of Jesus in complex situations where (1) distress is expressed ([Matt 18:23-26](ref:MAT.18.23-26); [20:29-33](ref:MAT.20.29-33)) and Jesus remedies the distress ([Matt 18:27](ref:MAT.18.27); [20:34](ref:MAT.20.34)), (2) Jesus shows deep emotion ([Matt 14:14](ref:MAT.14.14); [15:32](ref:MAT.15.32); [18:27](ref:MAT.18.27); [20:34](ref:MAT.20.34)), or (3) there is a contrast with those who are not compassionate ([Matt 9:32-36](ref:MAT.9.32-36); [18:27-30](ref:MAT.18.27-30); [20:29-34](ref:MAT.20.29-34)). In the Gospels, the phrase “had compassion” refers only to Jesus directly, but is also used in parables where it can refer to God the Father or to Jesus ([Matt 18:27](ref:MAT.18.27); [Luke 10:33](ref:LUK.10.33); [15:20](ref:LUK.15.20)).\n\nIn the Old Testament, the term compassion is used for God’s covenant love for Israel. God withdrew this compassion to judge Israel’s obstinate unfaithfulness ([Isa 27:11](ref:ISA.27.11); [63:15](ref:ISA.63.15); [Jer 13:14](ref:JER.13.14)). God restored his compassion when Israel repented ([Deut 13:18](ref:DEU.13.18); [30:2-3](ref:DEU.30.2-3); [Prov 28:13](ref:PRO.28.13); [Isa 55:7](ref:ISA.55.7)). The Old Testament often describes the messianic age as a time of God’s compassion ([Isa 14:1](ref:ISA.14.1); [49:10](ref:ISA.49.10), [13](ref:ISA.49.13); [54:8](ref:ISA.54.8), [10](ref:ISA.54.10); [60:10](ref:ISA.60.10); [Jer 12:15](ref:JER.12.15); [33:26](ref:JER.33.26); [Ezek 39:25](ref:EZK.39.25); [Mic 7:19](ref:MIC.7.19); [Hab 3:2](ref:HAB.3.2); [Zech 10:6](ref:ZEC.10.6)). The resurgence of this notion in the Gospels reflects this, as the messianic age has dawned and God’s covenant love is once again active in Israel.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "DEU.13.18"
+        },
+        {
+          "ref": "DEU.30.3"
+        },
+        {
+          "ref": "1KI.8.50-51"
+        },
+        {
+          "ref": "PRO.28.13"
+        },
+        {
+          "ref": "ISA.14.1"
+        },
+        {
+          "ref": "ISA.49.10"
+        },
+        {
+          "ref": "ISA.49.13"
+        },
+        {
+          "ref": "ISA.54.7-10"
+        },
+        {
+          "ref": "ISA.55.7"
+        },
+        {
+          "ref": "ISA.60.10"
+        },
+        {
+          "ref": "JER.12.14-15"
+        },
+        {
+          "ref": "JER.33.26"
+        }
+      ]
+    }
+  },
+  "order": 1193,
+  "book": "MAT"
+}

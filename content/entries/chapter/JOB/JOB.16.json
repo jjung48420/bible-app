@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:JOB.16",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOB.16"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JOB"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LAM.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LAM.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.75"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.89"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.59"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.14"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Job 16"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Job 16",
+      "summary": "jeer and laugh at me: Job was the subject of mockery (cp. Ps 35:21; Isa 57:4; Lam 2:16; 3:46). To slap the cheek was less an act of violence (Ps 3:7; Mic 5:1) than an insult (1 Kgs 22:24; Isa 50:6; Lam 3:30; Matt 26:67).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Job 16:9-10",
+          "body": "*jeer and laugh at me:* Job was the subject of mockery (cp. [Ps 35:21](ref:PSA.35.21); [Isa 57:4](ref:ISA.57.4); [Lam 2:16](ref:LAM.2.16); [3:46](ref:LAM.3.46)).\nTo *slap* the *cheek* was less an act of violence ([Ps 3:7](ref:PSA.3.7); [Mic 5:1](ref:MIC.5.1)) than an insult ([1 Kgs 22:24](ref:1KI.22.24); [Isa 50:6](ref:ISA.50.6); [Lam 3:30](ref:LAM.3.30); [Matt 26:67](ref:MAT.26.67)).",
+          "refs": [
+            "JOB.16.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 16:18-22",
+          "body": "Job expected his suffering to prove fatal ([7:7](ref:JOB.7.7), [21](ref:JOB.7.21); [10:20-22](ref:JOB.10.20-22)); he pleaded with God to reveal his innocence even if he died first.",
+          "refs": [
+            "JOB.16.18-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 16:19-21",
+          "body": "*my witness is in heaven:* Job wished for a benevolent third party who would *mediate* between him and God (see [9:32-35](ref:JOB.9.32-35)). Job wanted an *advocate* from heaven ([16:19](ref:JOB.16.19); cp. [Zech 3:1](ref:ZEC.3.1)) who would eventually stand on the earth ([Job 19:25](ref:JOB.19.25); cp. [1 Sam 24:15](ref:1SA.24.15); [John 14:16](ref:JHN.14.16), [26](ref:JHN.14.26); [15:26](ref:JHN.15.26); [16:7](ref:JHN.16.7); [1 Jn 2:1](ref:1JN.2.1)).",
+          "refs": [
+            "JOB.16.19-21"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JOB",
+  "chapter": 16
+}

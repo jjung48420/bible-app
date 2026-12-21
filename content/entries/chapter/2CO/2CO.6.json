@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:2CO.6",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2CO.6"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2CO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.49"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.19"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Corinthians 6"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Corinthians 6",
+      "summary": "To win over the disaffected believers at Corinth, Paul appeals to them to listen to him and Timothy as God’s servants and messengers.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Corinthians 6:1-2",
+          "body": "To win over the disaffected believers at Corinth, Paul appeals to them to listen to him and Timothy as God’s servants and messengers.\n*As God’s partners:* Literally As we work together, which leaves open the question whether Paul meant that they were working together in a team effort, or that they were working together with God.",
+          "refs": [
+            "2CO.6.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Corinthians 6:3-10",
+          "body": "Paul gives a revealing picture of the hardships of his ministry (cp. [4:7-18](ref:2CO.4.7-18)). Nine trials are listed; many of these experiences from Paul’s life are recorded in Acts (e.g., [Acts 14:5-6](ref:ACT.14.5-6), [19-20](ref:ACT.14.19-20); [16:19-24](ref:ACT.16.19-24); [21:30-36](ref:ACT.21.30-36)). Through their steadfast suffering for the Good News, Paul and Timothy ([2 Cor 1:1](ref:2CO.1.1)) showed that they were *true ministers of God*.",
+          "refs": [
+            "2CO.6.3-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Corinthians 6:6-7",
+          "body": "Paul describes the spirit with which he faced suffering, attributing his strength to the presence of *the Holy Spirit within us*.",
+          "refs": [
+            "2CO.6.6-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Corinthians 6:8-10",
+          "body": "Paul’s character as an apostle was often attacked; he and his colleagues were even called *imposters*. Yet he was *honest* in spite of people’s attitudes. They must have thought that Paul was a nobody who could be safely *ignored*, a foolhardy person who ran unnecessary risks that made him as good as dead already. Paul rebuts each of their allegations with insight into spiritual reality.",
+          "refs": [
+            "2CO.6.8-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Corinthians 6:11-13",
+          "body": "Paul’s impassioned plea reveals his inner feelings.\n*our hearts are open to you... Open your hearts to us!* These sentiments are continued in [7:2](ref:2CO.7.2) (see study notes on 6:14–7:1; 7:2-4).",
+          "refs": [
+            "2CO.6.11-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Corinthians 6:14–7:1",
+          "body": "The connection between [6:13](ref:2CO.6.13) and [7:2](ref:2CO.7.2) has led many scholars to conclude that [6:14–7:1](ref:2CO.6.14-7.1) is an inserted fragment from another letter (perhaps the one mentioned in [1 Cor 5:9](ref:1CO.5.9)). However, this section might just as well be a digression in Paul’s writing, a suitable challenge to the Corinthians to forsake their opposition to Paul and his message. Paul was anxious to see relationships restored; here, Paul draws a picture of believers in Christ forming a holy temple. Believers’ identity as the temple of God motivates the need for harmony among them as well as separation from the impurity of unbelieving attitudes and behaviors. Paul therefore draws the contrast between Christian and pagan morality with quotations from the Old Testament.",
+          "refs": [
+            "2CO.6.14-7.1"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2CO",
+  "chapter": 6
+}

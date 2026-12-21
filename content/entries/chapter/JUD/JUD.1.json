@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:JUD.1",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JUD.1"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JUD"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.34"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Jude 1"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jude 1",
+      "summary": "In a typical letter opening, Jude identifies himself and his audience and prays for them. keeps you safe in the care of Jesus Christ: This description introduces an important emphasis (see also 1:21, 24) and gives assurance in the context of false teaching.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Jude 1:1-2",
+          "body": "In a typical letter opening, Jude identifies himself and his audience and prays for them.\n*keeps you safe in the care of Jesus Christ:* This description introduces an important emphasis (see also [1:21](ref:JUD.1.21), [24](ref:JUD.1.24)) and gives assurance in the context of false teaching.",
+          "refs": [
+            "JUD.1.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jude 1:3-4",
+          "body": "In place of the thanksgiving that usually comes at this point in a New Testament letter (see [Rom 1:8-14](ref:ROM.1.8-14); [1 Cor 1:4-9](ref:1CO.1.4-9)), Jude explains his central purpose. False teaching was a potent danger to the faith of his readers (see [Jude 1:22-23](ref:JUD.1.22-23)).",
+          "refs": [
+            "JUD.1.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jude 1:5-16",
+          "body": "This section elaborates on the “condemnation recorded long ago” ([1:4](ref:JUD.1.4)) by applying to the false teachers Old Testament examples of God’s judgment.",
+          "refs": [
+            "JUD.1.5-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jude 1:14-15",
+          "body": "*Enoch* was an early descendant of Adam (see [Gen 5:18-24](ref:GEN.5.18-24); [1 Chr 1:3](ref:1CH.1.3)); the comment in [Gen 5:24](ref:GEN.5.24) apparently means that Enoch did not die but was taken directly to heaven (cp. [2 Kgs 2:1-13](ref:2KI.2.1-13); see [Heb 11:5](ref:HEB.11.5)). This extraordinary commendation from God and the almost complete silence of Scripture about him make Enoch a fascinating character. There are a number of legends about him in Jewish literature, and at least two books of apocalyptic visions written between the Old Testament and the New Testament are attributed to him (1–2 Enoch).",
+          "refs": [
+            "JUD.1.14-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jude 1:17-23",
+          "body": "After condemning the false teachers, Jude again encourages his readers directly (see [1:3-4](ref:JUD.1.3-4)). They had been warned by the apostles about false teaching ([1:17-19](ref:JUD.1.17-19)). They should encourage each other in the faith ([1:20-21](ref:JUD.1.20-21)) and reach out to those who might be going astray through the false teachers’ influence ([1:22-23](ref:JUD.1.22-23)).",
+          "refs": [
+            "JUD.1.17-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jude 1:22-23",
+          "body": "The NLT accepts the manuscript tradition that includes three commands in these verses, corresponding to three categories of people: (1) those whose faith is wavering, (2) those who need to be snatched from the flames of judgment, and (3) others who need to be shown mercy. Some manuscripts have only two categories of people: (1) those whose faith is wavering and thus need to be snatched from judgment, and (2) those who need to be shown mercy. The text adopted in the NLT follows the pattern of threes that Jude uses elsewhere ([1:5-7](ref:JUD.1.5-7), [11](ref:JUD.1.11)).",
+          "refs": [
+            "JUD.1.22-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jude 1:24-25",
+          "body": "Jude concludes his letter with one of the most stirring doxologies in Scripture, and one quoted very often in liturgical settings. Jude’s wording makes it especially appropriate for his readers: They needed a renewed vision of God who could *keep* them *from falling away*, from succumbing to the enticing doctrine of false teachers. He has the *glory, majesty, power, and authority* to bring them safely into his glorious presence forever.",
+          "refs": [
+            "JUD.1.24-25"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JUD",
+  "chapter": 1
+}

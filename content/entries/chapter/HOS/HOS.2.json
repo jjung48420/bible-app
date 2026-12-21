@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:HOS.2",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "HOS.2"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:HOS"
+    },
+    {
+      "type": "related",
+      "target": "chapter:AMO.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.38"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.16"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Hosea 2"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Hosea 2",
+      "summary": "bring charges against Israel: At first glance, the Lord, as the aggrieved husband, appears to be issuing a bill of divorce against his unfaithful spouse, Israel (see Deut 24:1). As the passage continues, however, it becomes clear that God’s purpose in this lawsuit is not divorce, but reconciliation (Hos 2:14-23).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Hosea 1:2–3:5",
+          "body": "This section describes a small segment of the prophet’s life, focusing on his unhappy marriage and illuminating God’s painful relationship with Israel, his chosen people.",
+          "refs": [
+            "HOS.1.2-3.5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hosea 2:2-23",
+          "body": "*bring charges against Israel:* At first glance, the Lord, as the aggrieved husband, appears to be issuing a bill of divorce against his unfaithful spouse, Israel (see [Deut 24:1](ref:DEU.24.1)). As the passage continues, however, it becomes clear that God’s purpose in this lawsuit is not divorce, but reconciliation ([Hos 2:14-23](ref:HOS.2.14-23)). God’s case against Israel is intended to awaken Israel to her sin and offer her a chance to return to her true husband. The Lord’s desire for reconciliation with Israel is all the more surprising inasmuch as the law stipulated the death penalty for an adulterous spouse ([Deut 22:22](ref:DEU.22.22); see also [Gen 38:24](ref:GEN.38.24); [Lev 21:9](ref:LEV.21.9)).",
+          "refs": [
+            "HOS.2.2-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hosea 2:6-7",
+          "body": "*For this reason* (literally Therefore): The initial Hebrew word of [2:6](ref:HOS.2.6) (also of [2:9](ref:HOS.2.9) and [2:14](ref:HOS.2.14)) introduces God’s judgment on Israel. Because of her idolatry, the Lord would restrict Israel’s access to the Canaanite fertility gods. Like an aggressive prostitute, she will pursue *her lovers*; but she will *not find them*. In the end, Israel will conclude that it is *better* to *return to* her rightful *husband*.",
+          "refs": [
+            "HOS.2.6-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hosea 2:9-13",
+          "body": "God’s first judgment ([2:6-7](ref:HOS.2.6-7)) was to restrict the Israelites; this second judgment would be to remove and destroy what he alone had given them.",
+          "refs": [
+            "HOS.2.9-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hosea 2:14-15",
+          "body": "The third judgment (see note on [2:6-7](ref:HOS.2.6-7)) is completely unexpected. The Lord, who had innocently suffered Israel’s repeated unfaithfulness, announces that he will take the initiative in wooing Israel in order to *win her back once again*. He will *lead her into the desert* where he first entered into covenant with her, away from the seductive influences of Canaanite religion.\nThe *Valley of Trouble* was the scene of Israel’s first act of disobedience after they entered the Promised Land ([Josh 7:24-26](ref:JOS.7.24-26)). The Lord had both the will and the power to grant Israel a new beginning after their sin and trouble ([Josh 8:1-22](ref:JOS.8.1-22)), so Israel would again be offered a *gateway of hope*.",
+          "refs": [
+            "HOS.2.14-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hosea 2:19-20",
+          "body": "*I will make you my wife:* This Hebrew verb, used three times in these verses, can be translated with our seldom-used word betroth. In the ancient world, betrothal entailed all the legal steps of a marriage, including the payment of a bride price by the groom. The only thing missing was the marriage ceremony and sexual consummation. The Lord vowed to betroth Israel to himself *forever*. To ensure the eternal nature of this new marriage, God provided a bride price that included five priceless qualities: *righteousness and justice, unfailing love and compassion*, and faithfulness. As a result, the Lord said, Israel *will finally know me* (cp. [2:13](ref:HOS.2.13)).",
+          "refs": [
+            "HOS.2.19-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hosea 2:21-22",
+          "body": "Unfaithful Israel thought her food and clothing were gifts from her lovers, the baals ([2:5](ref:HOS.2.5)), but *in that day* they will know that the Lord alone is the source of all fertility and blessing. He will *answer the sky*, the *clouds*, and *the earth*, initiating the true cycle of fertility for the land. When the Lord is recognized as the only source of life, then the name *Jezreel* will regain its true meaning: *God plants!*",
+          "refs": [
+            "HOS.2.21-22"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "HOS",
+  "chapter": 2
+}

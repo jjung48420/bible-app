@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "id": "concept:hostile-authority-david-s-response",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1SA.18.6-24.22",
+    "1SA.24.1-22",
+    "2SA.1.1-27",
+    "2SA.11.1-27",
+    "JER.36.21-27",
+    "JER.38.1-13",
+    "DAN.3.1-30",
+    "DAN.6.1-28",
+    "JHN.8.29",
+    "PHP.2.6-11",
+    "HEB.5.7-10",
+    "1PE.2.13-3.7"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:1SA.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.36"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.38"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.8"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Hostile Authority: David’s Response"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Hostile Authority: David’s Response",
+      "summary": "As David became successful, King Saul became his enemy. The Lord had left Saul as a result of the king’s unfaithfulness, and the anointing of the Spirit now rested on David (1 Sam 15:1–16:14). When Saul needed someone to soothe his mind, he found that David’s harp playing was music to his soul (16:15-23).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "As David became successful, King Saul became his enemy. The Lord had left Saul as a result of the king’s unfaithfulness, and the anointing of the Spirit now rested on David ([1 Sam 15:1–16:14](ref:1SA.15.1-16.14)). When Saul needed someone to soothe his mind, he found that David’s harp playing was music to his soul ([16:15-23](ref:1SA.16.15-23)). When Saul needed someone to deal with the ominous threat of Goliath, he found in David a capable and successful young warrior ([1 Sam 17](ref:1SA.17.1-58)). But as others began noticing David and praising his success, Saul became frightened and jealous ([18:6-9](ref:1SA.18.6-9)), and his jealousy soon developed into anger, rage, and murderous hatred.\n\nAfter Saul tried to kill David with a spear on two occasions ([18:10-11](ref:1SA.18.10-11)), David continued serving him: He led a contingent of the king’s troops ([18:13](ref:1SA.18.13)), married the king’s daughter ([18:17-27](ref:1SA.18.17-27)), and served in Saul’s court as a harpist ([19:7](ref:1SA.19.7), [9](ref:1SA.19.9)). But David’s continuing success was too much for the paranoid Saul, who again tried to murder him ([19:9-11](ref:1SA.19.9-11)). David had no choice but to escape ([19:11-18](ref:1SA.19.11-18); [20:1-42](ref:1SA.20.1-42)).\n\nFor the rest of Saul’s reign, David was a fugitive, hunted by the king he had faithfully served. Even then, he refused to harm Saul. On two occasions, David had the opportunity to assassinate Saul ([1 Sam 24](ref:1SA.24.1-22); [26](ref:1SA.26.1-25)), but he refused to “attack the Lord’s anointed one” ([24:6](ref:1SA.24.6); [26:9](ref:1SA.26.9)).\n\nDuring these years as a fugitive, David continued to serve the Lord and the people of Israel ([23:1-6](ref:1SA.23.1-6); [25:4-9](ref:1SA.25.4-9), [14-16](ref:1SA.25.14-16); [27:8-9](ref:1SA.27.8-9)). When news reached David that Saul and Jonathan had been killed, he deeply mourned the death of a “beloved and gracious” king and his son ([2 Sam 1:17-27](ref:2SA.1.17-27)).\n\nDavid was persistently faithful to a king who hated him and wanted him dead. Similarly, Jeremiah prophesied in the court of kings who burned his words in the fireplace and put him in a cistern to die ([Jer 36:21-26](ref:JER.36.21-26); [38:1-13](ref:JER.38.1-13)). And Daniel and his friends faithfully served in the court of Babylonian and Persian kings, even when the kings’ decisions were hostile to their faith or to them personally ([Dan 3](ref:DAN.3.1-30); [6](ref:DAN.6.1-28)).\n\nFaithfulness under an enemy in authority doesn’t always bring success. The ultimate example of this is Jesus himself: He was hounded by authorities who eventually succeeded in having him executed. Jesus never “succeeded” in life, but he continued to trust his Father in heaven. Success for Jesus lay beyond death in the Resurrection. It may be the same for some of us: We may die under authorities who hate us without seeing any good come of our suffering. In the age to come, God will right every wrong and will reward the faithfulness of those who suffered under hostile authority.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "1SA.24.1-22"
+        },
+        {
+          "ref": "2SA.1.1-27"
+        },
+        {
+          "ref": "2SA.11.1-27"
+        },
+        {
+          "ref": "JER.36.21-27"
+        },
+        {
+          "ref": "JER.38.1-13"
+        },
+        {
+          "ref": "DAN.3.1-30"
+        },
+        {
+          "ref": "DAN.6.1-28"
+        },
+        {
+          "ref": "JHN.8.29"
+        },
+        {
+          "ref": "PHP.2.6-11"
+        },
+        {
+          "ref": "HEB.5.7-10"
+        },
+        {
+          "ref": "1PE.2.13-3.7"
+        }
+      ]
+    }
+  },
+  "order": 1064,
+  "book": "1SA"
+}

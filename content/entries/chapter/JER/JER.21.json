@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:JER.21",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.21"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JER"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.37"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.36"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.25"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Jeremiah 21"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jeremiah 21",
+      "summary": "From this point forward in the book of Jeremiah, there is specific information about the last several kings of Judah, particularly Jehoiakim and Zedekiah. The narratives are mostly written in prose and are not always in exact chronological sequence.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 21:1-7",
+          "body": "From this point forward in the book of Jeremiah, there is specific information about the last several kings of Judah, particularly Jehoiakim and Zedekiah. The narratives are mostly written in prose and are not always in exact chronological sequence.",
+          "refs": [
+            "JER.21.1-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 21:1-10",
+          "body": "This section moves to the beginning of the Babylonian siege of Jerusalem in 588 BC (cp. [52:1-23](ref:JER.52.1-23); [2 Kgs 24:18–25:21](ref:2KI.24.18-25.21); [2 Chr 36:11-21](ref:2CH.36.11-21)). The Lord communicated with Judah through his messenger Jeremiah.",
+          "refs": [
+            "JER.21.1-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 21:3-7",
+          "body": "The Lord answered King Zedekiah’s messengers with a judicial decree (see study note on 2:2). Resisting the Babylonians would be *useless* because the Lord was fighting against Jerusalem.",
+          "refs": [
+            "JER.21.3-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 21:8-10",
+          "body": "Although the Lord had decided to destroy the city of *Jerusalem* regardless, individual *people* still had a *choice* between *life*, probably as slaves in Babylon, or *death* by Babylonian swords (cp. [Deut 20:10-13](ref:DEU.20.10-13)).",
+          "refs": [
+            "JER.21.8-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 21:11-14",
+          "body": "Far from performing a miracle for the *dynasty of David,* God was going to hold them accountable for their sins.",
+          "refs": [
+            "JER.21.11-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 21:11-12",
+          "body": "The Lord gave the *royal family of Judah* the choice of treating *the people* with *justice* or facing the Lord’s *anger*.",
+          "refs": [
+            "JER.21.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 21:13-14",
+          "body": "The *people in Jerusalem* had put their complete faith in the *mighty fortress* of the city, believing it could not be conquered (see [2 Kgs 18:35-37](ref:2KI.18.35-37); [2 Chr 32:20-23](ref:2CH.32.20-23); [Isa 37:36-38](ref:ISA.37.36-38)). The Lord had protected the city in the past, but now the Lord was fighting against it.\n*light a fire in your forests:* See [Isa 6:13](ref:ISA.6.13).",
+          "refs": [
+            "JER.21.13-14"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JER",
+  "chapter": 21
+}

@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:2KI.2",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2KI.2"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2KI"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Kings 2"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Kings 2",
+      "summary": "Elijah’s translation into heaven transferred the prophetic mantle to Elisha.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Kings 2:1-18",
+          "body": "Elijah’s translation into heaven transferred the prophetic mantle to Elisha.",
+          "refs": [
+            "2KI.2.1-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 2:2-6",
+          "body": "*Stay here:* Three times, Elijah urged Elisha to remain behind while he traveled on. Each time, Elisha refused with a solemn vow, determined to be with his master to the end.",
+          "refs": [
+            "2KI.2.2-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 2:9-10",
+          "body": "A firstborn son, as the primary heir, inherited *a double share* of his father’s estate ([Deut 21:17](ref:DEU.21.17)); Elisha asked that Elijah’s God-given spiritual abilities and privileges might continue to live through him.",
+          "refs": [
+            "2KI.2.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 2:13-15",
+          "body": "*Elisha picked up Elijah’s cloak* and successfully parted *the Jordan River*. Elisha was indeed Elijah’s successor, as the other prophets recognized.",
+          "refs": [
+            "2KI.2.13-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 2:16-18",
+          "body": "The prophets searched the *wilderness,* perhaps to be certain that Elijah had not temporarily disappeared (cp. [1 Kgs 18:12](ref:1KI.18.12)). Elisha already knew that the search was pointless.",
+          "refs": [
+            "2KI.2.16-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 2:20-22",
+          "body": "*Elisha* used a *new bowl* ([Deut 21:3](ref:DEU.21.3)) filled with *salt* ([Lev 2:13](ref:LEV.2.13); [Ezek 43:24](ref:EZK.43.24)) to symbolize calling upon God to purify the people and the environment. Elisha made it clear that the Lord, not he or the salt, had *purified this water.*",
+          "refs": [
+            "2KI.2.20-22"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2KI",
+  "chapter": 2
+}

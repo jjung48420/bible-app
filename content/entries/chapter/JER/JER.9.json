@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "id": "chapter:JER.9",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.9"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JER"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.55"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:AMO.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CO.10"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Jeremiah 9"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jeremiah 9",
+      "summary": "The heavenly court was still in session (see study note on 2:9); the divine Judge lectured the people about the charges facing them and justified the severity of the verdict. Jeremiah interrupted the Lord’s speech twice to respond to the Lord’s messages (9:10, 12).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Jeremiah 8:18–9:26",
+          "body": "The priests in the Temple expertly memorized and repeated carefully crafted prayers as rituals in the Temple worship. Repeating the precise wording of the prayers was thought to be very important; failure to do so drained the prayers of their perceived magical power. The character of the priests who uttered the prayers was considered of minor importance. The same was true of lamentations. In contrast, Jeremiah’s prayers and lamentations were spontaneous and occupied him to the depths of his being.",
+          "refs": [
+            "JER.8.18-9.26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 9:3-16",
+          "body": "The heavenly court was still in session (see study note on 2:9); the divine Judge lectured the people about the charges facing them and justified the severity of the verdict. Jeremiah interrupted the Lord’s speech twice to respond to the Lord’s messages ([9:10](ref:JER.9.10), [12](ref:JER.9.12)).",
+          "refs": [
+            "JER.9.3-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 9:4-6",
+          "body": "The *lie* of idolatry was at the root of an entire culture of deceit.\nThe word *brother*, as a synonym for *neighbor*, indicates that even the closest relationships were polluted with fraud.",
+          "refs": [
+            "JER.9.4-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 9:7-9",
+          "body": "The Lord announced that he would place the people in the *crucible* of affliction ([6:27-30](ref:JER.6.27-30); [Isa 1:25](ref:ISA.1.25)). The three rhetorical questions challenged Jeremiah or anyone else to suggest a possible alternative to the Lord’s actions or to explain why they were not justified.",
+          "refs": [
+            "JER.9.7-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 9:13-14",
+          "body": "The Lord answered the questions ([9:12](ref:JER.9.12)) by repeating what he had said before. The people caused the destruction of city, towns, and land. They rejected the Lord’s covenant instructions and deliberately disobeyed his commands. They became dedicated idol worshipers because *their ancestors taught them* to worship *images of Baal*, the Canaanite god of storm and fertility.",
+          "refs": [
+            "JER.9.13-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 9:15-16",
+          "body": "*The* Lord*... the God of Israel* then issued another decree. The Lord would provide *bitterness* and *poison* in the form of exile and widespread death in unknown countries.",
+          "refs": [
+            "JER.9.15-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 9:17-26",
+          "body": "This series of four short poems and a brief prose passage are messages from the Lord, presumably delivered to the people of Judah by Jeremiah. Three of the poems describe the effects of the Lord’s judgment on the people; the fourth poem is an exhortation. The prose section predicts doom on Judah and her neighboring nations.",
+          "refs": [
+            "JER.9.17-26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 9:18-19",
+          "body": "The mourners had to start their work immediately, mourning those who had already died and grieving for doomed Jerusalem. The mourners were to join the *people of Jerusalem* who had no *homes* and were forced to flee as refugees.",
+          "refs": [
+            "JER.9.18-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 9:20-21",
+          "body": "Because of the many deaths in the city, not enough professional mourners were available. The *women* were urged to quickly *teach* their *daughters* to be skilled mourners.",
+          "refs": [
+            "JER.9.20-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 9:23-24",
+          "body": "This short poem discusses the nature of true wisdom.",
+          "refs": [
+            "JER.9.23-24"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JER",
+  "chapter": 9
+}

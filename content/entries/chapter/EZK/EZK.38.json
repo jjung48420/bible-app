@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "id": "chapter:EZK.38",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EZK.38"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EZK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.46"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.76"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.4"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Ezekiel 38"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Ezekiel 38",
+      "summary": "The idyllic scene in ch 37 of the reunited nation living at peace in its own land gives way to gathering storm clouds in chs 38–39, a two-panel depiction of the assault, defeat, and disposal of the last enemy, Gog.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 38:1–39:29",
+          "body": "The idyllic scene in ch [37](ref:EZK.37.1-28) of the reunited nation living at peace in its own land gives way to gathering storm clouds in chs [38–39](ref:EZK.38.1-39.29), a two-panel depiction of the assault, defeat, and disposal of the last enemy, *Gog*. Readers have long sought to identify Gog, who has sometimes been identified with Gyges, king of Lydia (about 680~644 BC). The biblical Gog, however, transcends historical categories; the text is less concerned with Gog’s identity than with the universal threat caused by the nations of the world. Yet even such an overwhelming force would be no serious threat to the restored people of God, for God was now dwelling in their midst. The symbolism of these chapters has much in common with psalms of Zion’s security (see, e.g., [Pss 2](ref:PSA.2.1-12), [46](ref:PSA.46.1-11)). If even a fearsome foe such as Gog could not separate God’s people from his protection, then surely nothing in all creation could do so.\nEzekiel’s account of Gog contains some of the characteristics of apocalyptic literature (see “Apocalyptic Literature” Theme Note).",
+          "refs": [
+            "EZK.38.1-39.29"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 38:1-6",
+          "body": "Gog would lead a coalition of seven nations from the four corners of the world. The numbers seven and four both symbolize completeness; here, they indicate an invincible alliance coming from far and near in all directions, from which there would be no escape. *Magog*,* Meshech and Tubal*, *Gomer*, and *Beth-togarmah* were located in the north, in Anatolia and the region beyond the Black Sea. *Persia* was to the east, *Ethiopia* to the south, and *Libya* to the west.",
+          "refs": [
+            "EZK.38.1-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 38:14-16",
+          "body": "Israel would be rich, *living in peace* and experiencing the fruit of obedient trust in the Lord. However, such obedience does not eliminate the possibility of threatening circumstances (cp. [John 16:33](ref:JHN.16.33)). The odds might have seemed stacked against Israel, but Gog had failed to reckon with *the* Lord. The Lord would use Gog and his allies as a tool for displaying his *holiness* in the sight of *all the nations*.",
+          "refs": [
+            "EZK.38.14-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 38:18-20",
+          "body": "Instead of being the agent of divine wrath, Gog would be subject to it. The Lord would vent on Gog the *jealousy and blazing anger* he had earlier visited on Israel. The scene would be so frightening that even innocent bystanders would *quake in terror*. The earth would also tremble, destroying *mountains*, *cliffs*, and *walls*.",
+          "refs": [
+            "EZK.38.18-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 38:21-23",
+          "body": "*The sword... disease and bloodshed... torrential rain, hailstones, fire, and burning sulfur!* Israel had experienced similar punishments before (see [13:13](ref:EZK.13.13)); now they were executed on Israel’s enemies. The Divine Warrior was once again defending his people.",
+          "refs": [
+            "EZK.38.21-23"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EZK",
+  "chapter": 38
+}

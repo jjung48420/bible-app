@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "chapter:JER.3",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.3"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JER"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HOS.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HOS.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.26"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Jeremiah 3"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jeremiah 3",
+      "summary": "Adultery was solid grounds for divorce (Deut 24:1-2; Hos 2:1-5; 9:1). Judah committed spiritual adultery, smugly assuming that God would have no objections (Ezek 16:26; Zech 1:3).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Jeremiah 2:23–3:5",
+          "body": "Instead of acting like a faithful wife, Israel behaved like a wild animal in heat ([2:23-25](ref:JER.2.23-25)), a thief ([2:26-30](ref:JER.2.26-30)), and a prostitute ([2:31–3:5](ref:JER.2.31-3.5)).",
+          "refs": [
+            "JER.2.23-3.5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 3:1-5",
+          "body": "*Adultery* was solid grounds for divorce ([Deut 24:1-2](ref:DEU.24.1-2); [Hos 2:1-5](ref:HOS.2.1-5); [9:1](ref:HOS.9.1)). Judah committed spiritual adultery, smugly assuming that God would have no objections ([Ezek 16:26](ref:EZK.16.26); [Zech 1:3](ref:ZEC.1.3)).",
+          "refs": [
+            "JER.3.1-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 3:4-5",
+          "body": "Instead of confessing their sins, the people tried to cover them over with sweet *talk*. However, God saw through their deception. They were inadvertently correct that he would not *be angry forever* ([Ps 103:9](ref:PSA.103.9); [Isa 57:16](ref:ISA.57.16); [Mal 1:6](ref:MAL.1.6)), though he promised to vent his wrath ([Jer 4:7](ref:JER.4.7)).",
+          "refs": [
+            "JER.3.4-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 3:6-10",
+          "body": "The Lord had been addressing the kingdom of Judah as “Israel” ([2:1–3:5](ref:JER.2.1-3.5)), emphasizing their identity as his people. Now the Lord distinguishes between *Israel*, the northern kingdom that had been destroyed ([2 Kgs 17](ref:2KI.17.1-41)), and the kingdom of *Judah*. Since the people of the southern kingdom had learned nothing from the fate of the northern kingdom, they were doomed to experience the same fate.\n*Josiah* (640–609 BC) promoted a return to historic faith and practice in 621 BC ([2 Chr 34:29-33](ref:2CH.34.29-33)).",
+          "refs": [
+            "JER.3.6-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 3:7-8",
+          "body": "King Josiah’s reforms failed to reach many of the common people. The love of idol worship common in northern Israel also continued among the farmers and shepherds of Judah. They failed to learn from the fate of the northern tribes, and even surpassed their practice of *adultery* (see [Ezek 16:47-48](ref:EZK.16.47-48)).",
+          "refs": [
+            "JER.3.7-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 3:11–4:2",
+          "body": "The Lord appealed to Israel to repent, return, and be reconciled to him (contrast [2:1–3:10](ref:JER.2.1-3.10)). Israel had sinned and had received its punishment. Now the people of Judah were sinning even more brazenly than their northern kin, and they ignored the lesson the Lord had taught Israel ([Ezek 16:51-52](ref:EZK.16.51-52)). But it was still not too late to repent and become the *blessing to the nations* ([Jer 4:1-2](ref:JER.4.1-2)) that God intended them to be ([Gen 12:3](ref:GEN.12.3)).",
+          "refs": [
+            "JER.3.11-4.2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 3:19-20",
+          "body": "*But:* This transitional word emphasizes the contrast between what the Lord *wanted* and the actual situation. The Lord *would love to treat* his people as his precious *children*, but he could not. The covenant marriage between God and his people had been ruptured by the *faithless wife*. The Lord could not overlook this sin ([Isa 48:8](ref:ISA.48.8)).",
+          "refs": [
+            "JER.3.19-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 3:21–4:2",
+          "body": "The people, held captive in Assyria, cried out that they had repented of their sins. However, their words were insincere, and the Lord rejected their plea. God was telling his people that if they were really going to turn back to him, they had to abandon the altars on the hills where they had worshiped idols and purge their religion of every trace of idolatry.",
+          "refs": [
+            "JER.3.21-4.2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 3:22-24",
+          "body": "The Lord heard the touching prayer of devotion; the people affirmed their acceptance of *the* Lord as their *God* ([31:7](ref:JER.31.7); [Pss 38:18](ref:PSA.38.18); [121:1-2](ref:PSA.121.1-2)).\nThe people even confessed that they had worshiped *idols* and engaged in *religious orgies*. They admitted that all this was a *delusion* ([Jer 11:13](ref:JER.11.13); [14:20](ref:JER.14.20); [Hos 9:10](ref:HOS.9.10)) and acknowledged that *salvation* is found only in *the* Lord. Their *ancestors* had *squandered* their wealth by killing their animals and children in honor of Baal.",
+          "refs": [
+            "JER.3.22-24"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JER",
+  "chapter": 3
+}

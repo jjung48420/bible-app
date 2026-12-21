@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:GAL.5",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GAL.5"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:GAL"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CO.12"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Galatians 5"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Galatians 5",
+      "summary": "The Judaizers taught that keeping the law would earn God’s favor (cp. Acts 15:1), but that path actually leads to alienation from God. Real righteousness comes to those who live in Christ by the power of the Spirit.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Galatians 5:2-6",
+          "body": "The Judaizers taught that keeping the law would earn God’s favor (cp. [Acts 15:1](ref:ACT.15.1)), but that path actually leads to alienation from God. Real righteousness comes to those who live in Christ by the power of the Spirit.",
+          "refs": [
+            "GAL.5.2-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Galatians 5:13-26",
+          "body": "Having shown that justification comes by faith alone, Paul now addresses the question, “If we don’t keep the law, then what will guide our conduct?” His answer is that righteousness comes from the Spirit. The Judaizers probably warned that Paul’s message of *freedom* ([5:1](ref:GAL.5.1)) would put believers on a slippery slope to moral ruin. Paul argues that freedom is not a license to sin, because *love* guides Christians. Liberty should be used *to serve one another in love* (cp. [2:20](ref:GAL.2.20); [2 Cor 5:14-15](ref:2CO.5.14-15)).",
+          "refs": [
+            "GAL.5.13-26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Galatians 5:16-26",
+          "body": "A law-free faith will not lead to moral ruin because having the *Holy Spirit* to *guide* people’s *lives* changes their hearts to follow the will of God and not sin (cp. [Jer 31:33](ref:JER.31.33); [Heb 8:10](ref:HEB.8.10)).",
+          "refs": [
+            "GAL.5.16-26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Galatians 5:19-26",
+          "body": "These two lists contrast life dominated by the sinful nature ([5:19-21](ref:GAL.5.19-21)) with life led by the Spirit ([5:22-26](ref:GAL.5.22-26)). Living by the Spirit means observing a higher ethical standard than can be achieved under the law.",
+          "refs": [
+            "GAL.5.19-26"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "GAL",
+  "chapter": 5
+}

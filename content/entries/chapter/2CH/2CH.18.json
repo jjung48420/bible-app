@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "chapter:2CH.18",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2CH.18"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2CH"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CO.6"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Chronicles 18"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Chronicles 18",
+      "summary": "Jehoshaphat’s alliance with Ahab led him to compromise his faithfulness to the Lord (see 19:2-3; cp. 2 Cor 6:14-18). The marriage of his son Jehoram (2 Chr 21:1) to Ahab’s daughter Athaliah (22:2) brought Israel’s apostasy into Judah (see 21:5-6, 12-13; 22:1-4).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 18:1-2",
+          "body": "Jehoshaphat’s *alliance with Ahab* led him to compromise his faithfulness to the Lord (see [19:2-3](ref:2CH.19.2-3); cp. [2 Cor 6:14-18](ref:2CO.6.14-18)). The marriage of his son Jehoram ([2 Chr 21:1](ref:2CH.21.1)) to *Ahab’s daughter* Athaliah ([22:2](ref:2CH.22.2)) brought Israel’s apostasy into Judah (see [21:5-6](ref:2CH.21.5-6), [12-13](ref:2CH.21.12-13); [22:1-4](ref:2CH.22.1-4)).",
+          "refs": [
+            "2CH.18.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 18:5-7",
+          "body": "The 400 *prophets* were Ahab’s “yes-men.” *Jehoshaphat* wanted instead to hear from *a prophet of the* Lord, but Ahab knew in advance that such a prophet would contradict his court prophets.",
+          "refs": [
+            "2CH.18.5-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 18:18-22",
+          "body": "The vision explains the deception of the false prophets while legitimizing Micaiah’s word. The deception guaranteed that Ahab would fall in battle; his judgment was decreed.",
+          "refs": [
+            "2CH.18.18-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 18:25-26",
+          "body": "Ahab’s defiance against the Lord is seen in his contempt for Micaiah, the Lord’s prophet.",
+          "refs": [
+            "2CH.18.25-26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 18:28-34",
+          "body": "Although Ahab knew he had gone against God’s will and was therefore liable for the consequences, his immediate concern was the Aramean army. His belief that he could defy God’s judgment against him indicates his disregard for the Lord; his error was fatal.",
+          "refs": [
+            "2CH.18.28-34"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2CH",
+  "chapter": 18
+}

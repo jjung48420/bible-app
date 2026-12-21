@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:JER.26",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.26"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JER"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.27"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MIC.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.22"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Jeremiah 26"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jeremiah 26",
+      "summary": "Jeremiah was put on trial in the presence of the priests and prophets. The sanctity of the Temple was at issue, for Jeremiah declared that the Lord would destroy the Temple as well as Jerusalem.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 26:1-24",
+          "body": "Jeremiah was put on trial in the presence of the priests and prophets. The sanctity of the Temple was at issue, for Jeremiah declared that the Lord would destroy the Temple as well as Jerusalem.",
+          "refs": [
+            "JER.26.1-24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 26:4-6",
+          "body": "The people’s ancestors had chosen the way of disobedience; as a result, their sanctuary at *Shiloh*, north of Jerusalem, had been *destroyed* ([7:12-15](ref:JER.7.12-15); [1 Sam 1–4](ref:1SA.1.1-4.22)). Similarly, continued disobedience of the covenant commands by the people in Jeremiah’s day would result in the destruction of the *Temple* and *Jerusalem*.",
+          "refs": [
+            "JER.26.4-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 26:7-9",
+          "body": "The crowd *at the Temple* wanted to *kill* Jeremiah for blasphemy because he had spoken against the Temple. This charge carried the death penalty ([Lev 24:16](ref:LEV.24.16)). The prophet’s opponents argued that the Lord’s holy Temple could not possibly be destroyed. The priests and prophets had accepted the pagan idea that temples were indestructible because deities dwelt within them.",
+          "refs": [
+            "JER.26.7-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 26:10-15",
+          "body": "Court trials were customarily held at a gateway to the city. City gateways at this time were covered and multi-chambered. In this location, where the commerce of the city went in and out, the elders of the city would congregate where they could be called upon to apply their wisdom to legal conflicts. In this case, the *officials* were fair; they gave each party an opportunity to present its side of the quarrel.",
+          "refs": [
+            "JER.26.10-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 26:12-13",
+          "body": "*Jeremiah* argued that *the* Lord had *sent* him to speak against the *city* and the *Temple*; he added that the impending disaster would not occur if the people of Jerusalem chose to *obey the* Lord.",
+          "refs": [
+            "JER.26.12-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 26:14-15",
+          "body": "Jeremiah submitted calmly to authority and placed his life in the officials’ *hands*; however, he warned them that they would bear the *responsibility* for their decision if they killed *an innocent man*.",
+          "refs": [
+            "JER.26.14-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 26:17-19",
+          "body": "Societies in the ancient Near East greatly revered *wise old men*. Few people survived to old age, and those who did had a valuable store of memory.\n*Micah of Moresheth* had lived during *the reign of King Hezekiah* (728–686 BC), more than 100 years earlier. Micah had written a small collection of his prophecies, from which the elders quoted a verse ([Mic 3:12](ref:MIC.3.12)) that predicted the destruction of *Mount Zion* and *Jerusalem*. These elders counseled the people to do as Hezekiah had done when he *turned from* his *sins* and *worshiped the* Lord. Although the people of Judah relinquished their plan to harm Jeremiah, they did not heed the second part of the old men’s counsel.",
+          "refs": [
+            "JER.26.17-19"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JER",
+  "chapter": 26
+}

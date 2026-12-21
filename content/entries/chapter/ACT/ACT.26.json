@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:ACT.26",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ACT.26"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ACT"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.10"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Acts 26"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Acts 26",
+      "summary": "In his eloquent defense before King Agrippa, Paul argued that his preaching was completely consistent with the Jewish faith.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Acts 26:1-23",
+          "body": "In his eloquent *defense* before King *Agrippa*, Paul argued that his preaching was completely consistent with the *Jewish* faith. The defense begins with a courteous acknowledgement of Agrippa’s competence to hear the evidence ([26:2-3](ref:ACT.26.2-3)), outlines the nature of Paul’s background, Jewish training, and membership in the *Pharisees* ([26:4-5](ref:ACT.26.4-5)), and explains that the charges against him are merely for believing the fulfillment of Jewish hopes for the resurrection ([26:6-8](ref:ACT.26.6-8)). Paul then tells the story of his conversion from strong opponent of Christianity ([26:9-11](ref:ACT.26.9-11)) through a vision on the way to *Damascus* ([26:12-18](ref:ACT.26.12-18); see [9:1-18](ref:ACT.9.1-18)). His preaching was nothing more than obeying this divine *vision* ([26:19-20](ref:ACT.26.19-20)). Even though he encountered violent opposition from his fellow Jews ([26:21](ref:ACT.26.21)), God *protected* him as he taught a message that the Jews should have embraced ([26:22-23](ref:ACT.26.22-23)). This defense is a model for Christians put on trial for their faith (see [9:15](ref:ACT.9.15); [Luke 21:12-15](ref:LUK.21.12-15)).",
+          "refs": [
+            "ACT.26.1-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 26:12-18",
+          "body": "See [9:1-18](ref:ACT.9.1-18).",
+          "refs": [
+            "ACT.26.12-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 26:17-18",
+          "body": "Throughout his defense in this trial for his life, Paul also clearly set out the conditions for receiving new life in Christ (also in [26:20](ref:ACT.26.20), [23](ref:ACT.26.23); see [Matt 10:19-20](ref:MAT.10.19-20)).",
+          "refs": [
+            "ACT.26.17-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 26:22-23",
+          "body": "Paul stressed God’s protection as he carried out his witness (cp. [3:18](ref:ACT.3.18); [10:43](ref:ACT.10.43); [Luke 24:25-27](ref:LUK.24.25-27), [44-47](ref:LUK.24.44-47)). Paul then called on his hearers to believe his message, that Jesus is the *Messiah* who fulfills the promises of the Old Testament (see [Luke 24:27](ref:LUK.24.27), [44](ref:LUK.24.44)).",
+          "refs": [
+            "ACT.26.22-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 26:27-28",
+          "body": "Paul’s question put *Agrippa* in a bind: If he said he believed *the prophets*, he knew Paul would press home the Christian message; if not, he would offend the devout Jews in his audience. Agrippa knew that Paul wasn’t crazy and that Paul’s testimony about Jesus was historically sound ([26:26](ref:ACT.26.26)). So Agrippa evaded Paul’s question and refused to face the claims of Christ, alleging that the statement given by Paul was too brief for him to arrive at a responsible decision.",
+          "refs": [
+            "ACT.26.27-28"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ACT",
+  "chapter": 26
+}

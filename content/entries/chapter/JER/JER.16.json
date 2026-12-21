@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "chapter:JER.16",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.16"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JER"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZR.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HAB.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.22"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Jeremiah 16"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jeremiah 16",
+      "summary": "Jeremiah’s life was to be a sign or a parable (see “Prophetic Sign Acts” Theme Note), as the Lord instructed him not to marry (Jer 16:1-4) and not to go to funerals (16:5-7) or celebrations (16:8-9).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 16:1-18",
+          "body": "Jeremiah’s life was to be a sign or a parable (see “Prophetic Sign Acts” Theme Note), as the Lord instructed him not to marry ([Jer 16:1-4](ref:JER.16.1-4)) and not to go to funerals ([16:5-7](ref:JER.16.5-7)) or celebrations ([16:8-9](ref:JER.16.8-9)).",
+          "refs": [
+            "JER.16.1-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 16:1-2",
+          "body": "In Hebrew society, bachelors were rare and males were expected to *get married* in their early twenties. However, the severe crisis of the time apparently required Jeremiah to be a divine messenger without family obligations. He needed to depend entirely on the Lord (cp. [1 Cor 7:26-35](ref:1CO.7.26-35)).",
+          "refs": [
+            "JER.16.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 16:3-4",
+          "body": "Jeremiah’s lack of children was the basis for a lesson about the future. The time would soon come when so many *children* and parents would die that no one would remain to *mourn for them or bury them*.",
+          "refs": [
+            "JER.16.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 16:5-7",
+          "body": "The ban on *funerals* and mourning was a parable with a message to the people of Judah. Destruction would be so great and widespread that *no one* would *mourn* properly or *comfort* others.",
+          "refs": [
+            "JER.16.5-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 16:8-9",
+          "body": "The ban on attending *feasts and parties* isolated Jeremiah from meaningful social contact, but the Lord gave it special importance. The entire nation and its social interaction would soon cease to exist.",
+          "refs": [
+            "JER.16.8-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 16:11-13",
+          "body": "Jeremiah’s reply was the message he received when he was commissioned: The people had *abandoned* the Lord for idols (ch [2](ref:JER.2.1-37)), so the Lord would abandon them.",
+          "refs": [
+            "JER.16.11-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 16:14-18",
+          "body": "Jeremiah’s message was two-pronged: Judgment does not erase eventual hope ([16:14-15](ref:JER.16.14-15)), but neither does hope cancel out the certainty of judgment ([16:16-18](ref:JER.16.16-18)).",
+          "refs": [
+            "JER.16.14-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 16:14-15",
+          "body": "The Lord planned to bring his people back from exile to the Promised Land, an event that would be on par with the exodus from Egypt (see [Ezra 1–6](ref:EZR.1.1-6.22)). The Exodus was the primary event in Israel’s history that had demonstrated the reality and power of the one true God.",
+          "refs": [
+            "JER.16.14-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 16:19-20",
+          "body": "Jeremiah responded by worshiping the Lord for his protection in times of *trouble* and his provision of salvation for people *from around the world*.",
+          "refs": [
+            "JER.16.19-20"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JER",
+  "chapter": 16
+}

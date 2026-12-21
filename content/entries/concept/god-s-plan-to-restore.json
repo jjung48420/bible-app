@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "id": "concept:god-s-plan-to-restore",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2CH.6.24-39",
+    "2CH.7.13-15",
+    "2CH.12.5-12",
+    "2CH.14.1-7",
+    "2CH.15.1-19",
+    "2CH.25.14-28",
+    "2CH.26.5",
+    "2CH.26.16",
+    "2CH.29.3-31.21",
+    "2CH.32.24-26",
+    "2CH.33.10-17",
+    "2CH.34.3-33",
+    "MAT.3.5-12",
+    "ROM.5.8-11",
+    "ROM.5.19-21"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:2CH.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.29"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.32"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: God’s Plan to Restore"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "God’s Plan to Restore",
+      "summary": "One of the best known verses in Chronicles lays out God’s plan for Israel: “Then if my people who are called by my name will humble themselves and pray and seek my face and turn from their wicked ways, I will hear from heaven and will forgive their sins and restore their land” (2 Chr 7:14).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "One of the best known verses in Chronicles lays out God’s plan for Israel: “Then if my people who are called by my name will humble themselves and pray and seek my face and turn from their wicked ways, I will hear from heaven and will forgive their sins and restore their land” ([2 Chr 7:14](ref:2CH.7.14)). This verse expresses the Chronicler’s understanding of how God works with his people. The concept has been described as a “theology of immediate retribution”: Each person experiences the consequences for obedience or failure within his or her own lifetime.\n\nThe vocabulary of this verse (humble, pray, turn, seek, heal) appears repeatedly in the Chronicler’s writing as he shows this principle operating in the lives of the kings of Judah. The celebration of Passover during Hezekiah’s reign provides one of the most prominent examples. In the very first month of his reign, Hezekiah began to restore the Temple ([29:3](ref:2CH.29.3)). He extended an invitation to all Israel (including the people of the northern kingdom) to attend the Passover festival at Jerusalem ([30:1](ref:2CH.30.1)). When Hezekiah’s messengers urged the people to turn to the Lord ([30:6](ref:2CH.30.6)), many from the north humbled themselves and came to Jerusalem ([30:11](ref:2CH.30.11)). So many people arrived that the Judeans could not accommodate them, and those from the north were not ready (ritually) to observe the Passover. Hezekiah prayed for the people as they resolved to seek the Lord ([30:18-19](ref:2CH.30.18-19)). The Lord indeed healed the people ([30:20](ref:2CH.30.20)), and they all were able to participate. The festival was going so well that it was extended another seven days ([30:23](ref:2CH.30.23)). Hezekiah followed the very principles that Solomon had enunciated in his prayer. Manasseh provides another encouraging example of God’s redemption at work ([33:11-23](ref:2CH.33.11-23)).\n\nThose familiar with Chronicles would have understood well the preaching of John the Baptist as he called for repentance and healing ([Matt 3:5-12](ref:MAT.3.5-12)). Failure to repent will result in judgment. But there is no situation beyond the reach of redemption for those willing to humble themselves before God.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "2CH.7.13-15"
+        },
+        {
+          "ref": "2CH.12.5-12"
+        },
+        {
+          "ref": "2CH.14.1-7"
+        },
+        {
+          "ref": "2CH.15.1-19"
+        },
+        {
+          "ref": "2CH.25.14-28"
+        },
+        {
+          "ref": "2CH.26.5"
+        },
+        {
+          "ref": "2CH.26.16"
+        },
+        {
+          "ref": "2CH.29.3-31.21"
+        },
+        {
+          "ref": "2CH.32.24-26"
+        },
+        {
+          "ref": "2CH.33.10-17"
+        },
+        {
+          "ref": "2CH.34.3-33"
+        },
+        {
+          "ref": "MAT.3.5-12"
+        }
+      ]
+    }
+  },
+  "order": 1083,
+  "book": "2CH"
+}

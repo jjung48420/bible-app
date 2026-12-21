@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "chapter:2CH.19",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2CH.19"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2CH"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.16"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Chronicles 19"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Chronicles 19",
+      "summary": "Jehu was the son of Hanani, the prophet who had rebuked Asa for his reliance on the Arameans (16:7-9). Jehu now chastised Jehoshaphat for his alliance with Ahab. The word love expresses faithfulness to a covenant.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 19:1-2",
+          "body": "*Jehu* was the *son of Hanani,* the prophet who had rebuked Asa for his reliance on the Arameans ([16:7-9](ref:2CH.16.7-9)). Jehu now chastised Jehoshaphat for his alliance with Ahab.\nThe word *love* expresses faithfulness to a covenant. Jehoshaphat’s covenant with *the wicked* Ahab conflicted with his covenant with the Lord.",
+          "refs": [
+            "2CH.19.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 19:4-11",
+          "body": "In Jehoshaphat’s judicial reform, he appointed *judges* in the *fortified towns* ([19:5](ref:2CH.19.5)) and in a central court *in Jerusalem* ([19:8](ref:2CH.19.8)). He exhorted all the judges to *think carefully*, and to *judge with integrity* and *in the fear of the* Lord. This excluded acting with any *partiality* or *taking of bribes*, and included warning criminals *not to sin against the* Lord. The reform reestablished the law of Deuteronomy ([Deut 16:18–17:13](ref:DEU.16.18-17.13)).",
+          "refs": [
+            "2CH.19.4-11"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2CH",
+  "chapter": 19
+}

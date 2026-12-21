@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "chapter:HOS.5",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "HOS.5"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:HOS"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MIC.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.27"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Hosea 5"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Hosea 5",
+      "summary": "The people might think that they could win God’s favor with their sacrifices, but Hosea warned them that they would not find him; God had left them to the consequences of their sin.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Hosea 5:6-7",
+          "body": "The people might think that they could win God’s favor with their *sacrifices*, but Hosea warned them that *they* would *not find him*; God had left them to the consequences of their sin.",
+          "refs": [
+            "HOS.5.6-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hosea 5:8-9",
+          "body": "Hosea sounded the *alarm* to warn the Israelites of God’s coming judgment. Because of their sins, the Lord had become Israel’s enemy and would punish them.\n*Gibeah*, *Ramah*, and *Beth-aven* (Bethel) are all cities in the tribal territory of *Benjamin*.",
+          "refs": [
+            "HOS.5.8-9"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "HOS",
+  "chapter": 5
+}

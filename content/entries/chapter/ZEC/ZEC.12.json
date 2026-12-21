@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "chapter:ZEC.12",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ZEC.12"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ZEC"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.51"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HAB.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Zechariah 12"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Zechariah 12",
+      "summary": "The theme of Jerusalem versus the nations binds the four messages of Zechariah’s second oracle together; the nations are gathered against Jerusalem at the beginning (12:1-9) and the end (14:1-15) of the oracle.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Zechariah 12:1–14:21",
+          "body": "The theme of Jerusalem versus the nations binds the four messages of Zechariah’s second oracle together; the nations are gathered against Jerusalem at the beginning ([12:1-9](ref:ZEC.12.1-9)) and the end ([14:1-15](ref:ZEC.14.1-15)) of the oracle. Through the repetition of the phrase *on that day*, the oracle looks to the future day of the Lord. The picture it presents mixes judgment with blessing for Jerusalem. The oracle’s focal point is the cleansing of the people of Israel ([13:1](ref:ZEC.13.1)); it culminates with God’s universal Kingdom ([14:16-21](ref:ZEC.14.16-21)). These visions of the future encouraged the Judeans of Zechariah’s day to be faithful in spite of their seeming insignificance and helplessness.",
+          "refs": [
+            "ZEC.12.1-14.21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Zechariah 12:12-14",
+          "body": "*The clan of David... Nathan... Levi, and... Shimei:* Zechariah might be referring to the royal families (David and his son Nathan; see [1 Chr 14:4](ref:1CH.14.4)) and the priestly families (Levi and his grandson Shimei; see [Num 3:16-18](ref:NUM.3.16-18); [1 Chr 6:16-17](ref:1CH.6.16-17)). Alternatively, the four families might represent the four principal classes of leadership in Old Testament times: the king (David, [1 Sam 16:1-13](ref:1SA.16.1-13); the prophet (Nathan, [2 Sam 7:2](ref:2SA.7.2)), the priest (Levi, [Deut 33:8-11](ref:DEU.33.8-11)), and the tribal leader (Shimei, [1 Kgs 1:8](ref:1KI.1.8); [4:18](ref:1KI.4.18)). The first interpretation correlates with Zechariah’s emphasis on the Branch that will be both king and priest (see [Zech 6:12-13](ref:ZEC.6.12-13)).\n*each clan by itself:* This separation depicts the depth and totality of Israel’s mourning.",
+          "refs": [
+            "ZEC.12.12-14"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ZEC",
+  "chapter": 12
+}

@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:ZEC.13",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ZEC.13"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ZEC"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.31"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.36"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.23"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Zechariah 13"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Zechariah 13",
+      "summary": "The second message (13:1-6) of the second oracle (chs 12–14) focuses on cleansing from sin.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Zechariah 12:1–14:21",
+          "body": "The theme of Jerusalem versus the nations binds the four messages of Zechariah’s second oracle together; the nations are gathered against Jerusalem at the beginning ([12:1-9](ref:ZEC.12.1-9)) and the end ([14:1-15](ref:ZEC.14.1-15)) of the oracle. Through the repetition of the phrase *on that day*, the oracle looks to the future day of the Lord. The picture it presents mixes judgment with blessing for Jerusalem. The oracle’s focal point is the cleansing of the people of Israel ([13:1](ref:ZEC.13.1)); it culminates with God’s universal Kingdom ([14:16-21](ref:ZEC.14.16-21)). These visions of the future encouraged the Judeans of Zechariah’s day to be faithful in spite of their seeming insignificance and helplessness.",
+          "refs": [
+            "ZEC.12.1-14.21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Zechariah 13:1-6",
+          "body": "The second message ([13:1-6](ref:ZEC.13.1-6)) of the second oracle (chs [12–14](ref:ZEC.12.1-14.21)) focuses on cleansing from sin.",
+          "refs": [
+            "ZEC.13.1-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Zechariah 13:4-6",
+          "body": "God’s total cleansing of his people from their impurities will strike such fear among the people that false prophets will deny or conceal their identity, even lying about the nature and purpose of their activities that might be associated with the prophets of idolatrous cults.",
+          "refs": [
+            "ZEC.13.4-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Zechariah 13:7-9",
+          "body": "This message describes a coming day when God’s appointed shepherd of Israel would be struck down, and the sheep (the people of Israel) would be scattered. A portion of the nation would be given over to divine judgment, while part of the nation would experience spiritual renewal, fulfilling Zechariah’s vision of God once again among his people (see [1:16](ref:ZEC.1.16); [2:5](ref:ZEC.2.5), [10-11](ref:ZEC.2.10-11); [8:3](ref:ZEC.8.3), [23](ref:ZEC.8.23)). The Gospel writers connect portions of this passage ([13:7](ref:ZEC.13.7)) to the scattering of Jesus’ disciples as a result of the events surrounding his arrest, trial, and execution by the Romans (see [Matt 26:31](ref:MAT.26.31), [56](ref:MAT.26.56)).",
+          "refs": [
+            "ZEC.13.7-9"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ZEC",
+  "chapter": 13
+}

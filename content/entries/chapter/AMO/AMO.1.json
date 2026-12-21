@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "chapter:AMO.1",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "AMO.1"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:AMO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ZEC.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.49"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HOS.13"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Amos 1"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Amos 1",
+      "summary": "The eight judgments of this prophecy proceed from the most obvious enemy, Damascus, to the least obvious, Israel itself. The sequence would have engaged Israel’s attention as they heard God’s judgment against their enemies, but Amos eventually confronted the people with God’s judgment on them.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Amos 1:3–2:16",
+          "body": "The eight judgments of this prophecy proceed from the most obvious enemy, Damascus, to the least obvious, Israel itself. The sequence would have engaged Israel’s attention as they heard God’s judgment against their enemies, but Amos eventually confronted the people with God’s judgment on them.",
+          "refs": [
+            "AMO.1.3-2.16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Amos 1:3-5",
+          "body": "*Damascus*, the capital of *Aram*, was brutal in its treatment of the people of *Gilead*, Israel’s territory east of the Jordan. By the time Ahab died (853 BC), Damascus had captured Ramoth in Gilead ([1 Kgs 22:3](ref:1KI.22.3)). Around 801 BC, Assyria captured Damascus, and the city never again held the power it had wielded in its prime.",
+          "refs": [
+            "AMO.1.3-5"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "AMO",
+  "chapter": 1
+}

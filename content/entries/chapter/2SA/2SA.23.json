@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:2SA.23",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2SA.23"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2SA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.29"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.30"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.23"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Samuel 23"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Samuel 23",
+      "summary": "This passage comes from the end of David’s career and reflects on his experience as king, even as ch 22 reflects on his experience before becoming king.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "2 Samuel 21:1–24:25",
+          "body": "The final chapters of 2 Samuel are a coda, a concluding section that summarizes the important themes from the preceding material. These chapters are thematic, not chronological, and not all the events described here happened at the end of David’s reign (e.g., [22:1](ref:2SA.22.1)). The materials are arranged according to a common Hebrew literary device, a chiasm (mirror-image): A: Saul’s sin against the Gibeonites and its collective punishment ([21:1-14](ref:2SA.21.1-14)); B: David’s heroes and their exploits ([21:15-22](ref:2SA.21.15-22)); C: David’s Psalm ([22:1-51](ref:2SA.22.1-51)); C′: David’s Psalm ([23:1-7](ref:2SA.23.1-7)); B′: David’s heroes and their exploits ([23:8-39](ref:2SA.23.8-39)); A′: David’s sin against the census taboo and its collective punishment ([24:1-25](ref:2SA.24.1-25)). A chiasm highlights the central section—here David’s hymns, which focus not on David but on David’s God.",
+          "refs": [
+            "2SA.21.1-24.25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 23:1-7",
+          "body": "This passage comes from the end of David’s career and reflects on his experience as king, even as ch [22](ref:2SA.22.1-51) reflects on his experience before becoming king.",
+          "refs": [
+            "2SA.23.1-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 23:8-39",
+          "body": "This section is a listing of David’s elite warriors by name, the most prominent of whom are listed with a notable accomplishment. These warriors were some of the “iron tools” that God used to “chop down” the godless ([23:7](ref:2SA.23.7)).\nThe list divides into *the Three* and *the Thirty*. Some Hebrew scholars have suggested that the Thirty be translated as “Officers.” If that is correct, then it is possible that the Three was originally a term for a specific military office.",
+          "refs": [
+            "2SA.23.8-39"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 23:15-16",
+          "body": "*remarked longingly:* This Hebrew verb elsewhere carries the idea of excessive desire (see [Num 11:4](ref:NUM.11.4), “began to crave”; [Ps 106:14](ref:PSA.106.14), “desires ran wild”). It is unclear whether David’s craving for water was excessive, but it certainly led to dangerous exploits.\n*well by the gate:* David had memories from his younger days of growing up in *Bethlehem.* The location of the well is unknown.",
+          "refs": [
+            "2SA.23.15-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 23:18-23",
+          "body": "Here are examples of the prowess of *Abishai* and *Benaiah*. Elsewhere, *Abishai* was intensely combative toward David’s enemies, especially Saul ([1 Sam 26:6-9](ref:1SA.26.6-9)) and Saul’s kinsman Shimei ([2 Sam 16:9-11](ref:2SA.16.9-11)). Abishai had saved David’s life during one of the Philistine wars ([21:16-17](ref:2SA.21.16-17)).\n*Benaiah* appeared first as the commander of the mercenaries who served as David’s bodyguard, independent of the regular army ([8:18](ref:2SA.8.18); [20:23](ref:2SA.20.23)). He was also the leader of a 24,000-man division of the regular army that served the king in the third month of every year ([1 Chr 27:5-6](ref:1CH.27.5-6)). He played a major role in Solomon’s ascension to the throne ([1 Kgs 1:32-49](ref:1KI.1.32-49)) and became the commander of Solomon’s army, as Joab was for David.",
+          "refs": [
+            "2SA.23.18-23"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2SA",
+  "chapter": 23
+}

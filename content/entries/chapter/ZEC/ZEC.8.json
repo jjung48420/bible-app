@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:ZEC.8",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ZEC.8"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ZEC"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HAG.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HAG.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.52"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.32"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Zechariah 8"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Zechariah 8",
+      "summary": "This section of Zechariah’s sermons is connected to the previous one by the topics of fasting (questions posed in 7:2-7 are answered in 8:18-19) and the ethical demands of covenant relationship with the Lord (7:8-10; 8:16-17).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Zechariah 7:1–8:23",
+          "body": "These sermons provide a transition between the visions of the present (chs [1–6](ref:ZEC.1.1-6.15)) and those of the near future (chs [9–11](ref:ZEC.9.1-11.17)) and the more distant future (chs [12–14](ref:ZEC.12.1-14.21)). [Chapter 7](ref:ZEC.7.1-14) discusses fasting over past disasters; [chapter 8](ref:ZEC.8.1-23) focuses on feasting over future blessings.",
+          "refs": [
+            "ZEC.7.1-8.23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Zechariah 8:1-23",
+          "body": "This section of Zechariah’s sermons is connected to the previous one by the topics of fasting (questions posed in [7:2-7](ref:ZEC.7.2-7) are answered in [8:18-19](ref:ZEC.8.18-19)) and the ethical demands of covenant relationship with the Lord ([7:8-10](ref:ZEC.7.8-10); [8:16-17](ref:ZEC.8.16-17)). The tone and message shift from admonition and judgment to exhortation and restoration. Fasting would change to feasting ([8:19](ref:ZEC.8.19)).",
+          "refs": [
+            "ZEC.8.1-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Zechariah 8:4-5",
+          "body": "The images of *old men and women* walking and of *boys and girls* playing in the streets indicate repopulation and resumption of normal family life in the once decimated city of Jerusalem. The return of God’s presence to his rebuilt Temple would bring peace and safety to the city’s inhabitants (see [Jer 33:10-11](ref:JER.33.10-11)).",
+          "refs": [
+            "ZEC.8.4-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Zechariah 8:9-13",
+          "body": "This section highlights the reversal of Jerusalem’s fortunes as the Temple was rebuilt (cp. [2 Chr 15:3-7](ref:2CH.15.3-7)). The exhortation to *be strong* ([Zech 8:9](ref:ZEC.8.9), [13](ref:ZEC.8.13)) is an inclusio (a set of rhetorical bookends) for the section.",
+          "refs": [
+            "ZEC.8.9-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Zechariah 8:14-15",
+          "body": "*determined:* The repetition of this word emphasizes God’s sovereignty in judging Israel’s sin and then in blessing them.",
+          "refs": [
+            "ZEC.8.14-15"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ZEC",
+  "chapter": 8
+}

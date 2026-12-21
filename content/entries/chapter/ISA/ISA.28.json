@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:ISA.28",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ISA.28"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ISA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HOS.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.118"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.21"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Isaiah 28"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Isaiah 28",
+      "summary": "The glory of Samaria, capital of the northern kingdom of Israel, is here contrasted with the glory of the Lord. ).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Isaiah 28:1-29",
+          "body": "The glory of Samaria, capital of the northern kingdom of Israel, is here contrasted with the glory of the Lord. This section represents the first of the six woes (*What sorrow...*).",
+          "refs": [
+            "ISA.28.1-29"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 28:5-6",
+          "body": "In the future, after God’s judgment has purged his people, he will restore a righteous remnant, transforming the desires and character of his people. Samaria will no longer be the source of Israel’s pride; instead, they will glory in the Lord, their true *crown.*",
+          "refs": [
+            "ISA.28.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 28:7-13",
+          "body": "The focus returns to the lamentable present situation in Israel (and Judah). The leaders and people will be ensnared by their own schemes.",
+          "refs": [
+            "ISA.28.7-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 28:9-10",
+          "body": "The people had become hardened to God’s revelation ([1 Cor 14:21](ref:1CO.14.21)).",
+          "refs": [
+            "ISA.28.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 28:14-22",
+          "body": "After having pronounced judgment on Samaria ([28:1-13](ref:ISA.28.1-13)), Isaiah now pronounces judgment on *Jerusalem.* The leaders of Judah are accused of being as blind as those in the northern kingdom of Israel.",
+          "refs": [
+            "ISA.28.14-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 28:24-29",
+          "body": "*A farmer* knows that there are right and wrong ways to do things, but the leaders of Judah were not that intelligent.",
+          "refs": [
+            "ISA.28.24-29"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 28:27-28",
+          "body": "The Lord has a variety of means (*a heavy sledge... a light stick*) for accomplishing his purposes. There are degrees of judgment.",
+          "refs": [
+            "ISA.28.27-28"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ISA",
+  "chapter": 28
+}

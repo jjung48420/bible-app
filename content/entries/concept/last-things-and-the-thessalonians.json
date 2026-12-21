@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "concept:last-things-and-the-thessalonians",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1TH.4.13-5.11",
+    "MRK.13.1-37",
+    "2TH.2.1-12"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:1TH.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2TH.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Last Things and the Thessalonians"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Last Things and the Thessalonians",
+      "summary": "The Thessalonian believers heartily embraced Paul’s teaching about the day of the Lord and Christ’s second coming, but this instruction generated questions and speculations about the end times. What would happen to believers who died before Jesus’ return (1 Thes 4:13-18)?",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The Thessalonian believers heartily embraced Paul’s teaching about the day of the Lord and Christ’s second coming, but this instruction generated questions and speculations about the end times. What would happen to believers who died before Jesus’ return ([1 Thes 4:13-18](ref:1TH.4.13-18))? When would the day of the Lord come ([5:1-11](ref:1TH.5.1-11))? Would believers suffer the wrath of God ([1:10](ref:1TH.1.10); [5:9](ref:1TH.5.9))? Paul calms the congregation by clarifying these topics ([4:13–5:11](ref:1TH.4.13-5.11)) and reminding them of the teaching they had already received.\n\nAlthough Paul expected Jesus’ return to happen during his lifetime ([4:15](ref:1TH.4.15)), he also recognized that the final event would come at an unpredictable moment, “like a thief in the night” ([5:2](ref:1TH.5.2)). The way to be ready for the end is not by knowing the date but by living with Christian alertness, a constant spiritual watchfulness and readiness to meet Christ.\n\nThe Thessalonians also needed to understand the deaths of fellow believers. Paul says nothing about the condition of believers between their death and the return of Christ. Instead, he emphasizes the resurrection. Just as Christ was raised, those who die as believers will be raised when he returns. In fact, they will rise from the dead first and then be caught up together with the living believers to meet Christ in his royal coming.\n\nDespite Paul’s efforts to clarify the Christian hope, the Thessalonian believers became confused by false teaching that the day of the Lord had already begun (see [2 Thes 2:2](ref:2TH.2.2)). As a counterpoint to this false teaching, Paul further addressed this topic in his second letter to the young church (see [2 Thes 2:1-12](ref:2TH.2.1-12)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "MRK.13.1-37"
+        },
+        {
+          "ref": "1TH.4.13-5.11"
+        },
+        {
+          "ref": "2TH.2.1-12"
+        }
+      ]
+    }
+  },
+  "order": 1270,
+  "book": "1TH"
+}

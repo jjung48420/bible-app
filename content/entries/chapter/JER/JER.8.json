@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "id": "chapter:JER.8",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.8"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JER"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.44"
+    },
+    {
+      "type": "related",
+      "target": "chapter:AMO.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MIC.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.7"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Jeremiah 8"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jeremiah 8",
+      "summary": "Scattering the bones of the dead was the ultimate act of contempt for a defeated nation. Jerusalem’s favorite pagan deities—the sun, moon, and stars—would be unable to prevent it from happening.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Jeremiah 7:30–8:3",
+          "body": "This message decreed death for the people of Judah. It was finally fulfilled in the destruction of Jerusalem (586 BC).",
+          "refs": [
+            "JER.7.30-8.3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 8:1-2",
+          "body": "Scattering the *bones* of the dead was the ultimate act of contempt for a defeated nation. Jerusalem’s favorite pagan deities—*the sun, moon, and stars*—would be unable to prevent it from happening.",
+          "refs": [
+            "JER.8.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 8:4-17",
+          "body": "These three short poems were probably delivered during Jehoiakim’s reign.",
+          "refs": [
+            "JER.8.4-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 8:4-7",
+          "body": "These verses itemize the evidence of Judah’s sins. The people had fallen into idolatrous ritual sex and followed the ways of idol worship. They remained in their delusions because their minds and hearts were trapped by *lies*, a term that is often applied to idols ([5:3](ref:JER.5.3), [6](ref:JER.5.6); [7:24](ref:JER.7.24); [9:6](ref:JER.9.6); [Prov 24:16](ref:PRO.24.16); [Isa 44:20](ref:ISA.44.20); [Amos 5:2](ref:AMO.5.2); [Mic 7:8](ref:MIC.7.8)).",
+          "refs": [
+            "JER.8.4-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 8:8-13",
+          "body": "The people protested God’s judgment because they possessed *the word of the* Lord. God condemned them because they did not put his word into practice (cp. [Matt 7:26](ref:MAT.7.26); [Jas 1:22-25](ref:JAS.1.22-25)).",
+          "refs": [
+            "JER.8.8-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 8:9-10",
+          "body": "The phrase *wise teachers* is sarcastic—the Lord called their teachings *foolishness* and exposed their motivation as *greed* (cp. [Job 28:28](ref:JOB.28.28)). This sin ruled the lives of the *prophets and priests*, making all of them *frauds*.",
+          "refs": [
+            "JER.8.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 8:10-12",
+          "body": "These verses repeat [6:13-15](ref:JER.6.13-15).",
+          "refs": [
+            "JER.8.10-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 8:14-15",
+          "body": "These people had heard Jeremiah publicly deliver the decree of the Lord; they now realized that they deserved their punishment because they had *sinned against the* Lord. Though their doom was sealed, they still did not seek forgiveness for their sins.",
+          "refs": [
+            "JER.8.14-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 8:18–9:26",
+          "body": "The priests in the Temple expertly memorized and repeated carefully crafted prayers as rituals in the Temple worship. Repeating the precise wording of the prayers was thought to be very important; failure to do so drained the prayers of their perceived magical power. The character of the priests who uttered the prayers was considered of minor importance. The same was true of lamentations. In contrast, Jeremiah’s prayers and lamentations were spontaneous and occupied him to the depths of his being.",
+          "refs": [
+            "JER.8.18-9.26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 8:21-22",
+          "body": "Jeremiah empathized with the suffering of his people. The closeness between the Lord and his prophet means that sometimes the first-person pronouns refer to the Lord as well—the Lord also hurts *with the hurt* of his *people* (cp. [Matt 23:37](ref:MAT.23.37)).",
+          "refs": [
+            "JER.8.21-22"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JER",
+  "chapter": 8
+}

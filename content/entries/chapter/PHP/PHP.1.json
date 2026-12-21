@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:PHP.1",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PHP.1"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PHP"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EPH.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GAL.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EPH.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:COL.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Philippians 1"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Philippians 1",
+      "summary": "Paul introduces his letter by listing the names of the senders and recipients of the letter, then giving an invocation of grace and peace.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Philippians 1:1-2",
+          "body": "Paul introduces his letter by listing the names of the senders and recipients of the letter, then giving an invocation of grace and peace.",
+          "refs": [
+            "PHP.1.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Philippians 1:3-11",
+          "body": "Following his usual practice, Paul thanks God for the recipients and prays for them.",
+          "refs": [
+            "PHP.1.3-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Philippians 1:4-6",
+          "body": "Paul’s *joy* derived from how the Philippians had joined him as *partners in spreading the Good News* and from his confidence that God would *continue* his *good work* in them.",
+          "refs": [
+            "PHP.1.4-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Philippians 1:9-10",
+          "body": "*Love* is a fruit of Christ’s Spirit within believers ([Rom 5:5](ref:ROM.5.5); [Gal 5:22](ref:GAL.5.22)).\n*growing in knowledge and understanding:* In this way, believers can understand *what really matters* (see [Rom 12:2](ref:ROM.12.2)) and *live pure and blameless lives until the day of Christ’s return* (cp. [1 Thes 3:12-13](ref:1TH.3.12-13); [5:23](ref:1TH.5.23)).",
+          "refs": [
+            "PHP.1.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Philippians 1:12-19",
+          "body": "Paul rejoiced that his imprisonment had resulted in the spread of the Good News.",
+          "refs": [
+            "PHP.1.12-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Philippians 1:15-18",
+          "body": "*some are preaching out of jealousy and rivalry:* They evidently were believers who were critical of Paul (cp. [2 Cor 10–13](ref:2CO.10.1-13.14); [Gal 4:12-20](ref:GAL.4.12-20); [5:7-12](ref:GAL.5.7-12)). Even so, the message about Christ was being preached, so Paul rejoiced.",
+          "refs": [
+            "PHP.1.15-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Philippians 1:27-30",
+          "body": "Paul encourages the Philippian Christians to live in a way that is *worthy of the Good News* (cp. [Eph 4:1](ref:EPH.4.1); [Col 1:10](ref:COL.1.10); [1 Thes 2:12](ref:1TH.2.12)), particularly by standing strong despite persecution.",
+          "refs": [
+            "PHP.1.27-30"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PHP",
+  "chapter": 1
+}

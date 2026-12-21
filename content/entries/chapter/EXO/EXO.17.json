@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:EXO.17",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EXO.17"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EXO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.78"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.105"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Exodus 17"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Exodus 17",
+      "summary": "Israel was enabled to defeat the Amalekites only by God’s blessing and providential care.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Exodus 15:22–17:7",
+          "body": "On the journey from the sea to Sinai, God continued his providential care for the people’s needs. In the events of rescue, he primarily revealed his power. Here he revealed that he cares about his people’s basic needs.",
+          "refs": [
+            "EXO.15.22-17.7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 17:8-16",
+          "body": "Israel was enabled to defeat the Amalekites only by God’s blessing and providential care.",
+          "refs": [
+            "EXO.17.8-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 17:9-13",
+          "body": "This victory was a gift from God, as the description here makes clear. The determining factor was God’s blessing, as indicated by Moses’ upraised *hands*. This principle was illustrated again and again in the conquest of the land of Canaan. Without God’s blessing, Israel could do nothing (see [Num 14:42-45](ref:NUM.14.42-45); [Josh 7:10-12](ref:JOS.7.10-12)).",
+          "refs": [
+            "EXO.17.9-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 17:14-16",
+          "body": "By their unprovoked attack on the people through whom God was extending his blessing, the Amalekites incurred the unending wrath of God. God’s hand can be extended in blessing, or it can be extended in curse. Those who reject the hand of blessing experience the curse (see [1 Sam 15](ref:1SA.15.1-35)).",
+          "refs": [
+            "EXO.17.14-16"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EXO",
+  "chapter": 17
+}

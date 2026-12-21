@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:HEB.2",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "HEB.2"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:HEB"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PHP.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.27"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Hebrews 2"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Hebrews 2",
+      "summary": "The author makes an argument from lesser to greater: If, in the lesser situation of the Old Testament era, people who rejected God’s word as delivered by angels were severely punished, how much greater the punishment will be for those who now reject the word of salvation that has been delivered by the Son himself and confirmed by the Holy Spirit.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Hebrews 2:1-4",
+          "body": "The author makes an argument from lesser to greater: If, in the lesser situation of the Old Testament era, people who rejected God’s word as delivered by angels were severely punished, how much greater the punishment will be for those who now reject the word of salvation that has been delivered by the Son himself and confirmed by the Holy Spirit.",
+          "refs": [
+            "HEB.2.1-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 2:5-9",
+          "body": "The author of Hebrews uses [Ps 8:4-6](ref:PSA.8.4-6) to transition from the discussion of Christ’s exalted divinity ([Heb 1:5-14](ref:HEB.1.5-14)) to the discussion of his humanity ([2:10-18](ref:HEB.2.10-18)). [Psalm 8](ref:PSA.8.1-9) is often presented with [Ps 110:1](ref:PSA.110.1) (see [Heb 1:13](ref:HEB.1.13)) to speak of the submission of created things to Christ (see [1 Cor 15:25-27](ref:1CO.15.25-27); [Eph 1:20-23](ref:EPH.1.20-23)). Christ is the consummate human being. In his exaltation, he fulfills what fallen humanity could not: true dominion over the created order.",
+          "refs": [
+            "HEB.2.5-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 2:6-8",
+          "body": "These verses quote [Ps 8:4-6](ref:PSA.8.4-6). [Psalm 8](ref:PSA.8.1-9) speaks of the position God has given humanity, but the author of Hebrews applies it as a prediction about Christ, who is the fulfillment and representative head of humanity.",
+          "refs": [
+            "HEB.2.6-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 2:10-18",
+          "body": "At least four reasons why the Son of God became human are implied in this passage. First, *it was only right:* It is consistent with what we know of God’s character that he would accomplish salvation in this way ([2:10](ref:HEB.2.10)). Second, Jesus had to become *human* to die ([2:14](ref:HEB.2.14)). Third, high priests, as detailed in the Old Testament law, had to come from among God’s *people* ([2:17](ref:HEB.2.17)). Fourth, Jesus became a sympathetic priest, experiencing the *suffering and testing* we know as humans ([2:18](ref:HEB.2.18)).",
+          "refs": [
+            "HEB.2.10-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 2:14-15",
+          "body": "The death of *the Son* of God as a sacrifice for sin served to *break the power of the devil:* It made the devil’s *power of death* ineffective ([1 Cor 15:56](ref:1CO.15.56)).\nPhilo, a first-century Jewish philosopher, wrote that “nothing is so calculated to enslave the mind as fearing death” (Philo, That Every Good Person Is Free 3.22). Through his sacrificial death, Christ set free those who were *slaves to the fear of dying*.",
+          "refs": [
+            "HEB.2.14-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 2:17-18",
+          "body": "These verses introduce Jesus’ role as *our merciful and faithful High Priest*, which is fully discussed in the central section of Hebrews ([4:14–10:25](ref:HEB.4.14-10.25)).\n*It was necessary for him* to share our humanity (see [5:1](ref:HEB.5.1)).",
+          "refs": [
+            "HEB.2.17-18"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "HEB",
+  "chapter": 2
+}

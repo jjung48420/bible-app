@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "id": "person:john-mark",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ACT.13.4-5",
+    "ACT.12.12",
+    "ACT.12.25",
+    "ACT.13.13",
+    "ACT.15.36-39",
+    "COL.4.10",
+    "2TI.4.11",
+    "PHM.1.23-24",
+    "1PE.5.13"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:ACT.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:COL.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2TI.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PHM.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1PE.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: John Mark"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "John Mark",
+      "summary": "John Mark, writer of the earliest Gospel (the Gospel of Mark), was an assistant of three early missionaries—Barnabas, Paul, and Peter.",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "John Mark, writer of the earliest Gospel (the Gospel of Mark), was an assistant of three early missionaries—Barnabas, Paul, and Peter.\n\nMark was taken along as an assistant by Barnabas and Paul on their first missionary journey. However, for unknown reasons, he left them to return to Jerusalem before the trip was completed ([Acts 12:25](ref:ACT.12.25); [13:4-5](ref:ACT.13.4-5), [13](ref:ACT.13.13)). Because of this, when Barnabas wanted to take him along on the second trip, Paul flatly refused. The sharp disagreement that resulted broke the team apart: Barnabas took Mark (his cousin) with him, while Paul chose Silas, and the two pairs went their separate ways ([15:36-41](ref:ACT.15.36-41)).\n\nLater, it appears that Paul and Mark were reconciled and that Mark once again served as his assistant. In Colossians, Paul refers to him as a coworker and suggests that he may soon be sending him to visit the church in Colosse ([Col 4:10](ref:COL.4.10); see also [Phlm 1:24](ref:PHM.1.24)). Still later, when Paul was awaiting execution in prison in Rome, he asked Timothy to bring Mark with him, for he thought Mark would be helpful to him in his ministry ([2 Tim 4:11](ref:2TI.4.11)).\n\nMark also appears to have assisted Peter when Peter was engaged in missionary work in Italy near the end of his life. In one of Peter’s letters, he speaks endearingly of Mark as his “son” who is with him ([1 Pet 5:13](ref:1PE.5.13)). Early Christian tradition speaks of Mark as Peter’s “interpreter” and indicates that it was from Peter himself that Mark got the information for his account of the life and words of Jesus (Eusebius, Church History 3.39.16). Generally considered to be the earliest of all the Gospels, Mark’s Gospel was almost certainly one of the key sources used by Matthew and Luke when they later wrote their own Gospels. For this reason, Mark’s Gospel is one of the most influential of all the early Christian writings.\n\nMark’s story reminds us that God can overcome human failings and restore rocky relationships for the sake of Christ and the Good News. Early failures do not disqualify a person from a life of effective service and even lasting significance.",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "ACT.12.12"
+        },
+        {
+          "ref": "ACT.12.25"
+        },
+        {
+          "ref": "ACT.13.4-5"
+        },
+        {
+          "ref": "ACT.13.13"
+        },
+        {
+          "ref": "ACT.15.36-39"
+        },
+        {
+          "ref": "COL.4.10"
+        },
+        {
+          "ref": "2TI.4.11"
+        },
+        {
+          "ref": "PHM.1.23-24"
+        },
+        {
+          "ref": "1PE.5.13"
+        }
+      ]
+    }
+  },
+  "order": 109,
+  "book": "ACT"
+}

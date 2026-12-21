@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "chapter:LUK.6",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "LUK.6"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:LUK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Luke 6"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Luke 6",
+      "summary": "Jesus’ conflicts with the religious leaders continued with two controversies over the Sabbath. The law of Moses required Jews to rest on the Sabbath (Exod 20:8-11; Deut 5:13-14), but the Pharisees had forgotten that the real reason for the Sabbath was to benefit human beings.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Luke 6:1-11",
+          "body": "Jesus’ conflicts with the religious leaders continued with two controversies over the Sabbath. The law of Moses required Jews to rest on the Sabbath ([Exod 20:8-11](ref:EXO.20.8-11); [Deut 5:13-14](ref:DEU.5.13-14)), but the Pharisees had forgotten that the real reason for the Sabbath was to benefit human beings.",
+          "refs": [
+            "LUK.6.1-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 6:6-7",
+          "body": "*watched Jesus closely:* Jesus now had a reputation for placing human needs above the Sabbath commands, so the religious leaders hoped to catch him working on the Sabbath.\n*If he healed the man’s hand:* The rabbis of Jesus’ day debated whether offering medical help was justified on the Sabbath; it was generally allowed only in extreme emergencies. The deformed hand was clearly not an emergency.",
+          "refs": [
+            "LUK.6.6-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 6:17-49",
+          "body": "The central theme of Jesus’ great sermon is that an authentic life of righteousness accompanies repentance and acceptance into God’s Kingdom.",
+          "refs": [
+            "LUK.6.17-49"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 6:20-23",
+          "body": "*God blesses* those who acknowledge their inadequacy and weakness and turn to God for strength. The value system of God’s Kingdom is radically different from the world’s value system, in which power and strength represent success.",
+          "refs": [
+            "LUK.6.20-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 6:20-21",
+          "body": "*poor... hungry:* Cp. [Matt 5:3](ref:MAT.5.3), [6](ref:MAT.5.6). This statement likely included physical and spiritual poverty. Poverty and suffering tend to make us more dependent on God. The Old Testament includes many promises that God will feed and comfort his people ([Pss 22:26](ref:PSA.22.26); [107:36-41](ref:PSA.107.36-41); [126:1-6](ref:PSA.126.1-6); [Isa 49:10-13](ref:ISA.49.10-13); [51:3](ref:ISA.51.3); [65:13](ref:ISA.65.13)).",
+          "refs": [
+            "LUK.6.20-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 6:24-26",
+          "body": "Promises of blessing for the poor and oppressed are balanced in Luke with predictions of *sorrow* for the rich and powerful. Those who trust in themselves will be humbled, while those who depend on God will be blessed. The Old Testament prophets often pronounced woes against nations and rulers who oppressed God’s people and rejected his sovereignty (e.g., [Isa 3:11](ref:ISA.3.11); [5:8](ref:ISA.5.8); [Jer 50:27](ref:JER.50.27); [Zech 11:17](ref:ZEC.11.17)).",
+          "refs": [
+            "LUK.6.24-26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 6:34-36",
+          "body": "The law of Moses prohibited charging interest on loans to other Israelites in order to prevent exploitation of the poor ([Exod 22:25](ref:EXO.22.25); [Lev 25:35-37](ref:LEV.25.35-37); [Deut 23:20](ref:DEU.23.20)). Jesus further instructed his followers to *lend*... *without expecting to be repaid*. By doing good even to those who do evil, we act *as children of the Most High* and imitate our *Father* in heaven, who *is kind* to all people (cp. [Rom 5:8](ref:ROM.5.8)).",
+          "refs": [
+            "LUK.6.34-36"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 6:37-42",
+          "body": "*Do not judge others:* Jesus condemned hypocritical judgment that denigrated another person. Those who condemn others will be judged by that same standard. God requires his people to love others by warning them of the dangers of sin ([Gal 6:1](ref:GAL.6.1); [Heb 3:13](ref:HEB.3.13)). Exhortation is an act of love; judgment is an act of pride.",
+          "refs": [
+            "LUK.6.37-42"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "LUK",
+  "chapter": 6
+}

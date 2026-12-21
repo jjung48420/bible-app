@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:JOS.6",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOS.6"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JOS"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.27"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.16"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Joshua 6"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Joshua 6",
+      "summary": "The Ark, the priests blowing the horns, and the military honor guard all symbolized God’s presence and his leadership of the siege.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Joshua 6:6-9",
+          "body": "*The Ark*, the priests *blowing the horns,* and the military honor guard all symbolized God’s presence and his leadership of the siege.",
+          "refs": [
+            "JOS.6.6-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 6:10-11",
+          "body": "Warriors would often *shout* in battle to lift their morale and intimidate the enemy.\n*until I tell you:* After thirteen circuits of Jericho by Israel’s army with only the sound of trumpets, the psychological shock when Jericho’s defenders heard shouting would be devastating.",
+          "refs": [
+            "JOS.6.10-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 6:22-23",
+          "body": "The *two spies* fulfilled Joshua’s command and their oath to Rahab. Through the actions of God’s people, a pagan household saw that God is trustworthy.\n*the prostitute’s house:* See study note on 2:1.\nMoving Rahab and her family *near the camp of Israel* provided security.",
+          "refs": [
+            "JOS.6.22-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 6:24-27",
+          "body": "Jericho’s citizens had already been executed ([6:21](ref:JOS.6.21)). Now Joshua destroyed the town and its contents. The firstfruits of the spoils of war, as with all else, belonged to God.",
+          "refs": [
+            "JOS.6.24-27"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JOS",
+  "chapter": 6
+}

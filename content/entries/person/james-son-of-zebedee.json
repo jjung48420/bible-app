@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "id": "person:james-son-of-zebedee",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "LUK.5.10-11",
+    "MAT.4.21-22",
+    "MAT.10.2",
+    "MAT.17.1",
+    "MAT.20.20-24",
+    "MAT.26.37-46",
+    "MRK.1.19-20",
+    "MRK.1.29",
+    "MRK.3.17",
+    "MRK.5.37",
+    "MRK.9.2",
+    "MRK.10.35-41",
+    "MRK.13.3-4",
+    "MRK.14.33-42",
+    "LUK.5.10",
+    "LUK.6.14",
+    "LUK.8.51",
+    "LUK.9.28",
+    "LUK.9.54-55",
+    "JHN.21.2",
+    "ACT.1.13",
+    "ACT.12.2"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:LUK.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: James, Son of Zebedee"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "James, Son of Zebedee",
+      "summary": "James, son of Zebedee and brother of John, was one of the twelve apostles, and he was among the first to be killed as a follower of Jesus. His mother was possibly the sister of Mary, the mother of Jesus, which would make him Jesus’ cousin (cp.",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "James, son of Zebedee and brother of John, was one of the twelve apostles, and he was among the first to be killed as a follower of Jesus. His mother was possibly the sister of Mary, the mother of Jesus, which would make him Jesus’ cousin (cp. [Matt 27:56](ref:MAT.27.56); [Mark 15:40](ref:MRK.15.40); [16:1](ref:MRK.16.1); [John 19:25](ref:JHN.19.25)). His name usually occurs before that of John, which may suggest that James was the older of the two. He should not be confused with James, son of Alphaeus (see [Luke 6:15](ref:LUK.6.15)) or James, brother of Jesus.\n\nJames and John were fishermen like their father ([Matt 4:21](ref:MAT.4.21); [Mark 1:19](ref:MRK.1.19)); they fished with Peter and Andrew, another pair of brothers who became disciples ([Luke 5:10](ref:LUK.5.10)). They were among the first that Jesus called to be his disciples, and they left everything, including their father, to follow him ([Matt 4:22](ref:MAT.4.22); [Mark 1:20](ref:MRK.1.20); [Luke 5:11](ref:LUK.5.11)). Jesus called them “Sons of Thunder” ([Mark 3:17](ref:MRK.3.17)), which might imply that they had vehement personalities (see [Luke 9:54](ref:LUK.9.54)), though the exact connotation is unclear.\n\nJames and his brother John were among those closest to Jesus. With Peter, they formed an inner circle of trusted disciples who accompanied Jesus on special occasions, as when he healed Jairus’s daughter ([Mark 5:37](ref:MRK.5.37); [Luke 8:51](ref:LUK.8.51)), conversed with Elijah and Moses on a mountain ([Matt 17:1-3](ref:MAT.17.1-3); [Mark 9:2-4](ref:MRK.9.2-4); [Luke 9:28-30](ref:LUK.9.28-30)), and agonized in prayer in the garden ([Matt 26:37](ref:MAT.26.37); [Mark 14:33](ref:MRK.14.33)). At one point, the two brothers provoked the indignation of the other disciples by asking for special positions of privilege in the coming Kingdom ([Matt 20:20-28](ref:MAT.20.20-28); [Mark 10:35-45](ref:MRK.10.35-45); cp. [Luke 22:24-27](ref:LUK.22.24-27)).\n\nPerhaps because of James’s prominence among the disciples, Herod Agrippa had him killed soon after Jesus’ death, which pleased the Jewish leaders ([Acts 12:1-3](ref:ACT.12.1-3)) and fulfilled Jesus’ prediction about his drinking the bitter cup that Jesus drank ([Matt 20:23](ref:MAT.20.23); [Mark 10:38-39](ref:MRK.10.38-39)).\n\nJames was an ordinary working person whom Jesus called to be his disciple. His willingness to leave everything he knew—work, family, and home—to follow Jesus in simple trust, and eventually to die for him, makes him a model of committed discipleship.",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "MAT.4.21-22"
+        },
+        {
+          "ref": "MAT.10.2"
+        },
+        {
+          "ref": "MAT.17.1"
+        },
+        {
+          "ref": "MAT.20.20-24"
+        },
+        {
+          "ref": "MAT.26.37-46"
+        },
+        {
+          "ref": "MRK.1.19-20"
+        },
+        {
+          "ref": "MRK.1.29"
+        },
+        {
+          "ref": "MRK.3.17"
+        },
+        {
+          "ref": "MRK.5.37"
+        },
+        {
+          "ref": "MRK.9.2"
+        },
+        {
+          "ref": "MRK.10.35-41"
+        },
+        {
+          "ref": "MRK.13.3-4"
+        }
+      ]
+    }
+  },
+  "order": 95,
+  "book": "LUK"
+}

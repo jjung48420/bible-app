@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "chapter:2SA.20",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2SA.20"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2SA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.52"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.8"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Samuel 20"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Samuel 20",
+      "summary": "The king had installed Amasa in Joab’s place as commander of the armies (19:13-14). David apparently expected from Amasa the same efficiency and effectiveness as Joab had provided.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 20:4-5",
+          "body": "*The king* had installed *Amasa* in Joab’s place as commander of the armies ([19:13-14](ref:2SA.19.13-14)). David apparently expected from Amasa the same efficiency and effectiveness as Joab had provided.",
+          "refs": [
+            "2SA.20.4-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 20:18-19",
+          "body": "The woman told a *saying* to convince Joab not to slaughter an entire city, especially such a noble city as *Abel* (a shortened form of Abel-beth-maacah, [20:15](ref:2SA.20.15)), just to capture one criminal.\n*an important town in Israel* (literally a town that is a mother in Israel): It was common to refer to outlying villages around a larger city as its “daughters.”",
+          "refs": [
+            "2SA.20.18-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 20:23-26",
+          "body": "This list of David’s leaders and the similar list in [8:15-18](ref:2SA.8.15-18) bracket chs [9–20](ref:2SA.9.1-20.26) in David’s life. Even after the major crises described in these 12 chapters, David’s monarchy did not fall apart; he still had an intact administration.",
+          "refs": [
+            "2SA.20.23-26"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2SA",
+  "chapter": 20
+}

@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.141",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.141"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.29"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1TI.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.13"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 141"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 141",
+      "summary": "The psalmist prays for rescue and wisdom, and he envisions the end of evil. The principle of retribution (141:10) unifies the psalm.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Psalms 138:1–145:21",
+          "body": "In this final collection of psalms of David, praise and wisdom psalms ([Pss 138–139](ref:PSA.138.1-139.24), [145](ref:PSA.145.1-21)) form a frame around five poems of lament ([Pss 140–144](ref:PSA.140.1-144.15)).",
+          "refs": [
+            "PSA.138.1-145.21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 141:1-10",
+          "body": "The psalmist prays for rescue and wisdom, and he envisions the end of evil. The principle of retribution ([141:10](ref:PSA.141.10)) unifies the psalm.",
+          "refs": [
+            "PSA.141.1-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 141:1-2",
+          "body": "The psalmist prays urgently for rescue. He does not have at hand either *incense* or an *evening offering* ([Exod 29:38-39](ref:EXO.29.38-39)), but his prayers and devotion are the reality that those elements represent (cp. [Isa 1:13](ref:ISA.1.13); [Rev 5:8](ref:REV.5.8)).\n*Upraised hands* are a posture of prayer ([Pss 28:2](ref:PSA.28.2); [88:9](ref:PSA.88.9); [143:6](ref:PSA.143.6); [Exod 9:29](ref:EXO.9.29); [1 Tim 2:8](ref:1TI.2.8)).",
+          "refs": [
+            "PSA.141.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 141:3-5",
+          "body": "Wisdom sometimes requires protection from oneself. One could say or think things that lead to the evil path ([Prov 13:3](ref:PRO.13.3); [21:23](ref:PRO.21.23)).\nWisdom opens itself to correction from *godly* people (see [Prov 3:11](ref:PRO.3.11); [9:8](ref:PRO.9.8); [15:31](ref:PRO.15.31); [19:25](ref:PRO.19.25)).",
+          "refs": [
+            "PSA.141.3-5"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 141
+}

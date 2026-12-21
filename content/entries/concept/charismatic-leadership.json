@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "id": "concept:charismatic-leadership",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JDG.2.16-19",
+    "EXO.31.2-5",
+    "JDG.3.10",
+    "JDG.3.27-28",
+    "JDG.6.34-35",
+    "JDG.11.29",
+    "JDG.14.6",
+    "JDG.14.19",
+    "JDG.15.14",
+    "1SA.10.6",
+    "1SA.16.13-18",
+    "2SA.23.2",
+    "ISA.61.1",
+    "EZK.11.5",
+    "MIC.3.8",
+    "MAT.3.16-4.2",
+    "ACT.6.8",
+    "ACT.8.4-40",
+    "ROM.1.11",
+    "ROM.12.6-8",
+    "1CO.12.4-11",
+    "EPH.4.11-12"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:JDG.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.31"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.10"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Charismatic Leadership"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Charismatic Leadership",
+      "summary": "Some leaders in Scripture are described as charismatic (gifted) because their authority did not come from an office or a structure but from the inspiration of God’s Spirit, who gave them particular qualities.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Some leaders in Scripture are described as charismatic (gifted) because their authority did not come from an office or a structure but from the inspiration of God’s Spirit, who gave them particular qualities.\n\nThe judges are often included among this group. These charismatic leaders arose in troubled and unsettled times and in response to a crisis. In Judges, these crises were repeatedly precipitated by the fact that “the Israelites did evil in the Lord’s sight” ([Judg 3:12](ref:JDG.3.12); [4:1](ref:JDG.4.1); [6:1](ref:JDG.6.1); [Judg 10:6](ref:JDG.10.6); [13:1](ref:JDG.13.1)), with enemy oppression as the inevitable result.\n\nThe inspired leadership of the judges fits a pattern. The judges were “raised up” by the Spirit and were sustained by prophetic affirmation. What might have led to prophetic utterance in other periods of Israel’s history (e.g., [1 Sam 10:6](ref:1SA.10.6); [2 Sam 23:2](ref:2SA.23.2); [Isa 61:1](ref:ISA.61.1); [Ezek 11:5](ref:EZK.11.5); [Mic 3:8](ref:MIC.3.8)), in the times of the judges led to physical prowess (e.g., Samson, [Judg 14:6](ref:JDG.14.6), [19](ref:JDG.14.19); [15:14](ref:JDG.15.14)), skill, or commanding authority ([Judg 3:10](ref:JDG.3.10); [6:34](ref:JDG.6.34); [11:29](ref:JDG.11.29)).\n\nJesus and the apostles exercised charismatic leadership. As the Jewish authorities were fond of pointing out, Jesus had no “official” authority; yet, he displayed tremendous power and gained a signifcant following. And although the apostles were appointed to what we might consider to be an “office,” there was at that time virtually no structure to back up the office; when they exercised authority, it was purely charismatic. Peter’s healing of the beggar ([Acts 3:1-8](ref:ACT.3.1-8)) provides a classic contrast between the accoutrements of office, such as “silver and gold,” and true spiritual power.\n\nCharisma has been a powerful tool for effective leadership from the heroes of Israel to the present time. But the successes of charismatic leadership can also be fleeting, particularly when the Spirit, who equips such leaders, is no longer operational in the leader’s life (see [Judg 16:20-21](ref:JDG.16.20-21); [1 Sam 16:14](ref:1SA.16.14); [Isa 63:10](ref:ISA.63.10)). Those who have been specially gifted by the Spirit to lead must continually be mindful of and dependent on that same Spirit.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "EXO.31.2-5"
+        },
+        {
+          "ref": "JDG.2.16-19"
+        },
+        {
+          "ref": "JDG.3.10"
+        },
+        {
+          "ref": "JDG.3.27-28"
+        },
+        {
+          "ref": "JDG.6.34-35"
+        },
+        {
+          "ref": "JDG.11.29"
+        },
+        {
+          "ref": "JDG.14.6"
+        },
+        {
+          "ref": "JDG.14.19"
+        },
+        {
+          "ref": "JDG.15.14"
+        },
+        {
+          "ref": "1SA.10.6"
+        },
+        {
+          "ref": "1SA.16.13-18"
+        },
+        {
+          "ref": "2SA.23.2"
+        }
+      ]
+    }
+  },
+  "order": 1052,
+  "book": "JDG"
+}

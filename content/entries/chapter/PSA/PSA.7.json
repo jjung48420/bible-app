@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.7",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.7"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.59"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.14"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 7"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 7",
+      "summary": "This psalm consists of a lament (7:1-2), an oath of innocence (7:3-5), an appeal to God’s justice (7:6-9), an affirmation of God’s just kingship (7:10-16), and a concluding hymn of praise (7:17).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Psalms 3:1–7:17",
+          "body": "This group of psalms moves readers from the orderly world of [Pss 1–2](ref:PSA.1.1-2.12) to a disoriented one. The Lord’s anointed cries out while facing enemies, ferocious opposition, evil schemes, and the Lord’s apparent distance.",
+          "refs": [
+            "PSA.3.1-7.17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 7:1-17",
+          "body": "This psalm consists of a lament ([7:1-2](ref:PSA.7.1-2)), an oath of innocence ([7:3-5](ref:PSA.7.3-5)), an appeal to God’s justice ([7:6-9](ref:PSA.7.6-9)), an affirmation of God’s just kingship ([7:10-16](ref:PSA.7.10-16)), and a concluding hymn of praise ([7:17](ref:PSA.7.17)).",
+          "refs": [
+            "PSA.7.1-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 7:3-5",
+          "body": "The psalmist swears to his innocence, making himself vulnerable to scrutiny ([7:9](ref:PSA.7.9).",
+          "refs": [
+            "PSA.7.3-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 7:6-9",
+          "body": "With this appeal to God for justice in the world, the psalmist also submits to God’s examination.",
+          "refs": [
+            "PSA.7.6-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 7:10-13",
+          "body": "The psalmist moves from his own situation ([7:1-9](ref:PSA.7.1-9)) to speak for all the godly who long for redemption ([7:10-16](ref:PSA.7.10-16)). He depicts God as the righteous King who vindicates his subjects when they cry out for rescue.",
+          "refs": [
+            "PSA.7.10-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 7:12-13",
+          "body": "*sword... bow... deadly weapons... flaming arrows:* As the Divine Warrior, *God* goes on the offensive on behalf of himself and his people.",
+          "refs": [
+            "PSA.7.12-13"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 7
+}

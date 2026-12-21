@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:JOS.1",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOS.1"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JOS"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.31"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.17"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Joshua 1"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Joshua 1",
+      "summary": "God confirmed Joshua as Israel’s leader and Moses’ successor. God made Abraham a specific promise to bring his descendants into possession of the land of Canaan (Gen 12:7; 15:7; 17:8). This promise was repeated to Moses (Exod 3:6-8; 13:3-5; Deut 1:6-8; 6:10-19).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Joshua 1:1-9",
+          "body": "God confirmed *Joshua* as Israel’s leader and Moses’ successor. God made Abraham a specific promise to bring his descendants into possession of the land of Canaan ([Gen 12:7](ref:GEN.12.7); [15:7](ref:GEN.15.7); [17:8](ref:GEN.17.8)). This promise was repeated to Moses ([Exod 3:6-8](ref:EXO.3.6-8); [13:3-5](ref:EXO.13.3-5); [Deut 1:6-8](ref:DEU.1.6-8); [6:10-19](ref:DEU.6.10-19)). Now God was ready to fulfill his promise using Joshua. Joshua led Israel’s first generation of settlers into the Promised Land, and his victories against two Canaanite coalitions—first in the south and then in the north—opened the hill country for settlement by the Israelites.",
+          "refs": [
+            "JOS.1.1-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 1:1-2",
+          "body": "*Moses* had died on Mount Nebo east of the Jordan ([Deut 34:1-5](ref:DEU.34.1-5)).",
+          "refs": [
+            "JOS.1.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 1:6-9",
+          "body": "For emphasis, God told Joshua three times that he would need to *be strong and courageous* in order to *be successful* against the Canaanites, who outnumbered Israel. The people would also need to *be careful to obey all the instructions Moses* had given them if Israel were to settle the land, establish productive farms, and build homes, villages, and cities. The land is God’s land, as is the whole earth ([Ps 24:1](ref:PSA.24.1)); God brought Israel into Canaan as tenants, not as owners ([Lev 25:23](ref:LEV.25.23)).",
+          "refs": [
+            "JOS.1.6-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 1:12-15",
+          "body": "*Reuben, Gad, and the half-tribe of Manasseh* had requested and received from *Moses* the conquered land east of the Jordan ([Num 32:33](ref:NUM.32.33)).",
+          "refs": [
+            "JOS.1.12-15"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JOS",
+  "chapter": 1
+}

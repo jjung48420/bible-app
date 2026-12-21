@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.149",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.149"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.61"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 149"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 149",
+      "summary": "This hymn of praise celebrates the Lord’s victory. He is the Maker of Israel (149:1-2) and the victorious King who shares his glory with his faithful ones (149:3-9).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Psalms 146:1–150:6",
+          "body": "The Psalter ends with five hallelujah psalms, so named because each begins and ends with *Praise the* Lord*!* (Hebrew *haleluyah*).",
+          "refs": [
+            "PSA.146.1-150.6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 149:1-9",
+          "body": "This hymn of praise celebrates the Lord’s victory. He is the *Maker* of Israel ([149:1-2](ref:PSA.149.1-2)) and the victorious *King* who shares his glory with his faithful ones ([149:3-9](ref:PSA.149.3-9)).",
+          "refs": [
+            "PSA.149.1-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 149:6-9",
+          "body": "Vengeance is the Lord’s business (see [2:3](ref:PSA.2.3); [94:1](ref:PSA.94.1); [102:20](ref:PSA.102.20); [142:7](ref:PSA.142.7); [146:7](ref:PSA.146.7)).",
+          "refs": [
+            "PSA.149.6-9"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 149
+}

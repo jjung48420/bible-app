@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "id": "chapter:ACT.13",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ACT.13"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ACT"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EPH.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.29"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Acts 13"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Acts 13",
+      "summary": "The prophets and teachers of the church at Antioch spent significant time in worship and prayer, earnestly seeking the Lord’s will as they fasted and opened themselves to divine direction.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Acts 13:1-3",
+          "body": "The *prophets and teachers of the church at Antioch* spent significant time in worship and prayer, earnestly seeking the Lord’s will as they fasted and opened themselves to divine direction. As they prayed, *the Holy Spirit* spoke to them, and they set apart *Barnabas and Saul* in clear recognition of God’s call for them to carry out a *special work* in his name. The believers’ inward journey in prayer and listening to God is matched by their outward journey in service, evangelism, and mighty works of healing and salvation.",
+          "refs": [
+            "ACT.13.1-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 13:6-12",
+          "body": "At *Paphos* there was a power struggle with a *false prophet*, with the result that the power of God was manifested and the Roman governor *became a believer*.",
+          "refs": [
+            "ACT.13.6-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 13:7-8",
+          "body": "*The governor, Sergius Paulus, who was an intelligent man*, was attracted to the teaching of Barnabas and Saul. But *Elymas* (the sorcerer’s Greco-Roman name) recognized a challenge to his power and strongly opposed the message of Barnabas and Saul.",
+          "refs": [
+            "ACT.13.7-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 13:10-11",
+          "body": "Paul, who became the chief spokesman, rebuked the sorcerer’s fraudulent claims, exposed his deceit, and pronounced divine judgment (cp. [8:20-24](ref:ACT.8.20-24)). The sorcerer was *instantly* struck *blind*, a condition that lasted *for some time*, giving a strong demonstration of the truthfulness and superiority of the apostolic message over the bogus claims of the sorcerer.",
+          "refs": [
+            "ACT.13.10-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 13:13-14",
+          "body": "They landed at the port of *Perga*. From here, major roads opened into the interior beyond the Taurus Mountains.\nAt this point, *John Mark left* the team for reasons that are not stated (see study note on 15:36-41). Possibly he was unhappy that the Good News was moving out into Gentile lands; possibly he was homesick or otherwise unable to continue a difficult journey. Whatever the reason, he *returned to* the more familiar and comfortable Jewish surroundings of *Jerusalem*.",
+          "refs": [
+            "ACT.13.13-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 13:16-41",
+          "body": "*Paul* accepted the invitation, motioned *to quiet* his audience (cp. [19:33](ref:ACT.19.33); [21:40](ref:ACT.21.40)), and launched into a straightforward proclamation of *the Good News*. This is Paul’s first great speech in Acts, and it provides a model of his preaching to a Jewish audience (see [22:1-21](ref:ACT.22.1-21)).",
+          "refs": [
+            "ACT.13.16-41"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 13:17-22",
+          "body": "To establish common ground, Paul traced Jewish history from the Exodus onward, stressing the Jews’ powerful deliverance from Egyptian bondage, the providential occupation of their inheritance in *Canaan*, the establishment of the monarchy, the removal of *Saul*, and the special place of *David*.",
+          "refs": [
+            "ACT.13.17-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 13:23-25",
+          "body": "Paul here moved to the theme of his message: *Jesus*, one of *David’s descendants*, was *God’s promised Savior of Israel*. The Messiah’s way had been prepared by *John the Baptist*, who insisted that *Israel needed to repent... and turn to God and be baptized*. John was a humble servant who simply cleared the ground for the one whose *coming* he announced.",
+          "refs": [
+            "ACT.13.23-25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 13:26-37",
+          "body": "Paul reviewed the shameful treatment Jesus had received, involving unjust condemnation and death. *But God raised* Jesus *from the dead*, as attested by *witnesses*. This message provides good news, for through Jesus sinners can experience the forgiveness of sins. But this message must be met with faith, or dire consequences will follow.",
+          "refs": [
+            "ACT.13.26-37"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 13:38-41",
+          "body": "Paul appealed for them to believe the message about Jesus, through whom *there is forgiveness for your sins*.",
+          "refs": [
+            "ACT.13.38-41"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 13:40-41",
+          "body": "Paul closed his message with a strong warning (cp. [Heb 2:3](ref:HEB.2.3)). The Good News must not be ignored, neglected, or rejected, or frightening consequences will follow.",
+          "refs": [
+            "ACT.13.40-41"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 13:42-43",
+          "body": "The message stirred up interest among the people, and *many* of them were converted.",
+          "refs": [
+            "ACT.13.42-43"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 13:44-49",
+          "body": "The excitement caused by the apostles’ preaching led to a mass turnout on the following week. This response provoked the jealousy of *some of the Jews* (cp. [4:1-2](ref:ACT.4.1-2); [5:17](ref:ACT.5.17)), whose ability to win converts to Judaism ([13:43](ref:ACT.13.43)) was being dwarfed by Paul’s ministry. They verbally attacked Paul and his ministry (cp. [6:8-12](ref:ACT.6.8-12); [18:6](ref:ACT.18.6); [19:9](ref:ACT.19.9); [Matt 23:13](ref:MAT.23.13)). Paul met this hostility with a bold declaration that these Jews had had their opportunity to hear *the word of God*, and that since they had rejected it, the offer of salvation would now be given *to the Gentiles* (cp. [Acts 10:34-35](ref:ACT.10.34-35)), in accord with the Lord’s *command* in Scripture. The local Gentiles welcomed the Good News and many responded to it, so the Lord’s message was carried *throughout that region*.",
+          "refs": [
+            "ACT.13.44-49"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 13:50-51",
+          "body": "Jewish opposition once again forced *Paul and Barnabas*... *out of town*. They *shook the dust from their feet as a sign of rejection*, as Jesus had taught his disciples (see [Matt 10:14-15](ref:MAT.10.14-15); [Mark 6:11-12](ref:MRK.6.11-12); [Luke 9:5-6](ref:LUK.9.5-6); [10:10-11](ref:LUK.10.10-11)). That place was then treated as pagan territory, and other people were given access to the message of new life in Christ.",
+          "refs": [
+            "ACT.13.50-51"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ACT",
+  "chapter": 13
+}

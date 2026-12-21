@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.54",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.54"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.11"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 54"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 54",
+      "summary": "In this individual lament, occasioned by violent and godless people (54:3), the psalmist turns to God in prayer and maintains his focus on God’s help (54:4). He prays for God to save him from evil and to judge his enemies (54:5, 7).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Psalms 51:1–65:13",
+          "body": "These psalms of David share a common thread in their reflection on the experience of evil. In [Ps 51](ref:PSA.51.1-19), the psalmist confesses the evil he has done and asks God’s forgiveness. [Psalms 52–64](ref:PSA.52.1-64.10) lament specific evils that David experienced. A song of praise ([Ps 65](ref:PSA.65.1-13)) brings David’s laments to an end.",
+          "refs": [
+            "PSA.51.1-65.13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 54:1-7",
+          "body": "In this individual lament, occasioned by violent and godless people ([54:3](ref:PSA.54.3)), the psalmist turns to God in prayer and maintains his focus on God’s help ([54:4](ref:PSA.54.4)). He prays for God to save him from evil and to judge his enemies ([54:5](ref:PSA.54.5), [7](ref:PSA.54.7)).",
+          "refs": [
+            "PSA.54.1-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 54:6-7",
+          "body": "In anticipation of God’s response, the mood of the psalm changes from gloom to thanksgiving.",
+          "refs": [
+            "PSA.54.6-7"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 54
+}

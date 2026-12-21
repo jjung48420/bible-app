@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "concept:counsel-from-others",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOB.12.17",
+    "2SA.17.1-23",
+    "1KI.12.3-17",
+    "1KI.22.15-28",
+    "JOB.2.9-10",
+    "JOB.4.8",
+    "JOB.16.2",
+    "PRO.1.5",
+    "PRO.9.9",
+    "PRO.11.14",
+    "PRO.12.15",
+    "PRO.15.2-4",
+    "PRO.15.22-23",
+    "PRO.19.20",
+    "PRO.20.18",
+    "PRO.24.6",
+    "PRO.25.11",
+    "PRO.27.9",
+    "ISA.9.6",
+    "ISA.28.29",
+    "ISA.50.4",
+    "ROM.8.14",
+    "EPH.4.29",
+    "COL.2.3"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:JOB.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Counsel from Others"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Counsel from Others",
+      "summary": "The book of Proverbs teaches that many counselors are good because they provide safety (Prov 11:14; 24:6) and improve our odds of success (Prov 15:22). The book of Job shows that counselors can also mislead, even when their theology is evidently orthodox (Job 12:17; 26:3).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The book of Proverbs teaches that many counselors are good because they provide safety ([Prov 11:14](ref:PRO.11.14); [24:6](ref:PRO.24.6)) and improve our odds of success ([Prov 15:22](ref:PRO.15.22)). The book of Job shows that counselors can also mislead, even when their theology is evidently orthodox ([Job 12:17](ref:JOB.12.17); [26:3](ref:JOB.26.3)).\n\nJob’s friends initially joined with Job in his suffering, sitting silently in grief with him for seven days ([Job 2:11-13](ref:JOB.2.11-13)). But as soon as they opened their mouths, their consolation ended. Job’s comforters repeatedly elaborated on the biblical principle of sowing and reaping, which was deeply embedded in the covenant ([Lev 26](ref:LEV.26.1-46); [Deut 28](ref:DEU.28.1-68); [Prov 1:31](ref:PRO.1.31); [22:8](ref:PRO.22.8); [Hos 8:7](ref:HOS.8.7); see also [Gal 6:7-8](ref:GAL.6.7-8)). We can’t simply reject their words because much of what they said is correct teaching about God’s nature and his ways of working with human beings. However, Job’s friends misapplied this principle (see [Job 4:8](ref:JOB.4.8)). They didn’t look at Job’s life, point out where he had sown evil, and then threaten divine judgment. Instead, they ignored Job’s faithful pattern of life, focused on his torment, and concluded that he was reaping the effects of sin. God eventually called these counselors liars, reminding us that right theology must be rightly applied in order to please God and build up others ([Prov 15:2-4](ref:PRO.15.2-4), [23](ref:PRO.15.23); [25:11](ref:PRO.25.11); [Isa 50:4](ref:ISA.50.4); [Eph 4:29](ref:EPH.4.29)).\n\nWhile it is good to weigh advice from various sources, we must compare the counsel of others with what we believe to be right before God (see, e.g., [Acts 20:22](ref:ACT.20.22); [21:4](ref:ACT.21.4), [11](ref:ACT.21.11), [13](ref:ACT.21.13)). God might use human counselors to help us define his will, but God himself also guides us through his Spirit ([John 16:13-15](ref:JHN.16.13-15)). Jesus Christ is our “Wonderful Counselor” ([Isa 9:6](ref:ISA.9.6); see [Isa 28:29](ref:ISA.28.29)), who embodies “all the treasures of wisdom and knowledge” ([Col 2:3](ref:COL.2.3)). And when we have opportunities to come alongside others in moments of grief, we must be cautious and tactful in how we apply scriptural principles. Often, our silent presence is the most helpful counsel we can offer.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "2SA.17.1-23"
+        },
+        {
+          "ref": "1KI.12.3-17"
+        },
+        {
+          "ref": "1KI.22.15-28"
+        },
+        {
+          "ref": "JOB.2.9-10"
+        },
+        {
+          "ref": "JOB.4.8"
+        },
+        {
+          "ref": "JOB.12.17"
+        },
+        {
+          "ref": "JOB.16.2"
+        },
+        {
+          "ref": "PRO.1.5"
+        },
+        {
+          "ref": "PRO.9.9"
+        },
+        {
+          "ref": "PRO.11.14"
+        },
+        {
+          "ref": "PRO.12.15"
+        },
+        {
+          "ref": "PRO.15.2-4"
+        }
+      ]
+    }
+  },
+  "order": 1103,
+  "book": "JOB"
+}

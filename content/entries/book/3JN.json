@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "id": "book:3JN",
+  "type": "book_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "3JN.1"
+  ],
+  "tags": [
+    "new-testament"
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "BookIntroSummaries & BookIntros — 3 John"
+    },
+    {
+      "source": "tyndale-osn-ko",
+      "locator": "3JN"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed",
+      "needs_translation_review"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "3 John",
+      "summary": "This small personal letter provides a window into some issues of leadership and conflict in the early churches. A man named Diotrephes was improperly controlling the church and rejecting the apostle and his emissaries. By contrast, Gaius and Demetrius were two men who remained faithful to the church and to the apostle John.",
+      "facts": [
+        {
+          "key": "testament",
+          "label": "Testament",
+          "value": "New Testament"
+        },
+        {
+          "key": "purpose",
+          "label": "Purpose",
+          "value": "To commend Gaius for his hospitality to the apostle’s emissaries and to reprove Diotrephes"
+        },
+        {
+          "key": "author",
+          "label": "Author",
+          "value": "Likely the apostle John",
+          "disputed": true
+        },
+        {
+          "key": "date",
+          "label": "Date",
+          "value": "Around AD 85–90"
+        },
+        {
+          "key": "setting",
+          "label": "Setting",
+          "value": "Written to an individual named Gaius, in response to his hospitality and to the lack thereof by a man named Diotrephes",
+          "basis": "historical"
+        }
+      ],
+      "sections": [
+        {
+          "kind": "overview",
+          "body": "This small personal letter provides a window into some issues of leadership and conflict in the early churches. A man named Diotrephes was improperly controlling the church and rejecting the apostle and his emissaries. By contrast, Gaius and Demetrius were two men who remained faithful to the church and to the apostle John."
+        },
+        {
+          "kind": "setting",
+          "heading": "Setting",
+          "body": "The apostle John wrote this letter in the same time period as 1 John and 2 John (see 1 John Book Introduction, “Setting”). Some teachers and leaders, claiming to be spiritual, taught a different doctrine about Christ and did not make the same disciplinary demands upon the members of their churches. They assumed their own authority and refused the authority of John. They also perverted the teaching of the apostles. Diotrephes was one of those who had broken away from the apostolic fellowship (cp. [1 Jn 2:18-19](ref:1JN.2.18-19)). As a leader in one of the local churches, he rejected John’s authority and refused to accept the teachers John sent to the church. He even excommunicated those in the church who did receive them and provide them with hospitality.\n\nKnowing the situation, John wrote this letter to Gaius, a faithful member of that church, encouraging him to continue welcoming and hosting John’s emissaries and to remain faithful to John’s teaching and fellowship.",
+          "basis": "historical"
+        },
+        {
+          "kind": "summary",
+          "heading": "Summary",
+          "body": "Of all the New Testament letters, 3 John is most typical of personal letters in first-century Greece and Rome. As with other letters of this era, 3 John begins ([1:1-4](ref:3JN.1.1-4)) with an identification of the writer (“the elder”) and the recipient (“Gaius”), followed by a wish for the recipient’s welfare.\n\nIn the body of this letter ([1:5-12](ref:3JN.1.5-12)), John commends Gaius and reproves Diotrephes. Gaius acted commendably in welcoming the traveling teachers, and they had in turn reported to John that Gaius was living according to the truth. This gave John great joy, and he encourages Gaius to continue demonstrating this kind of hospitality.\n\nIn contrast to Gaius, a church leader named Diotrephes earned the apostle’s censure ([1:9-10](ref:3JN.1.9-10)). Diotrephes’ love for prestigious leadership caused him to rebuff John’s authority and to persuade others to do the same. Diotrephes even excommunicated those who didn’t follow his own leadership. Gaius is warned not to submit to the aggressive leadership of Diotrephes or be influenced by his bad example.\n\nJohn then highlights the good reputation of a man named Demetrius ([1:12](ref:3JN.1.12)). John’s purpose in doing so is not clear to us today, but it’s possible that he was offering Gaius an alternative to Diotrephes to assume leadership in that community.\n\nJohn closes the letter by mentioning plans for a future visit and offering greetings ([1:13-15](ref:3JN.1.13-15))."
+        },
+        {
+          "kind": "authorship",
+          "heading": "Author and Date",
+          "body": "The author of this epistle calls himself simply “the elder” (see [1:1](ref:3JN.1.1)), perhaps reflecting his age, or perhaps conveying his authority with respect to his readers. Church tradition has identified this elder as John the apostle, an elderly man and an elder of the churches in Asia Minor during the last decades of the first century (see 1 John Book Introduction, “Author”). Third John was probably written during the same period as 1 John and 2 John, around AD 85–90."
+        },
+        {
+          "kind": "message",
+          "heading": "Meaning and Message",
+          "body": "John’s third letter is concerned with a problem introduced in 1 John: Some church leaders followed false teaching and ignored the authority of the apostles.\n\nWe cannot claim to love God and the truth if we don’t follow apostolic teaching and if we don’t join in fellowship with God’s church, the members of his family.",
+          "basis": "interpretation"
+        }
+      ]
+    },
+    "ko": {
+      "origin": "source_translation",
+      "translatedFrom": "en",
+      "title": "요한삼서",
+      "summary": "이 짧은 사적인 편지는 초기 교회의 지도력과 갈등에 관한 문제들을 들여다보는 창이 된다. 디오드레베라는 사람은 교회를 그릇되게 좌지우지하며 사도와 그가 보낸 이들을 받아들이지 않았다. 그와 달리 가이오와 데메드리오는 교회와 사도 요한에게 신실하게 남은 두 사람이었다.",
+      "facts": [
+        {
+          "key": "testament",
+          "label": "구분",
+          "value": "신약"
+        },
+        {
+          "key": "purpose",
+          "label": "목적",
+          "value": "사도가 보낸 이들을 대접한 가이오를 칭찬하고 디오드레베를 책망하려는 것"
+        },
+        {
+          "key": "author",
+          "label": "저자",
+          "value": "사도 요한으로 보인다",
+          "disputed": true
+        },
+        {
+          "key": "date",
+          "label": "기록 연대",
+          "value": "주후 85~90년경",
+          "disputed": true
+        },
+        {
+          "key": "setting",
+          "label": "배경",
+          "value": "가이오라는 사람에게 보냄. 그의 대접과, 디오드레베라는 사람의 그렇지 못한 처신에 답한 것이다",
+          "basis": "historical"
+        }
+      ],
+      "sections": []
+    }
+  },
+  "book": "3JN"
+}

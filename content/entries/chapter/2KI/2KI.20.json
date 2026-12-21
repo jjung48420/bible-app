@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:2KI.20",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2KI.20"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2KI"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.31"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.36"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.28"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Kings 20"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Kings 20",
+      "summary": "About that time: This general time reference indicates that the order of events is thematic rather than chronological. The episode concerning Merodach-baladan (20:12-19), whom Sennacherib had driven from Babylon before 701 BC, happened earlier than the events of chs 18–19 but after Hezekiah’s illness (20:12).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Kings 20:1-19",
+          "body": "*About that time:* This general time reference indicates that the order of events is thematic rather than chronological. The episode concerning Merodach-baladan ([20:12-19](ref:2KI.20.12-19)), whom Sennacherib had driven from Babylon before 701 BC, happened earlier than the events of chs [18–19](ref:2KI.18.1-19.37) but after Hezekiah’s illness ([20:12](ref:2KI.20.12)).",
+          "refs": [
+            "2KI.20.1-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 20:2-3",
+          "body": "Unlike Ahab, who went to bed in a royal pout ([1 Kgs 21:4](ref:1KI.21.4)), *Hezekiah... turned his face to the wall and prayed*.",
+          "refs": [
+            "2KI.20.2-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 20:12-13",
+          "body": "*Merodach-baladan* reigned over Babylon from 721 to 710 BC, when Sargon of Assyria forced him to flee. He ruled again briefly in 703 BC. This visit was likely during his exile; he probably sent *envoys* bearing his *best wishes and a gift* because he needed an ally against Assyria.\n*There was nothing... that Hezekiah did not show them:* Hezekiah showed *the Babylonian envoys* his vast *treasuries*, which had not yet been sent to Sennacherib ([18:13-16](ref:2KI.18.13-16)). However, his attempt to impress his visitors was misguided ([20:16-18](ref:2KI.20.16-18)).",
+          "refs": [
+            "2KI.20.12-13"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2KI",
+  "chapter": 20
+}

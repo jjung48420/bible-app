@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "chapter:2CH.10",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2CH.10"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2CH"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.10"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Chronicles 10"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Chronicles 10",
+      "summary": "The words of the younger counselors corresponded with Rehoboam’s disposition. They lacked the experience of the elders, but they shared Rehoboam’s inclinations and preferences. They delivered their answer in metaphors and rhetoric appropriate to a royal court.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 10:10-11",
+          "body": "The words of the younger counselors corresponded with Rehoboam’s disposition. They lacked the experience of the elders, but they shared Rehoboam’s inclinations and preferences. They delivered their answer in metaphors and rhetoric appropriate to a royal court.",
+          "refs": [
+            "2CH.10.10-11"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2CH",
+  "chapter": 10
+}

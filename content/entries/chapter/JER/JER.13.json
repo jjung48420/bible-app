@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "id": "chapter:JER.13",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.13"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JER"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.64"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.32"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Jeremiah 13"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jeremiah 13",
+      "summary": "The Lord told Jeremiah to act out a parable (see also chs 18, 19, 27; see “Prophetic Sign Acts” Theme Note). The parable joined action with words to reinforce and illustrate special aspects of the Lord’s response to Judah’s rebellion.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 13:1-14",
+          "body": "The Lord told Jeremiah to act out a parable (see also chs [18](ref:JER.18.1-23), [19](ref:JER.19.1-15), [27](ref:JER.27.1-22); see “Prophetic Sign Acts” Theme Note). The parable joined action with words to reinforce and illustrate special aspects of the Lord’s response to Judah’s rebellion. Jeremiah seemed unable to fully grasp the evil consequences of rejecting the Lord’s demand that the people worship him as the one true God. The direct relationship between Jeremiah and the Lord was the framework for this event.",
+          "refs": [
+            "JER.13.1-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 13:1-2",
+          "body": "God instructed Jeremiah to leave a *linen loincloth* unwashed to symbolize Judah’s unrighteousness (cp. [Isa 64:5](ref:ISA.64.5); [Rev 19:8](ref:REV.19.8)). This piece of clothing is comparable to modern-day underwear.",
+          "refs": [
+            "JER.13.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 13:3-5",
+          "body": "The *Euphrates River* is 300 miles north of Jerusalem. Jeremiah probably joined a merchant caravan for protection as he walked or rode a donkey for the 600-mile round trip. Jeremiah did not know the purpose of the trip, but he obeyed God’s instructions.",
+          "refs": [
+            "JER.13.3-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 13:6-7",
+          "body": "The safest time to travel was during the dry season, from June to September. The most likely time for cloth to rot was during the wet season, October to May.\n*A long time afterward* was probably between six and ten months.",
+          "refs": [
+            "JER.13.6-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 13:8-9",
+          "body": "The parable was the Lord’s way of expressing how disgusting *the pride of Judah and Jerusalem* had become and how he was allowing the consequences of sin to take their course.",
+          "refs": [
+            "JER.13.8-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 13:10-11",
+          "body": "The rotten *loincloth* represented the people of *Judah and Israel*, whose *wicked* rebellion had corrupted them and made them worthless.\n*clings:* The same Hebrew word can be translated “joins” and is used to describe marital faithfulness ([Gen 2:24](ref:GEN.2.24)).\n*my people... an honor to my name:* See also [Exod 19:5](ref:EXO.19.5), [6](ref:EXO.19.6); [Deut 32:10-12](ref:DEU.32.10-12); [Eph 2:7](ref:EPH.2.7); [3:10](ref:EPH.3.10).",
+          "refs": [
+            "JER.13.10-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 13:12-14",
+          "body": "*Of course!* The people assumed that the Lord would continue to bless them as he had in the past ([Ps 104:15](ref:PSA.104.15); [Prov 9:2-5](ref:PRO.9.2-5)). However, the *wine* was not a symbol of blessing; in this case, *drunkenness* symbolized God’s wrath (cp. [Rev 14:10](ref:REV.14.10)).",
+          "refs": [
+            "JER.13.12-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 13:15-16",
+          "body": "Jeremiah pled with the people to *listen* and *not be arrogant*, but to change their attitude. If they refused to *acknowledge* the Lord as the one true God of Israel, a *terrible darkness* would fall upon the nation.",
+          "refs": [
+            "JER.13.15-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 13:18-19",
+          "body": "The *king* was probably Jehoiakim’s son Jehoiachin, who was crowned in 597 BC after the death of his father; *his mother* was Nehushta (see [2 Kgs 24:1-9](ref:2KI.24.1-9)). Jehoiachin was eighteen years old and reigned for just three months; this message was probably delivered during his short reign. His *glorious crowns* would soon be taken from him by the Babylonians (see [2 Kgs 24:11-16](ref:2KI.24.11-16)). The treasures of the Temple and palace would be given to the Babylonians, and the royalty and elite of *Judah* would be *carried into exile*. At the same time, Judah’s southern neighbors would take over the *towns of the Negev*, the desert area from the city of Beersheba to the Gulf of Aqaba.",
+          "refs": [
+            "JER.13.18-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 13:20-22",
+          "body": "King Jehoiachin did not seem concerned about the well-being of his *beautiful flock*, the people of Judah. Judah suffered abuse at the hands of its supposed *allies* as a result of the king’s *many sins*.",
+          "refs": [
+            "JER.13.20-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 13:24-27",
+          "body": "The divine Judge decreed condemnation.",
+          "refs": [
+            "JER.13.24-27"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JER",
+  "chapter": 13
+}

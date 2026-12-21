@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:LUK.2",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "LUK.2"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:LUK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GAL.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.52"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.13"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Luke 2"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Luke 2",
+      "summary": "Having described John’s birth, Luke gives a parallel account of Jesus’ birth, with emphasis on its lowliness. Although he was the glorious Messiah, Jesus entered the world in humble circumstances.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Luke 2:1-7",
+          "body": "Having described John’s birth, Luke gives a parallel account of Jesus’ birth, with emphasis on its lowliness. Although he was the glorious Messiah, Jesus entered the world in humble circumstances.",
+          "refs": [
+            "LUK.2.1-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 2:3-4",
+          "body": "Since *Joseph was a descendant of King David*, he returned to David’s hometown of *Bethlehem* ([1 Sam 17:12](ref:1SA.17.12), [58](ref:1SA.17.58); [20:6](ref:1SA.20.6)), a tiny village *in Judea* five miles south of Jerusalem, where [Mic 5:2](ref:MIC.5.2) predicted that the Messiah would be born.",
+          "refs": [
+            "LUK.2.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 2:9-10",
+          "body": "*terrified:* As with Zechariah and Mary, the angelic presence was glorious and frightening. The angel told the shepherds, *“Don’t be afraid”* (cp. [1:11-13](ref:LUK.1.11-13), [28-30](ref:LUK.1.28-30)).\n*I bring you good news:* This verb (Greek *euangelizō*, “I evangelize”) is from the same root as the word for “Good News” (Greek *euangelion*, sometimes translated gospel; e.g., [Gal 2:5](ref:GAL.2.5), [7](ref:GAL.2.7), [14](ref:GAL.2.14)). Isaiah’s prophecies describe God’s salvation as good news (see, e.g., [Isa 52:7](ref:ISA.52.7); [61:1](ref:ISA.61.1)).\n*to all people* (literally to all the people): In Luke’s writings, “the people” (grammatical singular) always refers to the people of Israel. The shepherds were being told that Israel’s salvation had arrived. It would ultimately go to all nations.",
+          "refs": [
+            "LUK.2.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 2:29-32",
+          "body": "This third great hymn of the birth narrative is called the Nunc dimittis (“now dismiss”), from the first words of the Latin translation. The hymn praises God for allowing Simeon to see God’s salvation.",
+          "refs": [
+            "LUK.2.29-32"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 2:36-38",
+          "body": "*Anna* is the Greek equivalent of the Hebrew name Hannah, Samuel’s mother ([1 Sam 1–2](ref:1SA.1.1-2.36)). Jewish tradition identified seven Old Testament women as prophets: Sarah, Miriam, Deborah, Hannah, Abigail, Huldah, and Esther. Anna was another prophetic witness to Jesus’ identity as the Messiah.\n*The tribe of Asher*, one of the ten northern tribes of Israel, was named after Jacob’s eighth son ([Gen 30:12-13](ref:GEN.30.12-13)). Most of those who returned from Babylonian exile were from the tribe of Judah; other Israelites also knew their tribal ancestry in Jesus’ day. For instance, the apostle Paul was from the tribe of Benjamin ([Phil 3:5](ref:PHP.3.5)).",
+          "refs": [
+            "LUK.2.36-38"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 2:41-51",
+          "body": "Jesus’ visit to Jerusalem when he was twelve is the only account from Jesus’ childhood recorded in the Gospels. Its main theme is Jesus’ early spiritual insight, including his growing awareness both of his unique father-son relationship with God and of his unique mission.",
+          "refs": [
+            "LUK.2.41-51"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "LUK",
+  "chapter": 2
+}

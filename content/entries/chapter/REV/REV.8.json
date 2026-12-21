@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:REV.8",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "REV.8"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:REV"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HEB.4"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Revelation 8"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Revelation 8",
+      "summary": "The second cycle of judgments is structured around seven trumpets. Like the first cycle (6:1–8:1), this one contains an interlude (10:1–11:14; cp. 7:1-17) and ends with a glimpse of God’s eternal Kingdom (11:15-19; see 7:9–8:1).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Revelation 6:1–8:1",
+          "body": "The Lamb breaks the seven seals to reveal the significance of history from God’s perspective.",
+          "refs": [
+            "REV.6.1-8.1"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 8:6–9:21",
+          "body": "The second cycle of judgments is structured around *seven trumpets*. Like the first cycle ([6:1–8:1](ref:REV.6.1-8)), this one contains an interlude ([10:1–11:14](ref:REV.10.1-11.14); cp. [7:1-17](ref:REV.7.1-17)) and ends with a glimpse of God’s eternal Kingdom ([11:15-19](ref:REV.11.15-19); see [7:9–8:1](ref:REV.7.9-8.1)).\nThe trumpet judgments are reminiscent of the ten plagues of Egypt ([Exod 7:14–11:10](ref:EXO.7.14-11.10)) and have the same purpose—to show the powerlessness of earthly gods (or satanic powers) and to demonstrate beyond doubt the power and sovereignty of God.",
+          "refs": [
+            "REV.8.6-9.21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 8:2-6",
+          "body": "This scene of preparation in heaven introduces the seven trumpets of judgment and continues the theme of God’s receiving and answering prayer ([5:8](ref:REV.5.8); [6:9-11](ref:REV.6.9-11)).",
+          "refs": [
+            "REV.8.2-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 8:3-4",
+          "body": "*The prayers of God’s people* ask for God’s ultimate justice and judgment ([6:10-11](ref:REV.6.10-11); see also [5:8](ref:REV.5.8); [Ezra 9:5-6](ref:EZR.9.5-6); [Ps 141:2](ref:PSA.141.2); [Dan 9:21](ref:DAN.9.21)). The mixture of *incense* and *prayers* that reaches God’s presence shows that God hears their prayers (see [Rev 6:9-11](ref:REV.6.9-11)) and is prepared to act.",
+          "refs": [
+            "REV.8.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 8:7-12",
+          "body": "Each of the first four trumpets affects *one-third* of its target (see [Ezek 5:1-4](ref:EZK.5.1-4), [12](ref:EZK.5.12); [Zech 13:8](ref:ZEC.13.8)). The point is not to convey an exact measurement; instead, it indicates that God’s judgment on the earth is beginning but has not reached its zenith. Together, the first four trumpets form a unified message of judgment on the whole physical world (as with [Rev 6:1-8](ref:REV.6.1-8)).",
+          "refs": [
+            "REV.8.7-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 8:8-9",
+          "body": "*water... became blood:* This judgment is similar to the first plague on Egypt (see [Exod 7:14-25](ref:EXO.7.14-25); [Ps 78:44](ref:PSA.78.44)).\nThe *mountain of fire* suggests something similar to the eruption of Mount Vesuvius in AD 79 that brought bloody destruction to ships and sea life (see Pliny the Younger, Letters 6.16.1-22).",
+          "refs": [
+            "REV.8.8-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 8:10-11",
+          "body": "The *star* named *Bitterness* (literally wormwood, a shrubby plant yielding a bitter extract) is symbolic rather than physical. Bitter water is connected with judgment from early in Israel’s national experience ([Exod 15:22-26](ref:EXO.15.22-26); [Num 5:18](ref:NUM.5.18); [Jer 9:13-16](ref:JER.9.13-16); [23:15](ref:JER.23.15)). The message is that wide-scale judgment has begun.",
+          "refs": [
+            "REV.8.10-11"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "REV",
+  "chapter": 8
+}

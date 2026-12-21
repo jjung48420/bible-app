@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "id": "book:NEH",
+  "type": "book_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "NEH.1-13"
+  ],
+  "tags": [
+    "old-testament"
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "BookIntroSummaries & BookIntros — Nehemiah"
+    },
+    {
+      "source": "tyndale-osn-ko",
+      "locator": "NEH"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed",
+      "needs_translation_review"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Nehemiah",
+      "summary": "Nehemiah left a comfortable job as an assistant to the king of Persia in order to help the demoralized people of Jerusalem. His new work involved motivating the people to rebuild the city’s walls in spite of their neighbors’ opposition. Nehemiah’s work was not just with bricks and mortar.",
+      "facts": [
+        {
+          "key": "testament",
+          "label": "Testament",
+          "value": "Old Testament"
+        },
+        {
+          "key": "purpose",
+          "label": "Purpose",
+          "value": "To recount the reconstruction of Jerusalem’s walls and to demonstrate God’s faithfulness to those dedicated to him"
+        },
+        {
+          "key": "author",
+          "label": "Author",
+          "value": "Ezra, according to tradition",
+          "basis": "tradition"
+        },
+        {
+          "key": "period",
+          "label": "Period of events",
+          "value": "Records events that occurred around 445–430 BC"
+        },
+        {
+          "key": "setting",
+          "label": "Setting",
+          "value": "Jerusalem, approximately fifteen years after Ezra had arrived",
+          "basis": "historical"
+        }
+      ],
+      "sections": [
+        {
+          "kind": "overview",
+          "body": "Nehemiah left a comfortable job as an assistant to the king of Persia in order to help the demoralized people of Jerusalem. His new work involved motivating the people to rebuild the city’s walls in spite of their neighbors’ opposition. Nehemiah’s work was not just with bricks and mortar. He also mediated a financial crisis, initiated religious reforms with the help of Ezra the scribe, and reorganized civic responsibilities in Jerusalem. Nehemiah demonstrated that with faith, prayer, integrity, and God’s help, God’s servants can succeed."
+        },
+        {
+          "kind": "setting",
+          "heading": "Setting",
+          "body": "After the Jews had spent several decades in exile in Babylon, God caused the Persian king Cyrus to decree in 538 BC that they could return to their homeland to rebuild their sacred Temple ([Ezra 1:2-4](ref:EZR.1.2-4)). About fifty thousand people returned to Jerusalem at that time. After arriving, they built an altar and joyfully worshiped God ([Ezra 3:1-13](ref:EZR.3.1-13)).\n\nWhen they started rebuilding the rest of the Temple, the Jews were threatened by local people who had settled in the area. These opponents turned the Persian authorities against the Jews ([Ezra 4:1-5](ref:EZR.4.1-5)). After fifteen years of frustration, work on the Temple finally began again during the reign of Darius I (521–486 BC), primarily through the prophetic encouragement of Haggai and Zechariah ([Ezra 5:1-5](ref:EZR.5.1-5)). This time, the Persians fully supported the rebuilding of the Temple ([Ezra 6:1-12](ref:EZR.6.1-12)).\n\nAbout sixty years later, in 458 BC, Ezra the scribe brought a group of several thousand more Jews to Jerusalem ([Ezra 7:1–8:36](ref:EZR.7.1-8.36)). Before long, he learned that some of the leaders and priests had married wives who did not worship Israel’s God. Ezra saw this as a threat to the unity and purity of the nation, and he knew it would eventually cause God to punish the people with another exile from the land ([Ezra 9:1-15](ref:EZR.9.1-15)). After Ezra’s emotional prayer confessing their sin, most of the others agreed that the intermarriage was wrong.\n\nEzra did not solve all the problems in Jerusalem. The people still did not have a secure city with rebuilt walls and gates. Numerous enemies still opposed their presence in Jerusalem. They needed a strong civic leader who could help them preserve the independence, economic vitality, security, and sanctity of Jerusalem. God sent a new leader, Nehemiah, to address these issues.",
+          "basis": "historical"
+        },
+        {
+          "kind": "summary",
+          "heading": "Summary",
+          "body": "The book of Nehemiah traces events from around 445 BC, the twentieth year of Artaxerxes I ([2:1](ref:NEH.2.1)), until after 432 BC, the thirty-second year of Artaxerxes ([13:6-7](ref:NEH.13.6-7)).\n\nNehemiah was the cup-bearer of King Artaxerxes of Persia ([1:11](ref:NEH.1.11)). When Nehemiah heard about the ruined condition of Jerusalem ([1:1-3](ref:NEH.1.1-3)), he earnestly prayed for God’s help. God’s answer came through Artaxerxes, who sent Nehemiah to Judah to rebuild the walls of Jerusalem (ch [3](ref:NEH.3.1-32)). Nehemiah organized and motivated the people and led them with courage and integrity through times of resistance from outside enemies ([4:1-23](ref:NEH.4.1-23); [6:1-14](ref:NEH.6.1-14)) and conflict within the community (ch [5](ref:NEH.5.1-19)). Despite strong opposition ([6:1-4](ref:NEH.6.1-4)), under Nehemiah’s leadership the people rebuilt the walls of Jerusalem in just fifty-two days ([6:15](ref:NEH.6.15)).\n\nFollowing the completion of the walls, the account focuses on religious reforms led by Ezra and Nehemiah ([7:73–10:39](ref:NEH.7.73-10.39)). At the annual Festival of Shelters, Ezra read to the crowd from the books of Moses ([8:5-8](ref:NEH.8.5-8)), resulting in a revival and a long prayer of confession ([9:5-37](ref:NEH.9.5-37)). During this revival, the Israelites committed not to intermarry with foreigners and not to profane the Sabbath ([10:28-39](ref:NEH.10.28-39)).\n\nThe book’s final section (chs [11–13](ref:NEH.11.1-13.31)) describes Nehemiah’s civic efforts to resettle more people in Jerusalem ([11](ref:NEH.11.1-36)), to dedicate the walls of Jerusalem ([12:27-43](ref:NEH.12.27-43)), and to organize the gatekeepers and Temple storeroom attendants ([12:44–13:5](ref:NEH.12.44-13.5)). After a time of absence, Nehemiah returned to Jerusalem ([13:6-7](ref:NEH.13.6-7)). When he arrived, he took measures to ensure the purity of the Temple, and he again confronted the people concerning the Sabbath and intermarriage with people who worshiped other gods ([13:10-28](ref:NEH.13.10-28))."
+        },
+        {
+          "kind": "authorship",
+          "heading": "Authorship",
+          "body": "The book itself does not identify its author. The Talmud (Baba Batra 15a) says that Ezra wrote both Ezra and Nehemiah, and this is the most likely possibility. [Nehemiah 8–10](ref:NEH.8.1-10.39) were probably from Ezra’s own memoirs. Ezra also adapted and arranged a variety of materials to suit his purposes, apparently including Nehemiah’s memoirs and his reports to the Persian court regarding the reconstruction progress in Jerusalem ([Nehemiah 1–7](ref:NEH.1.1-7.73) and 11–13).\n\nNehemiah shares several characteristics with the book of Ezra. Both Ezra ([Ezra 1–6](ref:EZR.1.1-6.22)) and Nehemiah ([Neh 1–7](ref:NEH.1.1-7.73)) describe the return of exiles to Jerusalem to complete a rebuilding project. Both books contain stories of neighbors opposing the rebuilding efforts. Most importantly, both Nehemiah and Ezra show how hard work and God’s help enabled the people to complete the construction of important structures in Jerusalem. Both books also tell of spiritual reforms in which the community listened to God’s word, repented of past failures, and instituted religious and social reforms ([Ezra 9–10](ref:EZR.9.1-10.44); [Neh 8–10](ref:NEH.8.1-10.39)).\n\nSeveral events in Nehemiah have parallels in Ezra that are told in similar ways. There are stories about those who opposed the rebuilding ([6:1-14](ref:NEH.6.1-14); [Ezra 4:1-23](ref:EZR.4.1-23)), processionals to celebrate dedications ([12:31-43](ref:NEH.12.31-43); [Ezra 6:16-18](ref:EZR.6.16-18)), and similar reforms ([13:15-29](ref:NEH.13.15-29); [Ezra 9:1–10:44](ref:EZR.9.1-10.44)). Like Ezra, Nehemiah has lists of names ([3](ref:NEH.3.1-32); [7:6-73](ref:NEH.7.6-73); [10:1-27](ref:NEH.10.1-27); [11:1–12:26](ref:NEH.11.1-12.26)) and at least one parenthetical section ([7:6–10:39](ref:NEH.7.6-10.39)) followed by the resumption of a previous account ([11:1-4](ref:NEH.11.1-4)). These factors lead many biblical scholars to believe that one author wrote both Ezra and Nehemiah."
+        },
+        {
+          "kind": "message",
+          "heading": "Meaning and Message",
+          "body": "Prayer. Nehemiah based his service on prayer. He earnestly prayed for God to rescue the people from their despised situation, and God answered by sending Nehemiah ([1:1–2:8](ref:NEH.1.1-2.8)). When foreigners opposed restoring the walls of Jerusalem, Nehemiah asked God to judge them ([4:4-5](ref:NEH.4.4-5); [6:14](ref:NEH.6.14)). Nehemiah prayed for divine support when he dealt with people who were driving fellow Jews into slavery ([5:19](ref:NEH.5.19)), those who were not tithing ([13:14](ref:NEH.13.14)), and people who were not keeping the Sabbath ([13:22](ref:NEH.13.22)). Prayer provided the power to accomplish God’s will. Six times Nehemiah repeated a refrain asking the Lord to “remember” either him or his opponents ([5:19](ref:NEH.5.19); [6:14](ref:NEH.6.14); [13:14](ref:NEH.13.14), [22](ref:NEH.13.22), [29](ref:NEH.13.29), [31](ref:NEH.13.31)).\n\nGod’s Providence. The book of Nehemiah emphasizes that God sovereignly controls the lives of individuals and nations. God is able to restore people from exile ([1:8-9](ref:NEH.1.8-9)), to promote one of his servants to be the king’s cup-bearer and later the governor of a province ([1:11](ref:NEH.1.11); [2:8](ref:NEH.2.8), [18](ref:NEH.2.18)), and to give success in rebuilding the walls ([2:20](ref:NEH.2.20); [6:16](ref:NEH.6.16)). God protects his people ([4:4-5](ref:NEH.4.4-5), [9](ref:NEH.4.9), [20](ref:NEH.4.20)) and frustrates the plans of the wicked ([4:14-15](ref:NEH.4.14-15)). The same God who created heaven and earth ([9:6](ref:NEH.9.6)), called Abram from Ur, and gave the land to Israel ([9:7-8](ref:NEH.9.7-8)) was able to accomplish his will through Nehemiah.\n\nDedication to God’s Word. The authoritative law of Moses contained God’s instructions on how his people should live. God had made a “covenant of unfailing love with those who love him and obey his commands” ([1:5](ref:NEH.1.5)). However, his people had not obeyed the instructions God gave to Moses ([1:7-9](ref:NEH.1.7-9)), so they were in danger of God’s punishment. Ezra read publicly from the law of Moses ([8:1-3](ref:NEH.8.1-3)) to restore the nation. In response, many of the people dedicated themselves to following the law by separating themselves from unbelievers ([10:28](ref:NEH.10.28)), keeping the Sabbath, and giving their tithe for the Levites ([10:29-39](ref:NEH.10.29-39); [12:44](ref:NEH.12.44)).\n\nCourage against Opposition. Nehemiah was courageous in dealing with opposition. Sanballat, Geshem, and Tobiah opposed the rebuilding of Jerusalem’s walls ([2:10](ref:NEH.2.10)) and mocked the work of God’s people ([2:19](ref:NEH.2.19); [4:1-3](ref:NEH.4.1-3)). In addition, Arabs, Ammonites, and people from Ashdod plotted to attack the builders ([4:7-9](ref:NEH.4.7-9), [11](ref:NEH.4.11); [6:1-14](ref:NEH.6.1-14)). Nehemiah responded to this opposition by posting guards and praying for God’s help ([4:6-23](ref:NEH.4.6-23)). Nehemiah also confronted internal conflict from members of the community who abused the poor ([5:1-13](ref:NEH.5.1-13)), who married foreigners ([9:1-2](ref:NEH.9.1-2); [10:28-30](ref:NEH.10.28-30); [13:23-28](ref:NEH.13.23-28)), and who did not tithe or keep the Sabbath holy ([10:31-39](ref:NEH.10.31-39); [13:10-22](ref:NEH.13.10-22)). Nehemiah’s courage and prayer enabled him to succeed in addressing these problems.",
+          "basis": "interpretation"
+        }
+      ]
+    },
+    "ko": {
+      "origin": "source_translation",
+      "translatedFrom": "en",
+      "title": "느헤미야",
+      "summary": "느헤미야는 낙심한 예루살렘 백성을 돕기 위하여 바사 왕의 보좌관이라는 안락한 자리를 떠났다. 그의 새 일은 이웃들의 방해에도 불구하고 백성을 일으켜 성벽을 다시 쌓게 하는 것이었다. 그의 일은 벽돌과 회반죽에 그치지 않았다. 그는 재정 위기를 중재하였고, 서기관 에스라와 함께 종교 개혁을 시작하였으며, 예루살렘의 공적 책무를 재편하였다. 느헤미야는 믿음과 기도와 정직과 하나님의 도우심이 있으면 그분의 종이 능히 일을 이룰 수 있음을 보여 주었다.",
+      "facts": [
+        {
+          "key": "testament",
+          "label": "구분",
+          "value": "구약"
+        },
+        {
+          "key": "purpose",
+          "label": "목적",
+          "value": "예루살렘 성벽 재건을 전하고, 헌신한 이들을 향한 하나님의 신실하심을 보이려는 것"
+        },
+        {
+          "key": "author",
+          "label": "저자",
+          "value": "전승에 따르면 에스라",
+          "basis": "tradition"
+        },
+        {
+          "key": "period",
+          "label": "사건 시기",
+          "value": "주전 445~430년경에 일어난 사건들을 기록함",
+          "disputed": true
+        },
+        {
+          "key": "setting",
+          "label": "배경",
+          "value": "예루살렘. 에스라가 이른 지 약 십오 년 뒤",
+          "basis": "historical"
+        }
+      ],
+      "sections": []
+    }
+  },
+  "book": "NEH"
+}

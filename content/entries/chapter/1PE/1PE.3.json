@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "chapter:1PE.3",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1PE.3"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1PE"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EPH.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:COL.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1TI.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GAL.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Peter 3"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Peter 3",
+      "summary": "The last of Peter’s three exhortations about accepting authority (2:13–3:7) concerns wives and husbands (cp. Eph 5:21-33; Col 3:18-19).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "1 Peter 2:13–3:7",
+          "body": "This section revolves around the key phrase *submit to all human authority*, which Peter applies to several relationships: Christians should accept the authority of those in government ([2:13-17](ref:1PE.2.13-17)), Christian slaves should accept the authority of their masters ([2:18-25](ref:1PE.2.18-25)), and Christian wives should accept the authority of their husbands ([3:1-6](ref:1PE.3.1-6)). Peter seems to be following an early Christian usage of the traditional household code, in which a series of instructions was given for different members of the household (cp. [Eph 5:21–6:9](ref:EPH.5.21-6.9); [Col 3:18–4:1](ref:COL.3.18-4.1); [1 Tim 5:1–6:2](ref:1TI.5.1-6.2); [Titus 2:1-10](ref:TIT.2.1-10)).",
+          "refs": [
+            "1PE.2.13-3.7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Peter 3:1-7",
+          "body": "The last of Peter’s three exhortations about accepting authority ([2:13–3:7](ref:1PE.2.13-3.7)) concerns wives and husbands (cp. [Eph 5:21-33](ref:EPH.5.21-33); [Col 3:18-19](ref:COL.3.18-19)).",
+          "refs": [
+            "1PE.3.1-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Peter 3:3-4",
+          "body": "*fancy hairstyles, expensive jewelry, or beautiful clothes:* Peter has sometimes been interpreted as if he condemns any form of female ornamentation, but this is not his purpose. Instead, he insists that Christian women should not be noticed for the beauty of clothing and jewels but for the interior *beauty* of *a gentle and quiet spirit*. See also [1 Tim 2:9-10](ref:1TI.2.9-10).",
+          "refs": [
+            "1PE.3.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Peter 3:8-12",
+          "body": "*Finally:* This is the last in a series of exhortations to different groups ([2:13–3:12](ref:1PE.2.13-3.12)). Here, *all* believers must respond to others—believers ([3:8](ref:1PE.3.8)) and unbelievers ([3:9-12](ref:1PE.3.9-12))—with love.",
+          "refs": [
+            "1PE.3.8-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Peter 3:10-12",
+          "body": "Peter underscores the relationship between conduct and blessing by quoting [Ps 34:12-16](ref:PSA.34.12-16). This psalm is prominent in early Christian teaching (see also [1 Pet 2:3](ref:1PE.2.3); [Heb 12:14](ref:HEB.12.14)). The text focuses on curbing sins of speech, resisting evil, and doing good. It also highlights the promise of blessing for obedience.",
+          "refs": [
+            "1PE.3.10-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Peter 3:13-17",
+          "body": "This short paragraph emphasizes the Christian response to suffering—following Christ’s example ([3:18](ref:1PE.3.18)).",
+          "refs": [
+            "1PE.3.13-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Peter 3:14-15",
+          "body": "*or be afraid of their threats:* See [Isa 8:13](ref:ISA.8.13), where God exhorts the prophet to fear nothing except the Lord.\n*worship Christ as Lord:* By fearing Christ, they will be free from fear of their human persecutors.",
+          "refs": [
+            "1PE.3.14-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Peter 3:18-22",
+          "body": "As in [2:21-25](ref:1PE.2.21-25), Peter again appeals to Christ, who was righteous and yet suffered, as an example for believers facing persecution ([3:13-17](ref:1PE.3.13-17)). The unique work of Christ on our behalf reminds suffering Christians that they have a secure foundation for hope and confidence.",
+          "refs": [
+            "1PE.3.18-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Peter 3:19-20",
+          "body": "This difficult passage has been widely interpreted in three ways: (1) One interpretation holds that it refers to the *spirits* of people who have died and that Christ, after his resurrection, preached the Good News to these spirits. However, the idea that people might hear the Good News and respond after their deaths is not found elsewhere in the New Testament, and this meaning of spirits is not the most likely. (2) A second interpretation sees [3:19-20](ref:1PE.3.19-20) as describing Christ’s preaching through *Noah* to people who are now spirits *in prison*. This interpretation does justice to [3:20](ref:1PE.3.20) but does not fit well in the discussion of Christ’s death and resurrection ([3:18](ref:1PE.3.18)). (3) In the third interpretation, the spirits in prison are evil spiritual beings. Jewish tradition, based on [Gen 6:1-4](ref:GEN.6.1-4), held that many angels fell in the time of Noah (see also [Jude 1:6](ref:JUD.1.6); 1 Enoch 6–10). Peter’s point would then be that Christ proclaimed his victory over the evil spiritual powers after his resurrection (cp. [1 Pet 3:22](ref:1PE.3.22)).",
+          "refs": [
+            "1PE.3.19-20"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1PE",
+  "chapter": 3
+}

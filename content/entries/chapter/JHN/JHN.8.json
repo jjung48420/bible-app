@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:JHN.8",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JHN.8"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JHN"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1JN.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.12"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, John 8"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "John 8",
+      "summary": "The debate about whether or not Jesus is the Messiah continues from 7:52. Jesus was still at the Festival of Shelters in Jerusalem. During the festival, the conflicts Jesus had endured in ch 7 continued and intensified.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "John 7:53–8:11",
+          "body": "This story, a later addition to the Gospel of John, does not appear in the earliest Greek manuscripts. However, it is likely an authentic story from Jesus’ life.",
+          "refs": [
+            "JHN.7.53-8.11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 8:12-59",
+          "body": "The debate about whether or not Jesus is the Messiah continues from [7:52](ref:JHN.7.52). Jesus was still at the Festival of Shelters in Jerusalem. During the festival, the conflicts Jesus had endured in ch [7](ref:JHN.7.1-53) continued and intensified.",
+          "refs": [
+            "JHN.8.12-59"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 8:14-15",
+          "body": "Jesus answered the Pharisees’ charges, saying that he could make such *claims* about himself because he knew both his origin (heaven) and his destination (heaven). He then pointed to the most vital witness for his case, his Father who sent him ([8:16](ref:JHN.8.16)).",
+          "refs": [
+            "JHN.8.14-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 8:31-32",
+          "body": "Discipleship is more than knowing who Jesus is. It is also about obeying his *teachings* ([3:36](ref:JHN.3.36); [14:15](ref:JHN.14.15), [21](ref:JHN.14.21), [23](ref:JHN.14.23); [15:10](ref:JHN.15.10)).\nBecause Jesus is *the truth* ([14:6](ref:JHN.14.6)), knowing him brings discernment of what is true and what is false.\n*set you free:* The truth brings freedom from darkness, falsehood, and sin.",
+          "refs": [
+            "JHN.8.31-32"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 8:37-41",
+          "body": "The leaders’ plot to kill Jesus ([5:18](ref:JHN.5.18)) unmasked their true identity. They belonged to a different household, and their *father* was not Jesus’ *Father*. They were relying on the fact that their ancestral father was Abraham, but Jesus challenged their spiritual pedigree. The climax of his challenge comes in [8:44](ref:JHN.8.44).",
+          "refs": [
+            "JHN.8.37-41"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 8:48-49",
+          "body": "By calling Jesus a *Samaritan devil*, his opponents turned his charges back on him with a racial slur (see study note on 4:4-6). Their statement that Jesus was demon-possessed (also [7:20](ref:JHN.7.20); [8:52](ref:JHN.8.52); [10:20](ref:JHN.10.20)) countered his claim that they were linked to Satan ([8:44](ref:JHN.8.44)). Jesus rightly replied that these words were a profound *dishonor*. In fact, it was a serious and unforgivable offense ([Mark 3:22-29](ref:MRK.3.22-29)).",
+          "refs": [
+            "JHN.8.48-49"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JHN",
+  "chapter": 8
+}

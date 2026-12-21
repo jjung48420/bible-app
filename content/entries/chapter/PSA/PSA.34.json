@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.34",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.34"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1PE.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.57"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 34"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 34",
+      "summary": "This wisdom psalm includes a thanksgiving hymn (34:1-7) that celebrates the Lord’s care for and protection of godly sufferers. It also includes an invitation to wisdom (34:8-14) and an exposition of wisdom concerning the Lord’s care for the needy and the suffering of the wicked (34:15-22).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Psalms 34:1-22",
+          "body": "This wisdom psalm includes a thanksgiving hymn ([34:1-7](ref:PSA.34.1-7)) that celebrates the Lord’s care for and protection of godly sufferers. It also includes an invitation to wisdom ([34:8-14](ref:PSA.34.8-14)) and an exposition of wisdom concerning the Lord’s care for the needy and the suffering of the wicked ([34:15-22](ref:PSA.34.15-22)).",
+          "refs": [
+            "PSA.34.1-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 34:1-3",
+          "body": "The psalmist exhorts the *helpless* to join him in praise.",
+          "refs": [
+            "PSA.34.1-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 34:5-6",
+          "body": "The psalmist narrates his experiences of answered prayer.",
+          "refs": [
+            "PSA.34.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 34:8-14",
+          "body": "The godly encourage everyone to seek wisdom, to fear the Lord, and to place themselves under the protection of the Lord’s angel.",
+          "refs": [
+            "PSA.34.8-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 34:9-10",
+          "body": "Fear of the Lord includes reverence and respect, and it motivates a life of wisdom (see [Prov 1:7](ref:PRO.1.7); [9:10](ref:PRO.9.10)).",
+          "refs": [
+            "PSA.34.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 34:11-13",
+          "body": "Wisdom contains three components: fearing the Lord ([34:11](ref:PSA.34.11)), doing good ([34:14](ref:PSA.34.14)), and rejecting evil ([34:13](ref:PSA.34.13)).",
+          "refs": [
+            "PSA.34.11-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 34:12-16",
+          "body": "Peter quotes this passage in his instructions for peaceful living ([1 Pet 3:10-12](ref:1PE.3.10-12)).",
+          "refs": [
+            "PSA.34.12-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 34:15-16",
+          "body": "The Lord distinguishes between wise and foolish people; he shows his concern for the wise by rescuing them from trouble ([34:15](ref:PSA.34.15), [17-20](ref:PSA.34.17-20)), but he destroys the foolish ([34:16](ref:PSA.34.16), [21](ref:PSA.34.21)).",
+          "refs": [
+            "PSA.34.15-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 34:19-22",
+          "body": "The godly might suffer, but the Lord will reward them in the end. Similarly, the wicked might prosper for a time, but ultimately they will perish ([1:6](ref:PSA.1.6); [34:15-16](ref:PSA.34.15-16)).",
+          "refs": [
+            "PSA.34.19-22"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 34
+}

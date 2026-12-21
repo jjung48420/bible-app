@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "id": "concept:seventy-sets-of-seven",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "DAN.9.24-27",
+    "DAN.7.8",
+    "DAN.7.11",
+    "DAN.7.20-21",
+    "DAN.7.24-27",
+    "DAN.8.9-14",
+    "DAN.11.29-31",
+    "DAN.11.40-45",
+    "DAN.12.7",
+    "DAN.12.11",
+    "2TH.2.3-12",
+    "1JN.2.18-22",
+    "1JN.4.3",
+    "2JN.1.7",
+    "REV.13.1",
+    "REV.13.5",
+    "REV.16.13-14",
+    "REV.17.11",
+    "REV.19.20-21",
+    "REV.20.10"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:DAN.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2TH.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1JN.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1JN.4"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Seventy Sets of Seven"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Seventy Sets of Seven",
+      "summary": "The seventy sevens (or weeks) of Daniel 9:24-27 have always puzzled students of the Bible. Although difficult to assign to a precise period of history, the seventy sets of seven are significant: They demonstrate God’s sovereignty over history and emphasize his ability to bring his plans for his people to completion.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The seventy sevens (or weeks) of [Daniel 9:24-27](ref:DAN.9.24-27) have always puzzled students of the Bible. Although difficult to assign to a precise period of history, the seventy sets of seven are significant: They demonstrate God’s sovereignty over history and emphasize his ability to bring his plans for his people to completion. The number seventy (seven times ten) represents completeness. For example, the seventy years of exile for God’s people ([9:2](ref:DAN.9.2)) were enough to chastise them. The two main interpretations of the seventy sets of seven are presented here.\n\nSCENARIO A: THE REIGN OF ANTIOCHUS IV (175–163 BC).) The seventy sets of seven refer to history from Cyrus II of Persia (539 BC; see [9:25](ref:DAN.9.25); [Ezra 1:2-4](ref:EZR.1.2-4)) to Antiochus IV (175–163 BC; see [Dan 8:23-25](ref:DAN.8.23-25); [11:21-39](ref:DAN.11.21-39)). In this scenario, the “Anointed One” was the high priest Onias III, and the “ruler” ([9:26-27](ref:DAN.9.26-27)) was Antiochus IV, whose treaty with the people of Judea in 174 BC was supposed to allow them to practice their faith peacefully. In 170 BC, Antiochus attacked Jerusalem, killed many, and looted the Temple. Then in 167 BC he put an end to the sacrifices and offerings, forced the Jews to stop practicing their faith on pain of death, and desecrated the Temple with a “sacrilegious object”: He placed a statue of Zeus on the altar of burnt offering, where he sacrificed pigs and other unclean animals (cp. [11:21-35](ref:DAN.11.21-35)). Antiochus was struck with a painful disease, and he died in 163 BC—“The fate decreed for this defiler” was “finally poured out on him” ([9:27](ref:DAN.9.27); see also [8:25](ref:DAN.8.25); 1 Maccabees 1:10-24; 6:7-16; 2 Maccabees 9:1-29). In Scenario A, when Jesus spoke of the “sacrilegious object that causes desecration,” he was referring to the Jews’ experience in the time of Antiochus as a paradigm of the things that would happen in the future (see [Matt 24:15](ref:MAT.24.15); cp. [Luke 21:20](ref:LUK.21.20); [2 Thes 2:3-4](ref:2TH.2.3-4)).\n\nSCENARIO B: THE DEATH OF CHRIST (AD 30 or 33). The seventy weeks are a prophecy concerning Jesus Christ, the anointed Messiah. In this scenario, the “seventy sets of seven” began either with the decree of Cyrus (538 BC; [Ezra 1:1-4](ref:EZR.1.1-4)) or with one of the decrees of Artaxerxes (458 or 445 BC; [Ezra 7:8-26](ref:EZR.7.8-26); [Neh 2:1-10](ref:NEH.2.1-10)). The death of Christ then occurred either at the end of sixty-nine sets of seven (seven plus sixty-two, [Dan 9:25-26](ref:DAN.9.25-26)) or at the midpoint of the seventieth ([9:27](ref:DAN.9.27)). These two options have implications for how the seventy sets of seven are brought to completion. In the first option, the seventieth set of seven is seen as a future time not yet fulfilled. In the second option, the seventieth set of seven is seen as having been completed when the Romans destroyed Jerusalem and the Temple in AD 70. If the decree of Cyrus is seen as the starting point, the 490 years are symbolic. However, if the decree given to Nehemiah to rebuild the city (445 BC; [Neh 2:1](ref:NEH.2.1)) is taken as the starting point ([Dan 9:25](ref:DAN.9.25)), then there were very nearly 483 years (69 x 7 years) between that date and the death of Christ in AD 30 or 33.\n\nOption 1: The Seventieth Set of Seven Remains to Be Fulfilled in the Future. Many interpreters have argued that Christ’s death occurred at the end of the sixty-ninth set of seven, and the seventieth set of seven is yet to be fulfilled. In that case, there is now a long gap from the sixty-ninth set of seven to the seventieth. The seventieth still lies in the future and corresponds to the reign of the Antichrist during the tribulation at the end of history (see [2 Thes 2:3-12](ref:2TH.2.3-12); [1 Jn 2:18-22](ref:1JN.2.18-22); [4:3](ref:1JN.4.3); [2 Jn 1:7](ref:2JN.1.7); [Rev 13:1](ref:REV.13.1), [5](ref:REV.13.5); [16:13-14](ref:REV.16.13-14); [17:11](ref:REV.17.11); [19:20-21](ref:REV.19.20-21); [20:10](ref:REV.20.10)).\n\nOption 2: The Seventieth Set of Seven Was Completed When Rome Destroyed Jerusalem and the Temple. Other interpreters have held that the seventy weeks were fulfilled with the coming of Christ, his death and resurrection, and the destruction of Jerusalem and its Temple in AD 70. In this case, Christ began his ministry at the end of the sixty-ninth set of seven, around AD 28. He ministered for approximately three and a half years, then was killed in the middle of the seventieth seven. The remaining half-seven ended when the “ruler”—one or more of the Roman rulers—destroyed Jerusalem and its Temple in AD 70. The war and its miseries now continue between God’s people and the kingdom of this world to the very end, when Christ will return, judge the wicked, and establish his Kingdom.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "DAN.7.8"
+        },
+        {
+          "ref": "DAN.7.11"
+        },
+        {
+          "ref": "DAN.7.20-21"
+        },
+        {
+          "ref": "DAN.7.24-27"
+        },
+        {
+          "ref": "DAN.8.9-14"
+        },
+        {
+          "ref": "DAN.9.24-27"
+        },
+        {
+          "ref": "DAN.11.29-31"
+        },
+        {
+          "ref": "DAN.11.40-45"
+        },
+        {
+          "ref": "DAN.12.7"
+        },
+        {
+          "ref": "DAN.12.11"
+        },
+        {
+          "ref": "2TH.2.3-12"
+        },
+        {
+          "ref": "1JN.2.18-22"
+        }
+      ]
+    }
+  },
+  "order": 1173,
+  "book": "DAN"
+}

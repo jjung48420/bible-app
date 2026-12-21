@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "id": "chapter:ACT.16",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ACT.16"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ACT"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GAL.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GAL.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Acts 16"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Acts 16",
+      "summary": "Paul returned to churches that he and Barnabas had established on their previous journey.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Acts 16:1-3",
+          "body": "Paul returned to churches that he and Barnabas had established on their previous journey.",
+          "refs": [
+            "ACT.16.1-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 16:4-5",
+          "body": "Paul and Silas faithfully communicated the *decisions* of the Jerusalem council. The wisdom of the decision was indicated as *the churches were strengthened in their faith and grew larger every day* (cp. [2:41](ref:ACT.2.41); [4:4](ref:ACT.4.4); [5:14](ref:ACT.5.14); [6:1](ref:ACT.6.1); [9:31](ref:ACT.9.31); [21:20](ref:ACT.21.20)).",
+          "refs": [
+            "ACT.16.4-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 16:6-10",
+          "body": "God directed the missionaries’ travels: *The Holy Spirit had prevented them* from proceeding westward into the province of Asia, *the Spirit of Jesus did not allow them to go* north to *Bithynia*, and then *Paul had a vision* calling them to go northwest *over* the Aegean Sea *to Macedonia*. God’s Spirit guided his servants in Acts in a variety of ways, including divine visions (see also [9:10](ref:ACT.9.10); [10:9-16](ref:ACT.10.9-16); [22:18](ref:ACT.22.18)), direct intuition (cp. [8:29](ref:ACT.8.29), [39](ref:ACT.8.39); [10:19](ref:ACT.10.19); [20:22](ref:ACT.20.22)), counsel with other believers (cp. [15:29](ref:ACT.15.29)), guidance through prayer ([13:2](ref:ACT.13.2), [4](ref:ACT.13.4)), insight through Scripture ([28:25-27](ref:ACT.28.25-27)), and prophecy ([11:28](ref:ACT.11.28)). Guidance by the indwelling Holy Spirit helped them to accomplish their mission to be Christ’s witnesses ([1:8](ref:ACT.1.8); see also [4:8](ref:ACT.4.8), [31](ref:ACT.4.31); [11:24](ref:ACT.11.24); [13:9](ref:ACT.13.9)).",
+          "refs": [
+            "ACT.16.6-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 16:9-10",
+          "body": "*a vision:* See “Visions” Theme Note.",
+          "refs": [
+            "ACT.16.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 16:13-36",
+          "body": "Luke gives his readers cameos of three lives touched by the Good News in Philippi: a wealthy woman ([16:14-15](ref:ACT.16.14-15)), an exploited slave girl ([16:16-21](ref:ACT.16.16-21)), and a middle-class officer ([16:23-36](ref:ACT.16.23-36)).",
+          "refs": [
+            "ACT.16.13-36"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 16:14-15",
+          "body": "The first person changed by Christ in Philippi was *Lydia*, a successful businesswoman *from Thyatira* (modern Akhisar), a city of western Asia Minor famous for its woolen fabrics, weavers, and linens. Lydia responded to the message and *she and her household were baptized* (cp. [16:32-33](ref:ACT.16.32-33)).\nOne of Lydia’s first acts as a *true believer in the Lord* was to extend hospitality to the visiting missionaries. Hospitality is an important Christian virtue ([Matt 25:31-46](ref:MAT.25.31-46); [Rom 12:13](ref:ROM.12.13); [16:23](ref:ROM.16.23); [1 Tim 3:2](ref:1TI.3.2); [Titus 1:8](ref:TIT.1.8); [Heb 13:2](ref:HEB.13.2); [1 Pet 4:9](ref:1PE.4.9); [3 Jn 1:5-8](ref:3JN.1.5-8); cp. [Gen 18:1-8](ref:GEN.18.1-8); [19:1-3](ref:GEN.19.1-3); [24:23-33](ref:GEN.24.23-33)).",
+          "refs": [
+            "ACT.16.14-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 16:16-18",
+          "body": "The second portrait of a changed life in Philippi is of a *slave girl who had a spirit that enabled her to tell the future*.\nEven though the *demon within her* was stating the truth, Paul, like Jesus, did not permit it to proclaim the Christian message (cp. [Mark 1:25](ref:MRK.1.25), [34](ref:MRK.1.34); [3:11-12](ref:MRK.3.11-12); [Luke 4:35](ref:LUK.4.35), [41](ref:LUK.4.41)). The Lord had commanded that the gospel be proclaimed by his disciples, not by opponents ([Acts 1:8](ref:ACT.1.8); [9:15](ref:ACT.9.15); [26:15-18](ref:ACT.26.15-18); [Matt 28:18-20](ref:MAT.28.18-20); [Luke 24:46-49](ref:LUK.24.46-49); [John 20:21](ref:JHN.20.21); see [Acts 22:15](ref:ACT.22.15)).",
+          "refs": [
+            "ACT.16.16-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 16:19-21",
+          "body": "As in the ministry of Jesus, sometimes the Good News threatened established commercial interests (see also [19:25-27](ref:ACT.19.25-27); [Mark 5:1-20](ref:MRK.5.1-20)). The slave girl’s exploiters viciously attacked the missionaries and *dragged them before the authorities* as criminals, blamed them for fomenting a disturbance, resorted to racial bias (*these Jews*), and appealed to the Philippians’ pride (*us Romans*; the Philippians prided themselves on being Roman citizens of a Roman colony).\n*customs that are illegal:* By law, Jews were not permitted to make converts of Romans.",
+          "refs": [
+            "ACT.16.19-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 16:22-24",
+          "body": "All reasonable security measures were taken to ensure that Paul and Silas *didn’t escape* after they had been *stripped and beaten with wooden rods* (see [22:24-26](ref:ACT.22.24-26); [2 Cor 6:5](ref:2CO.6.5); [11:23-25](ref:2CO.11.23-25)). As at Christ’s tomb ([Matt 27:65](ref:MAT.27.65)), however, human effort did not prevent divine intervention.",
+          "refs": [
+            "ACT.16.22-24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 16:27-36",
+          "body": "Luke’s third portrait in Philippi is of the Philippian *jailer* who, shaken by what had happened, responded in faith when challenged to accept *the Lord Jesus* and *be saved*. He was *baptized* with *his household* and rejoiced in his newfound faith as he reached out with hospitality to the preachers.",
+          "refs": [
+            "ACT.16.27-36"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 16:29-30",
+          "body": "*Paul and Silas* had impressed *the jailer* with their cheerful faith ([16:25](ref:ACT.16.25)), their composure in crisis, and their concern for his well-being ([16:28](ref:ACT.16.28)). Whatever the jailer’s previous understanding of Paul’s message, God touched his heart, and he cried out for divine help.",
+          "refs": [
+            "ACT.16.29-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 16:31-34",
+          "body": "Paul and Silas directed the jailer to a faith in Christ that brings blessing both to him and to his family. The whole household received Christian instruction, and their response was expressed in baptism and the offering of hospitality to Paul and Silas.",
+          "refs": [
+            "ACT.16.31-34"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 16:37-39",
+          "body": "Paul and Silas were both *Roman citizens*, so the beating and imprisonment ([16:22-24](ref:ACT.16.22-24)) had been illegal. After the city officials learned of this, they were justifiably alarmed because they had committed a crime against Rome.\n*Let them come themselves to release us:* Paul made use of his rights as a Roman citizen in order to clear his name and ensure that no disrepute would attach to the Christian message or those who accepted it. Luke intended to show that Christianity should enjoy the same status as Judaism in the Roman Empire as a permitted religion—the Christian faith was compatible with the life of a Roman citizen. Accordingly, it was important to note that Paul made use of his rights as a Roman citizen (cp. [22:25-27](ref:ACT.22.25-27)) and was ready to use the privileges of citizenship to advance the cause of Christ in a hostile world.",
+          "refs": [
+            "ACT.16.37-39"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ACT",
+  "chapter": 16
+}

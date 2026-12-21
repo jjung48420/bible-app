@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "chapter:1SA.24",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1SA.24"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1SA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.31"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.11"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Samuel 24"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Samuel 24",
+      "summary": "Now swear to me... you will not kill my family: Having descendants was a way that Saul’s name would endure among the living. David had already sworn such an oath with Jonathan (20:14-17).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 24:21-22",
+          "body": "*Now swear to me... you will not kill my family:* Having descendants was a way that Saul’s name would endure among the living. David had already sworn such an *oath* with Jonathan ([20:14-17](ref:1SA.20.14-17)).",
+          "refs": [
+            "1SA.24.21-22"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1SA",
+  "chapter": 24
+}

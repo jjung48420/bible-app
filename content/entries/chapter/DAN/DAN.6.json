@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:DAN.6",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "DAN.6"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:DAN"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZR.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.41"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EST.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.93"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.119"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.11"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Daniel 6"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Daniel 6",
+      "summary": "God rescued and delivered his faithful servant Daniel (5:23; 6:20), whereas Belshazzar’s dead gods could not save him.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Daniel 2:1–6:28",
+          "body": "This section contains stories and dreams from the experiences of Daniel and his friends in Babylon. Daniel exercised his special gift of understanding the meaning of dreams and his mastery of literature and science ([1:17](ref:DAN.1.17)). Chapter 2 gives a broad schematic view of all history until the appearance of God’s kingdom ([2:44-49](ref:DAN.2.44-49)). Chapters [3–6](ref:DAN.3.1-6.28) portray the demise of Babylon and the rise of Persia. History moves toward its inexorable goal—the everlasting Kingdom of God ([2:44](ref:DAN.2.44); [4:2-3](ref:DAN.4.2-3), [34](ref:DAN.4.34); [6:26](ref:DAN.6.26)).",
+          "refs": [
+            "DAN.2.1-6.28"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Daniel 6:1-28",
+          "body": "God rescued and delivered his faithful servant Daniel ([5:23](ref:DAN.5.23); [6:20](ref:DAN.6.20)), whereas Belshazzar’s dead gods could not save him.",
+          "refs": [
+            "DAN.6.1-28"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Daniel 6:3-5",
+          "body": "*Daniel*’s integrity was unassailable and his abilities unmatched, so the envious administrators found fault with Daniel’s strongest point, his faithful worship of God. Daniel was about 80~85 years old at this time. He had led an exemplary life in Babylon.",
+          "refs": [
+            "DAN.6.3-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Daniel 6:10-11",
+          "body": "*as usual:* Daniel’s regular prayer time established him in the daily worship of God.\n*Jerusalem* was God’s chosen city ([1 Kgs 11:36](ref:1KI.11.36)). Though the Temple was gone, it was unthinkable to forget Jerusalem ([Ps 137:5-6](ref:PSA.137.5-6)). Someday, the Temple would be rebuilt ([Isa 2:2-4](ref:ISA.2.2-4); [44:28](ref:ISA.44.28)).",
+          "refs": [
+            "DAN.6.10-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Daniel 6:21-22",
+          "body": "*My God sent his angel:* The law of the Medes and Persians proved impotent. God has the power to defend his faithful servant and his own reputation.",
+          "refs": [
+            "DAN.6.21-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Daniel 6:25-27",
+          "body": "*King Darius sent this message:* As Nebuchadnezzar had done previously (cp. [3:28-29](ref:DAN.3.28-29); [4:34-37](ref:DAN.4.34-37)), the current ruler of the civilized world testified to all his subjects that *the God of Daniel* is the *living God* with real power and a kingdom that *will never be destroyed*.",
+          "refs": [
+            "DAN.6.25-27"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "DAN",
+  "chapter": 6
+}

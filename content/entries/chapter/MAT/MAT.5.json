@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "id": "chapter:MAT.5",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MAT.5"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:MAT"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.61"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1PE.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.37"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.66"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOL.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Matthew 5"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Matthew 5",
+      "summary": "This is the first of five lengthy discourses in Matthew (see also 9:35–11:1; 13:1-53; 18:1–19:2; 23:1–26:1). The theme of the Sermon on the Mount is the Messiah’s call to righteousness. Paul understood righteousness in terms of God’s saving acts and of a person’s standing before God.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Matthew 5:1-2",
+          "body": "This is the first of five lengthy discourses in Matthew (see also [9:35–11:1](ref:MAT.9.35-11.1); [13:1-53](ref:MAT.13.1-53); [18:1–19:2](ref:MAT.18.1-19.2); [23:1–26:1](ref:MAT.23.1-26)). The theme of the Sermon on the Mount is the Messiah’s call to righteousness. Paul understood righteousness in terms of God’s saving acts and of a person’s standing before God. Jesus uses the term for moral behavior that conforms to God’s will, as James does. Specifically, righteousness is doing the will of God as Jesus reveals it. This “revelation of righteousness” unifies the entire Sermon.",
+          "refs": [
+            "MAT.5.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 5:10-11",
+          "body": "Jesus’ first disciples were *persecuted* by hostile Jewish leaders who were offended by Jesus’ new and authoritative revelation (see [10:17-23](ref:MAT.10.17-23); [11:2-6](ref:MAT.11.2-6); [12:1-8](ref:MAT.12.1-8); [15:1-20](ref:MAT.15.1-20); [23:34-36](ref:MAT.23.34-36)). Since then, *doing right* by associating with Jesus and obeying his teachings has often been a source of persecution ([10:24-25](ref:MAT.10.24-25); [2 Tim 3:12](ref:2TI.3.12)).",
+          "refs": [
+            "MAT.5.10-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 5:13-16",
+          "body": "The disciples’ good deeds will have profoundly positive effects on the world around them, to the glory of God. With this comes a warning from Jesus: Do nothing that might jeopardize that positive influence.",
+          "refs": [
+            "MAT.5.13-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 5:21-47",
+          "body": "*You have heard.... But I say:* Jesus contrasts his own teaching to six misinterpretations of the law. Each antithesis provides an example of the surpassing righteousness of Jesus. Jesus reveals the will of God as it contrasts with traditions.",
+          "refs": [
+            "MAT.5.21-47"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 5:23-26",
+          "body": "Jesus gives two illustrations of reconciliation in community and society.",
+          "refs": [
+            "MAT.5.23-26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 5:27-30",
+          "body": "Jesus’ righteousness uncovers sin at a deeper level than the external; he reveals the true intent of the law.",
+          "refs": [
+            "MAT.5.27-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 5:29-30",
+          "body": "*good eye... gouge it out... stronger hand... cut it off:* These graphic images call for radical separation from sin. But even self-mutilation, radical as it would be, cannot stop a lustful mind. Jesus is calling for the surpassing righteousness that only he can bring.",
+          "refs": [
+            "MAT.5.29-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 5:31-32",
+          "body": "Jesus challenges the misapplication of the Old Testament provision for *divorce* (see [Deut 24:1-4](ref:DEU.24.1-4); cp. [Matt 19:3-9](ref:MAT.19.3-9)): Following the rules does not make divorce acceptable. Jesus allows only one legitimate reason for divorce, sexual infidelity, and forbids casual divorce (see also [1 Cor 7:10-11](ref:1CO.7.10-11)).",
+          "refs": [
+            "MAT.5.31-32"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 5:33-37",
+          "body": "Jesus here summarizes the Old Testament teaching on oaths ([Lev 19:12](ref:LEV.19.12); [Num 30:2-4](ref:NUM.30.2-4); [Deut 23:21-23](ref:DEU.23.21-23); [Ps 50:14](ref:PSA.50.14); [Zech 8:17](ref:ZEC.8.17)). The Pharisees had degrees of commitment for oaths—for example, ones that did not mention God were not as binding. Jesus shows that because God is related to all things (*heaven*,* earth*,* Jerusalem*,* my head*; see also [Matt 23:16-22](ref:MAT.23.16-22)), breaking any oath breaks God’s command (see [Exod 20:7](ref:EXO.20.7)). The point is that one must be altogether truthful. Jesus’ righteousness elevates the disciple’s everyday yes and no to the level of binding oath. Oaths become superfluous to the honest person ([Jas 5:12](ref:JAS.5.12)).",
+          "refs": [
+            "MAT.5.33-37"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 5:38-42",
+          "body": "The Old Testament permitted proportionate retribution ([Exod 21:24-25](ref:EXO.21.24-25); [Deut 19:16-21](ref:DEU.19.16-21)), which was to prevent punishments from far exceeding the severity of the offense. Jesus, however, does not permit personal retaliation at all among his followers. Jesus’ way is not to insist on justice but to find victory through suffering and the cross ([1 Pet 2:23](ref:1PE.2.23)). Some have taken this passage as a guide for all of life (including politics). Others understand it merely as the willingness to forgo one’s personal rights and to forgive as God has forgiven (see [Matt 5:48](ref:MAT.5.48); [18:23-35](ref:MAT.18.23-35)). Like the servant in [Isa 50:4-9](ref:ISA.50.4-9) and [53:7](ref:ISA.53.7) (see also [Matt 12:15-21](ref:MAT.12.15-21)), Jesus’ followers are to apply the same virtue to honor, possessions, time, or property. Righteousness does not insist on its own way.",
+          "refs": [
+            "MAT.5.38-42"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 5:43-47",
+          "body": "*hate your enemy:* Jesus is opposing not the Old Testament, but a traditional, though mistaken (cp. [Exod 23:4-5](ref:EXO.23.4-5)), interpretation of the Old Testament. The “hate” clause is not in the Old Testament (but see [Ps 139:21-22](ref:PSA.139.21-22)).",
+          "refs": [
+            "MAT.5.43-47"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "MAT",
+  "chapter": 5
+}

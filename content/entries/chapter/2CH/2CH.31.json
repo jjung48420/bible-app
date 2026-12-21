@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "chapter:2CH.31",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2CH.31"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2CH"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.36"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.24"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Chronicles 31"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Chronicles 31",
+      "summary": "Provisions for the Temple came from both the king and his subjects. Israel united in its support of the Temple, and the response was far greater than anticipated or required.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 31:3-10",
+          "body": "Provisions for the Temple came from both the king and his subjects. Israel united in its support of the Temple, and the response was far greater than anticipated or required.",
+          "refs": [
+            "2CH.31.3-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 31:14-19",
+          "body": "A great number of Levites, most from provincial towns, were eligible for service. Small groups of them came to Jerusalem on a rotation system for short terms of office (see [1 Chr 24:1-19](ref:1CH.24.1-19)). All Levites were entitled to portions of the offerings given at the Temple.",
+          "refs": [
+            "2CH.31.14-19"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2CH",
+  "chapter": 31
+}

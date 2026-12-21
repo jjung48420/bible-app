@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:MIC.4",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MIC.4"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:MIC"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.10"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Micah 4"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Micah 4",
+      "summary": "Micah’s prophecy moves from utter despair to an eruption of hope as he expresses the future exaltation of Mount Zion in Jerusalem. God’s plan to bless all nations (Gen 12:3) through Abraham’s descendants will be realized when the nations and the Lord’s people stream to the Lord’s house...",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Micah 3:1–5:15",
+          "body": "This message indicts the evil leaders who were destroying God’s people and contrasts them with a glorious vision of God’s kingdom and the reign of a righteous king. After suffering judgment and exile, a purified people of Israel would return and experience God’s blessings.",
+          "refs": [
+            "MIC.3.1-5.15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Micah 4:1-5",
+          "body": "Micah’s prophecy moves from utter despair to an eruption of hope as he expresses the future exaltation of Mount Zion in Jerusalem. God’s plan to bless all nations ([Gen 12:3](ref:GEN.12.3)) through Abraham’s descendants will be realized when the nations and the Lord’s people *stream* to *the* Lord*’s house... to worship*. There (1) they will learn to follow God’s law and teachings; (2) the law and teachings will flow out among the nations as they are carried forth from God’s house; (3) peace and well-being will grow among the nations as they turn their energies to peaceful purposes and abandon war; and (4) the people will live without fear, having security, prosperity, and blessing ([Mic 4:4](ref:MIC.4.4)). The idols of the nations fail them, but Israel’s faithful God accomplishes all this; the prosperity he brings lasts for endless ages ([4:5](ref:MIC.4.5)).",
+          "refs": [
+            "MIC.4.1-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Micah 4:1-2",
+          "body": "*In the last days:* God promised to act in history to establish his kingdom.\nThe *mountain of the* Lord*’s house* was Mount Zion in Jerusalem, where Solomon’s Temple was built (see [2 Sam 24:18-25](ref:2SA.24.18-25)). It recalls Mount Sinai, the mountain of God ([Exod 3:1](ref:EXO.3.1); [Num 10:33](ref:NUM.10.33)), where God appeared. The mountain of the Lord has significance as the place where God makes his identity known and his fellowship available.\n*teach us his ways... his paths:* The wisdom of God’s laws and the knowledge of his ways will give the nations life ([Deut 4:6](ref:DEU.4.6); [32:47](ref:DEU.32.47)).",
+          "refs": [
+            "MIC.4.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Micah 4:6-7",
+          "body": "Usually the remnants of destroyed cities in the ancient Near East were lost or assimilated. When Israel’s *remnant* was rescued, it would be the foundation of the Lord’s new people ([Deut 4:26-31](ref:DEU.4.26-31); [30:1-5](ref:DEU.30.1-5); [2 Kgs 19:31](ref:2KI.19.31); [Isa 10:21](ref:ISA.10.21); [Jer 29:10-14](ref:JER.29.10-14); see [Ezra 9:8](ref:EZR.9.8); [Neh 1:2](ref:NEH.1.2)).",
+          "refs": [
+            "MIC.4.6-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Micah 4:11-13",
+          "body": "*gathered against you:* While closely tied to the historical assault of Babylon against Jerusalem in 588–586 BC, this oracle also bears on a future in which the idealized and restored *Jerusalem* of [4:1-5](ref:MIC.4.1-5) will be attacked (cp. [Rev 20:7-9](ref:REV.20.7-9)).",
+          "refs": [
+            "MIC.4.11-13"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "MIC",
+  "chapter": 4
+}

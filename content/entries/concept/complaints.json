@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "id": "concept:complaints",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOB.3.1-26",
+    "GEN.4.13-14",
+    "EXO.16.2-18",
+    "NUM.14.27-37",
+    "1KI.19.3-18",
+    "JOB.6.1-7.21",
+    "PSA.38.1-22",
+    "PSA.39.1-13",
+    "PSA.44.1-26",
+    "PSA.73.1-28",
+    "JER.20.14-18",
+    "JON.4.1-11",
+    "MAT.27.46",
+    "JHN.6.41-59",
+    "1CO.10.1-10",
+    "EPH.5.20",
+    "PHP.2.14-15",
+    "JAS.5.9-11"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:JOB.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.38"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.39"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Complaints"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Complaints",
+      "summary": "The Bible generally depicts complaining as wrong. For example, God judged the Israelites for grumbling about their hardships in the wilderness (Num 14:27-37). Job complained mightily and earned God’s rebuke for it, yet God ultimately confirmed Job’s righteousness and rejected those who tried to stop him from complaining (Job 42:7-8).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The Bible generally depicts complaining as wrong. For example, God judged the Israelites for grumbling about their hardships in the wilderness ([Num 14:27-37](ref:NUM.14.27-37)). Job complained mightily and earned God’s rebuke for it, yet God ultimately confirmed Job’s righteousness and rejected those who tried to stop him from complaining ([Job 42:7-8](ref:JOB.42.7-8)).\n\nJob’s fundamental complaint was that God did not give him a fair hearing to demonstrate his innocence. Job’s friends attacked him for trying to vindicate himself, but God upheld Job’s innocence. In a gracious but firm act of self-revelation, God rebuked Job for his overreaching self-defense and implied criticism of God’s fairness. God shifted Job’s focus away from his troubles and toward God himself ([Job 38–41](ref:JOB.38.1-41.34)).\n\nScripture admonishes us to rejoice and give thanks in all situations ([Eph 5:20](ref:EPH.5.20); [Phil 4:4](ref:PHP.4.4); [1 Thes 5:16-18](ref:1TH.5.16-18)). It also calls us to endure through suffering and to persist in prayer ([Jas 5:10-18](ref:JAS.5.10-18)). If we do want to complain in prayer, we should follow the pattern of the psalms, which lead us past ourselves and back to God (see, e.g., [Ps 13](ref:PSA.13.1-6)). Job’s positive example ([Jas 5:11](ref:JAS.5.11)) is not so much in how he responded to his troubles or to his comforters but in how he responded to God ([Job 40:3-5](ref:JOB.40.3-5); [42:1-6](ref:JOB.42.1-6)). In the midst of difficult and confusing situations that may precipitate a desire to complain, we can still acknowledge the sovereignty and goodness of God.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.4.13-14"
+        },
+        {
+          "ref": "EXO.16.2-18"
+        },
+        {
+          "ref": "NUM.14.27-37"
+        },
+        {
+          "ref": "1KI.19.3-18"
+        },
+        {
+          "ref": "JOB.3.1-26"
+        },
+        {
+          "ref": "JOB.6.1-7.21"
+        },
+        {
+          "ref": "PSA.38.1-22"
+        },
+        {
+          "ref": "PSA.39.1-13"
+        },
+        {
+          "ref": "PSA.44.1-26"
+        },
+        {
+          "ref": "PSA.73.1-28"
+        },
+        {
+          "ref": "JER.20.14-18"
+        },
+        {
+          "ref": "JON.4.1-11"
+        }
+      ]
+    }
+  },
+  "order": 1100,
+  "book": "JOB"
+}

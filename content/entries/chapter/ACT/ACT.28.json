@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "chapter:ACT.28",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ACT.28"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ACT"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2TI.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Acts 28"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Acts 28",
+      "summary": "The locals of Malta understood justice as a personified power or deity carrying out judgment on a criminal. When nothing bad happened to Paul, the natives understood him as having power over snakes and concluded that he himself was a god (cp.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Acts 27:1–28:16",
+          "body": "The vivid nautical language used throughout the account of Paul’s journey to Rome yields one of the best available accounts of an ancient sea voyage.\nThis is the last “we” section in Acts (see also [16:10-17](ref:ACT.16.10-17); [20:5-15](ref:ACT.20.5-15); [21:1-18](ref:ACT.21.1-18)). During the two years of Paul’s imprisonment, Luke had probably done much of the research for his Gospel throughout Judea and Galilee. Here, as a member of Paul’s sailing party, he was an eyewitness participant in the danger at sea.",
+          "refs": [
+            "ACT.27.1-28.16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 28:3-6",
+          "body": "The locals of Malta understood *justice* as a personified power or deity carrying out judgment on a criminal. When nothing bad happened to Paul, the natives understood him as having power over snakes and concluded that he himself was a god (cp. [14:11-12](ref:ACT.14.11-12)). In fact, Paul’s survival demonstrated God’s protection (cp. [Mark 16:17-18](ref:MRK.16.17-18)).",
+          "refs": [
+            "ACT.28.3-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 28:8-9",
+          "body": "Cp. [Luke 4:38-40](ref:LUK.4.38-40).",
+          "refs": [
+            "ACT.28.8-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 28:11-16",
+          "body": "Luke, himself present on this journey (see study note on 27:1–28:16), recorded Paul’s itinerary from Malta to *Rome* with great geographical detail.",
+          "refs": [
+            "ACT.28.11-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 28:13-14",
+          "body": "They sailed across the Straits of Messina to *Rhegium* on the southern tip of Italy. This port was a stopping place for ships traveling from the west coast of Italy to the eastern Mediterranean.\n*Puteoli* (modern Pozzuoli) was a major port of entry for large grain ships bringing supplies from the east to Rome. Paul spent *a week* here with some local *believers* before moving on *to Rome*.",
+          "refs": [
+            "ACT.28.13-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 28:17-20",
+          "body": "Conscious that the Good News was to be presented to the Jews first ([13:46](ref:ACT.13.46); [Rom 1:16](ref:ROM.1.16)) and concerned that the false charges against him might already have reached Rome, Paul summoned *the local Jewish leaders* and gave an account of his life and work. He insisted that he was guilty of no criminal offense, but strong *Jewish* opposition had made it necessary for him *to appeal* to the emperor. Paul had nothing against his *own people*; rather, he wanted to explain his great conviction that *the Messiah* they had been expecting had *already come* in the person of Jesus of Nazareth.",
+          "refs": [
+            "ACT.28.17-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 28:21-22",
+          "body": "The Jewish leaders assured Paul that they had received no *reports against* him, and they wanted *to hear* his explanation of *this movement*.",
+          "refs": [
+            "ACT.28.21-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 28:25-28",
+          "body": "Paul parted with scriptural words of warning that are often used in the New Testament to explain the Jewish rejection of the gospel (cp. [Matt 13:14-15](ref:MAT.13.14-15); [Mark 4:12](ref:MRK.4.12); [Luke 8:10](ref:LUK.8.10); [John 12:38-40](ref:JHN.12.38-40); see [Rom 11:1-12](ref:ROM.11.1-12), [25-32](ref:ROM.11.25-32)).",
+          "refs": [
+            "ACT.28.25-28"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ACT",
+  "chapter": 28
+}

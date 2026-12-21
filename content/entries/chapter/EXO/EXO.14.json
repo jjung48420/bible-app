@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:EXO.14",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EXO.14"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EXO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.42"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.12"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Exodus 14"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Exodus 14",
+      "summary": "Because there was no real repentance on the part of Pharaoh and his officials, once the immediate terror of their experience had worn off, their self-interest reasserted itself and they determined to recapture their slave labor.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Exodus 13:17–14:4",
+          "body": "The Lord’s redemptive power was demonstrated as he brought Israel into a place where they were completely helpless and had to either rely on him for rescue or die. Although at the time it must have seemed completely foolish, Israel would thank God for the rest of its history for maneuvering them into such a spot (see [Ps 106:7-12](ref:PSA.106.7-12); cp. [Isa 12:2-6](ref:ISA.12.2-6)).",
+          "refs": [
+            "EXO.13.17-14.4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 14:5-14",
+          "body": "Because there was no real repentance on the part of *Pharaoh and his officials*, once the immediate terror of their experience had worn off, their self-interest reasserted itself and they determined to recapture their slave labor.",
+          "refs": [
+            "EXO.14.5-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 14:6-7",
+          "body": "*chariot:* At this point in history, the Egyptian light chariot was the ultimate weapon. Pulled by three horses, it was swift and highly maneuverable. Sometimes it was manned by only one person, but some ancient illustrations show a driver with a warrior. The reference to a *commander* may indicate such two-man teams. The greatest military power in the world of that day was being marshaled against the Hebrews.",
+          "refs": [
+            "EXO.14.6-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 14:10-12",
+          "body": "This complaint is the first occurrence of what was to become a sad refrain over the next forty years. Instead of believing that the God who had demonstrated his power so overwhelmingly could now save them, the Israelites turned on their rescuer. The cry of the unsurrendered heart is always, “Give me the security of slavery rather than the risk of faith.”",
+          "refs": [
+            "EXO.14.10-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 14:13-14",
+          "body": "One person, at least, had learned the lesson of the plagues and applied it to this crisis of faith. *Moses* did not know what God would do, but in one of the great statements of faith in the Bible, Moses declared his confidence in God. It was not *the* Lord who would fail, but the *Egyptians*.",
+          "refs": [
+            "EXO.14.13-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 14:15-31",
+          "body": "The escape through the Red Sea was the climactic moment of rescue.",
+          "refs": [
+            "EXO.14.15-31"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 14:19-25",
+          "body": "Whereas the Hebrews had been in a panic the night before, now the highly disciplined Egyptian army was thrown into disarray. They knew they were dealing with something far beyond their ability to comprehend or control.",
+          "refs": [
+            "EXO.14.19-25"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EXO",
+  "chapter": 14
+}

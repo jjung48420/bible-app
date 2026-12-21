@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "id": "concept:new-order",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ISA.65.17-25",
+    "ISA.11.1",
+    "ISA.24.14-16",
+    "ISA.25.7-8",
+    "ISA.26.19",
+    "ISA.30.26",
+    "ISA.43.18-19",
+    "ISA.60.18-19",
+    "ISA.62.2",
+    "JER.23.7-8",
+    "JER.31.10-14",
+    "2CO.3.6-11",
+    "2CO.5.17",
+    "HEB.12.18-24",
+    "REV.21.1-22.21"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:ISA.65"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.30"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.43"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.60"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.62"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The New Order"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The New Order",
+      "summary": "Isaiah differentiates the old order, the present world of human powers and pressures, from the new order, a new creation where justice and harmony triumph.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Isaiah differentiates the old order, the present world of human powers and pressures, from the new order, a new creation where justice and harmony triumph.\n\nThe old order evokes memories of weeping ([65:19](ref:ISA.65.19)), death ([65:20](ref:ISA.65.20)), oppression and violence ([65:21-22](ref:ISA.65.21-22)), and the absence of God ([65:24](ref:ISA.65.24)). It is characterized by human power and pride.\n\nIsaiah’s vision of the new order centers on the Lord as the Great King in his holiness and glory (see [6:1-5](ref:ISA.6.1-5)). God’s people experience aspects of the new order in this life, such as God’s comfort ([40:1](ref:ISA.40.1)), salvation ([45:22](ref:ISA.45.22)), joy ([24:14-15](ref:ISA.24.14-15)), righteousness ([24:16](ref:ISA.24.16)), peace ([26:3](ref:ISA.26.3)), divine blessing, and protection. Other dimensions lie beyond our experience: the end of death ([25:7-8](ref:ISA.25.7-8)); the resurrection ([26:19](ref:ISA.26.19)); the cessation of enmity, corruption, and evil ([60:18](ref:ISA.60.18); [65:25](ref:ISA.65.25)); the full enjoyment of God’s presence ([60:19](ref:ISA.60.19)); and God’s uncontested rule in his eternal kingdom (see [Rev 21–22](ref:REV.21.1-22.21)). These are things that those who trust in God look forward to in the coming age.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "ISA.11.1"
+        },
+        {
+          "ref": "ISA.24.14-16"
+        },
+        {
+          "ref": "ISA.25.7-8"
+        },
+        {
+          "ref": "ISA.26.19"
+        },
+        {
+          "ref": "ISA.30.26"
+        },
+        {
+          "ref": "ISA.43.18-19"
+        },
+        {
+          "ref": "ISA.60.18-19"
+        },
+        {
+          "ref": "ISA.62.2"
+        },
+        {
+          "ref": "ISA.65.17-25"
+        },
+        {
+          "ref": "JER.23.7-8"
+        },
+        {
+          "ref": "JER.31.10-14"
+        },
+        {
+          "ref": "2CO.3.6-11"
+        }
+      ]
+    }
+  },
+  "order": 1149,
+  "book": "ISA"
+}

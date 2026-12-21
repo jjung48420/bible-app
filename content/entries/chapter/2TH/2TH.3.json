@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "chapter:2TH.3",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2TH.3"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2TH"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1TH.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1TH.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1TH.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GAL.6"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Thessalonians 3"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Thessalonians 3",
+      "summary": "Before taking up the final topic of the letter (3:6-15), Paul requests prayer (3:1-2) and assures the Thessalonians of God’s providence in troubles (3:3-5).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Thessalonians 3:1-5",
+          "body": "Before taking up the final topic of the letter ([3:6-15](ref:2TH.3.6-15)), Paul requests prayer ([3:1-2](ref:2TH.3.1-2)) and assures the Thessalonians of God’s providence in troubles ([3:3-5](ref:2TH.3.3-5)).",
+          "refs": [
+            "2TH.3.1-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Thessalonians 3:6-15",
+          "body": "In his previous letter, Paul had addressed the problem of lazy members of the church who refused to work ([1 Thes 4:11-12](ref:1TH.4.11-12); [5:14](ref:1TH.5.14)). Some had ignored his message and example, so he gives additional instruction for dealing with these members.",
+          "refs": [
+            "2TH.3.6-15"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2TH",
+  "chapter": 3
+}

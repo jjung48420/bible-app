@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "chapter:2SA.14",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2SA.14"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2SA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.29"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.45"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.27"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.15"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Samuel 14"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Samuel 14",
+      "summary": "The woman with a reputation for great wisdom was summoned to carry out a delicate mission in the royal court (cp. 20:16).",
+      "sections": []
+    }
+  },
+  "book": "2SA",
+  "chapter": 14
+}

@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "id": "concept:ark-of-the-covenant",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1SA.4.1-7.2",
+    "EXO.25.10-22",
+    "EXO.40.20-21",
+    "LEV.16.2",
+    "NUM.10.33-36",
+    "DEU.31.25-26",
+    "JOS.3.4-6",
+    "JOS.6.6-13",
+    "JDG.20.26-28",
+    "1SA.4.3-11",
+    "1SA.5.1-7.2",
+    "2SA.6.1-17",
+    "JER.3.16-18"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:1SA.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.40"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.31"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.20"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Ark of the Covenant"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Ark of the Covenant",
+      "summary": "The Ark of the Covenant was a wooden chest overlaid with gold, and it was placed within the Most Holy Place in the sanctuary. The Ark reminded Israel of God’s covenant with them; its contents included the tablets of the covenant (the Ten Commandments).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The Ark of the Covenant was a wooden chest overlaid with gold, and it was placed within the Most Holy Place in the sanctuary. The Ark reminded Israel of God’s covenant with them; its contents included the tablets of the covenant (the Ten Commandments). On the Day of Atonement, the high priest would sprinkle blood on the Ark’s cover in order to purify the people ([Lev 16:2-17](ref:LEV.16.2-17)).\n\nDuring Israel’s wilderness wanderings, the glory of God would appear over the Ark, and God would meet with his people there (see [Exod 25:22](ref:EXO.25.22)). Throughout Israel’s history, the Ark served as a sign of God’s presence. It was carried before the people as they traveled ([Num 10:33-36](ref:NUM.10.33-36)), and when it was brought to the Jordan River, the water stopped up so the Israelites could pass through on dry ground ([Josh 3:4-6](ref:JOS.3.4-6)). The Ark was carried around Jericho before that city was invaded and was present during the siege of the Ammonite city of Rabbah during David’s time ([2 Sam 11:1-11](ref:2SA.11.1-11)).\n\nThe Philistines equated the Ark with Israel’s God ([1 Sam 4:6-8](ref:1SA.4.6-8)). This is understandable because the Philistines brought images of their own gods into battle ([2 Sam 5:21](ref:2SA.5.21)). The Israelites were not to use images of the divine, so they viewed the Ark as the Lord’s footstool and temporary residence rather than his image (see [1 Chr 28:2](ref:1CH.28.2)). However, the Israelites developed an idolatrous, pagan point of view. They treated the sacred symbol as a fetish and tried to manipulate God’s presence for their own benefit. They reasoned, “If the Ark is with us, then God’s presence and favor in battle will also be with us” (see [1 Sam 4:3](ref:1SA.4.3)). As their defeat that day showed ([4:1-11](ref:1SA.4.1-11)), God cannot be manipulated—he is the ruler of his people, and he must be obeyed and trusted (cp. [Josh 5:13-15](ref:JOS.5.13-15)).\n\nEventually, King David moved the Ark to Jerusalem ([2 Sam 6:1-17](ref:2SA.6.1-17)). When Solomon built the Temple, the Ark was placed in the Most Holy Place, and it continued to play a central role in Israelite worship ([1 Kgs 8:1-11](ref:1KI.8.1-11)). After the early monarchical period, the Ark is not mentioned again. Presumably, it was destroyed by the Babylonians along with the Temple in 586 BC, though an apocryphal tradition claimed that the prophet Jeremiah had hidden the Ark at the time of the Exile (2 Macc 2:4-8). Regardless, the arrival of God’s presence through Jesus Christ and the all-sufficient nature of his sacrifice rendered the Ark unnecessary (see [Heb 9:1–10:18](ref:HEB.9.1-10.18)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "EXO.25.10-22"
+        },
+        {
+          "ref": "EXO.40.20-21"
+        },
+        {
+          "ref": "LEV.16.2"
+        },
+        {
+          "ref": "NUM.10.33-36"
+        },
+        {
+          "ref": "DEU.31.25-26"
+        },
+        {
+          "ref": "JOS.3.4-6"
+        },
+        {
+          "ref": "JOS.6.6-13"
+        },
+        {
+          "ref": "JDG.20.26-28"
+        },
+        {
+          "ref": "1SA.4.3-11"
+        },
+        {
+          "ref": "1SA.5.1-7.2"
+        },
+        {
+          "ref": "2SA.6.1-17"
+        },
+        {
+          "ref": "JER.3.16-18"
+        }
+      ]
+    }
+  },
+  "order": 1057,
+  "book": "1SA"
+}

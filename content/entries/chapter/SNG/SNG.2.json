@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:SNG.2",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "SNG.2"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:SNG"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JON.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.13"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Song of Solomon 2"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Song of Solomon 2",
+      "summary": "In this short poem, the man and the woman exchange compliments. Using metaphors of flowers and trees, they describe the nature of their loving relationship, emphasizing his role as protector and provider. The poem ends (2:6) with the man and the woman in an intimate embrace.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Song of Solomon 1:15–2:7",
+          "body": "The couple exchange adoring descriptions of each other that honor her incomparable beauty and praise his stalwart protection and provision for her.",
+          "refs": [
+            "SNG.1.15-2.7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Song of Solomon 2:1-7",
+          "body": "In this short poem, the man and the woman exchange compliments. Using metaphors of flowers and trees, they describe the nature of their loving relationship, emphasizing his role as protector and provider.\nThe poem ends ([2:6](ref:SNG.2.6)) with the man and the woman in an intimate embrace.",
+          "refs": [
+            "SNG.2.1-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Song of Solomon 2:1-2",
+          "body": "*the lily of the valley:the lily of the valleys:* The Hebrew shows the woman’s modesty and humility, as she claims to be but one flower among many in Sharon and in the expansive valleys of Israel.\nThe man affirms her comparison to a lily, but says that her beauty is far from common; she is *a lily among thistles*.\n*my darling* (literally my companion): They are in love, and they are also friends.",
+          "refs": [
+            "SNG.2.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Song of Solomon 2:5-6",
+          "body": "The woman’s love is intense, his love overwhelming.\nIf the Song is an anthology, the couple can be seen as married, and lovemaking is seen as so physically exhausting that she grows faint and calls for the sustenance of *raisin cakes* and *apples.* These foods were considered aphrodisiacs in the ancient Near East.\n*Strengthen me:* She now depends on him to revive her with the fruit of the earlier image—he is the apple tree, so he can provide apples for her renewed strength.\n*His left arm is under my head:* He tenderly supports her with his embrace as they lie together (see also [8:3](ref:SNG.8.3)).",
+          "refs": [
+            "SNG.2.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Song of Solomon 2:8-17",
+          "body": "In this poem, the woman anticipates the arrival of her lover. She describes the passing of winter and the coming of spring, a time of floral fragrance and new beginnings. She and her lover are in their country garden, a place of intimacy, though even here there is a hint of threat ([2:15](ref:SNG.2.15)).",
+          "refs": [
+            "SNG.2.8-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Song of Solomon 2:8-10",
+          "body": "The man ardently desires to be in the woman’s presence. He finally arrives at his lover’s home and takes her into the romantic countryside during the new, budding spring.\nThe woman compares the man to a *gazelle*, a fast, sleek animal that easily overcomes obstacles to reach its destination.",
+          "refs": [
+            "SNG.2.8-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Song of Solomon 2:10-13",
+          "body": "In the Middle East, winter is the rainy season of clouds, gloom, and cold. When *winter is past, and the rains are over and gone,* the stimulating and invigorating sights, sounds, and smells of spring energize romantic feelings.",
+          "refs": [
+            "SNG.2.10-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Song of Solomon 2:16–3:5",
+          "body": "In the dramatic view, the woman has already been separated from her lover and is horrified by the notion that she will not see him soon. One night, her worries drive her from bed to search frantically for him; she finds him and takes him to see her mother.",
+          "refs": [
+            "SNG.2.16-3.5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Song of Solomon 2:16-17",
+          "body": "*He browses... like a gazelle:* The woman has so identified her lover with the strength and speed of a gazelle that she portrays his delay as grazing in the country.\nAlternatively, the lover, in the guise of a gazelle, grazes *among the lilies* that possibly represent the woman, suggesting the intimate association of the couple. The woman is often likened to a garden (see also [4:12](ref:SNG.4.12), [15-16](ref:SNG.4.15-16); [5:1](ref:SNG.5.1); [6:2](ref:SNG.6.2)).\n*return to me:* Her longing to see him in the evening is intensifying by the hour.",
+          "refs": [
+            "SNG.2.16-17"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "SNG",
+  "chapter": 2
+}

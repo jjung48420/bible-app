@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "id": "concept:beauty-in-nature",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "SNG.7.10-13",
+    "GEN.2.1-9",
+    "PSA.8.3-8",
+    "PSA.19.1-6",
+    "PSA.96.5-6",
+    "SNG.2.8-17",
+    "SNG.4.12-5.1",
+    "SNG.6.2-3",
+    "SNG.6.11-12",
+    "MAT.6.26-30"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:SNG.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.96"
+    },
+    {
+      "type": "related",
+      "target": "chapter:SNG.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:SNG.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:SNG.6"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Beauty in Nature"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Beauty in Nature",
+      "summary": "At the end of God’s work of Creation, God declared that everything he had made was “very good” (Gen 1:31). , Ps 8:3-4; Ps 104:1-35).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "At the end of God’s work of Creation, God declared that everything he had made was “very good” ([Gen 1:31](ref:GEN.1.31)). The beauty and wonder of God’s creation is often reflected on in Scripture, particularly in the psalms (see, e.g., [Ps 8:3-4](ref:PSA.8.3-4); [Ps 104:1-35](ref:PSA.104.1-35)).\n\nNature—and imagery from nature—also features prominently in the Song of Songs. The man and woman in the Song often express sexual intimacy in the countryside ([2:8-17](ref:SNG.2.8-17); [4:12–5:1](ref:SNG.4.12-5.1); [6:2-3](ref:SNG.6.2-3), [11-12](ref:SNG.6.11-12)), a place of pleasant fragrances and secluded meeting places. The garden, vineyard, and orchard create intimate and pleasant settings and evoke a romantic mood. The mystique of nature provides them with the environment in which their love is the most rustic, and at the same time the most exotic and exhilarating. Additionally, the couple uses extensive metaphors from nature to describe each other’s physical attributes and their arousing effects. Their portrayal of each other leads them to use illustrations from God’\n\nNature points people to the Creator, as it contains evidence of his power, goodness, justice, and love (see [Ps 19:1-4](ref:PSA.19.1-4); [Rom 1:18-20](ref:ROM.1.18-20)). God’s penchant for redemption, restoration, and new creation is also evidenced in many ways through the beauty of nature—for instance, in the changing of seasons, the growth of plants, and the birth of children.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.2.1-9"
+        },
+        {
+          "ref": "PSA.8.3-8"
+        },
+        {
+          "ref": "PSA.19.1-6"
+        },
+        {
+          "ref": "PSA.96.5-6"
+        },
+        {
+          "ref": "SNG.2.8-17"
+        },
+        {
+          "ref": "SNG.4.12-5.1"
+        },
+        {
+          "ref": "SNG.6.2-3"
+        },
+        {
+          "ref": "SNG.6.11-12"
+        },
+        {
+          "ref": "SNG.7.10-13"
+        },
+        {
+          "ref": "MAT.6.26-30"
+        }
+      ]
+    }
+  },
+  "order": 1138,
+  "book": "SNG"
+}

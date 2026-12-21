@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "chapter:DEU.23",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "DEU.23"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:DEU"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.56"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.20"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Deuteronomy 23"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Deuteronomy 23",
+      "summary": "The word translated interest is related to a noun meaning “bite.” Charging interest was to “put the bite” on the debtor. See also Exod 22:25; Lev 25:36-37; Neh 5:1-13; Ps 15:5.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Deuteronomy 23:19-20",
+          "body": "The word translated *interest* is related to a noun meaning “bite.” Charging interest was to “put the bite” on the debtor. See also [Exod 22:25](ref:EXO.22.25); [Lev 25:36-37](ref:LEV.25.36-37); [Neh 5:1-13](ref:NEH.5.1-13); [Ps 15:5](ref:PSA.15.5).",
+          "refs": [
+            "DEU.23.19-20"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "DEU",
+  "chapter": 23
+}

@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:1SA.11",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1SA.11"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1SA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.12"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Samuel 11"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Samuel 11",
+      "summary": "Saul’s kingship was confirmed through a military victory, the very reason the people wanted a king (8:20).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "1 Samuel 9:1–11:15",
+          "body": "Saul’s rise to power involved a threefold sequence: (1) his secret anointing by Samuel ([9:1–10:16](ref:1SA.9.1-10.16)), (2) his selection by lot ([10:17-27](ref:1SA.10.17-27)), and (3) his victory over the Ammonites ([11:1-15](ref:1SA.11.1-15)). See also study note on 13:1–16:13.",
+          "refs": [
+            "1SA.9.1-11.15"
+          ]
+        },
+        {
+          "kind": "context",
+          "heading": "1 Samuel 10:26–11:13",
+          "body": "Saul proved his capacity for leadership by tolerating opposition and rescuing the town of Jabesh-gilead.",
+          "refs": [
+            "1SA.10.26-11.13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 11:1-15",
+          "body": "Saul’s kingship was confirmed through a military victory, the very reason the people wanted a king ([8:20](ref:1SA.8.20)).",
+          "refs": [
+            "1SA.11.1-15"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1SA",
+  "chapter": 11
+}

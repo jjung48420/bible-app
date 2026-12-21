@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "chapter:PRO.3",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PRO.3"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PRO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ECC.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HEB.12"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Proverbs 3"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Proverbs 3",
+      "summary": "The Lord blesses those who trust him and seek his will. His correction benefits those who follow him.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Proverbs 3:1-12",
+          "body": "The Lord blesses those who trust him and seek his will. His correction benefits those who follow him.",
+          "refs": [
+            "PRO.3.1-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 3:5-6",
+          "body": "On the path of wisdom, God himself guides us by the wisdom embodied in his word.",
+          "refs": [
+            "PRO.3.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 3:9-10",
+          "body": "God receives *honor* and blesses his people when they recognize him as the source of all they have and when they give him the *best part of everything* they *produce* ([Gen 4:3-5](ref:GEN.4.3-5); [18:6](ref:GEN.18.6); [Num 18:12](ref:NUM.18.12), [29](ref:NUM.18.29)).",
+          "refs": [
+            "PRO.3.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 3:11-12",
+          "body": "*The* Lord*’s discipline* can take the form of hardships, disappointments, and frustrations (see [Heb 12:4-6](ref:HEB.12.4-6)). Like a good *father*, God’s purpose is to make us wise, good, and happy.",
+          "refs": [
+            "PRO.3.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 3:14-15",
+          "body": "*Wisdom* is worth more than *precious* metals and jewels. It leads to relationship with God, the ultimate joy-giver (see [2:1-8](ref:PRO.2.1-8)).",
+          "refs": [
+            "PRO.3.14-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 3:19-20",
+          "body": "God’s *wisdom* created harmony in the universe. Having wisdom means living in conformity with principles embedded in creation.",
+          "refs": [
+            "PRO.3.19-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 3:21-26",
+          "body": "This passage enumerates the benefits of *common sense* and *discernment*, which are fruits of wisdom.",
+          "refs": [
+            "PRO.3.21-26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 3:27-28",
+          "body": "A wise person is a kind and helpful *neighbor*. Proverbs strongly emphasizes helping the financially needy ([11:24](ref:PRO.11.24); [28:27](ref:PRO.28.27); [29:7](ref:PRO.29.7), [14](ref:PRO.29.14)).",
+          "refs": [
+            "PRO.3.27-28"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 3:31-32",
+          "body": "The *violent* will ultimately be punished for their ways ([1:18-32](ref:PRO.1.18-32)), even if they seem to have an enviable position in the world ([11:16](ref:PRO.11.16)). The wise will not *envy* them, because they are *detestable to the* Lord. God’s *friendship* is of far greater benefit than anything the violent achieve.",
+          "refs": [
+            "PRO.3.31-32"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PRO",
+  "chapter": 3
+}

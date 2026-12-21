@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "id": "chapter:JHN.1",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JHN.1"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JHN"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.33"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, John 1"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "John 1",
+      "summary": "The beginning of this prologue (1:1-5) might be a poem or hymn sung by the earliest Christians. The prologue’s themes—the coming of the light into the world, the rejection of the light, and its gift of new life to believers—prepares readers for the story that follows.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "John 1:1-18",
+          "body": "The beginning of this prologue ([1:1-5](ref:JHN.1.1-5)) might be a poem or hymn sung by the earliest Christians. The prologue’s themes—the coming of the light into the world, the rejection of the light, and its gift of new life to believers—prepares readers for the story that follows.",
+          "refs": [
+            "JHN.1.1-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 1:4-5",
+          "body": "God created *light* and dispelled the *darkness* ([Gen 1:2-5](ref:GEN.1.2-5)). The darkness resists God ([John 3:19-21](ref:JHN.3.19-21); [12:35](ref:JHN.12.35); [Matt 6:23](ref:MAT.6.23); [Acts 26:17-18](ref:ACT.26.17-18); [Eph 4:17-19](ref:EPH.4.17-19); [5:7-14](ref:EPH.5.7-14); [2 Pet 1:19](ref:2PE.1.19); [1 Jn 1:5-7](ref:1JN.1.5-7); [2:9-11](ref:1JN.2.9-11)).",
+          "refs": [
+            "JHN.1.4-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 1:6-9",
+          "body": "*God sent a man, John the Baptist,* to herald Jesus’ coming and to prepare God’s people to receive Jesus as God’s Son and Messiah (see [1:19-37](ref:JHN.1.19-37); [Luke 1:5-25](ref:LUK.1.5-25), [57-80](ref:LUK.1.57-80); [3:1-22](ref:LUK.3.1-22); see also [Isa 40:3](ref:ISA.40.3); [Mal 4:5-6](ref:MAL.4.5-6)).",
+          "refs": [
+            "JHN.1.6-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 1:19-28",
+          "body": "Jesus reveals himself to the world through his miraculous signs and sermons. Audiences were divided: Some wanted to believe in him; others opposed him. This division intensifies as the book unfolds. Jesus ended his public ministry with a final appeal for people to believe in him ([12:44-50](ref:JHN.12.44-50)).",
+          "refs": [
+            "JHN.1.19-28"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 1:19-51",
+          "body": "John’s Gospel gives limited attention to John the Baptist compared to the synoptic Gospels ([Matt 3:1-6](ref:MAT.3.1-6); [Mark 1:2-6](ref:MRK.1.2-6); [Luke 1:1-24](ref:LUK.1.1-24), [57-80](ref:LUK.1.57-80); [3:1-13](ref:LUK.3.1-13)). Yet the apostle John wants us to see that John the Baptist correctly identified and exalted Jesus. John the Baptist’s disciples leave him and follow Jesus; Jesus took over the ministry John began, increasing as John decreased ([John 3:30](ref:JHN.3.30)).",
+          "refs": [
+            "JHN.1.19-51"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 1:22-23",
+          "body": "*Then who are you?* John the Baptist simply wanted to be known as *a voice shouting in the wilderness* (see [Isa 40:3](ref:ISA.40.3)).",
+          "refs": [
+            "JHN.1.22-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 1:25-26",
+          "body": "Jewish baptisms were ritual washings for becoming ceremonially pure following contact with impurity ([Lev 8:6](ref:LEV.8.6); [Num 19:7](ref:NUM.19.7)).\nJohn’s announcement of the Messiah’s arrival required that participants confess their sins and be baptized ([Matt 3:6](ref:MAT.3.6)). Baptism later became the symbol of membership in Jesus’ kingdom ([Acts 2:38](ref:ACT.2.38); see also [John 4:1-2](ref:JHN.4.1-2)).",
+          "refs": [
+            "JHN.1.25-26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 1:35-51",
+          "body": "This section introduces the template for discipleship in John’s Gospel. Disciples desired to *come and see* Jesus ([1:39](ref:JHN.1.39)), and when they encountered him, they *remained* with him.",
+          "refs": [
+            "JHN.1.35-51"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 1:40-42",
+          "body": "Simon is well known in the Gospels, not for his courage and faith, but for his failings (see [18:15-18](ref:JHN.18.15-18), [25-27](ref:JHN.18.25-27)). Jesus named him *Cephas* (“the rock”), referring to the great church leader he would later become (see [Acts 1:1–5:42](ref:ACT.1.1-5.42); [8:1–12:25](ref:ACT.8.1-12.25); [15:1-41](ref:ACT.15.1-41)).",
+          "refs": [
+            "JHN.1.40-42"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 1:43-44",
+          "body": "*Galilee* was the region of northern Israel around the Sea of Galilee.\n*Bethsaida* (“house of fishing”) was a village on Galilee’s north shore and the home of Peter, Andrew, and Philip. Later, Peter and Andrew moved to Capernaum, a village west of Bethsaida ([Mark 1:21](ref:MRK.1.21), [29](ref:MRK.1.29)).",
+          "refs": [
+            "JHN.1.43-44"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 1:48-49",
+          "body": "Jesus captured Nathanael’s attention by knowing his character ([1:47](ref:JHN.1.47)), then he captured his worship by supernaturally knowing his previous actions. Nathanael witnessed a miracle and took a remarkable step of faith.",
+          "refs": [
+            "JHN.1.48-49"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JHN",
+  "chapter": 1
+}

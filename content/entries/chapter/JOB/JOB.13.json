@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:JOB.13",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOB.13"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JOB"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.44"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.31"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.54"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.33"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.30"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Job 13"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Job 13",
+      "summary": "Job appealed to experience, as his comforters had done (3:12-17; 5:2).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Job 13:1-2",
+          "body": "Job appealed to experience, as his comforters had done ([3:12-17](ref:JOB.3.12-17); [5:2](ref:JOB.5.2)).",
+          "refs": [
+            "JOB.13.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 13:7-10",
+          "body": "*defending God with lies:* False witnesses were forbidden even if speaking on God’s behalf ([Exod 20:16](ref:EXO.20.16)).",
+          "refs": [
+            "JOB.13.7-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 13:20-21",
+          "body": "Job had contemplated finding an arbiter to *remove* God’s *heavy hand* ([9:33-34](ref:JOB.9.33-34)). Eliphaz had urged Job to accept God’s chastening ([5:17](ref:JOB.5.17)).",
+          "refs": [
+            "JOB.13.20-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 13:22-23",
+          "body": "Job wanted God to *summon* him, and then Job would *answer* in his own defense; or Job would *speak to* God, and then God would *reply* to substantiate the charges against Job. Since God did not take the first option, Job initiated the second one ([13:23](ref:JOB.13.23)). Eventually, God did summon Job ([38:1-3](ref:JOB.38.1-3); [40:1-2](ref:JOB.40.1-2)), and Job was unable to reply ([40:3-5](ref:JOB.40.3-5)).",
+          "refs": [
+            "JOB.13.22-23"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JOB",
+  "chapter": 13
+}

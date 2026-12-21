@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "person:ezekiel",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EZK.1.1-48.35",
+    "EZK.2.1-10",
+    "EZK.24.15-27"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:EZK.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.24"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Ezekiel"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Ezekiel",
+      "summary": "Ezekiel, a priest and prophet, was born around 623 BC. He was probably raised in Jerusalem, and he was married (24:16-18). He went into exile in Babylon with Jehoiachin in 597 BC, where he lived by the Kebar River.",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "Ezekiel, a priest and prophet, was born around 623 BC. He was probably raised in Jerusalem, and he was married ([24:16-18](ref:EZK.24.16-18)). He went into exile in Babylon with Jehoiachin in 597 BC, where he lived by the Kebar River. He was called to be a prophet in Babylon on July 31, 593 BC ([1:1](ref:EZK.1.1)). All that we know of his personal life is from the book named after him.\n\nEzekiel often reinforced his prophetic words with strange actions, such as illustrating his message about the dire lack of food in the final siege of Jerusalem by eating food cooked over dung ([4:12](ref:EZK.4.12)). Another time, he lay motionless for 430 days, one day for each year of Israel’s and Judah’s sin ([4:4-7](ref:EZK.4.4-7)). When Ezekiel’s wife died suddenly, he was forbidden to mourn her in public ([24:16-18](ref:EZK.24.16-18)); her death was a solemn warning of what would happen in Judah ([24:15-27](ref:EZK.24.15-27)). Ezekiel’s strange actions were designed to grab people’s attention.\n\nAt first, Ezekiel’s messages were rejected, but his prophecies were later vindicated as they began to come true and the nation was purged of idolatry. His teaching emphasized holiness, purity, resurrection, and the ritual law. His message of hope encouraged the exiles to remain faithful during the dark hours of their captivity, and after their return it kept them looking toward a greater fulfillment.\n\nThe circumstances of Ezekiel’s death are unknown, and he is not mentioned elsewhere in the Old Testament. The New Testament has over sixty references to Ezekiel’s prophecies, mostly in the book of Revelation. Ezekiel’s prophetic vision extended beyond his immediate future to the final judgment and the great hope of heaven.",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "EZK.2.1-10"
+        },
+        {
+          "ref": "EZK.24.15-27"
+        }
+      ]
+    }
+  },
+  "order": 75,
+  "book": "EZK"
+}

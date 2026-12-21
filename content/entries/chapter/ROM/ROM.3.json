@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "chapter:ROM.3",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ROM.3"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ROM"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.33"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.105"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.51"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.11"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Romans 3"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Romans 3",
+      "summary": "how would he be qualified to judge the world? Abraham asked a similar question: “Should not the Judge of all the earth do what is right?” (Gen 18:25). God punishes all sin, and he retains absolute righteousness as he does so.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Romans 1:18–3:20",
+          "body": "Paul delays exploring the theme of righteousness through faith (see [3:21](ref:ROM.3.21)) until after he first teaches about universal sinfulness. Gentiles ([1:18-32](ref:ROM.1.18-32)) and Jews ([2:1–3:8](ref:ROM.2.1-3.8)) are equally under sin’s power and cannot find favor with God by any action of their own ([3:9-20](ref:ROM.3.9-20)).",
+          "refs": [
+            "ROM.1.18-3.20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Romans 3:5-7",
+          "body": "*how would he be qualified to judge the world?* Abraham asked a similar question: “Should not the Judge of all the earth do what is right?” ([Gen 18:25](ref:GEN.18.25)). God punishes all sin, and he retains absolute righteousness as he does so. Even when God makes use of human sin for his own ends, that sin still deserves to be, and will be, punished (see [Rom 9:10-24](ref:ROM.9.10-24)).",
+          "refs": [
+            "ROM.3.5-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Romans 3:10-18",
+          "body": "The six quotations in these verses, drawn from various parts of the Old Testament, all address human sinfulness. Paul follows the practice of rabbis who gathered together Old Testament texts on similar themes in a practice called pearl-stringing.",
+          "refs": [
+            "ROM.3.10-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Romans 3:10-12",
+          "body": "This quotation from [Pss 14:1-3](ref:PSA.14.1-3); [53:1-3](ref:PSA.53.1-3) directly supports the argument that all people are under the power of sin.",
+          "refs": [
+            "ROM.3.10-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Romans 3:13-14",
+          "body": "Paul here refers to sins of speech, mentioning a different organ of speech in each of the four lines (*talk* in [3:13](ref:ROM.3.13) is literally throat).",
+          "refs": [
+            "ROM.3.13-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Romans 3:15-17",
+          "body": "In this quotation from [Isa 59:7-8](ref:ISA.59.7-8), Paul addresses sins against others.",
+          "refs": [
+            "ROM.3.15-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Romans 3:21-22",
+          "body": "Paul returns to the central theme of the *righteousness* of God that is revealed in Christ and is available to anyone who believes. The fundamental statement of this theology is in [3:21-26](ref:ROM.3.21-26); Paul elaborates on it in [3:27-31](ref:ROM.3.27-31) and illustrates it with the experience of Abraham in ch [4](ref:ROM.4.1-25).",
+          "refs": [
+            "ROM.3.21-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Romans 3:21-22",
+          "body": "After a lengthy reminder of the power of sin ([1:18–3:20](ref:ROM.1.18-3.20)), Paul returns to the theme presented in [1:17](ref:ROM.1.17), the *way to be made right with* God (literally the righteousness of God). As in that verse, “the righteousness of God” is the way that God puts people in right relationship with himself.\n*without keeping the requirements of the law* (literally apart from the law): The old covenant looked forward to the climactic revelation of God’s righteousness in his Son. Because of what God has accomplished for us in Christ by completely fulfilling the requirements of the law, we are now able to come to him by faith, apart from the covenant structure set up by the law of Moses (cp. [Heb 8:13](ref:HEB.8.13)).",
+          "refs": [
+            "ROM.3.21-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Romans 3:29-30",
+          "body": "Paul uses the foundational Jewish commitment to monotheism to argue for universal access to God’s forgiveness. If *there is only one God*, then he is equally the God of both Jews and Gentiles. All people must be able to come to God on the same terms, through *faith*.",
+          "refs": [
+            "ROM.3.29-30"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ROM",
+  "chapter": 3
+}

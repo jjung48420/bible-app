@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "chapter:2CH.34",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2CH.34"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2CH"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.27"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.28"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Chronicles 34"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Chronicles 34",
+      "summary": "That musicians supervised the construction shows how important it was for Levites to be in charge of this work. Other ancient texts note that music was a common element of construction projects.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 34:12-13",
+          "body": "That *musicians* supervised the construction shows how important it was for *Levites* to be in charge of this work. Other ancient texts note that music was a common element of construction projects.",
+          "refs": [
+            "2CH.34.12-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 34:14-18",
+          "body": "The discovery of *the Book of the Law of the* Lord was one of the rewards for faithfulness.\nThe book *that was written by Moses* was probably Deuteronomy. It might have been neglected and lost during the apostasies of Manasseh or Amon.",
+          "refs": [
+            "2CH.34.14-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 34:27-28",
+          "body": "King Josiah did not die in peace; he was killed by Pharaoh Neco II of Egypt ([35:20-25](ref:2CH.35.20-25)). However, Josiah was *buried in peace*, meaning that the city of Jerusalem was at peace and exile did not come during Josiah’s reign. His repentant spirit averted immediate disaster.",
+          "refs": [
+            "2CH.34.27-28"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 34:29-32",
+          "body": "Renewal of the covenant was the most significant event in Josiah’s reform.",
+          "refs": [
+            "2CH.34.29-32"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2CH",
+  "chapter": 34
+}

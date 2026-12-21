@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:HEB.3",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "HEB.3"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:HEB"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.95"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.106"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.11"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Hebrews 3"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Hebrews 3",
+      "summary": "The author compares Jesus to Moses, setting Jesus forward as the supreme example of faithfulness. The great status of Moses, a revered figure in Judaism, is used to show the incomparable greatness of Jesus.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Hebrews 3:1-6",
+          "body": "The author compares Jesus to Moses, setting Jesus forward as the supreme example of faithfulness. The great status of Moses, a revered figure in Judaism, is used to show the incomparable greatness of Jesus.",
+          "refs": [
+            "HEB.3.1-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 3:3-6",
+          "body": "*Jesus deserves far more glory* for two reasons. First, *a person who builds a house deserves more praise than the house itself*. The Messiah is the one who builds God’s house (see [2 Sam 7:13](ref:2SA.7.13)). The implication is that Moses is part of the house (i.e., God’s people) that God has built. Second, whereas Moses was *a servant* in God’s house, *Christ, as the Son,* is the heir *in charge of God’s entire house*. Sons have greater status than household servants.",
+          "refs": [
+            "HEB.3.3-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 3:7-19",
+          "body": "This passage presents, “as a warning to us” ([1 Cor 10:6](ref:1CO.10.6)), the negative example of those who wandered in the wilderness for forty years and died there. The wilderness wanderings represent disobedience to God and its consequences (see [Num 32:7-11](ref:NUM.32.7-11); [Deut 1:19-35](ref:DEU.1.19-35); [Ps 106:24-26](ref:PSA.106.24-26)).",
+          "refs": [
+            "HEB.3.7-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 3:9-10",
+          "body": "Despite seeing the *miracles* God had performed on their behalf, the people of Israel *tested* God’s *patience* by refusing to trust him in the wilderness ([Num 14:11](ref:NUM.14.11), [22](ref:NUM.14.22)). The essence of their rebellion was that *their hearts always* turned *away* from God—they did not desire to obey him. The result was that God *was angry with them*.",
+          "refs": [
+            "HEB.3.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 3:12-19",
+          "body": "The author of Hebrews discusses the terms heart, day, today, hear, enter, rest, unbelief, and oath, all drawn from [Ps 95](ref:PSA.95.1-11). Bible teachers of the ancient world would cite and then explain an Old Testament text, often highlighting significant words from the text, just as preachers do today. This form of exposition was called midrash.",
+          "refs": [
+            "HEB.3.12-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 3:16-19",
+          "body": "These verses contain a rapid-fire series of questions and answers, a common rhetorical technique. The three questions follow the progression of ideas found in [Ps 95:8-11](ref:PSA.95.8-11): The people of Israel rebelled against God, God was angry, and God took an oath that they would never enter his rest. The answers are taken from other Old Testament passages that focus on the Israelites’ rebellion in the wilderness ([Num 14](ref:NUM.14.1-45); [Deut 9](ref:DEU.9.1-29); [Ps 106](ref:PSA.106.1-48)). The author drives home the terrible cost of disobedience to God.",
+          "refs": [
+            "HEB.3.16-19"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "HEB",
+  "chapter": 3
+}

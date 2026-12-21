@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:JOB.30",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOB.30"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JOB"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.69"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LAM.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.88"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LAM.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Job 30"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Job 30",
+      "summary": "In the past, the most honorable members of society spoke well of Job (29:11); now, the least honorable mocked him (30:1) and spit in his face (30:10). Cp. Pss 35:15; 69:12; Mark 14:65; 15:17-20.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Job 29:1–31:40",
+          "body": "Job contrasts his former happiness, honor, and wealth (ch [29](ref:JOB.29.1-25)) with his loss of social dignity and divine friendship (ch [30](ref:JOB.30.1-31)). He concludes his speech with wide-ranging oaths of innocence (ch [31](ref:JOB.31.1-40)).",
+          "refs": [
+            "JOB.29.1-31.40"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 30:2-3",
+          "body": "In the past, the most honorable members of society spoke well of Job ([29:11](ref:JOB.29.11)); now, the least honorable mocked him ([30:1](ref:JOB.30.1)) and spit in his face ([30:10](ref:JOB.30.10)). Cp. [Pss 35:15](ref:PSA.35.15); [69:12](ref:PSA.69.12); [Mark 14:65](ref:MRK.14.65); [15:17-20](ref:MRK.15.17-20).",
+          "refs": [
+            "JOB.30.2-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 30:5-6",
+          "body": "*live in frightening ravines, in caves and among the rocks:* The wretched life of Job’s mockers resembled Israel’s situation under Midianite oppression ([Judg 6:2](ref:JDG.6.2)), David’s life as he fled from Saul ([1 Sam 22:1-2](ref:1SA.22.1-2)), and Elijah’s life as he awaited the Lord’s instruction ([1 Kgs 17:3-8](ref:1KI.17.3-8)).",
+          "refs": [
+            "JOB.30.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 30:12-14",
+          "body": "The series of images presented here is drawn from a military advance against a fortified city. Job had already used this image for God’s attack on him ([19:10-12](ref:JOB.19.10-12)).\nThe word translated *traps* might refer to siege ramps raised against a city’s walls.",
+          "refs": [
+            "JOB.30.12-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 30:20-21",
+          "body": "*you don’t answer:* This was Job’s frequent complaint ([9:16](ref:JOB.9.16); [19:7](ref:JOB.19.7); [23:2-9](ref:JOB.23.2-9); [31:35](ref:JOB.31.35)), which God soon answered ([38:1](ref:JOB.38.1)).",
+          "refs": [
+            "JOB.30.20-21"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JOB",
+  "chapter": 30
+}

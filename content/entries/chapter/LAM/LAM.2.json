@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:LAM.2",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "LAM.2"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:LAM"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.99"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.132"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Lamentations 2"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Lamentations 2",
+      "summary": "This chapter graphically portrays the Lord as Jerusalem’s destroyer.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Lamentations 2:1-22",
+          "body": "This chapter graphically portrays the Lord as Jerusalem’s destroyer.",
+          "refs": [
+            "LAM.2.1-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Lamentations 2:3-4",
+          "body": "*bends his bow:* In the past, the Lord had been a mighty warrior on Israel’s behalf (see [Exod 14:13–15:21](ref:EXO.14.13-15.21); [Josh 23:9-11](ref:JOS.23.9-11); [Judg 7](ref:JDG.7.1-25); [2 Kgs 19:32-35](ref:2KI.19.32-35)); now he waged war against Jerusalem (see [Isa 63:10](ref:ISA.63.10); [Ezek 24:25](ref:EZK.24.25)).",
+          "refs": [
+            "LAM.2.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Lamentations 2:18-19",
+          "body": "Repentance and *prayer* are the proper responses when facing the devastation of God’s judgment.",
+          "refs": [
+            "LAM.2.18-19"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "LAM",
+  "chapter": 2
+}

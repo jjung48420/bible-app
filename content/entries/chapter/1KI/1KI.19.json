@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:1KI.19",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1KI.19"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1KI"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JON.4"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Kings 19"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Kings 19",
+      "summary": "The angel of the Lord provided Elijah with precisely what he needed at the moment (17:2-6, 10-12). God often sent an angel to minister to one of his servants (Ps 34:7; Heb 1:14).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "1 Kings 17:1–19:21",
+          "body": "The ministry of the prophet Elijah was intimately connected to his own spiritual journey. Elijah confronted Israel’s flirtation with the Canaanite storm-god, Baal. As the struggle ensued, Elijah learned of God’s power and provision in contrast to Baal’s impotence, as demonstrated during Elijah’s contest with the prophets of Baal on Mount Carmel ([18:1-46](ref:1KI.18.1-46)). Elijah’s subsequent flight from Jezebel led to God’s renewal of his prophetic commission at Mount Sinai ([19:1-18](ref:1KI.19.1-18)). Elijah’s commission was completed by his successor, Elisha ([19:19-21](ref:1KI.19.19-21)).",
+          "refs": [
+            "1KI.17.1-19.21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 19:5-7",
+          "body": "*The angel of the* Lord provided Elijah with precisely what he needed at the moment ([17:2-6](ref:1KI.17.2-6), [10-12](ref:1KI.17.10-12)). God often sent an angel to minister to one of his servants ([Ps 34:7](ref:PSA.34.7); [Heb 1:14](ref:HEB.1.14)).",
+          "refs": [
+            "1KI.19.5-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 19:9-10",
+          "body": "*a cave* (literally the cave): Some have suggested that Elijah came to the very place where God appeared to Moses ([Exod 33:21-23](ref:EXO.33.21-23)).\n*What are you doing here, Elijah?* The Lord’s question may have a double implication: Why had Elijah come, and did he understand the significance of the spot where he stood? Elijah replied to the former part of the question. Elijah had boldly announced that he was alone in his stand for the Lord ([1 Kgs 18:22](ref:1KI.18.22)); now, that feeling turned to self-pity.",
+          "refs": [
+            "1KI.19.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 19:11-12",
+          "body": "The powerful physical phenomena that sometimes signal God’s presence ([Exod 3:2](ref:EXO.3.2); [19:18](ref:EXO.19.18); [Pss 68:7-8](ref:PSA.68.7-8); [114:4](ref:PSA.114.4); [Heb 3:6-7](ref:HEB.3.6-7)) did not herald God’s approach on this occasion. Instead, Elijah sensed God’s presence when he heard *the sound of a gentle whisper.*",
+          "refs": [
+            "1KI.19.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 19:13-14",
+          "body": "*What are you doing here?* The Lord repeats his question (see [19:9](ref:1KI.19.9)), and Elijah gives exactly the same response as earlier. Elijah’s answer gives no indication that he understood how God was working through all that had happened. Paul makes reference to this interchange in [Rom 11:3-4](ref:ROM.11.3-4).",
+          "refs": [
+            "1KI.19.13-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 19:15-17",
+          "body": "*Go back... and travel:* In loving patience, God renewed his prophet’s commission (cp. [John 21:15-19](ref:JHN.21.15-19)). God directed Elijah to retrace his steps back to the place where he had strayed from God’s mission; from there he could move forward.\n*Hazael* and *Jehu* both became instruments of God’s judgment ([2 Kgs 8:7-15](ref:2KI.8.7-15); [9:14-37](ref:2KI.9.14-37)).\n*Elisha*, Elijah’s successor, would bring spiritual discernment and the Lord’s further judgment to Israel ([2 Kgs 3:10-19](ref:2KI.3.10-19); [8:7-15](ref:2KI.8.7-15); [9:1–10:31](ref:2KI.9.1-10.31); [13:3](ref:2KI.13.3), [15-19](ref:2KI.13.15-19)).\n*Abel-meholah* was located south of Beth-shan, where the valley of Jezreel and the Jordan Valley come together (see [1 Kgs 4:12](ref:1KI.4.12); [Judg 7:22](ref:JDG.7.22)).",
+          "refs": [
+            "1KI.19.15-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 19:19-21",
+          "body": "The anointing of *Elisha* is an epilogue to the Lord’s charge to *Elijah.* The two other anointings that God assigned to Elijah ([19:15-16](ref:1KI.19.15-16)) were carried out by Elisha instead ([2 Kgs 8:7-15](ref:2KI.8.7-15); [9:1-10](ref:2KI.9.1-10)).",
+          "refs": [
+            "1KI.19.19-21"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1KI",
+  "chapter": 19
+}

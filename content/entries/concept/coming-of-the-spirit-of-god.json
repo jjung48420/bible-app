@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "id": "concept:coming-of-the-spirit-of-god",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "LUK.24.49",
+    "NUM.24.2",
+    "JDG.3.10",
+    "1SA.10.10",
+    "1SA.16.13",
+    "ISA.32.15",
+    "EZK.11.5",
+    "EZK.36.26-27",
+    "JOL.2.28-32",
+    "LUK.1.15",
+    "LUK.1.35",
+    "LUK.1.41",
+    "LUK.1.67",
+    "LUK.2.24-27",
+    "LUK.3.22",
+    "LUK.4.1",
+    "LUK.4.18",
+    "ACT.2.4",
+    "ACT.2.17-18"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:LUK.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.36"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOL.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Coming of the Spirit of God"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Coming of the Spirit of God",
+      "summary": "In the Old Testament, the Spirit of God occasionally came upon individuals to empower them for God’s service and to prophesy (Num 24:2; Judg 3:10; 1 Sam 10:10; 16:13; Ezek 11:5). In the Judaism of Jesus’ day, there was a widespread belief that the Spirit of prophecy had departed from Israel with the last of the Old Testament prophets.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "In the Old Testament, the Spirit of God occasionally came upon individuals to empower them for God’s service and to prophesy ([Num 24:2](ref:NUM.24.2); [Judg 3:10](ref:JDG.3.10); [1 Sam 10:10](ref:1SA.10.10); [16:13](ref:1SA.16.13); [Ezek 11:5](ref:EZK.11.5)). In the Judaism of Jesus’ day, there was a widespread belief that the Spirit of prophecy had departed from Israel with the last of the Old Testament prophets. But the prophets had predicted that when God’s salvation arrived, he would pour out his Spirit on all people ([Isa 32:15](ref:ISA.32.15); [Ezek 36:26-27](ref:EZK.36.26-27); [Joel 2:28-32](ref:JOL.2.28-32)).\n\nThis prophecy finds its initial fulfillment in the birth narrative in Luke. The Holy Spirit inspired prophetic witness and guided the events of Jesus’ birth. John the Baptist was filled with the Spirit even before he was born ([Luke 1:15](ref:LUK.1.15), [41](ref:LUK.1.41)), and Zechariah broke forth in a Spirit-filled hymn of praise to God ([1:67](ref:LUK.1.67)). Mary conceived Jesus and prophesied through the power of the Spirit ([1:35](ref:LUK.1.35); [1:46-55](ref:LUK.1.46-55)), and Simeon was led by the Spirit to the Temple to see the Messiah ([2:25-27](ref:LUK.2.25-27)). Later in his life, Jesus was anointed by the Spirit at his baptism and empowered to accomplish his role as the Messiah ([3:21-22](ref:LUK.3.21-22); [4:1](ref:LUK.4.1), [18](ref:LUK.4.18)).\n\nFollowing his ascension, Jesus fulfilled the Old Testament prophecies by pouring out his Spirit on his disciples on the Day of Pentecost, empowering them to take the Good News of salvation to the ends of the earth ([Luke 24:49](ref:LUK.24.49); [Acts 1:8](ref:ACT.1.8); [2:4](ref:ACT.2.4), [17-18](ref:ACT.2.17-18)). Throughout Acts, the church accomplished its mission through the guidance, power, and direction of the Holy Spirit. The coming of the Spirit marks the beginning of God’s salvation—God’s presence and power now reside with his people.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "NUM.24.2"
+        },
+        {
+          "ref": "JDG.3.10"
+        },
+        {
+          "ref": "1SA.10.10"
+        },
+        {
+          "ref": "1SA.16.13"
+        },
+        {
+          "ref": "ISA.32.15"
+        },
+        {
+          "ref": "EZK.11.5"
+        },
+        {
+          "ref": "EZK.36.26-27"
+        },
+        {
+          "ref": "JOL.2.28-32"
+        },
+        {
+          "ref": "LUK.1.15"
+        },
+        {
+          "ref": "LUK.1.35"
+        },
+        {
+          "ref": "LUK.1.41"
+        },
+        {
+          "ref": "LUK.1.67"
+        }
+      ]
+    }
+  },
+  "order": 1214,
+  "book": "LUK"
+}

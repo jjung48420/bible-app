@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "chapter:NUM.35",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "NUM.35"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:NUM"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.4"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Numbers 35"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Numbers 35",
+      "summary": "The tribe of Levi received no territory, so ch 35 describes their allotment of 48 towns dispersed among the territories of Israel’s other tribes (see Josh 21; see also Lev 25:32-34; 1 Chr 13:2; 2 Chr 11:14).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Numbers 35:1-8",
+          "body": "The tribe of Levi received no territory, so ch [35](ref:NUM.35.1-34) describes their allotment of 48 towns dispersed among the territories of Israel’s other tribes (see [Josh 21](ref:JOS.21.1-45); see also [Lev 25:32-34](ref:LEV.25.32-34); [1 Chr 13:2](ref:1CH.13.2); [2 Chr 11:14](ref:2CH.11.14)). Just as the Levites had lived in the center of the Israelite camp during the wilderness period (cp. [Num 2:17](ref:NUM.2.17)), in the Promised Land they were to live among the other tribes and have a leavening influence among them (see [Deut 33:9-10](ref:DEU.33.9-10); [2 Chr 17:7-9](ref:2CH.17.7-9); [19:8-11](ref:2CH.19.8-11); [35:3](ref:2CH.35.3)). The cities and their surrounding pastureland were not a “homeland” (cp. [Num 18:23](ref:NUM.18.23); [26:62](ref:NUM.26.62)) but only a tiny fraction of the Canaanite territory dispersed among the other tribes.",
+          "refs": [
+            "NUM.35.1-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 35:4-5",
+          "body": "Readers have long attempted to explain the alleged contradiction between the *1,500 feet* and the *3,000 feet*. If the Hebrews conceived of a town as a fixed point, then the square of territory around each town would measure 3,000 feet on each side. Another solution is to see a distinction between *pastureland* ([35:4](ref:NUM.35.4)) and *larger pastureland* ([35:5](ref:NUM.35.5)) around the town. On the basis of this text, some Jewish interpreters restricted the distance that one could walk on the Sabbath to 3,000 feet (2,000 cubits) from home.",
+          "refs": [
+            "NUM.35.4-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 35:6-34",
+          "body": "*Six* of the Levites’ *towns* had a special purpose as *cities of refuge*, places *where a person who has accidentally killed someone can flee for safety*. This unusual institution illustrates the humanitarian aspect of Hebrew law (see also [Deut 4:41-43](ref:DEU.4.41-43); [19:1-13](ref:DEU.19.1-13); [Josh 20](ref:JOS.20.1-9)). These six Levitical towns provided a safe haven in cases of accidental or involuntary manslaughter (cp. [Exod 21:12-14](ref:EXO.21.12-14)). Just as the forty-eight Levite towns were widely distributed across Israel’s territories, the six cities of refuge were dispersed so they would be widely accessible (see [Josh 20:7-8](ref:JOS.20.7-8)). These designated settlements supplemented the role of the altar as a temporary place of asylum (e.g., [1 Kgs 1:50-53](ref:1KI.1.50-53); [2:28-34](ref:1KI.2.28-34); cp. [Exod 21:14](ref:EXO.21.14)). Other ancient peoples provided special places of asylum or refuge, often at the altar (see [Exod 21:12-14](ref:EXO.21.12-14); [1 Kgs 2:28-34](ref:1KI.2.28-34)), but only ancient Israel established whole settlements as places of sanctuary, reflecting a special interest in social justice.",
+          "refs": [
+            "NUM.35.6-34"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 35:15-24",
+          "body": "The Old Testament makes a clear distinction between deliberate murder and involuntary manslaughter ([35:11](ref:NUM.35.11), [22-23](ref:NUM.35.22-23); [Exod 21:12-14](ref:EXO.21.12-14); cp. [Num 15:22-31](ref:NUM.15.22-31)). Murder required a penalty of execution, but an accidental death did not. The cities of refuge provided protection only for those who killed another person by accident.\nThe use of a weapon was proof of malicious intent.",
+          "refs": [
+            "NUM.35.15-24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 35:22-23",
+          "body": "Here are some instances in which a victim died but was not murdered through an intentional act of violence. The cities of refuge were created as places of safety for people who were responsible for such accidental deaths.",
+          "refs": [
+            "NUM.35.22-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 35:24-25",
+          "body": "If the *slayer* was cleared of the murder charge in his trial or hearing before the *community* (cp. [Deut 19:11-12](ref:DEU.19.11-12)), he had to remain in *the city of refuge to which he fled,* and the avenger was not supposed to seek revenge, because the slayer was not guilty of murder.\n*until the death of the high priest:* The priest’s death probably provided a kind of expiation for the blood that had been shed; even though the slayer was innocent of murder, human bloodshed had polluted the land ([Num 35:33](ref:NUM.35.33); cp. [Gen 4:10-11](ref:GEN.4.10-11)).",
+          "refs": [
+            "NUM.35.24-25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 35:26-29",
+          "body": "The *slayer* still suffered a penalty for the death he had caused since he was restricted to a *city of refuge* until he or the high priest died. *But after the death of the high priest*, the *slayer* was free to return to his own home, and the avenger was not to seek revenge.",
+          "refs": [
+            "NUM.35.26-29"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 35:31-32",
+          "body": "The payment of a *ransom* (monetary compensation) to free a convicted murderer from *execution* was prohibited, since the death penalty was required (cp. [2 Sam 21:2-9](ref:2SA.21.2-9)). Similarly, the *slayer* in an involuntary manslaughter could not pay a ransom to get around his confinement in a city of refuge.",
+          "refs": [
+            "NUM.35.31-32"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "NUM",
+  "chapter": 35
+}

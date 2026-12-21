@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "id": "chapter:SNG.1",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "SNG.1"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:SNG"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.38"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.13"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Song of Solomon 1"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Song of Solomon 1",
+      "summary": "The Song begins with the woman’s expression of desire for intimate union with the man she loves. In the Song, the woman is frequently the one who initiates relationship. The members of the chorus (identified in the NLT as “Young Women of Jerusalem”) affirm her choice of this man.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Song of Solomon 1:2-14",
+          "body": "The Song begins with the woman’s expression of desire for intimate union with the man she loves. In the Song, the woman is frequently the one who initiates relationship. The members of the chorus (identified in the NLT as “Young Women of Jerusalem”) affirm her choice of this man.\nAccording to the three-character dramatic interpretation, the Song opens by explaining the woman’s predicament. The king is about to take her into his palace, but her true passions lie with her shepherd lover. The woman hopes that her lover will rescue her from the king’s presence ([1:4](ref:SNG.1.4)).",
+          "refs": [
+            "SNG.1.2-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Song of Solomon 1:5-11",
+          "body": "If the Song is a three-character drama and the shepherd is her lover, the couple was apart while she was in the king’s palace, and in this passage she wants to be sure of where to find him when she leaves there. On two occasions, she is frantic about losing him again ([3:1-4](ref:SNG.3.1-4); [5:2-8](ref:SNG.5.2-8)). At other times, her concern is more subtle ([2:14](ref:SNG.2.14)).",
+          "refs": [
+            "SNG.1.5-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Song of Solomon 1:5-6",
+          "body": "The woman’s *dark* skin color has nothing to do with her race; her complexion has been *darkened* by *the sun*. Even so, she retains her self-respect and asserts her beauty. She is wholesome-looking from tending *vineyards* and goats (see also [1:8](ref:SNG.1.8)).\nSolomon had caretakers of his fields, vineyards, herds, and flocks; the herders lived in *dark* goats’-hair *tents.*",
+          "refs": [
+            "SNG.1.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Song of Solomon 1:7-8",
+          "body": "*leading your flock:* In the dramatic view, the woman’s lover and his friends are literal shepherds, not a line of work or the company that one would associate with King Solomon at any time in his life.\n*like a prostitute* (literally like a veiled woman): Prostitutes wore veils to hide their identities ([Gen 38:14-16](ref:GEN.38.14-16)). Since the woman has been claimed by Solomon as a concubine, she has reason to shroud herself and avoid being obvious. She wants to avoid having to ask everyone around her for the location of someone she loves (cp. [Song 3:3](ref:SNG.3.3); [5:6-7](ref:SNG.5.6-7)). She wants to find him privately during the resting period at *noon* so they can enjoy the time together.",
+          "refs": [
+            "SNG.1.7-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Song of Solomon 1:10-11",
+          "body": "The woman’s beauty is enhanced by her jewelry. This beauty deserves to be even further ornamented, so the man says that even more jewelry will be provided for her (cp. [Matt 13:12](ref:MAT.13.12)).",
+          "refs": [
+            "SNG.1.10-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Song of Solomon 1:12-14",
+          "body": "In the dramatic view, it appears that although the woman is physically in the king’s palace ([1:4](ref:SNG.1.4), [12](ref:SNG.1.12)), her heart is with her shepherd lover ([1:13-14](ref:SNG.1.13-14)).\nIn the anthology view, this is a short poem on intimate fragrances.",
+          "refs": [
+            "SNG.1.12-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Song of Solomon 1:15–2:7",
+          "body": "The couple exchange adoring descriptions of each other that honor her incomparable beauty and praise his stalwart protection and provision for her.",
+          "refs": [
+            "SNG.1.15-2.7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Song of Solomon 1:16-17",
+          "body": "*grass is our bed... branches are the beams... firs are the rafters:* The lovers imagine that their luxurious surroundings of grass and overhanging trees are their house. She does not need the royal, palatial surroundings of a king since these God-created natural surroundings are more than enough for her and her true lover.\nIn a number of the poems the countryside is the place of happy intimacy. The man and the woman make their bed in the great outdoors and enjoy each other’s company.",
+          "refs": [
+            "SNG.1.16-17"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "SNG",
+  "chapter": 1
+}

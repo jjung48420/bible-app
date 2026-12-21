@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:JOB.1",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOB.1"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JOB"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.22"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Job 1"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Job 1",
+      "summary": "God and Satan agree to a test that would bring about Job’s troubles and confirm his integrity (1:20-21; 2:10). None of the book’s characters ever learn of this heavenly council.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Job 1:6–2:7",
+          "body": "God and Satan agree to a test that would bring about Job’s troubles and confirm his integrity ([1:20-21](ref:JOB.1.20-21); [2:10](ref:JOB.2.10)). None of the book’s characters ever learn of this heavenly council.",
+          "refs": [
+            "JOB.1.6-2.7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 1:2-3",
+          "body": "Job was prosperous in *sons, daughters,* livestock, and *servants* (cp. [Gen 30:43](ref:GEN.30.43); [Deut 7:13](ref:DEU.7.13); [Ps 107:38](ref:PSA.107.38)).\nNumbers such as *seven* and *three* (and *7,000* and *3,000*) indicate the completeness of the blessing Job experienced (see [Job 42:13](ref:JOB.42.13); see also [Pss 127:3-5](ref:PSA.127.3-5); [128:3](ref:PSA.128.3)).\n*the richest person in that entire area:* The figures that catalogue Job’s wealth might not be exact, but they are realistic for a wealthy man of that time (cp. Nabal’s wealth, [1 Sam 25:2](ref:1SA.25.2)).",
+          "refs": [
+            "JOB.1.2-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 1:6-7",
+          "body": "The *members of the heavenly court* are heavenly beings; they may be either holy angels or rebellious demons ([Gen 6:2](ref:GEN.6.2), [4](ref:GEN.6.4)). They join God in his deliberations, including at creation ([Gen 1:26](ref:GEN.1.26)) and in his rule over creation ([Job 1:6](ref:JOB.1.6); [Gen 3:22](ref:GEN.3.22); [2:1](ref:GEN.2.1); [1 Kgs 22:19-22](ref:1KI.22.19-22); [Pss 82:1](ref:PSA.82.1); [89:5](ref:PSA.89.5), [7-8](ref:PSA.89.7-8); [Dan 3:13](ref:DAN.3.13), [17](ref:DAN.3.17), [23](ref:DAN.3.23), [25](ref:DAN.3.25); [7:9-14](ref:DAN.7.9-14)).\nThe account remains unclear as to whether *Satan* usually *came with* other members of the heavenly court to make a report or whether he was intruding as Job’s adversary.\n*Where have you come from?* The question was God’s sovereign demand for a report from a subordinate (see [Gen 3:9](ref:GEN.3.9)).\nSatan was not *patrolling* to implement God’s judgments (cp. [1 Chr 21:1-14](ref:1CH.21.1-14); [2 Kgs 19:35](ref:2KI.19.35) // [Isa 37:36](ref:ISA.37.36); [Ezek 1:5-9](ref:EZK.1.5-9)) but to oppose God’s purposes ([2 Tim 2:26](ref:2TI.2.26); [1 Pet 5:8](ref:1PE.5.8)).",
+          "refs": [
+            "JOB.1.6-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 1:9-11",
+          "body": "*Job has good reason* (Hebrew *khinnam;* see study note on 2:3)* to fear God:* The wisdom tradition links piety with prosperity. Satan went a step further by suggesting that Job’s piety was contingent upon his affluence.",
+          "refs": [
+            "JOB.1.9-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 1:11-12",
+          "body": "*reach out... test him... Do whatever you want:* Satan was God’s agent; the hand he put forth was the Lord’s as well as Satan’s, for here they acted against everything Job possessed and later against Job himself ([2:5-6](ref:JOB.2.5-6)).\nJob later cursed the day of his birth ([3:1](ref:JOB.3.1), [8](ref:JOB.3.8)), but he did not *curse* God ([31:30](ref:JOB.31.30)), even when his distraught wife urged him to do so ([2:9](ref:JOB.2.9)).\nGod allowed Satan to test Job to prove that Satan’s cynicism was incorrect ([1 Cor 10:11](ref:1CO.10.11); see [Jas 1:13](ref:JAS.1.13); cp. [Luke 22:31-32](ref:LUK.22.31-32); [John 19:11](ref:JHN.19.11)).",
+          "refs": [
+            "JOB.1.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 1:13-19",
+          "body": "These attacks destroyed the blessings enumerated in [1:2-3](ref:JOB.1.2-3); Job was left alone with the four ominous messengers who came to report and a wife who offered misguided counsel.\nThe repetition of *while he was still speaking* emphasizes the relentlessness of the attacks (see [Jer 51:31](ref:JER.51.31)). The repetition of *I am the only one who escaped to tell you* emphasizes the total obliteration of Job’s resources.",
+          "refs": [
+            "JOB.1.13-19"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JOB",
+  "chapter": 1
+}

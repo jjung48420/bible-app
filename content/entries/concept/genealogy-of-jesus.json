@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "concept:genealogy-of-jesus",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MAT.1.1-17",
+    "GEN.12.1-3",
+    "2SA.7.16",
+    "LUK.3.23-38"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:MAT.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Genealogy of Jesus"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Genealogy of Jesus",
+      "summary": "Both Matthew and Luke provide genealogies of Jesus (Matt 1:1-17; Luke 3:23-38). The two genealogies differ for the generations following King David. Matthew follows the line of David’s son Solomon, while Luke follows the line of David’s son Nathan.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Both Matthew and Luke provide genealogies of Jesus ([Matt 1:1-17](ref:MAT.1.1-17); [Luke 3:23-38](ref:LUK.3.23-38)). The two genealogies differ for the generations following King David. Matthew follows the line of David’s son Solomon, while Luke follows the line of David’s son Nathan. One possible explanation is that Matthew records Joseph’s genealogy while Luke records Mary’s (in which case Joseph would have been Heli’s son-in-law).\n\nGenealogies were kept quite accurately in Judaism, as Josephus confirms (Josephus, Life 1). Genealogies were important in the Old Testament and in Judaism generally because land rights were apportioned to families in Israel and because certain offices, such as priest and king, were inherited from father to son. Genealogies sometimes ran a record from the past to the present to illustrate religious themes, family descent, or political ties, as well as simple chronology ([1 Chr 1–9](ref:1CH.1.1-9.44)). Most such lists were representative rather than a complete list of every individual.\n\nThe purpose of Matthew’s genealogy, unlike Luke’s, is to show Jesus’ heritage as running from Abraham through David. Jesus’ genealogy confirms him as a legitimate heir to the throne of David. So Jesus’ genealogy in Matthew goes back to Abraham, the father of the Jewish race. By contrast, the genealogy in Luke goes all the way back to Adam. This is consistent with Luke’s emphasis on Jesus as the Savior for all people everywhere.\n\nIn Matthew’s genealogy, the unusual mention of women with stained reputations (Tamar, Rahab, Ruth, and Bathsheba), some of them Gentiles, is noteworthy and emphasizes God’s grace to redeem even those deemed unworthy by others.\n\nJesus’ genealogies do not prove that Jesus is the Messiah, but they do make him a possible candidate. His identity as the Messiah becomes evident in other ways ([Matt 11:2-6](ref:MAT.11.2-6)). God had guided the course of history to its climax. Jesus is the anticipated Messiah of the Old Testament, the Savior of his people, and the King descended from David assuming his throne (see [2 Sam 7:16](ref:2SA.7.16)). He is heir to Abraham and ultimately fulfills God’s promises to Abraham ([Gen 12:1-3](ref:GEN.12.1-3)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.12.1-3"
+        },
+        {
+          "ref": "2SA.7.16"
+        },
+        {
+          "ref": "MAT.1.1-17"
+        },
+        {
+          "ref": "LUK.3.23-38"
+        }
+      ]
+    }
+  },
+  "order": 1187,
+  "book": "MAT"
+}

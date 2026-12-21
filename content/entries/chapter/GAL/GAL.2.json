@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "chapter:GAL.2",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GAL.2"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:GAL"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.15"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Galatians 2"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Galatians 2",
+      "summary": "During Paul’s second visit to Jerusalem, the other apostles affirmed his message. Traditionally, this passage has been seen as a description of the church council (Acts 15:1-41), but it is much more likely that Paul was talking about his previous visit to Jerusalem (Acts 11:30; 12:25; see Galatians Book Introduction, “Date of Writing”).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Galatians 1:1–2:21",
+          "body": "Paul’s opponents had questioned his integrity and authority as an apostle, so he opens his letter by defending his apostleship.",
+          "refs": [
+            "GAL.1.1-2.21"
+          ]
+        },
+        {
+          "kind": "context",
+          "heading": "Galatians 1:11–2:21",
+          "body": "The Judaizers who had come to Galatia preaching faith plus circumcision questioned Paul’s apostleship and attempted to discredit his message. Paul defended his apostolic authority, demonstrating from past events that his message was the true Good News.",
+          "refs": [
+            "GAL.1.11-2.21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Galatians 2:1-10",
+          "body": "During Paul’s second visit to Jerusalem, the other apostles affirmed his message. Traditionally, this passage has been seen as a description of the church council ([Acts 15:1-41](ref:ACT.15.1-41)), but it is much more likely that Paul was talking about his previous visit to Jerusalem ([Acts 11:30](ref:ACT.11.30); [12:25](ref:ACT.12.25); see Galatians Book Introduction, “Date of Writing”).",
+          "refs": [
+            "GAL.2.1-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Galatians 2:4-5",
+          "body": "The false Christians entered the church *there* (either Jerusalem or Antioch) to subvert Paul’s message that Gentiles are free from Jewish requirements such as circumcision.",
+          "refs": [
+            "GAL.2.4-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Galatians 2:6-10",
+          "body": "Paul’s message was in harmony with the Jerusalem apostles, but their affirmation was not the source of Paul’s authority ([1:12](ref:GAL.1.12), [16-20](ref:GAL.1.16-20)).",
+          "refs": [
+            "GAL.2.6-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Galatians 2:7-8",
+          "body": "The apostles in Jerusalem *saw that* Paul and Peter had different scopes of ministry (for Peter’s, see [Acts 1:1–5:42](ref:ACT.1.1-5.42); [9:1–10:48](ref:ACT.9.1-10.48); for Paul’s, see [Acts 13:1–28:31](ref:ACT.13.1-28.31)), but they both preached the same *gospel*.",
+          "refs": [
+            "GAL.2.7-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Galatians 2:11-21",
+          "body": "In Antioch, Peter and others compromised the Good News in contradiction of their own principles (this incident is not recorded in Acts). Paul’s rebuke of Peter showed that Paul’s apostleship was independent of Jerusalem and faithful to the Good News of Christ.",
+          "refs": [
+            "GAL.2.11-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Galatians 2:14-21",
+          "body": "The actions of Peter and the others implied that faith in Christ was not enough. Paul eloquently argues against such a compromise of the *truth of the gospel message*, showing that the law plays no role in defining a Christian’s position before God, which is by grace through faith ([Eph 2:8-9](ref:EPH.2.8-9)).\nIt is not clear where Paul’s public rebuke of Peter ends and his message to the Galatians resumes (see study note on Gal 2:16). While Paul was recounting his address to Peter, he was also speaking to the Galatians. His rebuke of Peter was also a rebuke of them (see [3:1](ref:GAL.3.1)).",
+          "refs": [
+            "GAL.2.14-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Galatians 2:17-21",
+          "body": "The false teachers probably claimed that Paul’s law-free Good News would lead to lawlessness, that people would flaunt their sinfulness, and that *Christ* would thus be seen as leading people into sin ([2:17](ref:GAL.2.17)). Paul shows that this is false, because those who place their faith in Christ are empowered by the Holy Spirit to live holy, God-honoring lives (see [5:13-26](ref:GAL.5.13-26)).",
+          "refs": [
+            "GAL.2.17-21"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "GAL",
+  "chapter": 2
+}

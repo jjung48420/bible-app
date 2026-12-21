@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:2TI.1",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2TI.1"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2TI"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1TI.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:TIT.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1TI.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:TIT.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Timothy 1"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Timothy 1",
+      "summary": "See study note on 1 Tim 1:1-2.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Timothy 1:1-2",
+          "body": "See study note on 1 Tim 1:1-2.",
+          "refs": [
+            "2TI.1.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Timothy 1:3-4",
+          "body": "Thanksgiving and prayer are standard sections of Paul’s letters (e.g., [Rom 1:8-12](ref:ROM.1.8-12); [Col 1:3-14](ref:COL.1.3-14); contrast [Gal 1:6-10](ref:GAL.1.6-10)).",
+          "refs": [
+            "2TI.1.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Timothy 1:5-14",
+          "body": "Paul gently but firmly summons Timothy to Rome (see also [4:9](ref:2TI.4.9), [21](ref:2TI.4.21); cp. [1 Tim 1:3-11](ref:1TI.1.3-11), [12-17](ref:1TI.1.12-17)). Suffering seemed certain if Timothy remained faithful, and Paul wanted to strengthen Timothy’s resolve.\nThe allusions to the Spirit in [2 Tim 1:6-7](ref:2TI.1.6-7) and [1:14](ref:2TI.1.14) form an inclusio (literary bookends) around this section.",
+          "refs": [
+            "2TI.1.5-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Timothy 1:9-10",
+          "body": "This passage underscores the importance of obedience ([1:8](ref:2TI.1.8)) and strengthens Timothy for it (cp. [1 Tim 1:15](ref:1TI.1.15); [2:5-6](ref:1TI.2.5-6)).\n*God saved us... Christ Jesus, our Savior:* God and Christ are described interchangeably in the role of Savior (see [1 Tim 1:1](ref:1TI.1.1); [2:3-4](ref:1TI.2.3-4)).\n*called us to live a holy life:* Salvation and godliness are linked (see [1 Tim 3:14-16](ref:1TI.3.14-16); [5:8](ref:1TI.5.8); [Titus 2:11-14](ref:TIT.2.11-14); [3:4-7](ref:TIT.3.4-7); [Eph 2:10](ref:EPH.2.10)).\n*not because we deserved it:* We deserve condemnation (see [Rom 3:23-24](ref:ROM.3.23-24); [5:6-11](ref:ROM.5.6-11); [Eph 2:8-9](ref:EPH.2.8-9); [Titus 3:5](ref:TIT.3.5)).\n*that was his plan from before the beginning of time:* See [Titus 1:2](ref:TIT.1.2); [John 17:24](ref:JHN.17.24); [Eph 1:4](ref:EPH.1.4), [11](ref:EPH.1.11); [1 Pet 1:20](ref:1PE.1.20); [Rev 13:8](ref:REV.13.8). Salvation is completely removed from human merit and located exclusively in the gracious working of God.",
+          "refs": [
+            "2TI.1.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Timothy 1:15-18",
+          "body": "Using the examples of others, both negative and positive, Paul continues urging Timothy to be faithful and to come to Rome without fear.",
+          "refs": [
+            "2TI.1.15-18"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2TI",
+  "chapter": 1
+}

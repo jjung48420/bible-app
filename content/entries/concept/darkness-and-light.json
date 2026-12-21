@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "id": "concept:darkness-and-light",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.97.2-6",
+    "GEN.1.3-5",
+    "GEN.1.14-18",
+    "GEN.15.12",
+    "EXO.10.21-23",
+    "EXO.14.20",
+    "EXO.20.21",
+    "2SA.22.10-13",
+    "1KI.8.12",
+    "JOB.3.3-7",
+    "JOB.12.22-25",
+    "JOB.15.22",
+    "JOB.17.12-13",
+    "JOB.34.22",
+    "PSA.18.11",
+    "PSA.18.28",
+    "PSA.27.1",
+    "PSA.139.11-12",
+    "PRO.2.13",
+    "PRO.4.18-19",
+    "ECC.11.7-8",
+    "ISA.5.20",
+    "ISA.9.2",
+    "ISA.29.15",
+    "ISA.51.4",
+    "ISA.60.2-3",
+    "ISA.60.19-20",
+    "DAN.2.22",
+    "MIC.7.8-9",
+    "MAT.4.16",
+    "MAT.6.22-23",
+    "MAT.8.12",
+    "LUK.1.78-79",
+    "LUK.2.32",
+    "JHN.1.4-9",
+    "JHN.8.12",
+    "JHN.9.5",
+    "JHN.12.35-36",
+    "JHN.12.46",
+    "ACT.13.47",
+    "ACT.26.18",
+    "ROM.2.19-20",
+    "EPH.5.7-14",
+    "1TH.5.5-8",
+    "1TI.6.16",
+    "JAS.1.17",
+    "2PE.2.17",
+    "1JN.1.5-7",
+    "1JN.2.7-11"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:PSA.97"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Darkness and Light"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Darkness and Light",
+      "summary": "Darkness is the absence of light. There was no light until God commanded that light appear. He then made a distinction between light and its absence (Gen 1:2, 4-5, 18). The ninth plague on Egypt was three days of intense darkness, a complete absence of light (Exod 10:21-23).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "## Darkness\n\nDarkness is the absence of light. There was no light until God commanded that light appear. He then made a distinction between light and its absence ([Gen 1:2](ref:GEN.1.2), [4-5](ref:GEN.1.4-5), [18](ref:GEN.1.18)). The ninth plague on Egypt was three days of intense darkness, a complete absence of light ([Exod 10:21-23](ref:EXO.10.21-23)).\n\nThere is a darkness surrounding God ([Exod 20:21](ref:EXO.20.21); [Deut 4:11](ref:DEU.4.11); [5:23](ref:DEU.5.23); [2 Sam 22:12](ref:2SA.22.12); [Ps 18:11](ref:PSA.18.11); [97:2](ref:PSA.97.2)); he dwells in thick darkness ([1 Kgs 8:12](ref:1KI.8.12) // [2 Chr 6:1](ref:2CH.6.1)), and thick darkness is under his feet ([2 Sam 22:10](ref:2SA.22.10) // [Ps 18:9](ref:PSA.18.9)). God is unknowable unless he reveals himself.\n\nDarkness often stands for distress and anxiety, or for the confusion and destruction experienced by the wicked ([Gen 15:12](ref:GEN.15.12); [Job 12:25](ref:JOB.12.25); [19:8](ref:JOB.19.8); [Pss 35:6](ref:PSA.35.6); [107:10](ref:PSA.107.10), [14](ref:PSA.107.14); [Eccl 5:17](ref:ECC.5.17); [Isa 5:30](ref:ISA.5.30)).\n\nFor Job, darkness was like nothingness ([Job 3:4-6](ref:JOB.3.4-6)). It points to death, a land of shadows and gloom, the dwelling place of the dead far from the light of day ([Job 10:21-22](ref:JOB.10.21-22); [17:12-13](ref:JOB.17.12-13); [Eccl 6:4](ref:ECC.6.4)).\n\nEvil takes place under the cover of darkness ([Job 24:16-17](ref:JOB.24.16-17)), but darkness cannot be a hiding place from God ([Ps 139:11-12](ref:PSA.139.11-12); [Isa 29:15-16](ref:ISA.29.15-16)). Darkness often depicts ignorance of God’s will: Knowledge of God is “light,” so lack of knowledge is “darkness” ([Job 12:24-25](ref:JOB.12.24-25); [Matt 4:16](ref:MAT.4.16); [John 1:5](ref:JHN.1.5); [8:12](ref:JHN.8.12); [12:35](ref:JHN.12.35), [46](ref:JHN.12.46); [1 Jn 1:5](ref:1JN.1.5); [2:8-9](ref:1JN.2.8-9), [11](ref:1JN.2.11)). Moral depravity is described as darkness ([Prov 2:13](ref:PRO.2.13); [4:19](ref:PRO.4.19); [Isa 5:20](ref:ISA.5.20); [60:2](ref:ISA.60.2)). In the New Testament, darkness is also a metaphor for spiritual ignorance ([Matt 4:16](ref:MAT.4.16); [6:23](ref:MAT.6.23); [Luke 1:79](ref:LUK.1.79); [11:35](ref:LUK.11.35); [Rom 2:19](ref:ROM.2.19); [Col 1:13](ref:COL.1.13)). Those who come to know God come out of darkness ([Isa 9:2](ref:ISA.9.2)).\n\nA major theme of the Old Testament prophets was the Day of the Lord, which was often associated with darkness ([Ezek 32:8](ref:EZK.32.8); [Joel 2:2](ref:JOL.2.2), [31](ref:JOL.2.31); [Amos 5:18](ref:AMO.5.18), [20](ref:AMO.5.20); [Zeph 1:15](ref:ZEP.1.15)). The New Testament also links darkness with judgment ([Matt 8:12](ref:MAT.8.12); [22:13](ref:MAT.22.13); [25:30](ref:MAT.25.30); [2 Pet 2:17](ref:2PE.2.17); [Jude 1:6](ref:JUD.1.6), [13](ref:JUD.1.13)).\n\n## Light\n\nLight was the first thing God created after the heavens and earth ([Gen 1:3](ref:GEN.1.3); see also [1:16](ref:GEN.1.16)). It is a natural symbol for what is pleasant, good, or uplifting ([Eccl 11:7](ref:ECC.11.7); [Jas 1:17](ref:JAS.1.17)). When the Israelites left Egypt, they were led by a pillar of cloud and fire that gave them light ([Exod 13:21](ref:EXO.13.21); [14:20](ref:EXO.14.20)) and showed them the way to go ([Neh 9:19](ref:NEH.9.19)). Light symbolizes the blessing of the Lord ([Job 12:22](ref:JOB.12.22); [29:2-3](ref:JOB.29.2-3); [Pss 4:6](ref:PSA.4.6); [18:28](ref:PSA.18.28); [44:3](ref:PSA.44.3); [118:27](ref:PSA.118.27)). God’s servants can extend this blessing by being a light to guide others ([Isa 42:6](ref:ISA.42.6); [49:6](ref:ISA.49.6)). God’s light also exposes sin and brings justice (see [Ps 90:8](ref:PSA.90.8); [Isa 51:4](ref:ISA.51.4)).\n\nGod himself is described as light ([Ps 27:1](ref:PSA.27.1); [Isa 60:19-20](ref:ISA.60.19-20); [Dan 2:22](ref:DAN.2.22); [1 Jn 1:5](ref:1JN.1.5)), and he dwells in unapproachable light (see [1 Tim 6:16](ref:1TI.6.16)). Yet he brings his servants into the light ([Mic 7:8-9](ref:MIC.7.8-9); see also [1 Jn 1:7](ref:1JN.1.7)).\n\nJesus said, “I am the light of the world” ([John 8:12](ref:JHN.8.12); [9:5](ref:JHN.9.5); [12:46](ref:JHN.12.46)). He brought a revelation (light) from God, but he was more than a revealer—he was himself that revelation ([John 1:1-10](ref:JHN.1.1-10)). Those who receive Jesus, who believe in the Light, receive the right to become children of God ([John 1:9-12](ref:JHN.1.9-12)). They are illumined by his light and come to know God and his salvation ([Matt 4:16](ref:MAT.4.16); [Luke 2:32](ref:LUK.2.32); [Acts 13:47](ref:ACT.13.47); [26:18](ref:ACT.26.18)). They are “children of the light” ([John 12:36](ref:JHN.12.36); [1 Thes 5:5](ref:1TH.5.5)), their allegiance is to the light ([1 Jn 1:7](ref:1JN.1.7)), and their conduct is characterized by light—by “what is good and right and true” ([Eph 5:8-9](ref:EPH.5.8-9)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.1.3-5"
+        },
+        {
+          "ref": "GEN.1.14-18"
+        },
+        {
+          "ref": "GEN.15.12"
+        },
+        {
+          "ref": "EXO.10.21-23"
+        },
+        {
+          "ref": "EXO.14.20"
+        },
+        {
+          "ref": "EXO.20.21"
+        },
+        {
+          "ref": "2SA.22.10-13"
+        },
+        {
+          "ref": "1KI.8.12"
+        },
+        {
+          "ref": "JOB.3.3-7"
+        },
+        {
+          "ref": "JOB.12.22-25"
+        },
+        {
+          "ref": "JOB.15.22"
+        },
+        {
+          "ref": "JOB.17.12-13"
+        }
+      ]
+    }
+  },
+  "order": 1121,
+  "book": "PSA"
+}

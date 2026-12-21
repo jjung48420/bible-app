@@ -1,0 +1,510 @@
+{
+  "schema": 1,
+  "id": "book:JON",
+  "type": "book_overview",
+  "version": 2,
+  "updated": "2026-12-21",
+  "book": "JON",
+  "refs": [
+    "JON.1-4"
+  ],
+  "tags": [
+    "old-testament",
+    "prophets",
+    "assyria",
+    "nineveh",
+    "mercy",
+    "repentance",
+    "nations",
+    "sign-of-jonah"
+  ],
+  "relations": [
+    {
+      "type": "background",
+      "target": "chapter:2KI.14",
+      "note": {
+        "ko": "요나가 여로보암 2세의 영토 회복을 예언한 기록(왕하 14:25). 요나서 사건의 시대 배경이다.",
+        "en": "Records Jonah's prophecy of Jeroboam II's territorial recovery (2 Kgs 14:25), the historical setting of the book."
+      }
+    },
+    {
+      "type": "background",
+      "target": "history:assyria",
+      "note": {
+        "ko": "니느웨는 이스라엘의 적 앗수르 제국의 핵심 도시였다.",
+        "en": "Nineveh was a key city of Assyria, Israel's enemy."
+      }
+    },
+    {
+      "type": "background",
+      "target": "person:jeroboam-ii",
+      "note": {
+        "ko": "요나가 활동한 북이스라엘의 왕.",
+        "en": "The king of northern Israel in whose reign Jonah ministered."
+      }
+    },
+    {
+      "type": "related",
+      "target": "book:NAM",
+      "note": {
+        "ko": "한 세기쯤 뒤 나훔은 같은 니느웨의 멸망을 선포한다. 긍휼(요나)과 심판(나훔)을 함께 읽게 하는 짝이다.",
+        "en": "About a century later Nahum announces Nineveh's fall; the two books pair mercy (Jonah) with judgment (Nahum)."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.12",
+      "note": {
+        "ko": "예수님이 요나의 표적을 말씀하시며 물고기 뱃속의 사흘을 자신의 죽음과 부활에, 니느웨의 회개를 당대의 완고함에 대비하신다.",
+        "en": "Jesus speaks of the sign of Jonah, comparing Jonah's three days in the fish to his own death and contrasting Nineveh's repentance with his generation's hardness."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.11",
+      "note": {
+        "ko": "누가복음은 요나 자신이 니느웨 사람들에게 표적이 되었다는 측면을 강조한다.",
+        "en": "Luke stresses that Jonah himself became a sign to the Ninevites."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.34",
+      "note": {
+        "ko": "요나가 4:2에서 거의 그대로 인용하는 하나님의 자기 계시.",
+        "en": "God's self-description that Jonah nearly quotes in 4:2."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOL.2",
+      "note": {
+        "ko": "요엘 2:13–14은 요나 4:2와 같은 하나님의 성품 고백과 3:9와 같은 혹시나 하는 소망을 담고 있다.",
+        "en": "Joel 2:13-14 shares the confession of God's character in Jonah 4:2 and the hopeful who-knows of Jonah 3:9."
+      }
+    },
+    {
+      "type": "related",
+      "target": "concept:god-s-change-of-mind"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Book introduction (Jonah) — summary sidebar",
+      "supports": "purpose, author unknown, date around 755 BC, setting under Jeroboam II"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Book introduction (Jonah) — Setting",
+      "supports": "Jeroboam II 793–753 BC, nationalism, Shalmaneser III, Qarqar 853 BC, Assyrian decline, Tiglath-pileser III, fall of Samaria 722 BC, Nahum, Nineveh destroyed 612 BC"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Book introduction (Jonah) — Authorship",
+      "supports": "author not identified; Jonah or an associate may have written it"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Book introduction (Jonah) — Genre",
+      "supports": "narrative form; debate over historical vs. non-historical genre; Tyndale's view"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Book introduction (Jonah) — Summary",
+      "supports": "two-part structure and ironies"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Book introduction (Jonah) — Meaning and Message",
+      "supports": "salvation belongs to the Lord; God's sovereignty; concern for the nations"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Jonah 1:17",
+      "supports": "same Hebrew verb in 1:17; 4:6, 7, 8; Jesus' use of the three days"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Jonah 1:3",
+      "supports": "Assyria known for violence; Jonah did not want Nineveh to repent"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Jonah 4:2",
+      "supports": "Jonah practically quotes Exod 34:6-7"
+    },
+    {
+      "source": "bible-text",
+      "locator": "JON.1-4; 2KI.14.23-25; EXO.34.6-7; JOL.2.13-14; NAM.1.3; NAM.3.19; MAT.12.38-41; LUK.11.29-32"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "BookIntroSummaries & BookIntros — Jonah"
+    },
+    {
+      "source": "tyndale-osn-ko",
+      "locator": "JON"
+    }
+  ],
+  "review": {
+    "status": "needs_review",
+    "flags": [
+      "ai_generated",
+      "disputed_topic",
+      "needs_fact_check"
+    ],
+    "notes": "needs_fact_check: the statement that many scholars date the composition after the exile is general knowledge, not in the Tyndale material."
+  },
+  "text": {
+    "ko": {
+      "origin": "authored",
+      "title": "원수의 도시까지 미치는 긍휼",
+      "summary": "요나는 이스라엘의 적 앗수르의 핵심 도시 니느웨로 가라는 명령을 받고 정반대 방향으로 달아난 선지자다. 이 짧은 책에서 이방 선원들과 니느웨 사람들은 하나님께 돌아서지만, 정작 하나님의 선지자는 끝까지 불평한다. 책은 하나님의 질문으로 끝나고, 그 질문은 독자에게 넘어온다. 하나님의 긍휼이 내 원수에게 미칠 때 나는 기뻐할 수 있는가.",
+      "facts": [
+        {
+          "key": "testament",
+          "label": "구분",
+          "value": "구약 · 소선지서"
+        },
+        {
+          "key": "genre",
+          "label": "장르",
+          "value": "선지자에 관한 이야기(내러티브). 역사 기록인지 교훈적 이야기인지는 견해가 갈린다",
+          "basis": "scholarly",
+          "disputed": true
+        },
+        {
+          "key": "period",
+          "label": "사건 시대",
+          "value": "주전 8세기, 북이스라엘 여로보암 2세 치세(주전 793–753년). 틴데일 주석은 니느웨 선포를 주전 755년경으로 본다",
+          "basis": "historical"
+        },
+        {
+          "key": "author",
+          "label": "저자",
+          "value": "밝혀지지 않음. 전통적으로 요나 자신 또는 그와 가까운 사람으로 본다",
+          "basis": "tradition",
+          "disputed": true
+        },
+        {
+          "key": "date",
+          "label": "기록 연대",
+          "value": "불확실. 사건 시대(주전 8세기)에 가깝게 보는 견해와 훨씬 후대로 보는 견해가 있다",
+          "basis": "scholarly",
+          "disputed": true
+        },
+        {
+          "key": "setting",
+          "label": "무대",
+          "value": "욥바, 지중해, 앗수르의 성읍 니느웨",
+          "basis": "scripture"
+        }
+      ],
+      "sections": [
+        {
+          "kind": "setting",
+          "heading": "번영하던 이스라엘, 잠시 움츠린 앗수르",
+          "body": "요나는 북이스라엘의 선지자였다. 열왕기하 14:25는 아밋대의 아들 요나가 여로보암 2세(주전 793–753년)의 영토 회복을 예언했고 그대로 이루어졌다고 전한다. 이 시대 이스라엘은 정치적으로 번영했지만 영적으로는 어두웠고(왕하 14:24), 영토가 다윗과 솔로몬 시대에 버금갈 만큼 넓어지면서 민족주의가 높아져 있었다.\n\n앗수르는 그보다 앞서 살만에셀 3세(주전 858–824년) 때 팔레스타인까지 세력을 뻗쳤고, 앗수르 연대기는 주전 853년 카르카르 전투에서 이스라엘 왕 아합과 맞섰다고 기록한다. 그러나 요아스와 여로보암 2세 시대에는 지도력의 실패와 변방의 저항으로 앗수르의 기세가 꺾여 있었다. 틴데일 주석은 요나가 니느웨에서 외친 때를 이 침체기, 곧 주전 755년경으로 본다.",
+          "basis": "historical",
+          "refs": [
+            "2KI.14.23-25"
+          ]
+        },
+        {
+          "kind": "setting",
+          "heading": "요나 이후의 앗수르와 니느웨",
+          "body": "요나의 니느웨 방문 몇 해 뒤, 디글랏 빌레셀 3세(주전 744–727년) 때 앗수르는 다시 강성해졌다. 주전 722년에는 사마리아를 함락하여 북이스라엘을 끝장냈다. 한 세기쯤 뒤 유다의 선지자 나훔은 니느웨의 멸망을 선포했고, 니느웨는 주전 612년 바벨론에게 무너졌다. 요나의 설교로 일어난 회개는 오래 뿌리내리지 못한 셈이다.",
+          "basis": "historical"
+        },
+        {
+          "kind": "authorship",
+          "heading": "누가 썼는가",
+          "body": "요나서는 저자를 밝히지 않는다. 책 이름은 주인공의 이름에서 왔고, 본문은 요나를 처음부터 끝까지 3인칭으로 서술한다. 전통적으로는 요나 자신이나 그와 가까운 사람이 기록했다고 보며, 틴데일 주석도 그 가능성을 제시한다. 다만 이를 확정할 근거는 본문 안에 없다.",
+          "basis": "tradition"
+        },
+        {
+          "kind": "date",
+          "heading": "사건 시대와 기록 시기는 다르다",
+          "body": "이야기의 배경은 주전 8세기 여로보암 2세 시대가 분명하지만(왕하 14:25), 책이 언제 기록되었는지는 별개의 문제다. 틴데일 주석은 사건 연대인 주전 755년경을 중심으로 이 책을 다루며 요나나 그 주변 인물이 기록했을 가능성을 열어 둔다. 반면 많은 학자는 기록 시기를 훨씬 뒤, 포로기 이후로 잡는다. 기록 연대는 학자들 사이에서 여전히 의견이 갈린다.",
+          "basis": "scholarly",
+          "refs": [
+            "2KI.14.25"
+          ]
+        },
+        {
+          "kind": "notes",
+          "heading": "역사인가, 교훈적 이야기인가",
+          "body": "요나서는 예언서 가운데 들어 있지만 예언 모음이 아니라 거의 전부가 이야기라는 점에서 독특하다. 장르를 두고는 해석이 갈린다. 큰 물고기 같은 이적이 나온다는 이유로 많은 이들이 이 책을 비유나 교훈적 이야기 같은 비역사적 문학으로 분류해 왔다. 전통적 견해는 책이 다른 선지자 이야기와 같은 방식으로 시작하며(1:1) 역사 기록으로 자신을 소개한다는 점을 들어, 시와 아이러니, 비유적 표현을 활용한 신학적 역사 서술로 읽는다. 틴데일 주석은 후자의 입장이다. 어느 쪽으로 읽든 이 책이 하나님에 관한 메시지를 전하려 한다는 점에는 이견이 없다.",
+          "basis": "scholarly",
+          "refs": [
+            "JON.1.1"
+          ]
+        },
+        {
+          "kind": "structure",
+          "heading": "두 번의 부르심, 짝을 이루는 두 부분",
+          "body": "책은 두 부분으로 나뉜다. 1–2장은 첫 번째 부르심과 요나의 도망, 폭풍, 물고기 뱃속의 기도를 다룬다. 3–4장은 같은 말로 시작하는 두 번째 부르심과 니느웨의 회개, 그리고 요나의 분노를 다룬다. 각 부분에서 이방인(선원들, 니느웨 사람들)이 하나님께 반응하고, 이어서 요나가 하나님께 기도한다. 첫 기도는 감사였고 두 번째 기도는 불평이었다는 대비가 책의 긴장을 만든다.",
+          "basis": "scripture",
+          "refs": [
+            "JON.1.1-2",
+            "JON.3.1-2",
+            "JON.2.1-9",
+            "JON.4.2-3"
+          ]
+        },
+        {
+          "kind": "themes",
+          "heading": "구원은 여호와께 속했다",
+          "body": "요나가 물고기 뱃속에서 고백한 문장(2:9)이 책 전체를 꿰뚫는다. 구원은 하나님이 원하시는 자에게 베푸시는 것이고, 그 은혜를 받은 사람이 다른 이에게 흐르는 은혜를 막으려 해서는 안 된다. 이 구원은 하나님의 주권과 맞닿아 있다. 하나님은 바람과 바다, 물고기, 박 넝쿨, 벌레, 동풍까지 부리신다. 1:17과 4:6–8에서 반복되는 예비하다(준비하다)라는 같은 히브리어 동사는 하나님이 자연을 손쉽게 다스리심을 보여 준다. 바다 깊은 곳에서 사람을 건지시는 분은 한 나라를 심판하실 수도, 회개한 나라를 심판에서 건지실 수도 있다(3:10; 렘 18:7–10).",
+          "basis": "interpretation",
+          "refs": [
+            "JON.2.9",
+            "JON.1.17",
+            "JON.4.6-8",
+            "JON.3.10",
+            "JER.18.7-10"
+          ]
+        },
+        {
+          "kind": "themes",
+          "heading": "이방인과 선지자의 뒤바뀐 자리",
+          "body": "요나서는 아이러니로 가득하다. 이방 선원들은 폭풍 속에서 기도하고 무고한 피를 흘리지 않으려 애쓰다 결국 여호와께 제사를 드리는데, 하나님의 선지자는 배 밑층에서 잠들어 있다. 니느웨는 짧은 경고 한마디에 왕부터 짐승까지 베옷을 입는데, 선지자는 그 구원에 화를 낸다. 하나님을 안다고 고백하는 사람이 하나님의 마음을 가장 늦게 배우는 것이다.",
+          "basis": "interpretation",
+          "refs": [
+            "JON.1.5-6",
+            "JON.1.16",
+            "JON.3.5-8",
+            "JON.4.1"
+          ]
+        },
+        {
+          "kind": "importance",
+          "heading": "왜 하필 니느웨인가",
+          "body": "이스라엘 사람에게 앗수르는 폭력으로 악명 높은 적이었고(욘 3:8; 나 3:1–4), 훗날 사마리아를 무너뜨린 제국이었다. 민족주의가 높던 여로보암 2세 시대에 그런 나라의 도시로 가서 회개를 외치라는 명령은 상상하기 어려운 일이었다. 요나는 하나님이 은혜롭고 자비로우셔서 재앙을 거두실 줄 알았기 때문에 달아났다고 스스로 밝힌다(4:2). 이스라엘이 자기 용서의 근거로 붙들던 하나님의 성품(출 34:6–7)이 원수에게 향할 때 불평거리가 된 것이다. 책은 요나의 대답 없이 하나님의 질문으로 끝나며(4:11), 그 질문은 하나님의 백성이라 자처하는 모든 독자에게 남는다. 이스라엘을 통해 열방을 복 주시려는 하나님의 뜻(창 12:3)은 그리스도 이전에도 이미 이스라엘의 경계를 넘어서고 있었다.",
+          "basis": "interpretation",
+          "refs": [
+            "JON.3.8",
+            "NAM.3.1-4",
+            "JON.4.2",
+            "EXO.34.6-7",
+            "JON.4.11",
+            "GEN.12.3"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "예수님과 요나의 표적",
+          "body": "표적을 구하는 사람들에게 예수님은 요나의 표적 외에는 보일 표적이 없다고 답하셨다. 마태복음은 요나가 밤낮 사흘을 큰 물고기 뱃속에 있었던 것처럼 인자도 사흘 동안 땅 속에 있으리라는 말씀을 전하고(마 12:39–40), 누가복음은 요나가 니느웨 사람들에게 표적이 되었듯 인자도 이 세대에 표적이 되리라고 전한다(눅 11:29–30). 두 복음서 모두 요나의 전도를 듣고 회개한 니느웨 사람들이 심판 때 이 세대를 정죄하리라고, 요나보다 더 큰 이가 여기 있다고 말씀하신다(마 12:41; 눅 11:32).",
+          "basis": "scripture",
+          "refs": [
+            "MAT.12.39-41",
+            "LUK.11.29-32"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "나훔, 요엘과 함께 읽기",
+          "body": "요나서와 나훔서는 둘 다 니느웨를 다룬다. 요나서는 회개한 니느웨에 베푸신 긍휼을, 나훔서는 다시 악으로 돌아간 니느웨에 내릴 심판을 말한다. 나훔은 하나님이 노하기를 더디하신다는 같은 성품 고백을 쓰면서도 죄인을 결코 그냥 두지 않으신다는 쪽을 강조하고(나 1:3), 두 책은 모두 질문으로 끝난다(욘 4:11; 나 3:19). 요엘 2:13–14은 요나가 불평하며 꺼낸 바로 그 고백을 이스라엘을 회개로 부르는 근거로 쓰고, 니느웨 왕처럼 하나님이 혹시 뜻을 돌이키실지 누가 아느냐는 소망을 품는다.",
+          "basis": "interpretation",
+          "refs": [
+            "NAM.1.3",
+            "NAM.3.19",
+            "JON.4.11",
+            "JOL.2.13-14",
+            "JON.3.9"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "JON.2.9",
+          "note": "물고기 뱃속에서 나온 고백이자 책 전체의 중심 문장. 구원은 받은 사람의 소유가 아니라 주시는 분의 것이다."
+        },
+        {
+          "ref": "JON.4.2",
+          "note": "요나가 달아난 진짜 이유. 출애굽기 34장의 하나님 성품 고백이 불평의 근거가 된다."
+        },
+        {
+          "ref": "JON.4.11",
+          "note": "대답 없이 끝나는 마지막 질문. 원수를 향한 하나님의 긍휼 앞에 독자를 세운다."
+        }
+      ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "Mercy That Reaches the Enemy's City",
+      "summary": "Jonah is the prophet who ran the opposite way when God sent him to Nineveh, a key city of Assyria, Israel's enemy. In this short book, pagan sailors and Ninevites turn to God while God's own prophet complains to the end. The book closes with God's question, and that question passes to the reader: can I rejoice when God's mercy reaches my enemies?",
+      "facts": [
+        {
+          "key": "testament",
+          "label": "Testament",
+          "value": "Old Testament · Minor Prophets"
+        },
+        {
+          "key": "genre",
+          "label": "Genre",
+          "value": "Narrative about a prophet; whether it is historical account or didactic story is debated",
+          "basis": "scholarly",
+          "disputed": true
+        },
+        {
+          "key": "period",
+          "label": "Events set",
+          "value": "8th century BC, reign of Jeroboam II of Israel (793–753 BC); Tyndale places the Nineveh mission around 755 BC",
+          "basis": "historical"
+        },
+        {
+          "key": "author",
+          "label": "Author",
+          "value": "Not named; traditionally Jonah or someone close to him",
+          "basis": "tradition",
+          "disputed": true
+        },
+        {
+          "key": "date",
+          "label": "Written",
+          "value": "Uncertain; some place it near the 8th-century events, many scholars much later",
+          "basis": "scholarly",
+          "disputed": true
+        },
+        {
+          "key": "setting",
+          "label": "Places",
+          "value": "Joppa, the Mediterranean, and the Assyrian city of Nineveh",
+          "basis": "scripture"
+        }
+      ],
+      "sections": [
+        {
+          "kind": "setting",
+          "heading": "Israel prospering, Assyria in retreat",
+          "body": "Jonah was a prophet of the northern kingdom of Israel. Second Kings 14:25 says that Jonah son of Amittai foretold the territorial recovery of Jeroboam II (793–753 BC), and it came to pass. Israel was politically prosperous but spiritually dark (2 Kgs 14:24); with its borders stretching almost to their extent under David and Solomon, nationalism ran high.\n\nEarlier, under Shalmaneser III (858–824 BC), Assyria had pushed its influence into Palestine, and Assyrian annals record a clash with King Ahab of Israel at the battle of Qarqar (853 BC). But in the reigns of Jehoash and Jeroboam II, failed leadership and resistance on its frontiers had weakened Assyria. Tyndale dates Jonah's preaching in Nineveh to this low point, around 755 BC.",
+          "basis": "historical",
+          "refs": [
+            "2KI.14.23-25"
+          ]
+        },
+        {
+          "kind": "setting",
+          "heading": "Assyria and Nineveh after Jonah",
+          "body": "Some years after Jonah's visit, Assyria regained its strength under Tiglath-pileser III (744–727 BC). In 722 BC it captured Samaria and ended the northern kingdom. About a century later the Judean prophet Nahum announced Nineveh's fall, and the Babylonians destroyed the city in 612 BC. The repentance that followed Jonah's preaching evidently did not last.",
+          "basis": "historical"
+        },
+        {
+          "kind": "authorship",
+          "heading": "Who wrote it",
+          "body": "The book does not name its author. Its title comes from its main character, and it speaks of Jonah in the third person throughout. Tradition holds that Jonah or someone close to him wrote it, and Tyndale allows for that possibility, but nothing in the text settles the question.",
+          "basis": "tradition"
+        },
+        {
+          "kind": "date",
+          "heading": "When it is set vs. when it was written",
+          "body": "The story is clearly set in the 8th century BC under Jeroboam II (2 Kgs 14:25), but when the book was written is a separate question. Tyndale treats the book around the date of the events (about 755 BC) and leaves open authorship by Jonah or an associate. Many scholars, however, date its writing much later, after the exile. The date of composition remains debated.",
+          "basis": "scholarly",
+          "refs": [
+            "2KI.14.25"
+          ]
+        },
+        {
+          "kind": "notes",
+          "heading": "History or teaching story?",
+          "body": "Jonah sits among the prophets, yet it is almost entirely narrative rather than a collection of oracles. Its genre is debated. Because of miracles such as the great fish, many have classed it as non-historical literature, such as a parable or didactic story. The traditional view notes that the book opens like other prophetic accounts (1:1) and presents itself as history, and reads it as a historical narrative with a theological message that uses poetry, irony and parable-like language. Tyndale takes this second view. Either way, readers agree that the book aims to teach about God.",
+          "basis": "scholarly",
+          "refs": [
+            "JON.1.1"
+          ]
+        },
+        {
+          "kind": "structure",
+          "heading": "Two calls, two matching halves",
+          "body": "The book falls into two parts. Chapters 1–2 tell of the first call, Jonah's flight, the storm and his prayer inside the fish. Chapters 3–4 open with the same words for a second call, then tell of Nineveh's repentance and Jonah's anger. In each half, outsiders (the sailors, the Ninevites) respond to God, and then Jonah prays. His first prayer is thanksgiving; his second is complaint. That contrast drives the book.",
+          "basis": "scripture",
+          "refs": [
+            "JON.1.1-2",
+            "JON.3.1-2",
+            "JON.2.1-9",
+            "JON.4.2-3"
+          ]
+        },
+        {
+          "kind": "themes",
+          "heading": "Salvation belongs to the Lord",
+          "body": "Jonah's confession inside the fish (2:9) runs through the whole book. Salvation is God's to give to whomever he pleases, and those who have received it must not try to stop it flowing to others. This salvation is tied to God's sovereignty: he directs wind, sea, fish, plant, worm and east wind. The same Hebrew verb for appointing or preparing in 1:17 and 4:6-8 shows his effortless command of nature. The God who rescues a man from the depths can judge a nation, or spare a repentant one (3:10; Jer 18:7-10).",
+          "basis": "interpretation",
+          "refs": [
+            "JON.2.9",
+            "JON.1.17",
+            "JON.4.6-8",
+            "JON.3.10",
+            "JER.18.7-10"
+          ]
+        },
+        {
+          "kind": "themes",
+          "heading": "Outsiders and prophet trade places",
+          "body": "Jonah is full of irony. Pagan sailors pray in the storm, try hard not to shed innocent blood and end up sacrificing to the Lord, while God's prophet sleeps below deck. Nineveh puts on sackcloth, from king to cattle, at one brief warning, while the prophet is angry at their rescue. The one who confesses he knows God is the last to learn God's heart.",
+          "basis": "interpretation",
+          "refs": [
+            "JON.1.5-6",
+            "JON.1.16",
+            "JON.3.5-8",
+            "JON.4.1"
+          ]
+        },
+        {
+          "kind": "importance",
+          "heading": "Why Nineveh, of all places",
+          "body": "To Israelites, Assyria was an enemy notorious for violence (Jonah 3:8; Nah 3:1-4) and the empire that would later destroy Samaria. In the nationalist mood of Jeroboam II's day, a call to go and preach repentance in one of its cities was almost unthinkable. Jonah himself says he fled because he knew God is gracious and merciful and would relent (4:2). The very character of God that Israel relied on for its own forgiveness (Exod 34:6-7) became a grievance when it turned toward an enemy. The book ends with God's question and no answer from Jonah (4:11), leaving it with every reader who claims to belong to God. God's purpose to bless the nations through Israel (Gen 12:3) was already reaching past Israel's borders long before Christ.",
+          "basis": "interpretation",
+          "refs": [
+            "JON.3.8",
+            "NAM.3.1-4",
+            "JON.4.2",
+            "EXO.34.6-7",
+            "JON.4.11",
+            "GEN.12.3"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "Jesus and the sign of Jonah",
+          "body": "When people demanded a sign, Jesus said none would be given except the sign of Jonah. Matthew records his comparison of Jonah's three days and nights in the great fish with the Son of Man's three days in the heart of the earth (Matt 12:39-40); Luke records that as Jonah became a sign to the Ninevites, so the Son of Man would be to his generation (Luke 11:29-30). Both Gospels add that the people of Nineveh, who repented at Jonah's preaching, will condemn that generation at the judgment, because one greater than Jonah is here (Matt 12:41; Luke 11:32).",
+          "basis": "scripture",
+          "refs": [
+            "MAT.12.39-41",
+            "LUK.11.29-32"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "Reading with Nahum and Joel",
+          "body": "Jonah and Nahum both concern Nineveh: Jonah tells of mercy to a repentant city, Nahum of judgment on a city that returned to evil. Nahum uses the same confession that the Lord is slow to anger but stresses that he will not leave the guilty unpunished (Nah 1:3), and both books end with a question (Jonah 4:11; Nah 3:19). Joel 2:13-14 uses the very confession Jonah complains about as the ground for calling Israel to return, and shares the Ninevite king's hope that God might yet relent.",
+          "basis": "interpretation",
+          "refs": [
+            "NAM.1.3",
+            "NAM.3.19",
+            "JON.4.11",
+            "JOL.2.13-14",
+            "JON.3.9"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "JON.2.9",
+          "note": "Jonah's confession from inside the fish and the book's central line: salvation belongs to the Giver, not the receiver."
+        },
+        {
+          "ref": "JON.4.2",
+          "note": "Why Jonah really ran: the confession of God's character from Exodus 34 becomes his complaint."
+        },
+        {
+          "ref": "JON.4.11",
+          "note": "The closing, unanswered question sets the reader before God's compassion for enemies."
+        }
+      ],
+      "translatedFrom": "ko"
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:1JN.5",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1JN.5"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1JN"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EPH.1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 John 5"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 John 5",
+      "summary": "Those who believe that Jesus is the Christ and the Son of God have been born spiritually as children of God (see John 20:31). Such people are empowered by the Spirit of God to love him and others, and by their faith to obey God and overcome the evil temptations of the world.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "1 John 5:1-5",
+          "body": "Those who believe that *Jesus is the Christ* and *the Son of God* have been born spiritually as *children* of God (see [John 20:31](ref:JHN.20.31)). Such people are empowered by the Spirit of God to love him and others, and by their faith to obey God and overcome the evil temptations of *the world*. Through *faith*, they can love God and live in obedience to him.",
+          "refs": [
+            "1JN.5.1-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 John 5:7-8",
+          "body": "*three witnesses:* The *Spirit* descended on Christ at his baptism (see [John 1:32-34](ref:JHN.1.32-34)). The *water* is the water in which Christ was baptized (see [Matt 3:13-15](ref:MAT.3.13-15); [Mark 1:9-11](ref:MRK.1.9-11)). The *blood* is the blood that Christ shed at his crucifixion (see [Mark 15:37-39](ref:MRK.15.37-39)). *All three* proclaim Jesus as God’s Son ([1 Jn 5:6](ref:1JN.5.6)).\nAfter the phrase three witnesses, a few very late manuscripts add in heaven—the Father, the Word, and the Holy Spirit, and these three are one. And we have three witnesses on earth. The longer version was written in Latin several centuries after John to explain the three elements (water, blood, and Spirit) as symbols of the Trinity. This explanation found its way into some Latin editions of 1 John, including later copies of the Latin Vulgate. Eventually, Erasmus translated it into Greek and included it in what became the Textus Receptus, the “received text,” which is why it was included in the King James Version. The longer version cannot be found in any Greek manuscript prior to the 1700s and was never cited by any of the early fathers of the church. For these reasons, few modern English translations recognize the longer version as part of the authentic text.",
+          "refs": [
+            "1JN.5.7-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 John 5:11-12",
+          "body": "*Whoever has the Son has life:* Those who have the Son of God living in them have God’s *eternal life* now—they enjoy the presence of God’s Spirit ([2:20](ref:1JN.2.20), [25](ref:1JN.2.25), [27](ref:1JN.2.27)), and they have the guarantee of eternity with God (see [Eph 1:13-14](ref:EPH.1.13-14)).",
+          "refs": [
+            "1JN.5.11-12"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1JN",
+  "chapter": 5
+}

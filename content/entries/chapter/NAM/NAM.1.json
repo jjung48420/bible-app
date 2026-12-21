@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:NAM.1",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "NAM.1"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:NAM"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.50"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.34"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOL.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HAB.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.18"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Nahum 1"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Nahum 1",
+      "summary": "This short, two-stanza hymn (1:2-6, 7-11) tells of God’s sovereign power.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Nahum 1:2-11",
+          "body": "This short, two-stanza hymn ([1:2-6](ref:NAM.1.2-6), [7-11](ref:NAM.1.7-11)) tells of God’s sovereign power.",
+          "refs": [
+            "NAM.1.2-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Nahum 1:2-6",
+          "body": "The hymn’s first stanza draws from biblical texts commemorating Israel’s exodus from Egypt. The message is that everything in all creation is subject to God’s sovereign power, and God will ensure the punishment of those *who oppose him*.",
+          "refs": [
+            "NAM.1.2-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Nahum 1:7-11",
+          "body": "This second stanza (see study note on 1:2-11) concentrates on God’s sovereignty, righteousness, and justice in dealing with all people.",
+          "refs": [
+            "NAM.1.7-11"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "NAM",
+  "chapter": 1
+}

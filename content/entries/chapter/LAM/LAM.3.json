@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "id": "chapter:LAM.3",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "LAM.3"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:LAM"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.38"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.40"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Lamentations 3"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Lamentations 3",
+      "summary": "In this chapter, the author laments what has happened (3:1-20, 48-54), remembers the faithful love of the Lord (3:21-25), describes how God’s people should respond (3:26-47), and calls upon the Lord in prayer (3:55-66).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Lamentations 3:1-66",
+          "body": "In this chapter, the author laments what has happened ([3:1-20](ref:LAM.3.1-20), [48-54](ref:LAM.3.48-54)), remembers the faithful love of the Lord ([3:21-25](ref:LAM.3.21-25)), describes how God’s people should respond ([3:26-47](ref:LAM.3.26-47)), and calls upon the Lord in prayer ([3:55-66](ref:LAM.3.55-66)).",
+          "refs": [
+            "LAM.3.1-66"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Lamentations 3:1-24",
+          "body": "The author speaks of the suffering of Judah and Jerusalem as his own.",
+          "refs": [
+            "LAM.3.1-24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Lamentations 3:6-9",
+          "body": "Some understand these verses as a poetic reference to Jeremiah’s confinement in a muddy cistern before the destruction of Jerusalem ([Jer 38:6-13](ref:JER.38.6-13)).",
+          "refs": [
+            "LAM.3.6-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Lamentations 3:22-33",
+          "body": "God’s love and faithfulness *never cease*. Just as God had been faithful in bringing judgment on Jerusalem for their sins, he would be faithful in bringing restoration to those who returned to him.",
+          "refs": [
+            "LAM.3.22-33"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Lamentations 3:29-30",
+          "body": "In the ancient Near East, lying *face down in the dust* expressed submission ([Gen 17:1-3](ref:GEN.17.1-3); [Lev 9:24](ref:LEV.9.24); [Josh 7:6](ref:JOS.7.6); [1 Sam 5:4](ref:1SA.5.4); [1 Kgs 18:39](ref:1KI.18.39); [1 Chr 21:16](ref:1CH.21.16); [Matt 17:5-6](ref:MAT.17.5-6)).\nTo *turn the other cheek* also expresses submission. Jesus evidently had this verse in mind when he taught his disciples to submit to persecution ([Matt 5:39](ref:MAT.5.39)). This response recognizes that God is sovereign even over our suffering.",
+          "refs": [
+            "LAM.3.29-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Lamentations 3:34-36",
+          "body": "The people of Judah were doing such things before Jerusalem was destroyed (see [Jer 5:26-31](ref:JER.5.26-31); [21:11-14](ref:JER.21.11-14); [23:10-14](ref:JER.23.10-14); [Mic 3](ref:MIC.3.1-12)).",
+          "refs": [
+            "LAM.3.34-36"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Lamentations 3:37-39",
+          "body": "Some calamities have natural causes ([Luke 13:1-5](ref:LUK.13.1-5)), and bad things happen to the righteous as well as to the wicked ([Matt 5:45](ref:MAT.5.45)); whatever happens, we should give thanks ([1 Thes 5:18](ref:1TH.5.18)) and not *complain*.",
+          "refs": [
+            "LAM.3.37-39"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Lamentations 3:40-42",
+          "body": "Repentance is the key to receiving salvation ([Isa 1:27](ref:ISA.1.27); [Jer 3:22](ref:JER.3.22); [Ezek 3:21](ref:EZK.3.21)).",
+          "refs": [
+            "LAM.3.40-42"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Lamentations 3:48-66",
+          "body": "The author focuses on the viciousness of the enemies and cries out to the Lord.",
+          "refs": [
+            "LAM.3.48-66"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Lamentations 3:52-57",
+          "body": "This passage might refer to Jeremiah’s experience in the cistern ([Jer 37:11-15](ref:JER.37.11-15); [38:1-13](ref:JER.38.1-13)).",
+          "refs": [
+            "LAM.3.52-57"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Lamentations 3:58-66",
+          "body": "Jerusalem deserved punishment, but the *enemies* carried it out with undeserved cruelty. The writer calls upon God to punish them.",
+          "refs": [
+            "LAM.3.58-66"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Lamentations 3:64-66",
+          "body": "This prayer for vengeance is similar to several psalms (see “Prayers for Vengeance” Theme Note).",
+          "refs": [
+            "LAM.3.64-66"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "LAM",
+  "chapter": 3
+}

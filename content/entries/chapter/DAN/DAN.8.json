@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "chapter:DAN.8",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "DAN.8"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:DAN"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZR.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NEH.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EST.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.45"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Daniel 8"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Daniel 8",
+      "summary": "This vision expands the vision of ch 7, developing additional symbolism regarding the second and third beasts (7:5-6). Its report about a small horn that arises from the goat has similarities with the “little horn” of 7:8, 20-25; the “ruler” of 9:26-27; and the “despicable man” of 11:21-45.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Daniel 8:1-27",
+          "body": "This vision expands the vision of ch [7](ref:DAN.7.1-28), developing additional symbolism regarding the second and third beasts ([7:5-6](ref:DAN.7.5-6)). Its report about a small horn that arises from the goat has similarities with the “little horn” of [7:8](ref:DAN.7.8), [20-25](ref:DAN.7.20-25); the “ruler” of [9:26-27](ref:DAN.9.26-27); and the “despicable man” of [11:21-45](ref:DAN.11.21-45).",
+          "refs": [
+            "DAN.8.1-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Daniel 8:3-4",
+          "body": "*Two long horns* implies that there were two major nations in this kingdom represented by a ram (see [8:20-21](ref:DAN.8.20-21)).\nGod allowed the nation to do *as* it *pleased*; God was still in control (cp. [Isa 45:1-4](ref:ISA.45.1-4)).",
+          "refs": [
+            "DAN.8.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Daniel 8:5-12",
+          "body": "The symbolism is explained in [8:21-25](ref:DAN.8.21-25).",
+          "refs": [
+            "DAN.8.5-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Daniel 8:11-12",
+          "body": "God is the *Commander of heaven’s army* (cp. [Josh 5:13-15](ref:JOS.5.13-15); [1 Sam 4:4](ref:1SA.4.4); [1 Kgs 22:19](ref:1KI.22.19)) to whom *the daily sacrifices* were offered in *his Temple*, where God’s name resided and Israel worshiped its King ([Isa 18:7](ref:ISA.18.7); [Ezek 43:6-7](ref:EZK.43.6-7)).\n*destroying* (literally casting down): The religious function of the Temple was disabled.\nGod *restrained* the heavenly army for reasons known only to him.\nThe *truth* of God’s law, embodied in true worship, was also *overthrown* (literally cast down).",
+          "refs": [
+            "DAN.8.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Daniel 8:13-14",
+          "body": "*How long:* God’s people were called en masse to endure this period to the end.\nThe *Temple* would then be *made right* for its proper religious functions, not rebuilt physically (see [8:11-12](ref:DAN.8.11-12); study note on 8:26).",
+          "refs": [
+            "DAN.8.13-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Daniel 8:15-16",
+          "body": "The name *Gabriel* means “man of God”; he appeared *like a man* to Daniel (see also [9:21](ref:DAN.9.21); [Luke 1:19](ref:LUK.1.19), [26](ref:LUK.1.26)).",
+          "refs": [
+            "DAN.8.15-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Daniel 8:19-26",
+          "body": "These verses provide the interpretation of the vision of [8:3-14](ref:DAN.8.3-14).",
+          "refs": [
+            "DAN.8.19-26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Daniel 8:23-25",
+          "body": "The small horn ([8:9](ref:DAN.8.9)) was *a fierce king*. The description matches Antiochus IV (175–163 BC), one of the Seleucids (cp. [11:21-45](ref:DAN.11.21-45)). He bore the name “Epiphanes” (“The Manifest Presence [of God]”), but many, including Jews, mockingly called him “Epimanes” (“Mad Man”). By desecrating the Temple and Jewish worship ([8:11-12](ref:DAN.8.11-12)), Antiochus tried to destroy Judaism and unify his kingdom under the cult of Hellenistic culture. Some Jews were swept up in the program of Hellenism and adopted Greek ways.",
+          "refs": [
+            "DAN.8.23-25"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "DAN",
+  "chapter": 8
+}

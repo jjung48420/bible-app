@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "id": "concept:promise-of-a-second-exodus",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ISA.52.11-12",
+    "ISA.35.8-10",
+    "ISA.42.14-16",
+    "ISA.43.18-21",
+    "ISA.44.3-4",
+    "ISA.48.20-21",
+    "ISA.49.9-12",
+    "ISA.58.8-12",
+    "JER.31.2-17",
+    "JOL.3.17-21",
+    "LUK.1.78-79",
+    "JHN.7.38",
+    "JHN.15.19",
+    "2CO.5.17",
+    "2CO.6.17-18",
+    "EPH.5.8",
+    "COL.1.13",
+    "HEB.13.12-14",
+    "REV.7.16"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:ISA.52"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.35"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.42"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.43"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.44"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.48"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.49"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.58"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Promise of a Second Exodus"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Promise of a Second Exodus",
+      "summary": "Like the exodus from Egypt, Israel’s return from exile would restore God’s people to the land. Just as they had left Egypt many years before, the people of Israel would leave Babylon (Isa 48:20-21). This time they would have to be cleansed (52:11) and would not rush their departure (52:12).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Like the exodus from Egypt, Israel’s return from exile would restore God’s people to the land. Just as they had left Egypt many years before, the people of Israel would leave Babylon ([Isa 48:20-21](ref:ISA.48.20-21)). This time they would have to be cleansed ([52:11](ref:ISA.52.11)) and would not rush their departure ([52:12](ref:ISA.52.12)).\n\nBoth the experience in exile and the journey are likened to a desert (see [35:1](ref:ISA.35.1)) from which the Lord would bring rescue. He prepares a road through the desert ([43:19](ref:ISA.43.19)), transforms the desert into a watering hole with vegetation and animals ([43:19-20](ref:ISA.43.19-20)), removes obstacles along the way ([42:16](ref:ISA.42.16); [49:11](ref:ISA.49.11)), guides his people through the desert ([42:16](ref:ISA.42.16); [58:11](ref:ISA.58.11); [63:13](ref:ISA.63.13)), feeds them ([49:10](ref:ISA.49.10)), protects them from the desert heat ([49:10](ref:ISA.49.10)), and strengthens them ([58:11](ref:ISA.58.11)). He changes the experience of the exiles from sorrow to great joy ([51:3](ref:ISA.51.3)) and pours out his Spirit on them ([44:3-4](ref:ISA.44.3-4)).\n\nAn exodus of sorts also occurs for all those who believe in Christ—an exodus from sin and death through Christ’s death and the power of his resurrection. The Holy Spirit enables believers to live in newness of life and to serve God with joy as they await the coming of his kingdom in all its fullness.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "ISA.35.8-10"
+        },
+        {
+          "ref": "ISA.42.14-16"
+        },
+        {
+          "ref": "ISA.43.18-21"
+        },
+        {
+          "ref": "ISA.44.3-4"
+        },
+        {
+          "ref": "ISA.48.20-21"
+        },
+        {
+          "ref": "ISA.49.9-12"
+        },
+        {
+          "ref": "ISA.52.11-12"
+        },
+        {
+          "ref": "ISA.58.8-12"
+        },
+        {
+          "ref": "JER.31.2-17"
+        },
+        {
+          "ref": "JOL.3.17-21"
+        },
+        {
+          "ref": "LUK.1.78-79"
+        },
+        {
+          "ref": "JHN.7.38"
+        }
+      ]
+    }
+  },
+  "order": 1147,
+  "book": "ISA"
+}

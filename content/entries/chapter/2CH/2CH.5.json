@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "chapter:2CH.5",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2CH.5"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2CH"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.60"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ZEC.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.33"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Chronicles 5"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Chronicles 5",
+      "summary": "The giant cherubim were symbols of the universal and eternal rule of God.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 5:7-8",
+          "body": "The giant *cherubim* were symbols of the universal and eternal rule of God.",
+          "refs": [
+            "2CH.5.7-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 5:11-14",
+          "body": "The Chronicler complements the dedication of the Temple with a detailed description of a great celebration. He names the three specific orders of *singers* and all their kinsmen. The *120... trumpeters* apparently included five priests from each of the 24 divisions ([1 Chr 24:3-19](ref:1CH.24.3-19)). The sanctified priests, their standard apparel of *fine linen robes*, the musical *instruments*, the singers, and the trumpeters were all correctly positioned. When the priests exited, the musicians raised their song, and the *cloud* of the *glorious presence of the* Lord* filled the Temple.*",
+          "refs": [
+            "2CH.5.11-14"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2CH",
+  "chapter": 5
+}

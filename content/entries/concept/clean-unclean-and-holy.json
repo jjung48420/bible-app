@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "concept:clean-unclean-and-holy",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "LEV.11.1-15.33",
+    "GEN.7.2",
+    "LEV.21.1-23",
+    "LEV.22.3-8",
+    "NUM.19.1-22",
+    "DEU.14.1-21",
+    "DEU.21.1-9",
+    "PSA.19.9",
+    "PSA.24.3-4",
+    "PSA.51.7-10",
+    "ISA.52.11",
+    "MAT.8.2-4",
+    "JHN.13.10-11",
+    "ACT.10.9-28",
+    "HEB.9.13-15",
+    "HEB.9.23"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:LEV.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.19"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Clean, Unclean, and Holy"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Clean, Unclean, and Holy",
+      "summary": "The rites and regulations establishing cleanness and uncleanness were to distinguish Israel from the surrounding nations. , Lev 21:1, 11; 22:8). Recent studies, however, suggest the principle of “normalcy.” God is a God of order. Things that are normal in God’s order are called “clean” and are “permitted.”",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The rites and regulations establishing cleanness and uncleanness were to distinguish Israel from the surrounding nations. To understand a rationale behind these regulations, one suggestion has been that unclean things are associated with death or the ground (see, e.g., [Lev 21:1](ref:LEV.21.1), [11](ref:LEV.21.11); [22:8](ref:LEV.22.8)). Recent studies, however, suggest the principle of “normalcy.” God is a God of order. Things that are normal in God’s order are called “clean” and are “permitted.” Abnormal things would be unfit for food or offerings and would be “unclean.” A normal land animal would be a vegetarian (see [Gen 1:30](ref:GEN.1.30)). A normal human body would have no infections or discharges. A normal piece of cloth would have no mildew on it. If abnormalities occurred, the animal, person, or cloth was unclean.\n\nWhat is unclean is not sinful but represents a kind of unworthiness that cannot come in contact with what is holy (e.g., [Lev 11:44-45](ref:LEV.11.44-45)). If it is cleansed, it acquires the potential for holiness; it may be dedicated to God and become holy. If what is holy (such as the Sabbath) is treated like something common, God is blasphemed and the thing is profaned. If what is clean becomes unclean, it is defiled and requires cleansing. Some things, such as unclean animals, fish, or birds, remain unclean by definition and can never be cleansed, and, thus, can never become holy.\n\nIn the new covenant, things that were previously unclean have been declared clean ([Acts 10:15](ref:ACT.10.15), [28](ref:ACT.10.28), [45](ref:ACT.10.45)). Yet God is still a God of order ([1 Cor 14:33](ref:1CO.14.33)) and wants worship to be conducted in an orderly way ([1 Cor 14:40](ref:1CO.14.40)). While God’s grace is abundant to repentant sinners, some things are still repulsive to his holiness and should never be brought into his presence (e.g., Ananias and Sapphira’s offering; see [Acts 5:1-11](ref:ACT.5.1-11)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.7.2"
+        },
+        {
+          "ref": "LEV.11.1-15.33"
+        },
+        {
+          "ref": "LEV.21.1-23"
+        },
+        {
+          "ref": "LEV.22.3-8"
+        },
+        {
+          "ref": "NUM.19.1-22"
+        },
+        {
+          "ref": "DEU.14.1-21"
+        },
+        {
+          "ref": "DEU.21.1-9"
+        },
+        {
+          "ref": "PSA.19.9"
+        },
+        {
+          "ref": "PSA.24.3-4"
+        },
+        {
+          "ref": "PSA.51.7-10"
+        },
+        {
+          "ref": "ISA.52.11"
+        },
+        {
+          "ref": "MAT.8.2-4"
+        }
+      ]
+    }
+  },
+  "order": 1028,
+  "book": "LEV"
+}

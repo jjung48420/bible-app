@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "id": "concept:resurrection-of-jesus",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MAT.28.1-15",
+    "MAT.16.21",
+    "MAT.17.9",
+    "MAT.17.23",
+    "MAT.20.19",
+    "MAT.26.32",
+    "MAT.28.1-10",
+    "MRK.14.28",
+    "LUK.9.22",
+    "LUK.14.14",
+    "JHN.2.19-22",
+    "JHN.5.21",
+    "JHN.6.39-40",
+    "JHN.11.1-44",
+    "JHN.14.20",
+    "JHN.21.14",
+    "ACT.1.21-22",
+    "ACT.2.22-36",
+    "ACT.3.15",
+    "ACT.3.26",
+    "ACT.4.2",
+    "ACT.4.10",
+    "ACT.4.33",
+    "ACT.5.30",
+    "ACT.10.39-40",
+    "ACT.13.29-31",
+    "ACT.17.18",
+    "ACT.17.32",
+    "ACT.23.6-10",
+    "ROM.1.4",
+    "ROM.4.24-25",
+    "ROM.6.4-5",
+    "ROM.6.9",
+    "ROM.7.4",
+    "ROM.8.11",
+    "ROM.8.34",
+    "ROM.10.9",
+    "1CO.6.14",
+    "1CO.15.4",
+    "1CO.15.12-23",
+    "1CO.15.35",
+    "1CO.15.42-44",
+    "1CO.15.52",
+    "2CO.1.9",
+    "2CO.4.14",
+    "2CO.5.15",
+    "GAL.1.1",
+    "EPH.1.19-20",
+    "EPH.2.5-6",
+    "PHP.3.10-11",
+    "COL.2.12",
+    "COL.3.1",
+    "1TH.1.10",
+    "1TH.4.14",
+    "2TI.2.8",
+    "2TI.2.18",
+    "HEB.6.2",
+    "HEB.11.35",
+    "1PE.1.21",
+    "1PE.3.18",
+    "1PE.3.21",
+    "REV.20.4-8",
+    "REV.20.11-15"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:MAT.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.14"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Resurrection of Jesus"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Resurrection of Jesus",
+      "summary": "Scripture unanimously depicts the personal and bodily resurrection of Jesus from the dead by the power of God, but numerous other attempts to explain it have emerged: (1) Jesus never really died—instead, he lost consciousness and regained it after being laid in a cool tomb (the swoon theory); (2) the disciples of Jesus stole his body and then lied about…",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Scripture unanimously depicts the personal and bodily resurrection of Jesus from the dead by the power of God, but numerous other attempts to explain it have emerged: (1) Jesus never really died—instead, he lost consciousness and regained it after being laid in a cool tomb (the swoon theory); (2) the disciples of Jesus stole his body and then lied about a resurrection (see [Matt 28:12-15](ref:MAT.28.12-15)); (3) the disciples had hallucinations and dreams that they mistakenly confused with a physical resurrection; and (4) the resurrection is a personal experience in the heart of faith, not an event in history. Behind such suggestions lies a deep-seated skepticism toward the supernatural, or at least toward whether a miraculous event could have happened. Such suggestions fail to take into account the fact that for New Testament authors and their audiences, the term resurrection could only have meant the literal reanimation of a dead corpse (see [1 Cor 15](ref:1CO.15.1-58)).\n\nThe historicity of Jesus’ resurrection and the historical reliability of the biblical accounts are supported by (1) the evidence of an empty tomb; (2) the presence of women as witnesses (no one would have made up a story with women as witnesses, since the testimony of a woman was considered to be less reliable than that of a man); (3) the varied but basically unified accounts of Jesus’ post-resurrection appearances; (4) the transformation of the disciples from a fearful band into fearless followers; and (5) the disciples’ ability to overcome the scandal of following a crucified man ([Deuteronomy 21:23](ref:DEU.21.23) indicates that one who dies such a death has fallen under God’s curse). Judaism had no concept of a dying and rising Messiah that could conveniently be applied to Jesus. Inventing something no one would find conceivable would have made little sense. The most reasonable conclusion is just what the New Testament announces: that Jesus did, in fact, rise from the dead.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "MAT.16.21"
+        },
+        {
+          "ref": "MAT.17.9"
+        },
+        {
+          "ref": "MAT.17.23"
+        },
+        {
+          "ref": "MAT.20.19"
+        },
+        {
+          "ref": "MAT.26.32"
+        },
+        {
+          "ref": "MAT.28.1-10"
+        },
+        {
+          "ref": "MRK.14.28"
+        },
+        {
+          "ref": "LUK.9.22"
+        },
+        {
+          "ref": "LUK.14.14"
+        },
+        {
+          "ref": "JHN.2.19-22"
+        },
+        {
+          "ref": "JHN.5.21"
+        },
+        {
+          "ref": "JHN.6.39-40"
+        }
+      ]
+    }
+  },
+  "order": 1198,
+  "book": "MAT"
+}

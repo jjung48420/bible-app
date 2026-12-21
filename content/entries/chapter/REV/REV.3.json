@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:REV.3",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "REV.3"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:REV"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2TI.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EPH.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JAS.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.24"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Revelation 3"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Revelation 3",
+      "summary": "The letter to the church in Sardis warns Christians who are reputed to be spiritually alive (when actually dead) that without genuine transformation they face God’s judgment.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Revelation 2:1–3:22",
+          "body": "The seven messages to the seven churches reflect the state of Christ’s church when Revelation was written, and it is similar today. God still calls Christians to faithfulness and integrity. Those who heed Christ’s message will reap God’s promised rewards; those who fail to do so will be judged.",
+          "refs": [
+            "REV.2.1-3.22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 3:1-6",
+          "body": "The letter to *the church in Sardis* warns Christians who are reputed to be spiritually alive (when actually dead) that without genuine transformation they face God’s judgment.",
+          "refs": [
+            "REV.3.1-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 3:2-3",
+          "body": "The church of Sardis needed to *wake up* or it would *suddenly* fall. The city of Sardis had fallen when the forces of Cyrus (549/546 BC) and of Antiochus III (189 BC) made *unexpected* attacks through a secret tunnel and caught the watchmen off guard. The same would be true of the Christians there if they did not *meet the requirements of*... *God* (see [20:12](ref:REV.20.12); [Eph 2:10](ref:EPH.2.10); [Jas 2:20](ref:JAS.2.20)).\n*as a thief:* Like the invaders in the city’s history, Christ would come suddenly (see [Rev 16:15](ref:REV.16.15); [Matt 24:43](ref:MAT.24.43); [1 Thes 5:2](ref:1TH.5.2); [2 Pet 3:10](ref:2PE.3.10)).",
+          "refs": [
+            "REV.3.2-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 3:7-13",
+          "body": "The letter to *the church in Philadelphia* encourages Christians who seem to be weak and powerless to realize that their true strength is in Christ. This comforting message includes no words of disapproval. The Kingdom of God does not depend on human strength or wisdom but on God’s power and authority.",
+          "refs": [
+            "REV.3.7-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 3:14-22",
+          "body": "The letter to *the church in Laodicea* castigates lukewarm Christians whose inconsistent lives stand for nothing but themselves. They sicken Christ to the point of his spitting them from his mouth.",
+          "refs": [
+            "REV.3.14-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 3:15-16",
+          "body": "*neither hot nor cold:* The hot springs in Hierapolis were famous for their healing qualities. Colosse was equally famous for its cold, refreshing springs. In contrast, the water available in Laodicea was smelly and *lukewarm*. Such water is distasteful; Jesus was saying that the church’s indecisive commitment to him was revolting.",
+          "refs": [
+            "REV.3.15-16"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "REV",
+  "chapter": 3
+}

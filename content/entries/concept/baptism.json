@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "id": "concept:baptism",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ACT.1.5",
+    "MAT.3.6-16",
+    "MAT.21.25",
+    "MAT.28.19",
+    "MRK.1.4-9",
+    "MRK.10.38-39",
+    "MRK.11.30",
+    "MRK.16.16",
+    "LUK.3.3-22",
+    "LUK.7.29-30",
+    "LUK.12.50",
+    "LUK.20.4",
+    "JHN.1.25-36",
+    "JHN.3.22-23",
+    "JHN.3.26",
+    "JHN.4.1-2",
+    "JHN.10.40",
+    "ACT.1.22",
+    "ACT.2.38",
+    "ACT.2.41",
+    "ACT.8.12-13",
+    "ACT.8.16-17",
+    "ACT.8.36-38",
+    "ACT.9.18",
+    "ACT.10.37",
+    "ACT.10.47-48",
+    "ACT.11.16",
+    "ACT.13.24",
+    "ACT.16.15",
+    "ACT.16.33",
+    "ACT.18.8",
+    "ACT.18.25",
+    "ACT.19.1-7",
+    "ACT.22.16",
+    "ROM.6.3-4",
+    "1CO.1.13-17",
+    "1CO.10.2",
+    "1CO.12.13",
+    "1CO.15.29",
+    "GAL.3.27",
+    "EPH.4.5",
+    "COL.2.12",
+    "HEB.6.2",
+    "1PE.3.21",
+    "1JN.5.6"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:ACT.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Baptism"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Baptism",
+      "summary": "Baptism was an important element of the Christian faith from the very beginning (Acts 2:38). The words “baptism” and “baptize” were already used in Judaism to refer to a religious rite for cleansing. The law of Moses established the use of water to cleanse people from ceremonial defilement (Num 19:14-19).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Baptism was an important element of the Christian faith from the very beginning ([Acts 2:38](ref:ACT.2.38)). The words “baptism” and “baptize” were already used in Judaism to refer to a religious rite for cleansing. The law of Moses established the use of water to cleanse people from ceremonial defilement ([Num 19:14-19](ref:NUM.19.14-19)). Later, Gentile converts to Judaism from pagan religions were admitted to Judaism only after fulfilling certain obligations, which included the study of the Torah, circumcision, and a ritual bath to wash away the impurities of their Gentile background. This ritual cleansing was often done in special baths created for purification, called mikvahs. Mikvahs were located at many synagogues, and the Temple in Jerusalem had a large number of mikvahs, which suggests that those who approached for worship would ritually bathe.\n\nJohn preached “that people should be baptized to show that they had repented of their sins and turned to God to be forgiven” ([Luke 3:3](ref:LUK.3.3)). John’s baptism was an aspect of his role in preparing people’s hearts to receive the Messiah ([Luke 3:4-6](ref:LUK.3.4-6)), and those who had received his baptism and repented of their sins were those who were prepared for Jesus’ message ([Luke 7:29-30](ref:LUK.7.29-30)).\n\nAfter his resurrection, Jesus commanded his disciples to baptize new converts ([Matt 28:19](ref:MAT.28.19)). Christian baptism is understood as dying and rising with Christ, signifying the death of the old life and the beginning of the new ([Rom 6:1-4](ref:ROM.6.1-4); [Col 2:12](ref:COL.2.12)) and also signifying a Christian’s spiritual union with Christ ([Gal 3:27](ref:GAL.3.27)) and with his church. Baptism thus became the rite of initiation in the Christian community. For this reason, many interpreters see baptism as the Christian equivalent of circumcision, the rite that initiated membership into the nation of Israel under the old covenant (see [Col 2:11-12](ref:COL.2.11-12)). Whatever the connection with OT circumcision, baptism signifies a changed heart and a clean conscience that come from God’s forgiveness ([1 Pet 3:21](ref:1PE.3.21); cp. [Deut 10:16](ref:DEU.10.16); [30:6](ref:DEU.30.6); [Jer 4:4](ref:JER.4.4); [Rom 2:28-29](ref:ROM.2.28-29); [Phil 3:3](ref:PHP.3.3)).\n\nAs a ritual cleansing, Christian baptism signifies both forgiveness of sins ([Acts 2:38](ref:ACT.2.38); [10:43](ref:ACT.10.43); [13:38](ref:ACT.13.38); [26:17-18](ref:ACT.26.17-18)) and the reception of the Holy Spirit ([2:38](ref:ACT.2.38); [9:17-18](ref:ACT.9.17-18); [10:47-48](ref:ACT.10.47-48); [11:15-17](ref:ACT.11.15-17); [19:5-7](ref:ACT.19.5-7); [Luke 3:16](ref:LUK.3.16)). Many interpreters see baptism as the outward confirmation of the inward “seal” of the Spirit, whose presence is a “guarantee” of the eternal inheritance that awaits God’s faithful people ([2 Cor 1:21-22](ref:2CO.1.21-22); [Eph 1:13-14](ref:EPH.1.13-14); [4:30](ref:EPH.4.30); [Titus 3:5](ref:TIT.3.5)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "MAT.3.6-16"
+        },
+        {
+          "ref": "MAT.21.25"
+        },
+        {
+          "ref": "MAT.28.19"
+        },
+        {
+          "ref": "MRK.1.4-9"
+        },
+        {
+          "ref": "MRK.10.38-39"
+        },
+        {
+          "ref": "MRK.11.30"
+        },
+        {
+          "ref": "MRK.16.16"
+        },
+        {
+          "ref": "LUK.3.3-22"
+        },
+        {
+          "ref": "LUK.7.29-30"
+        },
+        {
+          "ref": "LUK.12.50"
+        },
+        {
+          "ref": "LUK.20.4"
+        },
+        {
+          "ref": "JHN.1.25-36"
+        }
+      ]
+    }
+  },
+  "order": 1229,
+  "book": "ACT"
+}

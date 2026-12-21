@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:ROM.11",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ROM.11"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ROM"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CO.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EPH.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:COL.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1TI.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.19"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Romans 11"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Romans 11",
+      "summary": "the hearts of the rest were hardened: This is God’s own work; God has put them into a deep sleep and shut their eyes. See Acts 13:46-48; 18:6.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Romans 9:1–11:32",
+          "body": "In this section, Paul takes up the problem raised by the unbelief of so many Jews. If God had promised salvation to Israel yet so few Jews were being saved, how could Jesus truly be the fulfillment of God’s plan ([9:1-5](ref:ROM.9.1-5))? In his response to this objection, Paul cites the Old Testament as evidence that God had always intended to save only a remnant of Israel ([9:6-29](ref:ROM.9.6-29)), and he faults the Jews for refusing to embrace Christ ([9:30–10:21](ref:ROM.9.30-10.21)). Paul then shows that God has not discarded Israel from his plan of salvation. Many Jews have already believed in Christ ([11:1-10](ref:ROM.11.1-10)), and many more will believe in the future ([11:12-26](ref:ROM.11.12-26)).",
+          "refs": [
+            "ROM.9.1-11.32"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Romans 11:7-8",
+          "body": "*the hearts of the rest were hardened:* This is God’s own work; God has *put them into a deep sleep* and *shut their eyes*. See [Acts 13:46-48](ref:ACT.13.46-48); [18:6](ref:ACT.18.6).",
+          "refs": [
+            "ROM.11.7-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Romans 11:13-14",
+          "body": "*you Gentiles:* Paul addresses the Gentile Christians in Rome with the practical goal of rebuking them for thinking too highly of themselves ([11:20](ref:ROM.11.20)), especially in relation to their Jewish brothers and sisters. He shows that their enjoyment of salvation depends entirely on God’s kindness ([11:22](ref:ROM.11.22)) and that God’s final goal is to stimulate repentance among the Jews ([11:23](ref:ROM.11.23)).\n*I stress this:* Paul devoted himself to the conversion of Gentiles because he knew that their salvation would ultimately lead to salvation for Jews as well.",
+          "refs": [
+            "ROM.11.13-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Romans 11:17-24",
+          "body": "In Paul’s extended metaphor, *God’s special olive tree* refers to the people of God. The image is a natural one, because the olive tree is the most widely cultivated fruit tree in the Mediterranean basin, and it was already used as a symbol of Israel in the Old Testament ([Jer 11:16](ref:JER.11.16); [Hos 14:5-6](ref:HOS.14.5-6)). Paul refers to the Gentile Christians as *branches from a wild olive tree* because they were not originally included among the people of God.",
+          "refs": [
+            "ROM.11.17-24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Romans 11:26-27",
+          "body": "The phrase *all Israel* could refer to the total of all believers, both Jewish and Gentile; with this meaning, *and so* would describe the way that God works to bring salvation to all his people. Alternatively, all Israel could refer to the total of all Jews destined to believe throughout the Christian era, or to a significant number of Jews who turn to Christ in the last days. With the last meaning, and so would have a sequential meaning—after the full number of Gentiles comes to Christ, then the full number of Jews will be saved. It does not mean all Jewish people (see [2:17-29](ref:ROM.2.17-29))\nIn the Old Testament, *The one who rescues* is the Lord. Paul almost surely is referring to Jesus Christ (see [1 Thes 1:10](ref:1TH.1.10)).\n*from Jerusalem:* The Hebrew text of [Isa 59:20](ref:ISA.59.20) says that the redeemer will come to Jerusalem. Paul might have changed the wording to represent Jesus’ first coming from among the people of Israel or to speak of the second coming when Jesus will return from the heavenly Jerusalem (see [Heb 12:22](ref:HEB.12.22)).",
+          "refs": [
+            "ROM.11.26-27"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ROM",
+  "chapter": 11
+}

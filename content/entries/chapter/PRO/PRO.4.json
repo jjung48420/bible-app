@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:PRO.4",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PRO.4"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PRO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ECC.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.36"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MIC.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Proverbs 4"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Proverbs 4",
+      "summary": "Wisdom often, though not always, brings relational and material prosperity.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Proverbs 4:7-8",
+          "body": "*Wisdom* often, though not always, brings relational and material prosperity.",
+          "refs": [
+            "PRO.4.7-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 4:10-19",
+          "body": "The father again lays two paths before his children, encouraging them to avoid evil with its horrible consequences and to embrace good with its promise of blessing.",
+          "refs": [
+            "PRO.4.10-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 4:11-12",
+          "body": "*Wisdom’s... paths* are *straight* (nondeceptive), while those of a fool are crooked ([2:15](ref:PRO.2.15)).\n*When you walk... run:* The wise reach their goals more quickly and efficiently.",
+          "refs": [
+            "PRO.4.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 4:18-19",
+          "body": "*Light* stands for wisdom and righteousness, and *darkness* stands for foolishness and wickedness (see [Eccl 2:12-14](ref:ECC.2.12-14)). Light brings actions into the open; darkness hides them. Righteous people have nothing to hide, while the wicked try to hide what they do and end up *stumbling over* obstacles in the dark (see [Matt 4:16](ref:MAT.4.16); [5:14-16](ref:MAT.5.14-16); [John 1:14](ref:JHN.1.14); [Rom 2:19](ref:ROM.2.19)).",
+          "refs": [
+            "PRO.4.18-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 4:20-27",
+          "body": "The wise walk the path of life with eyes straight ahead.",
+          "refs": [
+            "PRO.4.20-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 4:20-21",
+          "body": "*pay attention:* See also [1:8](ref:PRO.1.8), [23](ref:PRO.1.23); [2:1](ref:PRO.2.1); [5:1-2](ref:PRO.5.1-2); [7:1-3](ref:PRO.7.1-3); [8:1](ref:PRO.8.1). The child is to let these teachings transform his personality, represented by his *heart.* A lifelong commitment to follow wisdom requires a change of heart.",
+          "refs": [
+            "PRO.4.20-21"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PRO",
+  "chapter": 4
+}

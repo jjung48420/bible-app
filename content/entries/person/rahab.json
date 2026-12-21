@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "person:rahab",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOS.2.1-21",
+    "JOS.6.17",
+    "JOS.6.22-25",
+    "MAT.1.5",
+    "HEB.11.31",
+    "JAS.2.25"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:JOS.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HEB.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JAS.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Rahab"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Rahab",
+      "summary": "Rahab, a prostitute and a woman of faith, remains enigmatic centuries after her brief appearance in Israel’s history. Because she placed her faith in Israel’s God and helped the two Israelite scouts who came to her house, her life was spared when Israel captured Jericho.",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "Rahab, a prostitute and a woman of faith, remains enigmatic centuries after her brief appearance in Israel’s history. Because she placed her faith in Israel’s God and helped the two Israelite scouts who came to her house, her life was spared when Israel captured Jericho.\n\nBecause Rahab’s house stood on the wall of the city, Joshua’s scouts went there when they entered Jericho. Rahab might have been an innkeeper as well as a prostitute; other documents from the Old Testament era record women innkeepers who were also prostitutes. If Rahab’s house was in fact an inn, it would have been a reasonable destination; Joshua’s scouts could hope they would not attract unwanted attention.\n\nRahab’s arrangement with the scouts was a stirring declaration of faith in Yahweh, Israel’s God ([Josh 2:8-21](ref:JOS.2.8-21)). As a Canaanite woman, Rahab would have practiced the fertility cult of Baal, god of the storm and life-giving rain, and of his consort Asherah, the mother earth goddess. Yet based on reports of Israel’s progress toward her land, Rahab recognized that Yahweh, the God of Israel, is “the supreme God of the heavens above and the earth below” ([2:11](ref:JOS.2.11)).\n\nAfter Joshua’s conquest of Jericho, Rahab married Salmon of the tribe of Judah; she gave birth to a son, whom they named Boaz ([Ruth 4:21](ref:RUT.4.21); [Matt 1:5](ref:MAT.1.5)). Thus, Rahab was the mother-in-law of Ruth, another foreign woman adopted into Israel. Rahab was also King David’s great-great-grandmother. She is listed with Moses, David, Samson, and Samuel as an example of faith demonstrated by good deeds ([Heb 11:31](ref:HEB.11.31); [Jas 2:25](ref:JAS.2.25)). She is one of five women (including Mary) mentioned in Matthew’s genealogy of Jesus, the human family tree of God’s Son ([Matt 1:5](ref:MAT.1.5)). Rahab bears especially poignant witness to the breathtaking scope of God’s grace.",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "JOS.2.1-21"
+        },
+        {
+          "ref": "JOS.6.17"
+        },
+        {
+          "ref": "JOS.6.22-25"
+        },
+        {
+          "ref": "MAT.1.5"
+        },
+        {
+          "ref": "HEB.11.31"
+        },
+        {
+          "ref": "JAS.2.25"
+        }
+      ]
+    }
+  },
+  "order": 26,
+  "book": "JOS"
+}

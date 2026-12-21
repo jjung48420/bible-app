@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:GEN.4",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GEN.4"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:GEN"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.34"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ECC.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HEB.11"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Genesis 4"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Genesis 4",
+      "summary": "the best portions of the firstborn lambs: Or the firstborn of his flock and their fat portions. Abel was giving God the best animals and the richest parts. Abel’s offering, in contrast to Cain’s, was the best he had to offer.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Genesis 4:4-5",
+          "body": "*the best portions of the firstborn lambs:* Or the firstborn of his flock and their fat portions. Abel was giving God the best animals and the richest parts. Abel’s offering, in contrast to Cain’s, was the best he had to offer. True worship is a costly privilege.",
+          "refs": [
+            "GEN.4.4-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 4:11-12",
+          "body": "As with his father (cp. [3:9-12](ref:GEN.3.9-12), [17-19](ref:GEN.3.17-19)), Cain’s interrogation ([4:9-10](ref:GEN.4.9-10)) was followed by God’s verdict. Adam’s sin had already caused *the ground* to be cursed. Now Cain was *cursed* and *banished* from the land he farmed because he had contaminated it with innocent blood.\n*homeless wanderer:* Cain was condemned to ceaseless roving in a land that would provide neither sustenance nor security. The effects of sin were escalating.",
+          "refs": [
+            "GEN.4.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 4:13-14",
+          "body": "For Cain, eviction *from the land*—the domain of his vocation as a farmer (see [4:2](ref:GEN.4.2); cp. [3:23](ref:GEN.3.23))—amounted to exile from God’s *presence.* The Israelites were warned that unfaithfulness to the Sinai covenant would similarly result in eviction from the Promised Land and from God’s presence in the Temple (see, e.g., [Lev 26:27-32](ref:LEV.26.27-32)).",
+          "refs": [
+            "GEN.4.13-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 4:17–5:32",
+          "body": "These back-to-back genealogies do more than list names for the record. They contrast the ways that human culture spread, some in rebellion against God (Cain, [4:17-24](ref:GEN.4.17-24)) and some in obedience to God (Seth, [4:25–5:32](ref:GEN.4.25-5.32)). In Genesis, the history of the rejected branch is generally explained before carrying forward the line that led to Israel. Two points of contrast are especially worth noting: (1) Lamech, the seventh from Adam through the lineage of Cain, is the main focus of the first genealogy. Like his ancestor, Lamech took human life and had to live in constant fear of death as a consequence ([4:23-24](ref:GEN.4.23-24)). By contrast, Enoch, the seventh from Adam through the lineage of Seth (see [4:25–5:32](ref:GEN.4.25-5.32)), lived in a way that pleased God and avoided death altogether ([5:24](ref:GEN.5.24)). (2) Advances in human culture and technology came through Cain’s line (the first city, livestock, shelter, metallurgy, music), but the effects of sin still dominated. No technological advances are mentioned in Seth’s line; instead, people began “to worship the Lord” ([4:26](ref:GEN.4.26)) and to find “favor with the Lord” (see [6:8](ref:GEN.6.8)).",
+          "refs": [
+            "GEN.4.17-5.32"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 4:20-22",
+          "body": "Technological advancement masks increasing self-assertion and distance from God (see study note on 4:17–5:32).",
+          "refs": [
+            "GEN.4.20-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 4:23-24",
+          "body": "Lamech’s chilling taunt shows the further escalation of sin’s effects on humanity. Cain’s line had reached a crescendo of violence with Lamech’s contempt for life. In his arrogance, he put his deed into poetic verse.\n*punished seventy-seven times!* God warned that anyone who tried to kill Cain would experience the full weight of justice ([4:15](ref:GEN.4.15)). Lamech’s declaration that anyone who harmed him would receive an even more severe penalty is a claim to be accountable to no one, including God.",
+          "refs": [
+            "GEN.4.23-24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 4:25-26",
+          "body": "The story returns to Adam and follows the line of Seth, whose lineage led to Abraham and the Israelite nation.",
+          "refs": [
+            "GEN.4.25-26"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "GEN",
+  "chapter": 4
+}

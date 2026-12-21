@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:EXO.3",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EXO.3"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EXO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.33"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.11"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Exodus 3"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Exodus 3",
+      "summary": "This section presents Moses’ call to rescue the Israelites from Egyptian bondage. It is divided into two subsections, 3:1–4:17 and 4:18-28. The first deals with the call itself, while the second addresses the full implications of accepting that call.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Exodus 3:1–4:28",
+          "body": "This section presents Moses’ call to rescue the Israelites from Egyptian bondage. It is divided into two subsections, [3:1–4:17](ref:EXO.3.1-4.17) and [4:18-28](ref:EXO.4.18-28). The first deals with the call itself, while the second addresses the full implications of accepting that call. Moses was not presented with a mere vocational change; he faced an entire reorientation of his life.",
+          "refs": [
+            "EXO.3.1-4.28"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 3:1-10",
+          "body": "In these verses, the stage is set for the reorientation of Moses’ life.",
+          "refs": [
+            "EXO.3.1-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 3:11–4:17",
+          "body": "Moses, in his response to God, presented four reasons why he was not the one to fulfill God’s call. Although each reason supposedly relates to Moses and his ability, God’s answers show that they were really questions about God.",
+          "refs": [
+            "EXO.3.11-4.17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 3:11-12",
+          "body": "*Moses* first protested that he was unworthy of such a great task, but *God* responded that this was not the issue. Human worthiness is of no significance if God’s presence is *with* that person.",
+          "refs": [
+            "EXO.3.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 3:13-22",
+          "body": "Moses’ second protest was that he had inadequate knowledge. He did not know God’s name. This might mean that God’s personal name had not yet been revealed (see study notes on 6:2-3). It is also possible that Moses meant he did not know the secret, magic formula that a man of power might have been expected to make use of. Interest in such things was common in the ancient Near East. God’s direct response is almost a riddle, but the majority of his answer is a statement of his faithfulness in the past and a demonstration of his knowledge of the future. There is nothing magical about the name Yahweh. Knowledge of secret formulas and magic powers is not the issue; the issue is the character of God and his lordship of history. The reason there is “something about that name” is because of the incomparable character and nature of the one who bears it.",
+          "refs": [
+            "EXO.3.13-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 3:16-17",
+          "body": "Moses was to tell the people of Israel that the God who now spoke to them was the same God their ancestors knew and worshiped, and that he would lead them into a fruitful *land* wrested from the hands of many others. Moses’ message was not a magical formula, but the word of a God who, standing outside of history, can yet enter and direct it.\n*flowing with milk and honey:* See study note on 3:8.",
+          "refs": [
+            "EXO.3.16-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 3:20-21",
+          "body": "God’s power would be obvious, and the Egyptians would not only allow the Hebrews to leave, they would pay them to do so.",
+          "refs": [
+            "EXO.3.20-21"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EXO",
+  "chapter": 3
+}

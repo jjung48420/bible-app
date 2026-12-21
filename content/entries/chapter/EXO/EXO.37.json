@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "chapter:EXO.37",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EXO.37"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EXO"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Exodus 37"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Exodus 37",
+      "summary": "While it is said that Bezalel made the Ark and all the rest of the furnishings (37:1, 10, 17, 25) as well as the courtyard and its furnishings (38:1, 8, 9, 18), this is probably only a way of saying that he was responsible and directed the other craftsmen and seamstresses.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Exodus 37:1-29",
+          "body": "While it is said that *Bezalel made the Ark* and all the rest of the furnishings ([37:1](ref:EXO.37.1), [10](ref:EXO.37.10), [17](ref:EXO.37.17), [25](ref:EXO.37.25)) as well as the courtyard and its furnishings ([38:1](ref:EXO.38.1), [8](ref:EXO.38.8), [9](ref:EXO.38.9), [18](ref:EXO.38.18)), this is probably only a way of saying that he was responsible and directed the other craftsmen and seamstresses.",
+          "refs": [
+            "EXO.37.1-29"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EXO",
+  "chapter": 37
+}

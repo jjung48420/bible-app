@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:MAT.2",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MAT.2"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:MAT"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HOS.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MIC.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Matthew 2"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Matthew 2",
+      "summary": "Attentiveness to the star indicates that the wise men were astrologers; their awareness of the Old Testament (perhaps Num 24:17) suggests that they were from Babylonia, where Jews were numerous. The men were Gentiles, which anticipates Gentile acceptance into the Kingdom of God (Matt 8:11-12; 15:21-28; 28:16-20).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Matthew 1:1–2:23",
+          "body": "This account demonstrates that Jesus’ lineage and birth (ch [1](ref:MAT.1.1-25)), as well as the geography of his early years (ch [2](ref:MAT.2.1-23)), fulfilled Old Testament expectations, and that attempts to thwart God’s will do not succeed ([2:1-15](ref:MAT.2.1-15); see also [27:62-66](ref:MAT.27.62-66)).",
+          "refs": [
+            "MAT.1.1-2.23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 2:1-2",
+          "body": "Attentiveness to the *star* indicates that the *wise men* were astrologers; their awareness of the Old Testament (perhaps [Num 24:17](ref:NUM.24.17)) suggests that they were from Babylonia, where Jews were numerous. The men were Gentiles, which anticipates Gentile acceptance into the Kingdom of God ([Matt 8:11-12](ref:MAT.8.11-12); [15:21-28](ref:MAT.15.21-28); [28:16-20](ref:MAT.28.16-20)). Throughout the entire Gospel, unlikely Gentiles worship the Jewish Messiah, while the Jewish leaders (Herod, high priests, teachers of religious law, Pharisees) oppose him.",
+          "refs": [
+            "MAT.2.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 2:8-10",
+          "body": "The *star* was placed by God to guide the *wise men* to the Messiah (see [Num 24:17](ref:NUM.24.17)); the details are unknown.",
+          "refs": [
+            "MAT.2.8-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 2:13-15",
+          "body": "*Flee to Egypt... until I tell you to return:* This fulfills [Hos 11:1](ref:HOS.11.1) (see study note on Matt 4:1-11; see also [Gen 15:13-16](ref:GEN.15.13-16); [46:1-5](ref:GEN.46.1-5); [Exod 15:1-21](ref:EXO.15.1-21)).",
+          "refs": [
+            "MAT.2.13-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 2:20-21",
+          "body": "Jesus’ return to Israel fulfills [Hos 11:1](ref:HOS.11.1) (see [2:13-15](ref:MAT.2.13-15)).",
+          "refs": [
+            "MAT.2.20-21"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "MAT",
+  "chapter": 2
+}

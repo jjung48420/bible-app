@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "chapter:DEU.19",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "DEU.19"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:DEU"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.35"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.18"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Deuteronomy 19"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Deuteronomy 19",
+      "summary": "Cities of refuge (19:2) were strategically located throughout the land so those accused of homicide could find protective sanctuary until their cases came to trial (see 4:41; Num 35:6-29).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Deuteronomy 19:1-13",
+          "body": "*Cities of refuge* ([19:2](ref:DEU.19.2)) were strategically located throughout the land so those accused of homicide could find protective sanctuary until their cases came to trial (see [4:41](ref:DEU.4.41); [Num 35:6-29](ref:NUM.35.6-29)).",
+          "refs": [
+            "DEU.19.1-13"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "DEU",
+  "chapter": 19
+}

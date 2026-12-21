@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "chapter:AMO.5",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "AMO.5"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:AMO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HOS.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.47"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LAM.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LAM.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.26"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Amos 5"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Amos 5",
+      "summary": "The charges against Israel had been filed (3:1-2; 4:1-3); now it was time for judgment. Amos made this point clear by singing a funeral song for Israel, as though the nation were already dead.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Amos 3:1–5:17",
+          "body": "Amos directs the three prophetic messages in this section against Israel, indicting them for a false understanding of their status as God’s chosen people. The messages show a progression toward judgment.",
+          "refs": [
+            "AMO.3.1-5.17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Amos 5:1-3",
+          "body": "The charges against Israel had been filed ([3:1-2](ref:AMO.3.1-2); [4:1-3](ref:AMO.4.1-3)); now it was time for judgment. Amos made this point clear by singing a funeral song for Israel, as though the nation were already dead.",
+          "refs": [
+            "AMO.5.1-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Amos 5:8-9",
+          "body": "Amos quotes a second hymn fragment (see [4:13](ref:AMO.4.13); [9:5-6](ref:AMO.9.5-6)). Once again, the prophet emphasizes the contrast between the cosmic God and the local gods.\n*Stars*, celestial bodies, and constellations such as *Pleiades* and *Orion* were regarded as deities in the ancient world. Not so, says Amos; the Lord made them and placed them in the sky.\n*water:* The ancients had observed a process that they did not understand (evaporation and condensation). However, the Lord understands and controls natural processes that seem mysterious to humans.",
+          "refs": [
+            "AMO.5.8-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Amos 5:16-17",
+          "body": "*crying... mourning... wailing:* Grief would result from the widespread and certain destruction that lay ahead ([5:1-2](ref:AMO.5.1-2)).",
+          "refs": [
+            "AMO.5.16-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Amos 5:18–6:14",
+          "body": "The pronouncements of *sorrow* in this section develop two themes: (1) Israel’s apostasy would make the “day of the Lord” a day of judgment, not salvation; and (2) Judah’s spiritual complacency would also bring judgment.",
+          "refs": [
+            "AMO.5.18-6.14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Amos 5:21-27",
+          "body": "Amos again confronts the religious hypocrisy and spiritual unfaithfulness of the Israelites (see [4:4-5](ref:AMO.4.4-5); [Isa 1:10-20](ref:ISA.1.10-20)).",
+          "refs": [
+            "AMO.5.21-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Amos 5:25-26",
+          "body": "Although the people of Israel claimed that God had to bless them because of the Sinai covenant, Amos demonstrated that they had been fundamentally pagan from the very earliest days of the covenant.",
+          "refs": [
+            "AMO.5.25-26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Amos 5:26-27",
+          "body": "The names that appear in [5:26](ref:AMO.5.26) have given rise to several conjectures, but many interpreters consider them to be names of unidentified pagan gods. The *king god* may well be Molech, god of the Ammonites (see [1:15](ref:AMO.1.15)). The word translated *you served* may mean you will lift up, in which case the prophet is making a contrast between Israel or Judah, who carried their idols, and God, who carries his people (see [Isa 46:1-7](ref:ISA.46.1-7)).",
+          "refs": [
+            "AMO.5.26-27"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "AMO",
+  "chapter": 5
+}

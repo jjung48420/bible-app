@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:1CH.15",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1CH.15"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1CH"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.15"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Chronicles 15"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Chronicles 15",
+      "summary": "Again, David set out to bring the Ark of God to Jerusalem. This time he made thorough preparations to ensure that the transfer would succeed.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "1 Chronicles 15:1-29",
+          "body": "Again, David set out to bring *the Ark of God* to Jerusalem. This time he made thorough preparations to ensure that the transfer would succeed.",
+          "refs": [
+            "1CH.15.1-29"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Chronicles 15:1-3",
+          "body": "The first attempt to bring *the Ark* to Jerusalem ([13:1-14](ref:1CH.13.1-14)) failed because of improper procedure (see [15:13](ref:1CH.15.13)). This time, David prepared a place for the Ark in Jerusalem and organized *Levites... to carry the Ark* because this was their responsibility ([Deut 10:8](ref:DEU.10.8); [18:5](ref:DEU.18.5)). The *special tent* that David prepared for the Ark was not the Tabernacle, which was located at Gibeon at the time (see [1 Chr 16:39](ref:1CH.16.39); [21:29](ref:1CH.21.29)).",
+          "refs": [
+            "1CH.15.1-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Chronicles 15:16-18",
+          "body": "This is the first of three lists of Levitical musicians (see [15:19-22](ref:1CH.15.19-22); [16:4-6](ref:1CH.16.4-6)). This list gave the names of the three leaders (*Heman*, *Asaph*, and *Ethan*; see [6:33-47](ref:1CH.6.33-47)) along with *their assistants*.",
+          "refs": [
+            "1CH.15.16-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Chronicles 15:19-22",
+          "body": "The second list of Levitical musicians focused on their musical specialties rather than their rank.",
+          "refs": [
+            "1CH.15.19-22"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1CH",
+  "chapter": 15
+}

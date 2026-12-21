@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "id": "person:herod-antipas",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MRK.6.14-29",
+    "MAT.14.1-12",
+    "MRK.1.14",
+    "LUK.3.1",
+    "LUK.3.19-20",
+    "LUK.9.7-9",
+    "LUK.13.31-33",
+    "LUK.23.7-12",
+    "LUK.23.15",
+    "ACT.4.27"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:MRK.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.4"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Herod Antipas"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Herod Antipas",
+      "summary": "Herod Antipas, sixth son of Herod the Great, was ruler of Galilee and Perea from 4 BC to AD 39, during the life of Jesus. His jurisdiction included the regions where Jesus and John the Baptist concentrated their ministries.",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "Herod Antipas, sixth son of Herod the Great, was ruler of Galilee and Perea from 4 BC to AD 39, during the life of Jesus. His jurisdiction included the regions where Jesus and John the Baptist concentrated their ministries.\n\nFollowing the example of his father, Herod Antipas founded cities. Sepphoris, his first project, was the largest city in Galilee. It was Antipas’s capital city until he built Tiberias, named in honor of the reigning emperor, Tiberius (AD 14–37). The city Tiberias was on the western shore of the Sea of Galilee. Antipas completed the city in AD 23 and made it his capital.\n\nHerod Antipas offended many Jews by divorcing his wife and marrying Herodias, the wife of his half brother, Herod Philip. Antipas’s marriage to Herodias was in violation of the law of Moses ([Lev 18:16](ref:LEV.18.16); [20:21](ref:LEV.20.21)) because Herod’s brother Philip was still alive. When John the Baptist spoke out strongly against this illegal marriage, Antipas imprisoned him ([Mark 6:17-18](ref:MRK.6.17-18)); Herod was afraid John’s denunciation would lead to a political revolt (Josephus, Antiquities 18.5.2). Later, at a banquet, Herodias’s daughter pleased Herod with her dancing, evoking a rash promise from him to give her anything she wanted. Herodias took the opportunity to have John beheaded ([Matt 14:1-12](ref:MAT.14.1-12)).\n\nIt was obvious to Antipas that Jesus’ ministry was even more remarkable than John’s (see [Mark 6:14-16](ref:MRK.6.14-16); [Matt 14:1-2](ref:MAT.14.1-2); [Luke 9:7-9](ref:LUK.9.7-9)), but he was reluctant to use force to bring about a meeting, for fear of arousing the people against him. Jesus, for his part, was openly critical of Herod Antipas ([Mark 8:15](ref:MRK.8.15); [Luke 13:31-33](ref:LUK.13.31-33)).\n\nWhen Jesus was finally arrested, Pilate could find no fault in Jesus, so he sent him to Herod Antipas, who was in Jerusalem for Passover. Pilate may also have been attempting to reconcile himself to Antipas. Their relationship had been rather strained since the Galilean massacre ([Luke 13:1](ref:LUK.13.1)), and because Pilate had brought votive shields to Jerusalem that bore the image of Tiberius and were considered blasphemous by the Jews (Philo, On the Embassy to Gaius 299–304). When Jesus was brought before Antipas, Herod only mocked him and sent him back to Pilate ([Luke 23:6-11](ref:LUK.23.6-11)). The main political accomplishment of the incident was that Herod and Pilate were indeed reconciled ([Luke 23:12](ref:LUK.23.12)).\n\nHerod Antipas was later defeated in war by King Aretas, whose daughter he had divorced. (Jews interpreted this defeat as an act of divine judgment.) He was then deposed by Emperor Gaius in AD 39 and sent into exile, in response to accusations from Herod Agrippa I of Antipas’s conspiracy against Rome.",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "MAT.14.1-12"
+        },
+        {
+          "ref": "MRK.1.14"
+        },
+        {
+          "ref": "MRK.6.14-29"
+        },
+        {
+          "ref": "LUK.3.1"
+        },
+        {
+          "ref": "LUK.3.19-20"
+        },
+        {
+          "ref": "LUK.9.7-9"
+        },
+        {
+          "ref": "LUK.13.31-33"
+        },
+        {
+          "ref": "LUK.23.7-12"
+        },
+        {
+          "ref": "LUK.23.15"
+        },
+        {
+          "ref": "ACT.4.27"
+        }
+      ]
+    }
+  },
+  "order": 91,
+  "book": "MRK"
+}

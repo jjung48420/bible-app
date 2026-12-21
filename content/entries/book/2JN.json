@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "id": "book:2JN",
+  "type": "book_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2JN.1"
+  ],
+  "tags": [
+    "new-testament"
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "BookIntroSummaries & BookIntros — 2 John"
+    },
+    {
+      "source": "tyndale-osn-ko",
+      "locator": "2JN"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed",
+      "needs_translation_review"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 John",
+      "summary": "Second John is the shortest book in the New Testament, containing only thirteen verses. In antiquity, the entire letter would have fit on one sheet of papyrus. The first letter of John elaborated the principles of continuing in the truth, loving fellow believers, and watching out for false teachers.",
+      "facts": [
+        {
+          "key": "testament",
+          "label": "Testament",
+          "value": "New Testament"
+        },
+        {
+          "key": "purpose",
+          "label": "Purpose",
+          "value": "To outline the appropriate response to false teachers and to encourage believers to love one another"
+        },
+        {
+          "key": "author",
+          "label": "Author",
+          "value": "Likely the apostle John",
+          "disputed": true
+        },
+        {
+          "key": "date",
+          "label": "Date",
+          "value": "Around AD 85–90"
+        },
+        {
+          "key": "setting",
+          "label": "Setting",
+          "value": "Written to a community of believers—probably in Asia Minor—who had either already encountered false teachers or were likely to do so soon",
+          "basis": "historical"
+        }
+      ],
+      "sections": [
+        {
+          "kind": "overview",
+          "body": "Second John is the shortest book in the New Testament, containing only thirteen verses. In antiquity, the entire letter would have fit on one sheet of papyrus. The first letter of John elaborated the principles of continuing in the truth, loving fellow believers, and watching out for false teachers. This letter gives us an example of applying these principles to a concrete situation."
+        },
+        {
+          "kind": "setting",
+          "heading": "Setting",
+          "body": "The setting of 2 John is similar to that of 1 John (see 1 John Book Introduction, “Setting”). False teachers had been traveling in Asia Minor, teaching a heresy about Jesus known as Docetism. These deceivers rejected the apostolic teaching that Jesus, the divine Christ, had a physical, human body, and they were persuading others to think the same way. These deceivers were probably the heretics John alludes to in his first letter. Some of the members of the church, influenced by this teaching, had broken away to form a new sect. The apostle John was exhorting the believers in Asia Minor to be strong in their faith, in their grasp of the truth of the apostolic message concerning Jesus Christ, and in their love for one another.",
+          "basis": "historical"
+        },
+        {
+          "kind": "summary",
+          "heading": "Summary",
+          "body": "This personal letter begins with a greeting ([1:1-3](ref:2JN.1.1-3)) and then states the author’s wishes ([1:4-11](ref:2JN.1.4-11)). Above all, John wanted his readers to continue adhering to the truth and to love one another. John warns the believers about false teachers who might come among them, and he encourages them to hold on to the apostles’ teachings concerning Jesus Christ so that they will receive their full reward. At the same time, he commands them not to welcome false teachers into their meetings or their homes or to help them in any way. They should not even wish them well; to do so would be to participate in their heresy. John closes his letter with a promise to visit soon and with greetings from the church."
+        },
+        {
+          "kind": "authorship",
+          "heading": "Author",
+          "body": "Some scholars have thought that the John who penned this letter ([1:1](ref:2JN.1.1)) was a different John from the apostle, but there are strong reasons to conclude that John the apostle wrote these letters (see 1 John Book Introduction, “Author”)."
+        },
+        {
+          "kind": "audience",
+          "heading": "Recipients",
+          "body": "The recipients of 2 John were identified as a “chosen lady and... her children” ([1:1](ref:2JN.1.1)). This might refer to a specific woman named Kyria and her biological children (the Greek word *kyria*, “lady,” can be a proper name). However, it is likely that John was speaking about a particular local church (“the chosen lady”) and its individual members (“her children”; cp. [1 Pet 5:13](ref:1PE.5.13)). If so, 2 John was probably sent to one of the churches under John’s care in Asia Minor."
+        },
+        {
+          "kind": "message",
+          "heading": "Meaning and Message",
+          "body": "The message of 2 John is twofold. First, the members of the Christian community must love one another ([1:5](ref:2JN.1.5)). The outworking of this love follows Jesus’ commands ([1:6](ref:2JN.1.6)). Second, John warns the church about false teachers who needed to be exposed, avoided, and shunned.\n\nMany of the New Testament Epistles were written, at least in part, to deal with some form of heretical teaching. This is true of several of Paul’s letters: Galatians ([Gal 1:6](ref:GAL.1.6)), Colossians ([Col 2:16-23](ref:COL.2.16-23)), 2 Thessalonians ([2 Thes 2:1-3](ref:2TH.2.1-3)), and 1 Timothy ([1 Tim 4:1](ref:1TI.4.1); [6:20-21](ref:1TI.6.20-21)). Peter wrote his second letter to counter false teachers ([2 Pet 2:1-22](ref:2PE.2.1-22)), and Jude wrote his letter for the same reason ([Jude 1:3-4](ref:JUD.1.3-4)). John’s letters, likewise, were written as antidotes to the poisonous effects of false teachings, such as Gnosticism and Docetism, that were infecting many of the early churches.",
+          "basis": "interpretation"
+        }
+      ]
+    },
+    "ko": {
+      "origin": "source_translation",
+      "translatedFrom": "en",
+      "title": "요한이서",
+      "summary": "요한이서는 열세 절뿐인, 신약에서 가장 짧은 책이다. 고대에는 편지 전체가 파피루스 한 장에 들어갔을 것이다. 요한일서는 진리 안에 거하는 일, 형제를 사랑하는 일, 거짓 교사를 경계하는 일의 원리를 폭넓게 폈다. 이 편지는 그 원리를 구체적인 상황에 적용한 본보기를 보여 준다.",
+      "facts": [
+        {
+          "key": "testament",
+          "label": "구분",
+          "value": "신약"
+        },
+        {
+          "key": "purpose",
+          "label": "목적",
+          "value": "거짓 교사를 어떻게 대해야 하는지 일러 주고, 서로 사랑하기를 북돋우려는 것"
+        },
+        {
+          "key": "author",
+          "label": "저자",
+          "value": "사도 요한으로 보인다",
+          "disputed": true
+        },
+        {
+          "key": "date",
+          "label": "기록 연대",
+          "value": "주후 85~90년경",
+          "disputed": true
+        },
+        {
+          "key": "setting",
+          "label": "배경",
+          "value": "이미 거짓 교사를 만났거나 곧 만나게 될 신자 공동체에 보냄. 소아시아로 보인다",
+          "basis": "historical"
+        }
+      ],
+      "sections": []
+    }
+  },
+  "book": "2JN"
+}

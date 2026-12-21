@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:ECC.7",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ECC.7"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ECC"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.29"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Ecclesiastes 7"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Ecclesiastes 7",
+      "summary": "These proverbs are similar to the sayings in the book of Proverbs.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Ecclesiastes 6:10–7:22",
+          "body": "God’s sovereign rule over *everything* is sobering, but it is ultimately a source of hope.",
+          "refs": [
+            "ECC.6.10-7.22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ecclesiastes 7:1-4",
+          "body": "These proverbs are similar to the sayings in the book of Proverbs.",
+          "refs": [
+            "ECC.7.1-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ecclesiastes 7:2-6",
+          "body": "Frivolous merry-making is foolish when wisdom demands sobriety about death (see also [2:12-13](ref:ECC.2.12-13)).",
+          "refs": [
+            "ECC.7.2-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ecclesiastes 7:3-4",
+          "body": "*refining influence:* Thinking soberly *about death* leads us to see the severity of God’s curse on sin and convinces us of the need to enjoy life wisely ([9:10](ref:ECC.9.10)).",
+          "refs": [
+            "ECC.7.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ecclesiastes 7:5-6",
+          "body": "Being *praised by a fool* and enjoying *a fool’s laughter* are short-lived and worthless. Being *criticized by a wise person* can lead to real gain ([Prov 17:10](ref:PRO.17.10)).",
+          "refs": [
+            "ECC.7.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ecclesiastes 7:11-12",
+          "body": "*Wisdom* and *money* are powerful means to bring us *benefit*.\n*but only wisdom can save your life:* See [7:17](ref:ECC.7.17); [Prov 10:2](ref:PRO.10.2); [11:4](ref:PRO.11.4).",
+          "refs": [
+            "ECC.7.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ecclesiastes 7:23-25",
+          "body": "*it didn’t work:* The Teacher was not able to *find* the *wisdom* that he sought or *the reason for things*. Such reasons are hidden in the mind of God ([3:11](ref:ECC.3.11); [8:17](ref:ECC.8.17)).",
+          "refs": [
+            "ECC.7.23-25"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ECC",
+  "chapter": 7
+}

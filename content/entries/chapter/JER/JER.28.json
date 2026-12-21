@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "id": "chapter:JER.28",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.28"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JER"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.13"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Jeremiah 28"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jeremiah 28",
+      "summary": "Soon after the events of ch 27, a false prophet named Hananiah publicly confronted Jeremiah in the Temple courtyard. Each prophet gave what he claimed was a message from the Lord, but only Jeremiah’s prediction came true.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 28:1-17",
+          "body": "Soon after the events of ch [27](ref:JER.27.1-22), a false prophet named *Hananiah* publicly confronted Jeremiah in the Temple courtyard. Each prophet gave what he claimed was a message from the Lord, but only Jeremiah’s prediction came true.",
+          "refs": [
+            "JER.28.1-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 28:2-3",
+          "body": "Hananiah’s message was the approved propaganda, but he used strong terms (cp. [27:4](ref:JER.27.4)) to claim the Lord’s authority.\nJudah had been under the *yoke of the king of Babylon* since 597 BC.",
+          "refs": [
+            "JER.28.2-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 28:5-6",
+          "body": "*Amen!* (literally So be it!): Jeremiah would have been happy to see this prediction fulfilled.",
+          "refs": [
+            "JER.28.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 28:7-9",
+          "body": "Only when a prophet’s *predictions come true* can people be certain that he has spoken the Lord’s word ([Deut 18:20-22](ref:DEU.18.20-22)).",
+          "refs": [
+            "JER.28.7-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 28:10-11",
+          "body": "The false prophet Hananiah *broke* the yoke that Jeremiah was wearing ([27:2](ref:JER.27.2)) as a sign of what the Lord would do.\n*Jeremiah left* the confrontation without replying, probably because he had not yet received the Lord’s response.",
+          "refs": [
+            "JER.28.10-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 28:12-14",
+          "body": "Jeremiah received and delivered the Lord’s response to the false prophecy. The *wooden yoke* that *Hananiah* broke was replaced by a metaphorical *yoke of iron.* Subjection to *Babylon* was an absolute certainty, for the Lord had decreed it.",
+          "refs": [
+            "JER.28.12-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 28:15-17",
+          "body": "*You must die:* The Lord’s decree for *Hananiah* was the lawful penalty for false prophets ([Deut 13:1-5](ref:DEU.13.1-5)). The Lord carried out the decree that *very year*; Jeremiah’s prophecy was validated when it was fulfilled *two months later.* In contrast, Hananiah’s prediction that the Temple treasures would be returned in two years was not fulfilled. The Lord demonstrated that he was still in control.",
+          "refs": [
+            "JER.28.15-17"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JER",
+  "chapter": 28
+}

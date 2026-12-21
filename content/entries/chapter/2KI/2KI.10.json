@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "id": "chapter:2KI.10",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2KI.10"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2KI"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HOS.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.35"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Kings 10"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Kings 10",
+      "summary": "The writer focuses on two important events of Jehu’s reign: his murder of all who might claim Joram’s throne (10:1-17), and his execution of the priests of Baal (10:18-27).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Kings 10:1-27",
+          "body": "The writer focuses on two important events of Jehu’s reign: his murder of all who might claim Joram’s throne ([10:1-17](ref:2KI.10.1-17)), and his execution of the priests of Baal ([10:18-27](ref:2KI.10.18-27)).",
+          "refs": [
+            "2KI.10.1-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 10:2-5",
+          "body": "Jehu’s message pointing out the city’s military capacity to protect the surviving members of Ahab’s dynasty was actually a declaration of war, and the leaders of Samaria understood it as such. Jehu commanded the main armed forces of Israel, and at Jezreel he had already demonstrated his military power and ruthlessness. The leaders were *paralyzed with fear* and agreed to *do anything* Jehu instructed them to do.",
+          "refs": [
+            "2KI.10.2-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 10:6-7",
+          "body": "Decapitation of enemies was a common practice in the ancient Near East ([6:31-32](ref:2KI.6.31-32); [1 Sam 17:46](ref:1SA.17.46), [51](ref:1SA.17.51); cp. [Matt 14:11](ref:MAT.14.11)).",
+          "refs": [
+            "2KI.10.6-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 10:9-10",
+          "body": "*But who killed all these?* Jehu claimed that the gruesome deaths were the Lord’s will that had been communicated through Elijah ([1 Kgs 19:16-17](ref:1KI.19.16-17); [21:21-24](ref:1KI.21.21-24)).",
+          "refs": [
+            "2KI.10.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 10:12-14",
+          "body": "The precise location of *Beth-eked* is uncertain, but it was in the area of Jenin.\nThe reply of Ahaziah’s *relatives* to Jehu sealed their fate. Jehu apparently reasoned that their relation to Ahaziah, hence loosely to the house of Ahab through his daughter Athaliah, could give them some claim on the throne of Israel. In this second round of executions, Jehu again exceeded his commission to terminate Ahab’s dynasty.",
+          "refs": [
+            "2KI.10.12-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 10:18-27",
+          "body": "By executing the priests of Baal, Jehu intended to wipe out religious worship associated with the house of Ahab, thereby destroying any sentimental attachment people had with the former dynasty.",
+          "refs": [
+            "2KI.10.18-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 10:18-19",
+          "body": "Jehu deceptively played to the populace, promising to continue and promote the *worship of Baal.*",
+          "refs": [
+            "2KI.10.18-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 10:25-26",
+          "body": "*innermost fortress... sacred pillar:* Canaanite temples contained a recessed place in the wall that held an image of a sacred stone. The temple of Baal in Samaria contained a sacred altar to Baal and an Asherah pole that Jehu’s men destroyed. Josiah’s later purge of Baal worship in Judah similarly involved burning and demolishing the Asherah pole in the Temple in Jerusalem ([23:6](ref:2KI.23.6)).",
+          "refs": [
+            "2KI.10.25-26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 10:28-29",
+          "body": "Despite extinguishing *Baal worship from Israel, Jehu* retained the worship of *gold calves at Bethel and Dan*, perpetuating the state religion instituted by Jeroboam I ([1 Kgs 12:28-30](ref:1KI.12.28-30)). This would one day lead to the fall of the northern kingdom ([2 Kgs 17:21-23](ref:2KI.17.21-23)).",
+          "refs": [
+            "2KI.10.28-29"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Kings 10:31-33",
+          "body": "In response to Jehu’s unfaithfulness, *the* Lord* began to cut down the size of Israel’s territory*, one of the curses for spiritual infidelity to the covenant ([Deut 28:25](ref:DEU.28.25)).\nThe Aramean king *Hazael* moved southward, conquering areas *east of the Jordan River* north of the border of Moab. The Arameans continued the pressure against Israel throughout the reign of Jehu and into the reign of his son Jehoahaz ([2 Kgs 12:17-18](ref:2KI.12.17-18); [13:3](ref:2KI.13.3)).",
+          "refs": [
+            "2KI.10.31-33"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2KI",
+  "chapter": 10
+}

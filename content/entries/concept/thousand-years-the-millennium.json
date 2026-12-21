@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "concept:thousand-years-the-millennium",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "REV.20.1-10"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:REV.20"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Thousand Years (The Millennium)"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Thousand Years (The Millennium)",
+      "summary": "Revelation 20 describes the 1,000-year reign of Christ on earth.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "[Revelation 20](ref:REV.20.1-15) describes the 1,000-year reign of Christ on earth. Three perspectives regarding how the millennium relates to the coming of Christ have been held by Christian groups with an equally high regard for Scripture as God’s inspired, authoritative word:\n\n1. Premillennialism: The current age between Christ’s first and second comings will end when he returns to inaugurate a literal 1,000-year rule on earth with his holy people, after which Christ will execute the final judgment and inaugurate his eternal Kingdom.\n\n2. Amillennialism: The “1,000 years” represents the current age between Christ’s first and second comings, in which Christ reigns spiritually with his people (i.e., there is not a literal 1,000-year period). At the end of this age, Christ will return, execute the final judgment, and inaugurate his eternal Kingdom.\n\n3. Postmillennialism: During the current age following Christ’s first coming, Christ will establish through the church an age of peace on earth (the 1,000 years), at the end of which Christ will return, execute the final judgment, and inaugurate his eternal Kingdom.\n\nDifferences over these perspectives have caused conflict among Christians. Many have forsaken Christian fellowship with those who hold a different opinion. True Christian humility and love would never let such differences disrupt Christian fellowship, however (see [1 Pet 3:8](ref:1PE.3.8)).\n\nAll believers can agree about the overall message of Revelation: Christ will visibly return and rule in an actual new heaven and earth. A real spiritual warfare is taking place. Hell, like heaven, is real, and all people will be judged by God’s standards. The prophecies of Revelation offer hope to God’s people in the midst of pain, suffering, and confusion in the world.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "REV.20.1-10"
+        }
+      ]
+    }
+  },
+  "order": 1298,
+  "book": "REV"
+}

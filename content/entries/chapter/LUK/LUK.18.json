@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "chapter:LUK.18",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "LUK.18"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:LUK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.50"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.10"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Luke 18"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Luke 18",
+      "summary": "The parable of the persistent widow follows naturally from Jesus’ teaching about coming troubles (17:20-37). Believers can face trials and persevere through persistent prayer.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Luke 18:1-8",
+          "body": "The parable of the persistent widow follows naturally from Jesus’ teaching about coming troubles ([17:20-37](ref:LUK.17.20-37)). Believers can face trials and persevere through persistent prayer.",
+          "refs": [
+            "LUK.18.1-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 18:9-14",
+          "body": "The topic of prayer ([18:1-8](ref:LUK.18.1-8)) leads into this parable about the right attitude for approaching God.",
+          "refs": [
+            "LUK.18.9-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 18:15-17",
+          "body": "This incident illustrates [18:14](ref:LUK.18.14).\n*they scolded the parents:* In this cultural context, children had no social status (see study note on 9:48), so the disciples viewed them as an interruption to Jesus’ important ministry.",
+          "refs": [
+            "LUK.18.15-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 18:18-30",
+          "body": "The story of the rich *religious leader* warns against trusting in riches rather than pledging complete allegiance to God.",
+          "refs": [
+            "LUK.18.18-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 18:24-25",
+          "body": "*How hard it is for the rich to enter the Kingdom of God!* Though Scripture sometimes speaks of riches as a blessing from God ([2 Chr 1:11-12](ref:2CH.1.11-12); [Pss 112:3](ref:PSA.112.3); [128:2](ref:PSA.128.2); [Prov 8:18](ref:PRO.8.18); [Isa 61:6](ref:ISA.61.6)), many passages warn against the danger of trusting riches instead of God ([Ps 62:10](ref:PSA.62.10); [Prov 11:28](ref:PRO.11.28); [Jer 9:23-24](ref:JER.9.23-24); [49:4-5](ref:JER.49.4-5)).\n*the eye of a needle:* See study note on Mark 10:25. This is not merely difficult, but impossible. No one can be saved while trusting in riches. Salvation comes only by dependence on God ([Luke 18:27](ref:LUK.18.27)).",
+          "refs": [
+            "LUK.18.24-25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 18:28-30",
+          "body": "*We’ve left our homes to follow you:* In contrast to the rich ruler, Peter and the other disciples had given up everything to follow Jesus. Jesus affirmed that they would receive back far more than they had given up.",
+          "refs": [
+            "LUK.18.28-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 18:31-34",
+          "body": "This was Jesus’ last prediction of his suffering and death before entering Jerusalem for his final week of ministry (see also [9:22](ref:LUK.9.22), [44-45](ref:LUK.9.44-45); [17:25](ref:LUK.17.25)).",
+          "refs": [
+            "LUK.18.31-34"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 18:32-33",
+          "body": "*mocked.... They will flog him:* See [Isa 50:6](ref:ISA.50.6).",
+          "refs": [
+            "LUK.18.32-33"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 18:35-43",
+          "body": "This account again demonstrates Jesus’ care for the poor and marginalized in Israel. It reminds the reader that Jesus is the Son of David, the Messiah ([18:38](ref:LUK.18.38)), shortly before he enters Jerusalem as king ([19:28-44](ref:LUK.19.28-44)).",
+          "refs": [
+            "LUK.18.35-43"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "LUK",
+  "chapter": 18
+}

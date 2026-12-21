@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "chapter:MAT.28",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MAT.28"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:MAT"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Matthew 28"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Matthew 28",
+      "summary": "The discovery of the empty tomb and the various resurrection appearances are presented with different emphases in each of the four Gospels. Matthew focuses on the reunion in Galilee, the attempt on the part of the Jewish leaders to discredit the resurrection, and the significance of the resurrection for the salvation of the world.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Matthew 28:1-10",
+          "body": "The discovery of the empty tomb and the various resurrection appearances are presented with different emphases in each of the four Gospels. Matthew focuses on the reunion in Galilee, the attempt on the part of the Jewish leaders to discredit the resurrection, and the significance of the resurrection for the salvation of the world.",
+          "refs": [
+            "MAT.28.1-10"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "MAT",
+  "chapter": 28
+}

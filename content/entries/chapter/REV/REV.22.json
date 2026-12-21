@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:REV.22",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "REV.22"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:REV"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.47"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.55"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Revelation 22"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Revelation 22",
+      "summary": "This part of John’s vision of the city deals with God’s provision of water and food for his people (cp. Exod 16:4, 22-24; Ezek 47:1-12; John 4:10; 6:32-35). Although God originally made a “garden of delight” (Eden) for Adam and Eve, they disobeyed him and lost it (Gen 2–3).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Revelation 21:1–22:9",
+          "body": "The final scenes of the new heaven and earth are striking pictures of a new community and home for God’s people that is fashioned and given by God. These scenes help to lift the spirits of persecuted Christians. John lays out his basic vision ([21:1-8](ref:REV.21.1-8)) and follows it with two expansions: (1) In [21:9-27](ref:REV.21.9-27), he presents the new Jerusalem as the site of holy perfection; (2) in [22:1-5](ref:REV.22.1-5), he describes the new Jerusalem as the ultimate Garden of Eden that Adam and Eve could have experienced had they not sinned.",
+          "refs": [
+            "REV.21.1-22.9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 22:1-2",
+          "body": "This part of John’s vision of the city deals with God’s provision of water and food for his people (cp. [Exod 16:4](ref:EXO.16.4), [22-24](ref:EXO.16.22-24); [Ezek 47:1-12](ref:EZK.47.1-12); [John 4:10](ref:JHN.4.10); [6:32-35](ref:JHN.6.32-35)). Although God originally made a “garden of delight” (Eden) for Adam and Eve, they disobeyed him and lost it ([Gen 2–3](ref:GEN.2.1-3.24)). Now Eden is refashioned and united to the celestial city as God’s marvelous gift for his faithful people.",
+          "refs": [
+            "REV.22.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 22:6-21",
+          "body": "This epilogue to Revelation contains utterances by an angel ([22:6](ref:REV.22.6), [8-11](ref:REV.22.8-11)) and Christ ([22:7](ref:REV.22.7), [12-19](ref:REV.22.12-19)) followed by a concluding plea for Christ’s return ([22:20](ref:REV.22.20)) and a closing benediction ([22:21](ref:REV.22.21)). The epilogue has a number of direct verbal connections with the introduction to the book ([1:1-11](ref:REV.1.1-11)), and it sums up important themes such as encouraging faithful perseverance, warning evildoers, affirming the authenticity of the prophetic message, and restating the nearness of Christ’s return.",
+          "refs": [
+            "REV.22.6-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 22:8-9",
+          "body": "The earlier warning against false worship (see [19:10](ref:REV.19.10)) is reiterated when John again falls *at the feet of the angel*. *Only God* deserves our *worship* (cp. John the Baptist in relation to Jesus; [John 1:6-8](ref:JHN.1.6-8), [26-27](ref:JHN.1.26-27); [3:27-35](ref:JHN.3.27-35)).",
+          "refs": [
+            "REV.22.8-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 22:18-19",
+          "body": "*I solemnly declare:* John issues an oath to protect the integrity of the book of Revelation. He declares a curse upon anyone who alters the contents of the book or its message (cp. [Deut 4:2](ref:DEU.4.2); [12:32](ref:DEU.12.32)). The curse contrasts with the statement of blessing on all who read aloud, listen to, and obey the prophecy ([Rev 1:3](ref:REV.1.3)). At the time Revelation was written, scribes would sometimes alter books to suit their own views. Early Christians quickly developed means of authenticating both messages and messengers (see [John 21:24](ref:JHN.21.24); [1 Cor 16:21](ref:1CO.16.21); [Gal 6:11](ref:GAL.6.11); [Col 4:18](ref:COL.4.18); [2 Thes 3:17](ref:2TH.3.17); [1 Jn 4:1-3](ref:1JN.4.1-3)).\nSince the time of the early church, the scope and content of the New Testament has been established as the measure of the Christian proclamation. Yet the church continues to be plagued by those who would attempt to reconstruct the borders of Scripture by adding other works that they believe are of equal status with the Bible or by arguing that certain segments of the Bible are unreliable creations of human effort and perception. The genuine church has rejected and will continue to reject efforts to redefine the boundaries of the canon as human and even demonic attempts to alter the basis of the Christian faith.",
+          "refs": [
+            "REV.22.18-19"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "REV",
+  "chapter": 22
+}

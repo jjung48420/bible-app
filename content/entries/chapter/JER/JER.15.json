@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "chapter:JER.15",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.15"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JER"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.33"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.27"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Jeremiah 15"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jeremiah 15",
+      "summary": "The Lord’s reply to Jeremiah’s prayer (14:19-22) was that Judah’s destruction was inevitable.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 15:1-9",
+          "body": "The Lord’s reply to Jeremiah’s prayer ([14:19-22](ref:JER.14.19-22)) was that Judah’s destruction was inevitable.",
+          "refs": [
+            "JER.15.1-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 15:6-7",
+          "body": "The people had heard the charge that they had *abandoned* God and *turned* their *back on* him before ([2:13](ref:JER.2.13)), but they had not taken it seriously. Though the Lord had often given them *another chance* to repent, their sin provoked him to carry out the curses of the Sinai covenant ([Deut 27:15-26](ref:DEU.27.15-26)).",
+          "refs": [
+            "JER.15.6-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 15:8-9",
+          "body": "Both the old and the *young men* would die.",
+          "refs": [
+            "JER.15.8-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 15:10-21",
+          "body": "Jeremiah bared his heart to God over the unjust treatment he was receiving because he was delivering the Lord’s message. In response, the Lord promised to protect and care for his prophet.",
+          "refs": [
+            "JER.15.10-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 15:11-14",
+          "body": "The Lord replied to Jeremiah’s lament with reassurance and then explained what would be happening soon.",
+          "refs": [
+            "JER.15.11-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 15:13-14",
+          "body": "It is not clear whether the Lord was speaking of Jeremiah’s or of Judah’s future. If Jeremiah’s, this prediction was fulfilled after the fall of Jerusalem (586 BC), when Jeremiah and Baruch were taken to Egypt against their will (see chs [41–44](ref:JER.41.1-44.30)). If it refers to Judah’s future, the prediction was fulfilled in the fall of Jerusalem and the Exile.",
+          "refs": [
+            "JER.15.13-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 15:15-18",
+          "body": "Jeremiah’s prayer sheds light on a crucial moment in his relationship with the Lord, when persecution had shattered his strength. It is possible that Jeremiah had begun to let his thinking be influenced by the rebellious people of Judah.",
+          "refs": [
+            "JER.15.15-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 15:16-17",
+          "body": "Jeremiah was glad to declare God’s word, even though it meant that he could not participate in the *merry feasts* of his sinful people. He protested the apparent injustice he had suffered ([15:18](ref:JER.15.18)).",
+          "refs": [
+            "JER.15.16-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 15:20-21",
+          "body": "The Lord reaffirmed the promises he had made to Jeremiah when he called him to be a prophet (see [1:18-19](ref:JER.1.18-19)).",
+          "refs": [
+            "JER.15.20-21"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JER",
+  "chapter": 15
+}

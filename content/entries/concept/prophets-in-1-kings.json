@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "id": "concept:prophets-in-1-kings",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1KI.17.1-19.21",
+    "1KI.11.29-39",
+    "1KI.13.1-32",
+    "1KI.14.1-16",
+    "1KI.16.2-4",
+    "1KI.17.1-18.46",
+    "1KI.19.1-21",
+    "1KI.20.35-43",
+    "1KI.21.17-28",
+    "1KI.22.10-28",
+    "2KI.17.13-15"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:1KI.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.21"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Prophets in 1 Kings"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Prophets in 1 Kings",
+      "summary": "God’s prophets played a major role in the Old Testament kingdoms of Israel and Judah. They ministered to people’s everyday needs, confronted kings and priests over their apostasy, and performed many miracles. They brought announcements of God’s coming plans (1 Kgs 11:29-32; 17:1), especially messages of judgment (13:1-2; 20:42; 21:20-23; 22:20-22).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "God’s prophets played a major role in the Old Testament kingdoms of Israel and Judah. They ministered to people’s everyday needs, confronted kings and priests over their apostasy, and performed many miracles. They brought announcements of God’s coming plans ([1 Kgs 11:29-32](ref:1KI.11.29-32); [17:1](ref:1KI.17.1)), especially messages of judgment ([13:1-2](ref:1KI.13.1-2); [20:42](ref:1KI.20.42); [21:20-23](ref:1KI.21.20-23); [22:20-22](ref:1KI.22.20-22)).\n\nSeveral examples from 1 Kings serve to illustrate the prophets’ role. The faithful prophet Nathan, who had rebuked David regarding his sin with Bathsheba ([2 Sam 12:1-12](ref:2SA.12.1-12)), played a crucial role in counteracting Adonijah’s attempt to seize his father David’s throne ([1 Kgs 1:5-49](ref:1KI.1.5-49)). The prophet Ahijah informed Jeroboam that God intended to divide Solomon’s kingdom after his death ([11:29-39](ref:1KI.11.29-39)). Later, God used an unnamed prophet to condemn Jeroboam’s apostate religion and the altar at Bethel ([13:1-10](ref:1KI.13.1-10)) and to demonstrate the consequences of disobeying the Lord’s commission ([13:11-32](ref:1KI.13.11-32)). Ahijah reappeared, announcing the Lord’s judgment against Jeroboam and his heirs ([14:1-16](ref:1KI.14.1-16)). The prophet Jehu announced judgment on King Baasha for continuing in Jeroboam’s sin ([16:1-4](ref:1KI.16.1-4)). Finally, a large portion of 1 Kings is devoted to the prophet Elijah ([17:1–19:21](ref:1KI.17.1-19.21); [21:17-28](ref:1KI.21.17-28)), who was God’s primary spokesman during King Ahab’s reign (though other prophets were also active during this period; see [20:38-43](ref:1KI.20.38-43); [22:17-28](ref:1KI.22.17-28)).\n\nThe prophets in 1 Kings received varied reception from the kings of Israel and Judah. The wisdom of listening to God’s prophets is highlighted throughout the narrative, as is the danger of rejecting the prophets and their message. Through his spokesmen, the prophets, God sought to prevent the catastrophes that were forthcoming based on the disobedience of the people. Unfortunately, many of the kings failed to listen to and heed the prophets, thereby bringing about the devastation that had been forewarned.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "1KI.11.29-39"
+        },
+        {
+          "ref": "1KI.13.1-32"
+        },
+        {
+          "ref": "1KI.14.1-16"
+        },
+        {
+          "ref": "1KI.16.2-4"
+        },
+        {
+          "ref": "1KI.17.1-18.46"
+        },
+        {
+          "ref": "1KI.19.1-21"
+        },
+        {
+          "ref": "1KI.20.35-43"
+        },
+        {
+          "ref": "1KI.21.17-28"
+        },
+        {
+          "ref": "1KI.22.10-28"
+        },
+        {
+          "ref": "2KI.17.13-15"
+        }
+      ]
+    }
+  },
+  "order": 1075,
+  "book": "1KI"
+}

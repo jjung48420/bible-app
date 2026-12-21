@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "id": "concept:pharisees",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MAT.3.7-10",
+    "MAT.3.7",
+    "MAT.5.20",
+    "MAT.9.10-14",
+    "MAT.9.34",
+    "MAT.12.1-14",
+    "MAT.12.22-24",
+    "MAT.12.38-40",
+    "MAT.15.1-14",
+    "MAT.16.1-12",
+    "MAT.19.3",
+    "MAT.21.45",
+    "MAT.22.15",
+    "MAT.22.34",
+    "MAT.23.1-7",
+    "MAT.23.13-31",
+    "MAT.27.62-64",
+    "MRK.2.23-25",
+    "MRK.3.1-6",
+    "MRK.7.1-13",
+    "MRK.8.11-12",
+    "MRK.12.13-17",
+    "LUK.5.17-21",
+    "LUK.5.29-32",
+    "LUK.6.6-11",
+    "LUK.7.28-30",
+    "LUK.7.36-49",
+    "LUK.11.37-54",
+    "LUK.12.1-3",
+    "LUK.13.31",
+    "LUK.14.1-6",
+    "LUK.15.1-2",
+    "LUK.16.13-15",
+    "LUK.17.20-21",
+    "LUK.18.9-14",
+    "LUK.19.38-40",
+    "JHN.1.24-25",
+    "JHN.3.1",
+    "JHN.7.31-32",
+    "JHN.7.45-52",
+    "JHN.8.3-10",
+    "JHN.8.13",
+    "JHN.9.13-34",
+    "JHN.9.40",
+    "JHN.11.46-57",
+    "JHN.12.17-19",
+    "JHN.12.42",
+    "JHN.18.3",
+    "ACT.5.27-40",
+    "ACT.15.5",
+    "ACT.23.6-10",
+    "ACT.26.4-5",
+    "PHP.3.5-7"
+  ],
+  "tags": [
+    "groups-and-ideas"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:MAT.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.21"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: The Pharisees"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Pharisees",
+      "summary": "The Pharisees were one of three major Jewish sects, along with the Sadducees and the Essenes. The Pharisees comprised a non-political lay movement within Judaism. They arose from the hasidim (pious ones), who opposed the syncretizing (combining together) of Greek culture and religion with Judaism in the second century BC.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The Pharisees were one of three major Jewish sects, along with the Sadducees and the Essenes. The Pharisees comprised a non-political lay movement within Judaism. They arose from the hasidim (pious ones), who opposed the syncretizing (combining together) of Greek culture and religion with Judaism in the second century BC.\n\nThe Pharisees attempted, by rigorous examination of the details of the Old Testament law, to make the law accessible and practical to people seeking to be obedient Jews. They taught strict adherence to the law, not only the written law of Moses (torah), but also the oral traditions which they claimed Moses had passed down to them. Their goal was to defend the written law against any possible infringement. They were God-fearing and law-abiding people. They were known for passing their interpretations from generation to generation by word of mouth, establishing an oral tradition concerning legal matters. They made the law applicable by extracting from it specific guidelines for many possible situations. They argued that if the law were obeyed by all, the nation would be purged of sin and God would establish his Kingdom over all the nations. This gave their concern for obedience a goal in the future. The traditions of the Pharisees developed into the rabbinic writings known as the Mishnah and the Talmud.\n\nAlthough the Pharisees were small in number, their influence on Israel was widespread (see [Matt 15:12-14](ref:MAT.15.12-14); see also Josephus, War 2.8.14; Antiquities 13.10.5). The primary influence of the Pharisees was in the local synagogue communities, while the Sadducees were more influential in the worship at the Temple in Jerusalem and in the Sanhedrin, the Jewish high council.\n\nUnlike the Sadducees, the Pharisees had a strong belief in the resurrection of the dead (see [Acts 23:6-8](ref:ACT.23.6-8)). After the destruction of Jerusalem in AD 70, the Pharisees provided leadership and direction for the people of Israel.\n\nJesus often came into conflict with the Pharisees, accusing them of hypocrisy and of elevating human rules over God’s righteous standards. Jesus opposed the Pharisees because they were leading people away from God’s plan for redemption. They were the theological shepherds of Israel, but Jesus castigated them as hypocrites for their perversions of doctrine and practice (see [Matt 23](ref:MAT.23.1-39)). And the Pharisees were antagonistic toward Jesus, rejecting both him and his work, largely because of his shocking disregard of their traditions (see e.g., [Matt 15:1-20](ref:MAT.15.1-20))."
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "MAT.3.7"
+        },
+        {
+          "ref": "MAT.5.20"
+        },
+        {
+          "ref": "MAT.9.10-14"
+        },
+        {
+          "ref": "MAT.9.34"
+        },
+        {
+          "ref": "MAT.12.1-14"
+        },
+        {
+          "ref": "MAT.12.22-24"
+        },
+        {
+          "ref": "MAT.12.38-40"
+        },
+        {
+          "ref": "MAT.15.1-14"
+        },
+        {
+          "ref": "MAT.16.1-12"
+        },
+        {
+          "ref": "MAT.19.3"
+        },
+        {
+          "ref": "MAT.21.45"
+        },
+        {
+          "ref": "MAT.22.15"
+        }
+      ]
+    }
+  },
+  "order": 85,
+  "book": "MAT"
+}

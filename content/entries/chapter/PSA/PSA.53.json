@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.53",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.53"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.6"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 53"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 53",
+      "summary": "This psalm parallels Ps 14, differing only in verse 5.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Psalms 51:1–65:13",
+          "body": "These psalms of David share a common thread in their reflection on the experience of evil. In [Ps 51](ref:PSA.51.1-19), the psalmist confesses the evil he has done and asks God’s forgiveness. [Psalms 52–64](ref:PSA.52.1-64.10) lament specific evils that David experienced. A song of praise ([Ps 65](ref:PSA.65.1-13)) brings David’s laments to an end.",
+          "refs": [
+            "PSA.51.1-65.13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 53:1-6",
+          "body": "This psalm parallels [Ps 14](ref:PSA.14.1-7), differing only in verse 5.",
+          "refs": [
+            "PSA.53.1-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 53:1-3",
+          "body": "Paul uses the Greek translation of this passage in his description of the depravity of all people ([Rom 3:10-12](ref:ROM.3.10-12)).",
+          "refs": [
+            "PSA.53.1-3"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 53
+}

@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:1CH.22",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1CH.22"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1CH"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.17"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Chronicles 22"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Chronicles 22",
+      "summary": "God had promised David that his kingdom would be permanent and that his son would build a temple for the Lord (17:11-12). Now that the site had been chosen (21:18–22:1), David made preparations for building the Temple of God.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "1 Chronicles 21:1–22:1",
+          "body": "This account of the *census* closely parallels [2 Sam 24:1-25](ref:2SA.24.1-25) but has an entirely different focus. The Chronicler’s account provides the context for the dedication of the altar and the preparations for building the Temple ([1 Chr 22](ref:1CH.22.1-19)).",
+          "refs": [
+            "1CH.21.1-22.1"
+          ]
+        },
+        {
+          "kind": "context",
+          "heading": "1 Chronicles 21:26–22:1",
+          "body": "The census and plague led up to the dedication of *Araunah’s threshing floor* as the site for the new sanctuary. Typically, *offerings* would have been made at *Gibeon*, where *the Tabernacle* was located (see [16:39](ref:1CH.16.39); [21:29](ref:1CH.21.29); [2 Chr 1:3](ref:2CH.1.3)). The halting of the plague at the threshing floor enabled *David* to make offerings there in accordance with the word he received through Gad the seer ([1 Chr 21:18](ref:1CH.21.18)). David then designated the new location for the future *Temple of the* Lord* God*.",
+          "refs": [
+            "1CH.21.26-22.1"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Chronicles 22:2-19",
+          "body": "God had promised David that his kingdom would be permanent and that his son would build a temple for the Lord ([17:11-12](ref:1CH.17.11-12)). Now that the site had been chosen ([21:18–22:1](ref:1CH.21.18-22.1)), David made preparations for *building the Temple of God.* He gathered the materials ([22:2-5](ref:1CH.22.2-5)), and he charged both *Solomon* ([22:6-16](ref:1CH.22.6-16)) and *the leaders of Israel* ([22:17-19](ref:1CH.22.17-19)) with the task of building the Temple after his death.",
+          "refs": [
+            "1CH.22.2-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Chronicles 22:9-10",
+          "body": "*Solomon* was a *man of peace,* free from war and from shedding blood in battle. The *Temple* was built during his peaceful reign (see [2 Chr 2–7](ref:2CH.2.1-7.22)).\nThe Hebrew deliberately uses two different words to describe conditions during Solomon’s reign: *peace* (Hebrew *shalom,* related to Solomon’s name), *and quiet* (Hebrew *menukhah*, related to the idea of redemption).",
+          "refs": [
+            "1CH.22.9-10"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1CH",
+  "chapter": 22
+}

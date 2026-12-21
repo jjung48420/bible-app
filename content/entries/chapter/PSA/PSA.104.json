@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.104",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.104"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CO.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.6"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 104"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 104",
+      "summary": "This creation hymn (see also Pss 8, 33, 145) exalts God’s goodness and majesty. The psalmist reflects on the present world, the original creation, and a future new creation. He sees both creations as marvelously and wisely made (cp.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Psalms 104:1-35",
+          "body": "This creation hymn (see also [Pss 8](ref:PSA.8.1-9), [33](ref:PSA.33.1-22), [145](ref:PSA.145.1-21)) exalts God’s goodness and majesty. The psalmist reflects on the present world, the original creation, and a future new creation. He sees both creations as marvelously and wisely made (cp. [139:14](ref:PSA.139.14)), as the work of the Lord’s Spirit ([104:30](ref:PSA.104.30); [Gen 1:2](ref:GEN.1.2); [2 Cor 3:6](ref:2CO.3.6)).",
+          "refs": [
+            "PSA.104.1-35"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 104:2-4",
+          "body": "The psalmist interacts with two of the days of creation (see [Gen 1:1-8](ref:GEN.1.1-8)), when God created the heavens and light.",
+          "refs": [
+            "PSA.104.2-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 104:9-10",
+          "body": "The Lord reigns over all bodies of water, including those on land. He replaced chaotic waters with order and abundance, and the earth became a splendid place for animals and humans, with water refreshing the ground, the birds, and the animals.",
+          "refs": [
+            "PSA.104.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 104:11-18",
+          "body": "The psalmist celebrates animal, plant, and human life, as well as the Lord’s abundant provision for all of it ([Gen 1:9-30](ref:GEN.1.9-30)).",
+          "refs": [
+            "PSA.104.11-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 104:17-18",
+          "body": "The *storks* migrated from northern Europe and resided in Palestine during the winter.\n*hyraxes:* These animals are about the size of a rabbit and live in rocky places.",
+          "refs": [
+            "PSA.104.17-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 104:19-23",
+          "body": "The psalmist rejoices in the order of night and day, marking day four of creation ([Gen 1:14-19](ref:GEN.1.14-19)). This cycle gives all creatures an opportunity to live.",
+          "refs": [
+            "PSA.104.19-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 104:20-23",
+          "body": "Cycles of *darkness* and *dawn* mark the days on earth.",
+          "refs": [
+            "PSA.104.20-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 104:24-26",
+          "body": "The Lord’s works testify to his wisdom. All parts fit together—land and sea, night and day, land creatures and sea creatures. The Lord’s wisdom makes life orderly and wonderful.",
+          "refs": [
+            "PSA.104.24-26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 104:27-30",
+          "body": "All life depends on the gracious sustenance of the Lord of life and death (cp. [Matt 6:11](ref:MAT.6.11)).",
+          "refs": [
+            "PSA.104.27-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 104:29-30",
+          "body": "*When you give them your breath:* Life on earth is only possible as the Lord’s gift, symbolized by his breath (Hebrew *ruakh,* “breath, wind, spirit”). The Lord’s Spirit is the agent of renewal ([Isa 32:15-20](ref:ISA.32.15-20)).",
+          "refs": [
+            "PSA.104.29-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 104:31-35",
+          "body": "The psalmist moves from describing the known creation to anticipating the new creation, when the Lord will renew the created order into a world without sinners.",
+          "refs": [
+            "PSA.104.31-35"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 104
+}

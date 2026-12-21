@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "chapter:PRO.1",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PRO.1"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PRO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.35"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Proverbs 1"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Proverbs 1",
+      "summary": "This prologue explains the purpose of the book and identifies the different readers to whom it is addressed.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Proverbs 1:2-7",
+          "body": "This prologue explains the purpose of the book and identifies the different readers to whom it is addressed.",
+          "refs": [
+            "PRO.1.2-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 1:2-3",
+          "body": "*Wisdom* is practical knowledge that involves ethical choices. Words such as right, just, and fair are associated with biblical wisdom. Gaining wisdom involves *discipline*, an active, intentional training of energy toward wisdom and away from folly. The book of Proverbs encourages us to resist our natural sinful tendencies toward wrong behavior.",
+          "refs": [
+            "PRO.1.2-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 1:8-19",
+          "body": "There are two paths ([1:15](ref:PRO.1.15)) in the book of Proverbs: a wise, just way and a foolish, evil way. The parents represent the wise way and encourage their child to follow it.",
+          "refs": [
+            "PRO.1.8-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 1:10-19",
+          "body": "The father warns his child not to join a gang of *sinners* in their plan to pounce on the *innocent*, for their evil actions will rebound on themselves (see [28:10](ref:PRO.28.10); [Pss 9:15](ref:PSA.9.15); [35:8](ref:PSA.35.8)). The evil way is a path of violence and robbery.",
+          "refs": [
+            "PRO.1.10-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 1:17-19",
+          "body": "Birds will not go into an obvious *trap*, but *greedy* people will. By resorting to violence and robbery, they will be violently robbed of *life*. They might be killed in the attempt or executed when caught. Even if sinners prosper until the end of their lives, they will find judgment in death, while the righteous will be in God’s presence (see [Ps 1](ref:PSA.1.1-6)).",
+          "refs": [
+            "PRO.1.17-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 1:20-33",
+          "body": "The author personifies wisdom as a woman (the Hebrew noun translated wisdom, *khokmah*, is grammatically feminine) and encourages his son to embrace her (see [3:18](ref:PRO.3.18); [8:1–9:6](ref:PRO.8.1-9.6)).",
+          "refs": [
+            "PRO.1.20-33"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 1:24-27",
+          "body": "*You ignored my advice*—i.e., the call of God himself (see [Ps 14](ref:PSA.14.1-7)). God calls to us through creation ([Ps 8](ref:PSA.8.1-9); [Rom 1:18-20](ref:ROM.1.18-20)) and Scripture ([2 Tim 3:16-17](ref:2TI.3.16-17); [2 Pet 1:20-21](ref:2PE.1.20-21)).",
+          "refs": [
+            "PRO.1.24-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 1:29-30",
+          "body": "*they hated knowledge:* There is no middle ground in the language of Proverbs. One either loves and embraces Wisdom or hates and rejects her.",
+          "refs": [
+            "PRO.1.29-30"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PRO",
+  "chapter": 1
+}

@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:ISA.7",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ISA.7"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ISA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.20"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Isaiah 7"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Isaiah 7",
+      "summary": "In this long section of the book, the nation of Israel was confronted with a vision of God, similar to how Isaiah was confronted in ch 6.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Isaiah 7:3-9",
+          "body": "In this long section of the book, the nation of Israel was confronted with a vision of God, similar to how Isaiah was confronted in ch [6](ref:ISA.6.1-13).",
+          "refs": [
+            "ISA.7.3-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 7:1–12:6",
+          "body": "The historical context of these prophecies involved Assyria’s rise to power and the alliance between Syria and Israel as enemies of Judah ([7:1-2](ref:ISA.7.1-2); see [2 Kgs 16:5](ref:2KI.16.5)). Assyria became God’s rod to punish Syria, Israel, and Judah (Isa [7–10](ref:ISA.7.1-10.34)).",
+          "refs": [
+            "ISA.7.1-12.6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 7:1-25",
+          "body": "At one point in his reign, Ahaz found himself in a crisis. The leaders of Syria and Israel attacked Judah. They planned to replace Ahaz and force Judah to join them in their resistance against Assyria. Ahaz responded by calling Assyria in to help him ([2 Kgs 16:7-10](ref:2KI.16.7-10)), thus refusing Isaiah’s challenge to trust the Lord instead ([Isa 7:12](ref:ISA.7.12)). Although the Assyrians squelched the alliance of Syria and Israel, leading to the eventual downfall of both those nations, they also soon set their sights on total domination of Judah.",
+          "refs": [
+            "ISA.7.1-25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 7:15-16",
+          "body": "*By the time this child is old enough:* The crisis involving the alliance of Syria and Israel against Judah was in 734 BC; by 732 BC Damascus, capital of Syria, was destroyed, and the northern kingdom, Israel, was defeated.\n*choose what is right and reject what is wrong:* This was to happen by the age of 12, when a child was held responsible as an adult. In 722 BC, Israel went into exile.\n*he will be eating yogurt and honey:* The land would be so depopulated that these delicacies would be available to all.",
+          "refs": [
+            "ISA.7.15-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 7:18-25",
+          "body": "The repetition of *in that day* referred to the yet future day of the Lord. Judah would experience the judgment already announced by Isaiah as a foretaste of an even greater judgment to come: exile in Babylon (586–538 BC).",
+          "refs": [
+            "ISA.7.18-25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 7:23-25",
+          "body": "Farmers faced near total disaster. Fertile agricultural fields (*lush vineyards*) would revert to wild grazing lands dominated by worthless plants (*briers and thorns;* see [5:6](ref:ISA.5.6)).",
+          "refs": [
+            "ISA.7.23-25"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ISA",
+  "chapter": 7
+}

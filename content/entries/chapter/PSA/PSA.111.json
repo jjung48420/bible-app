@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.111",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.111"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ECC.7"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 111"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 111",
+      "summary": "The refrain Praise the Lord! (Hebrew haleluyah) characterizes this group of psalms.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Psalms 111:1–117:2",
+          "body": "The refrain *Praise the* Lord*!* (Hebrew *haleluyah*) characterizes this group of psalms.",
+          "refs": [
+            "PSA.111.1-117.2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 111:1-10",
+          "body": "This wisdom psalm contains many references to the works of the Lord that reveal his character. God is righteous, gracious, compassionate, faithful, just, trustworthy, upright, holy, and awe-inspiring ([111:3](ref:PSA.111.3), [4](ref:PSA.111.4), [7](ref:PSA.111.7), [8](ref:PSA.111.8), [9](ref:PSA.111.9)). God’s character gives hope in the covenant relationship ([111:5](ref:PSA.111.5)). He rescued Israel from Egypt ([111:9](ref:PSA.111.9)), gave them the land ([111:6](ref:PSA.111.6)), and provides for his people ([111:5](ref:PSA.111.5)). However, God demands that the beneficiaries of this relationship also be people of righteousness and integrity.",
+          "refs": [
+            "PSA.111.1-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 111:1-5",
+          "body": "The godly praise God and delight themselves in his great works. His mighty acts reflect his righteousness, grace, and compassion (see [116:5-7](ref:PSA.116.5-7)). All who submit themselves to him experience his glory.",
+          "refs": [
+            "PSA.111.1-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 111:6-8",
+          "body": "Giving Israel *the lands of other nations* was *just and good* because the Lord was executing his justice on those he dispossessed and showing grace to the Israelites. However, if the Israelites do not live *faithfully and with integrity*, they will also be dispossessed. The Lord’s people must reflect his character.",
+          "refs": [
+            "PSA.111.6-8"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 111
+}

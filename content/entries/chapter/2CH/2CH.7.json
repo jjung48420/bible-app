@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:2CH.7",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2CH.7"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2CH"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.34"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MIC.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Chronicles 7"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Chronicles 7",
+      "summary": "When the Ark was brought to its place (see 5:13-14), the glorious presence of the Lord descended on the Temple. The divine glory remained in the Temple, preventing the priests from entering to perform their service (see “The Glory of God” Theme Note and “God’s Glory with His People” Theme Note).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 7:1-3",
+          "body": "When the Ark was brought to its place (see [5:13-14](ref:2CH.5.13-14)), *the glorious presence of the* Lord descended on the Temple. The divine glory remained in the Temple, preventing *the priests* from entering to perform their service (see “The Glory of God” Theme Note and “God’s Glory with His People” Theme Note).",
+          "refs": [
+            "2CH.7.1-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 7:4-6",
+          "body": "The offering of *sacrifices* was essential to dedicate the dwelling of the Most High on earth; the sacrifices also provided food for the people during the fifteen days of celebration. The numbers of animals sacrificed match those found in [1 Kgs 8:63](ref:1KI.8.63).",
+          "refs": [
+            "2CH.7.4-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 7:8-10",
+          "body": "*Lebo-hamath in the north and the Brook of Egypt in the south* marked the boundaries of Israel as promised to the patriarchs ([Gen 15:18](ref:GEN.15.18); [Num 34:5](ref:NUM.34.5), [8](ref:NUM.34.8); [Josh 15:4](ref:JOS.15.4)). The Temple dedication festival preceded the annual Festival of Shelters, which ended on the twenty-second day of the month.",
+          "refs": [
+            "2CH.7.8-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 7:13-15",
+          "body": "These verses refer directly to Solomon’s prayer (see [6:26](ref:2CH.6.26), [28](ref:2CH.6.28), [40](ref:2CH.6.40)). God outlined for Solomon the requirements for rescue from judgment. In Solomon’s prayer, each case had been addressed separately; in the Lord’s answer, the required response is developed more generally and comprehensively. The people need humility, repentance, seeking the Lord, and prayer in order to be healed from their distresses.",
+          "refs": [
+            "2CH.7.13-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 7:17-18",
+          "body": "God declared to Solomon that God’s Kingdom is eternal. Where [1 Kgs 9:5](ref:1KI.9.5) states that one of his descendants will always be on the throne of Israel, the Chronicler says, *One of your descendants will always rule over Israel.* In the days of the Chronicler there was no throne in Israel, so his statement alludes to the Messiah (cp. [Mic 5:2](ref:MIC.5.2)).",
+          "refs": [
+            "2CH.7.17-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 7:19-22",
+          "body": "Despite its magnificence, the Temple did become *an object of mockery and ridicule* when the people of Israel turned away from the Lord; the Temple was destroyed by the Babylonians in 586 BC.",
+          "refs": [
+            "2CH.7.19-22"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2CH",
+  "chapter": 7
+}

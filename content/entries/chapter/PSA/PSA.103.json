@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.103",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.103"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.34"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.54"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.57"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.6"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 103"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 103",
+      "summary": "This psalm celebrates the Lord’s perfection, compassion, forgiveness, and goodness.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Psalms 103:1-22",
+          "body": "This psalm celebrates the Lord’s perfection, compassion, forgiveness, and goodness.",
+          "refs": [
+            "PSA.103.1-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 103:1-6",
+          "body": "The psalmist offers praise for the Lord’s goodness.",
+          "refs": [
+            "PSA.103.1-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 103:1-2",
+          "body": "*Let all that I am praise the* Lord*:* [Pss 103](ref:PSA.103.1-22) and [104](ref:PSA.104.1-35) each open and close with this commitment ([103:1-2](ref:PSA.103.1-2), [22](ref:PSA.103.22); [104:1](ref:PSA.104.1), [35](ref:PSA.104.35); see also [146:1](ref:PSA.146.1)).",
+          "refs": [
+            "PSA.103.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 103:7-8",
+          "body": "The Lord *revealed* himself *to Moses* in distinctive ways that ensured his relationship with his people (see [Exod 34:6-7](ref:EXO.34.6-7); [Num 14:18](ref:NUM.14.18)).",
+          "refs": [
+            "PSA.103.7-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 103:11-12",
+          "body": "The Lord’s *love* and forgiveness are infinite and complete.",
+          "refs": [
+            "PSA.103.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 103:14-16",
+          "body": "The Lord compassionately cares for frail humans (see [37:2](ref:PSA.37.2); [90:5](ref:PSA.90.5); [92:7](ref:PSA.92.7); [102:4](ref:PSA.102.4); [Isa 40:6-8](ref:ISA.40.6-8)).",
+          "refs": [
+            "PSA.103.14-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 103:17-19",
+          "body": "*the love of the* Lord* remains forever:* The Lord’s kingdom is everlasting, so he commits himself to his people across many generations.",
+          "refs": [
+            "PSA.103.17-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 103:20-21",
+          "body": "The psalmist exhorts the Lord’s angels, his servants and messengers, to praise the Lord.",
+          "refs": [
+            "PSA.103.20-21"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 103
+}

@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "id": "concept:john-s-profile-of-discipleship",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JHN.9.1-41",
+    "MAT.9.9-10",
+    "MAT.10.16-22",
+    "MAT.16.24-28",
+    "LUK.14.26-33",
+    "JHN.8.31-32",
+    "JHN.12.25-26",
+    "JHN.13.35",
+    "JHN.18.36",
+    "ACT.9.2",
+    "ROM.15.5",
+    "1CO.3.4-11"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:JHN.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.13"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: John’s Profile of Discipleship"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "John’s Profile of Discipleship",
+      "summary": "In the first half of his Gospel, John tells about a variety of people who model true discipleship (see John 1:19-51; 4:1-42; 9:1-41). Through them John provides a profile of the mature follower, or “disciple,” of Christ.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "In the first half of his Gospel, John tells about a variety of people who model true discipleship (see [John 1:19-51](ref:JHN.1.19-51); [4:1-42](ref:JHN.4.1-42); [9:1-41](ref:JHN.9.1-41)). Through them John provides a profile of the mature follower, or “disciple,” of Christ.\n\nWhat is the profile of a disciple? (1) Disciples know who Jesus is. In each of these three accounts, Jesus is identified correctly (see, e.g., [1:34](ref:JHN.1.34), [36](ref:JHN.1.36), [38](ref:JHN.1.38), [41](ref:JHN.1.41); [4:19](ref:JHN.4.19), [29](ref:JHN.4.29), [31](ref:JHN.4.31); [9:2](ref:JHN.9.2), [17](ref:JHN.9.17), [35-38](ref:JHN.9.35-38)). (2) Disciples believe in Jesus. They see Jesus’ mighty works, listen to his profound words, and believe (see [1:49](ref:JHN.1.49); [4:39-42](ref:JHN.4.39-42); [9:35-38](ref:JHN.9.35-38); see also [20:8](ref:JHN.20.8), [24-29](ref:JHN.20.24-29)). (3) Jesus’ disciples understand that they must follow him if their discipleship is to be successful ([1:37-43](ref:JHN.1.37-43); [8:12](ref:JHN.8.12); [10:4-5](ref:JHN.10.4-5), [27](ref:JHN.10.27); [12:26](ref:JHN.12.26); [21:19-22](ref:JHN.21.19-22)). Following implies genuine devotion, leaving what we have to embrace the journey with Jesus.\n\nJohn provided this profile of true discipleship because he wanted his readers to join these courageous men and women and become disciples of Jesus as well (see [20:30-31](ref:JHN.20.30-31)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "MAT.9.9-10"
+        },
+        {
+          "ref": "MAT.10.16-22"
+        },
+        {
+          "ref": "MAT.16.24-28"
+        },
+        {
+          "ref": "LUK.14.26-33"
+        },
+        {
+          "ref": "JHN.8.31-32"
+        },
+        {
+          "ref": "JHN.9.1-41"
+        },
+        {
+          "ref": "JHN.12.25-26"
+        },
+        {
+          "ref": "JHN.13.35"
+        },
+        {
+          "ref": "JHN.18.36"
+        },
+        {
+          "ref": "ACT.9.2"
+        },
+        {
+          "ref": "ROM.15.5"
+        },
+        {
+          "ref": "1CO.3.4-11"
+        }
+      ]
+    }
+  },
+  "order": 1220,
+  "book": "JHN"
+}

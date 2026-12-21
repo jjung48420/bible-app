@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "chapter:EXO.39",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EXO.39"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EXO"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Exodus 39"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Exodus 39",
+      "summary": "See 28:1-43.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Exodus 39:1-31",
+          "body": "See [28:1-43](ref:EXO.28.1-43).",
+          "refs": [
+            "EXO.39.1-31"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 39:32-43",
+          "body": "*Moses* inspected the finished work and confirmed thateverything *had been done just as the* Lord* had commanded* ([39:43](ref:EXO.39.43)). As a result, Moses *blessed them* instead of pronouncing judgment upon them, as when they had tried to meet their need for God’s presence in their own ways ([32:27](ref:EXO.32.27)).",
+          "refs": [
+            "EXO.39.32-43"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EXO",
+  "chapter": 39
+}

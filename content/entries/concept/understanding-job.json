@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "id": "concept:understanding-job",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOB.38.1-42.17",
+    "JOB.1.1",
+    "JOB.1.8",
+    "JOB.2.3",
+    "JOB.5.17-18",
+    "JOB.19.25-27",
+    "JOB.33.15-28",
+    "JOB.36.8-15",
+    "JOB.38.2",
+    "JOB.40.8",
+    "JOB.42.7",
+    "PRO.3.11",
+    "HEB.12.7",
+    "HEB.12.10",
+    "JAS.5.11"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:JOB.38"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.33"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.36"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.40"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Understanding Job"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Understanding Job",
+      "summary": "For as long as people have read Job’s story, they have struggled with the tension between the positive and negative aspects of Job’s character. The book’s approval of Job in the opening prologue is unequivocal (1:1, 8; 2:3), yet we later hear God interrogate Job: “Who is this that questions my wisdom with such ignorant words?”",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "For as long as people have read Job’s story, they have struggled with the tension between the positive and negative aspects of Job’s character. The book’s approval of Job in the opening prologue is unequivocal ([1:1](ref:JOB.1.1), [8](ref:JOB.1.8); [2:3](ref:JOB.2.3)), yet we later hear God interrogate Job: “Who is this that questions my wisdom with such ignorant words?” ([38:2](ref:JOB.38.2)). “Will you discredit my justice and condemn me just to prove you are right?” ([40:8](ref:JOB.40.8)).\n\nGod’s questions have led various interpreters to accuse Job of talking too much and even of confusing God’s work with the work of Satan. Some contemporary interpretations side with Job’s counselors in blaming Job for his suffering. Still others follow Eliphaz ([5:17-27](ref:JOB.5.17-27)) and Elihu ([33:15-33](ref:JOB.33.15-33); [36:7-17](ref:JOB.36.7-17)) in arguing that Job’s suffering was God’s loving and sanctifying chastisement. Even the faithful are not exempt from such discipline ([Heb 12:6-12](ref:HEB.12.6-12); see [Prov 3:11-12](ref:PRO.3.11-12)), but this explanation flies in the face of the rationale given in the book’s opening verses.\n\nJob suffered because God wanted to prove Job’s integrity to Satan. God’s own judgment of Job’s life was positive from start to finish ([Job 1:1](ref:JOB.1.1), [8](ref:JOB.1.8); [2:3](ref:JOB.2.3); [42:7](ref:JOB.42.7)). This perspective carries through to the New Testament, where Job is an example of endurance that we should imitate ([Jas 5:11](ref:JAS.5.11)).\n\nJob’s reactions are normal. He does not stand like a rock in reverent stoicism as though he were unaffected by his trials. Neither does he trumpet heroic defiance of his troubles, as though they could never get him down. He reacts in a natural human way. Job rages, protests, moans, and vacillates between confidence and despair, but he never gives up. He does not curse God, and he does not make a false confession of guilt in the hope that God will then let up on him. Although Job cannot understand his situation, he knows that his answer will be found in God ([Job 19:25-27](ref:JOB.19.25-27)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "JOB.1.1"
+        },
+        {
+          "ref": "JOB.1.8"
+        },
+        {
+          "ref": "JOB.2.3"
+        },
+        {
+          "ref": "JOB.5.17-18"
+        },
+        {
+          "ref": "JOB.19.25-27"
+        },
+        {
+          "ref": "JOB.33.15-28"
+        },
+        {
+          "ref": "JOB.36.8-15"
+        },
+        {
+          "ref": "JOB.38.2"
+        },
+        {
+          "ref": "JOB.40.8"
+        },
+        {
+          "ref": "JOB.42.7"
+        },
+        {
+          "ref": "PRO.3.11"
+        },
+        {
+          "ref": "HEB.12.7"
+        }
+      ]
+    }
+  },
+  "order": 1106,
+  "book": "JOB"
+}

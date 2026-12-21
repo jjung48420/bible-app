@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "id": "concept:collapse-of-culture",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.24.1-10",
+    "JOS.1.1-9",
+    "JOS.11.16-23",
+    "1SA.4.1-22",
+    "2KI.17.6-18",
+    "2KI.23.1-25.30",
+    "JER.7.4-15",
+    "JER.19.1-7",
+    "JER.28.10-17",
+    "DAN.7.1-8.27"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:JER.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.19"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Collapse of Culture"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Collapse of Culture",
+      "summary": "Impressive cultures full of creative and skilled people sometimes fall apart suddenly and completely. While digging, archaeologists often find a layer of ash between strata of remarkable artifacts; the ash indicates the destruction of the culture.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Impressive cultures full of creative and skilled people sometimes fall apart suddenly and completely. While digging, archaeologists often find a layer of ash between strata of remarkable artifacts; the ash indicates the destruction of the culture. This is one of the most disturbing aspects of human history.\n\nIsrael’s history is replete with cycles of courage and success followed by disaster. People of God led Israel into new periods of power (Joshua, Samuel, David, Solomon), but the nation repeatedly fell into worshiping deities other than the one true God. Repeatedly, God’s people fell under judgment as their culture disintegrated and their political independence was replaced with servitude and oppression. The northern kingdom of Israel was especially captivated by the idol-worship of Baal and Asherah. As a result, the Lord turned the northern kingdom over to the Assyrians, who demolished it in 722 BC.\n\nIn Jeremiah’s time, the collapse of spiritual and political culture was occurring in the southern kingdom of Judah. Some of the nation’s kings, including Josiah, faithfully followed the covenant ban on idol worship and led the people of Judah back to the Lord. However, many other rulers, including Josiah’s sons, did not carry on such reforms. For example, Jehoiakim had no interest in continuing his father’s revival of devotion to the Lord, seeing it as an impediment to his own political power. He was so hardened toward the Lord that he tried to kill Jeremiah, the Lord’s messenger. Zedekiah was more fearful than hardened, but he also refused to return to the Lord.\n\nThe Lord’s messages through Jeremiah contain strong indictments of Judah’s devotion to Baal ([2:8](ref:JER.2.8); [7:9](ref:JER.7.9); [11:13](ref:JER.11.13), [17](ref:JER.11.17); [12:16](ref:JER.12.16); [19:5](ref:JER.19.5); [23:13](ref:JER.23.13), [27](ref:JER.23.27); [32:29](ref:JER.32.29), [35](ref:JER.32.35)) and condemn the immorality that accompanied this idolatry. Judah’s moral depravity and spiritual rottenness—exemplified by its greed, hate, and violence—were exposed for all to see. Despite their stubborn refusal to turn away from idol worship and back to worship of the one true God, the people of Judah hoped that the Lord would work a miracle by defeating the Babylonian army and sending it back home. They thought that the Temple would magically protect them, not understanding that God was disgusted over what they were doing there, which was speeding their destruction rather than protecting them ([7:4-15](ref:JER.7.4-15)). They were totally unprepared to face the horror of defeat in war and the destruction of their nation, their capital, and their Temple. They were unaware that their spiritual and moral collapse had already made their doom certain.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "JOS.1.1-9"
+        },
+        {
+          "ref": "JOS.11.16-23"
+        },
+        {
+          "ref": "1SA.4.1-22"
+        },
+        {
+          "ref": "2KI.17.6-18"
+        },
+        {
+          "ref": "2KI.23.1-25.30"
+        },
+        {
+          "ref": "JER.7.4-15"
+        },
+        {
+          "ref": "JER.19.1-7"
+        },
+        {
+          "ref": "JER.24.1-10"
+        },
+        {
+          "ref": "JER.28.10-17"
+        },
+        {
+          "ref": "DAN.7.1-8.27"
+        }
+      ]
+    }
+  },
+  "order": 1157,
+  "book": "JER"
+}

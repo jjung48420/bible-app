@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "chapter:MRK.16",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MRK.16"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:MRK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.24"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Mark 16"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Mark 16",
+      "summary": "The women wondered how the large stone sealing the tomb could be removed. God had already rolled the stone away to let the women and disciples in.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Mark 16:3-4",
+          "body": "The women wondered how the large *stone* sealing *the tomb* could be removed. God had *already* rolled the stone away to let the women and disciples in.",
+          "refs": [
+            "MRK.16.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Mark 16:9-20",
+          "body": "Nearly all scholars agree that Mark did not write the “shorter” and “longer” endings. There are clear differences in their style, vocabulary, and theology. Also, the best two available Greek manuscripts (Codex Sinaiticus and Codex Vaticanus) lack these endings. However, there is reason to doubt that Mark intended to end his Gospel at [16:8](ref:MRK.16.8): (1) Mark emphasizes the fulfillment of Jesus’ predictions throughout his Gospel, and if the Gospel ended with [16:8](ref:MRK.16.8), there would be no reference to the resurrection appearance(s) of Jesus; (2) all the other Gospels contain accounts of Jesus’ appearances to the women and the disciples; (3) early readers of Mark evidently did not think the book could have ended with [16:8](ref:MRK.16.8), because they wrote these endings; (4) there is no convincing explanation as to why Mark would have wanted to end his Gospel at [16:8](ref:MRK.16.8) (all such explanations sound like modern existential literary interpretations that revel in paradox, very unlike the way a first-century Christian author would have thought); (5) it is strange for a Gospel to begin with a bold proclamation that Jesus is the Messiah ([1:1](ref:MRK.1.1)) and end with the women’s fear; (6) it would be unique for an ancient Greek book to end with *gar* (“because”) as the last word—no other example of this has been found; and (7) [16:7](ref:MRK.16.7) raises the expectation that the disciples will meet Jesus in Galilee—if [16:8](ref:MRK.16.8) was the original ending of Mark, it is the only unfulfilled prediction in the Gospel. Many scholars conclude that the original ending was accidentally torn off and lost, or was never finished.",
+          "refs": [
+            "MRK.16.9-20"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "MRK",
+  "chapter": 16
+}

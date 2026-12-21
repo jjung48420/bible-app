@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "chapter:1CH.27",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1CH.27"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1CH"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Chronicles 27"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Chronicles 27",
+      "summary": "David’s reserve army was organized into twelve divisions, each serving on active duty one month each year. Their duties probably included protecting the borders, policing, keeping order in conquered territories, manning fortresses, and tending military equipment (horses and chariots).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "1 Chronicles 27:1-15",
+          "body": "David’s reserve *army* was organized into twelve *divisions*, each serving on active duty one *month* each year. Their duties probably included protecting the borders, policing, keeping order in conquered territories, manning fortresses, and tending military equipment (horses and chariots). The divisions were not related to Israel’s tribal structure; each division contained individuals from various tribes, indicating the integration of the kingdom.",
+          "refs": [
+            "1CH.27.1-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Chronicles 27:16-22",
+          "body": "The order of the tribes roughly follows [Num 1:5-15](ref:NUM.1.5-15): the six sons of Leah, the two sons of Rachel (the “tribe” of Joseph=*Ephraim* and *Manasseh*, followed by *Benjamin*), followed by the two sons of Bilhah (*Dan* and *Naphtali*). Changes from the order of that list are that *Naphtali* is transferred to his geographical location next to *Zebulun*, and the tribe of *Levi* is inserted at the position of Levi’s birth order, with the family of *Aaron (the priests)* listed separately. Absent from this list are the two sons of Zilpah (Gad and Asher).",
+          "refs": [
+            "1CH.27.16-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Chronicles 27:25-31",
+          "body": "Ancient kings, including David, acquired large amounts of property for themselves. This list records various aspects of David’s estate, including storehouses in Jerusalem and the provinces, property used for agricultural purposes, and various types of livestock.",
+          "refs": [
+            "1CH.27.25-31"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Chronicles 27:32-34",
+          "body": "The register of David’s officials concludes with this list of influential persons in the king’s immediate entourage.\nA *wise counselor to the king* was probably an intimate confidant.",
+          "refs": [
+            "1CH.27.32-34"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1CH",
+  "chapter": 27
+}

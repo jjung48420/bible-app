@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.148",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.148"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.46"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EPH.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 148"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 148",
+      "summary": "This psalm calls for the whole created order to praise the Lord because he has honored his faithful people.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Psalms 146:1–150:6",
+          "body": "The Psalter ends with five hallelujah psalms, so named because each begins and ends with *Praise the* Lord*!* (Hebrew *haleluyah*).",
+          "refs": [
+            "PSA.146.1-150.6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 148:1-14",
+          "body": "This psalm calls for the whole created order to praise the Lord because he has honored his faithful people.",
+          "refs": [
+            "PSA.148.1-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 148:11-12",
+          "body": "The psalmist calls all humans to offer praise to God, regardless of status, age, or gender.",
+          "refs": [
+            "PSA.148.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 148:13-14",
+          "body": "Universal praise of the Lord is fitting because he is glorious, and he has blessed his people (see [147:13](ref:PSA.147.13); [Isa 46:13](ref:ISA.46.13); [Eph 3:10](ref:EPH.3.10)).\n*His faithful ones* are his trusting and devoted servants ([Ps 86:2](ref:PSA.86.2)).",
+          "refs": [
+            "PSA.148.13-14"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 148
+}

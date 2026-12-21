@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:ZEC.4",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ZEC.4"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ZEC"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HAG.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.40"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.49"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.13"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Zechariah 4"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Zechariah 4",
+      "summary": "This vision affirms that through his Spirit, God would enable Zerubbabel and Jeshua to rebuild the Temple.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Zechariah 1:7–6:15",
+          "body": "These eight visions addressed the Judeans’ fears that prevented them from responding in faith to God’s promises. These visions, which occurred two months after Haggai’s final two messages ([Hag 2:10-19](ref:HAG.2.10-19), [20-23](ref:HAG.2.20-23)), suggest that Haggai’s prophecies were being fulfilled.",
+          "refs": [
+            "ZEC.1.7-6.15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Zechariah 4:1-14",
+          "body": "This vision affirms that through his Spirit, God would enable Zerubbabel and Jeshua to rebuild the Temple.",
+          "refs": [
+            "ZEC.4.1-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Zechariah 4:2-3",
+          "body": "*gold lampstand:* The golden menorah of the Tabernacle ([Exod 25:31](ref:EXO.25.31)) was duplicated in the new Temple as a symbol of God’s purity and holiness and the light of his revelation.\nThe *two olive trees* represent the offices of priest and king in Israel; they are emblems for Jeshua and Zerubbabel. The golden *oil* (see also [Zech 4:12-14](ref:ZEC.4.12-14)) represents God’s Holy Spirit.",
+          "refs": [
+            "ZEC.4.2-3"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ZEC",
+  "chapter": 4
+}

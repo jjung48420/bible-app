@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:ISA.55",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ISA.55"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ISA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.22"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Isaiah 55"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Isaiah 55",
+      "summary": "This final chapter of the prophecies of comfort (chs 40–55) summarizes the section’s prominent themes: blessing, covenant, witness, word, nations, glory, forgiveness, and joy.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Isaiah 54:1–55:13",
+          "body": "This is an invitation to participate in the restoration to God’s favor made possible through the ministry of the promised servant.",
+          "refs": [
+            "ISA.54.1-55.13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 55:1-13",
+          "body": "This final chapter of the prophecies of comfort (chs [40–55](ref:ISA.40.1-55.13)) summarizes the section’s prominent themes: blessing, covenant, witness, word, nations, glory, forgiveness, and joy.",
+          "refs": [
+            "ISA.55.1-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 55:6-9",
+          "body": "The prophet calls for a response while the time is right.",
+          "refs": [
+            "ISA.55.6-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 55:8-9",
+          "body": "*My thoughts are nothing like your thoughts:* God’s plans are marvelous ([Ps 92:5](ref:PSA.92.5); cp. [Ps 94:11](ref:PSA.94.11)). God’s creatures, including humans, can never fully understand the Creator’s thoughts, but his revelation through his messengers gives great insight and knowledge of some of the things he will do.",
+          "refs": [
+            "ISA.55.8-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 55:10-11",
+          "body": "The Creator not only sends rain and snow but also his *word* (Hebrew *dabar*). In this context, *dabar* means his will or plan (see [14:24](ref:ISA.14.24); [40:8](ref:ISA.40.8)). God’s written word, as an expression of God’s plan, accomplishes his purposes. God is effective in whatever he does (see [14:26-27](ref:ISA.14.26-27); [46:10](ref:ISA.46.10)).",
+          "refs": [
+            "ISA.55.10-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 55:12-13",
+          "body": "The prophet encourages his people to forget the past, to leave Babylon, and to accept the perspective of the coming age.",
+          "refs": [
+            "ISA.55.12-13"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ISA",
+  "chapter": 55
+}

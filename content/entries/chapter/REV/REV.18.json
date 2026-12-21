@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "id": "chapter:REV.18",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "REV.18"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:REV"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.51"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.27"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.34"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Revelation 18"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Revelation 18",
+      "summary": "This chapter contains seven poetic responses to the fall of Babylon (or Rome; see study note on 17:5).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Revelation 17:1–18:24",
+          "body": "The great drama in this section focuses on the powers that are hostile to God and responsible for the persecution and suffering of God’s people. Rome’s power was captivating to many ([17:6](ref:REV.17.6)); John purposely defines Rome’s sins and provides God’s assessment ([17:3-18](ref:REV.17.3-18)) before outlining its fall ([18:1-24](ref:REV.18.1-24)) and heaven’s response ([19:1-10](ref:REV.19.1-10)).",
+          "refs": [
+            "REV.17.1-18.24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 18:1-24",
+          "body": "This chapter contains seven poetic responses to the fall of Babylon (or Rome; see study note on 17:5).",
+          "refs": [
+            "REV.18.1-24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 18:1-3",
+          "body": "The angel’s powerful taunt song is the first poetic response. Ancient taunt songs derided a defeated enemy (see [Isa 13:19-22](ref:ISA.13.19-22); [34:10-17](ref:ISA.34.10-17)). In these taunts, the fall of Babylon (or Rome; see study note on Rev 14:8) is portrayed as a traumatic event for subservient kingdoms and especially for those who had profited from her luxury. The sacking of Rome by the Goths and Visigoths (AD 400s) brought the prosperous empire to an end.",
+          "refs": [
+            "REV.18.1-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 18:4-8",
+          "body": "This second poetic response (see study note on 18:1-24) is a warning *from heaven* to flee the doomed city.",
+          "refs": [
+            "REV.18.4-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 18:9-19",
+          "body": "These three laments highlight the grief of those who profited most from the wicked city’s rich lifestyle (cp. [Ezek 27](ref:EZK.27.1-36)).",
+          "refs": [
+            "REV.18.9-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 18:9-10",
+          "body": "The *kings of the world* lament as they *mourn* the loss of the *luxury* they had obtained from alliance with the wicked city.",
+          "refs": [
+            "REV.18.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 18:11-17",
+          "body": "*The merchants of the world* sing the second lament ([18:14](ref:REV.18.14); see study note on 18:9-19). They profited from the Roman economy ([18:12-13](ref:REV.18.12-13)), but their trade ceased as the great city was swiftly destroyed.",
+          "refs": [
+            "REV.18.11-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 18:12-13",
+          "body": "This cargo list suggests the extent of the wealth Rome pillaged from the rest of its empire (cp. [Ezek 27:12-24](ref:EZK.27.12-24)). Some of the most expensive products in the ancient world are mentioned in this indictment of ostentatious materialism and pride.",
+          "refs": [
+            "REV.18.12-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 18:14-17",
+          "body": "The merchants would lament the fall of Rome (see study note on 18:1-3) because it would *forever* end their accustomed *luxuries*. Material goods can be swept aside *in a single moment*.",
+          "refs": [
+            "REV.18.14-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 18:17-19",
+          "body": "*all the captains:* Seafarers sing the third lament (see study note on 18:9-19). Their mourning focuses on the breakdown of communication and transportation. During the reign of Julius Caesar, the Mediterranean was cleared of pirates and trade blossomed under the region’s Roman law enforcement. The swift loss of Roman authority would upset the system of trade.",
+          "refs": [
+            "REV.18.17-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 18:21-24",
+          "body": "The songs responding to Babylon’s fall ([18:1-24](ref:REV.18.1-24)) conclude with a portrayal of the city’s doom.",
+          "refs": [
+            "REV.18.21-24"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "REV",
+  "chapter": 18
+}

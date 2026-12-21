@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "id": "concept:fear-of-the-lord",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PRO.1.7",
+    "JOB.28.28",
+    "PSA.14.1",
+    "PSA.111.10",
+    "PRO.3.7",
+    "PRO.8.13",
+    "PRO.9.10",
+    "PRO.10.27",
+    "PRO.14.2",
+    "PRO.14.26-27",
+    "PRO.15.16",
+    "PRO.15.33",
+    "PRO.19.23",
+    "PRO.22.4",
+    "ECC.12.13",
+    "ISA.11.1-2",
+    "ISA.33.6"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:PRO.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.111"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.10"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Fear of the Lord"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Fear of the Lord",
+      "summary": ", Deut 6:1-13; 10:12-21; 31:9-13). Joshua gives the same directive near the end of his life (Josh 24:14). Fear implies respect, awe, and at times, knee-knocking terror. Fear of the Lord encompasses a continual attentiveness to his sovereignty and power.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "As Moses is giving final instructions to the people of Israel prior to his death, he exhorts the people several times to “fear the Lord” (see, e.g., [Deut 6:1-13](ref:DEU.6.1-13); [10:12-21](ref:DEU.10.12-21); [31:9-13](ref:DEU.31.9-13)). Joshua gives the same directive near the end of his life ([Josh 24:14](ref:JOS.24.14)). Fear implies respect, awe, and at times, knee-knocking terror. Fear of the Lord encompasses a continual attentiveness to his sovereignty and power. For the Israelites to fear the Lord, it would mean an acknowledgment that everything needed for success comes from total dependence on God.\n\nThe main theme of Proverbs can be summed up in the ten words that appear near the beginning of the book: “Fear of the Lord is the foundation of true knowledge” ([Prov 1:7](ref:PRO.1.7)). The fear of the Lord leads people toward humility and away from pride ([3:7](ref:PRO.3.7); [15:33](ref:PRO.15.33)). With such an attitude, people are more apt to listen to God than to their own independent judgment. Fear of the Lord recognizes God’s central place in the order of the world. God is the Creator and Master of all things. This is why [Psalm 14:1](ref:PSA.14.1) labels those who reject God as “fools”. Those who fear the Lord receive wisdom because they begin to understand that everything is under God’s rule and in his service. This is more than just an attitude; it is a way of living that takes into account God’s power and authority and our ultimate accountability to him.\n\nWisdom is closely connected to a proper relationship with God—both require choices in line with God’s character (see [Job 28:28](ref:JOB.28.28); [Prov 14:2](ref:PRO.14.2); [Eccl 12:13](ref:ECC.12.13)). Do you want wisdom? Then you must enter into a relationship with the one who has all wisdom (see [1 Cor 1:1–2:16](ref:1CO.1.1-2.16); [Col 2:3](ref:COL.2.3)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "JOB.28.28"
+        },
+        {
+          "ref": "PSA.14.1"
+        },
+        {
+          "ref": "PSA.111.10"
+        },
+        {
+          "ref": "PRO.1.7"
+        },
+        {
+          "ref": "PRO.3.7"
+        },
+        {
+          "ref": "PRO.8.13"
+        },
+        {
+          "ref": "PRO.9.10"
+        },
+        {
+          "ref": "PRO.10.27"
+        },
+        {
+          "ref": "PRO.14.2"
+        },
+        {
+          "ref": "PRO.14.26-27"
+        },
+        {
+          "ref": "PRO.15.16"
+        },
+        {
+          "ref": "PRO.15.33"
+        }
+      ]
+    }
+  },
+  "order": 1125,
+  "book": "PRO"
+}

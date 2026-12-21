@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "chapter:EXO.11",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EXO.11"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EXO"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Exodus 11"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Exodus 11",
+      "summary": "The final plague was the death of the firstborn sons. The Egyptians worshiped life. They gave so much attention to preparations for life after death because they wanted to ensure that it would be at least as good as their lives in Egypt.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Exodus 11:1-9",
+          "body": "The final plague was the death of the *firstborn sons*. The Egyptians worshiped life. They gave so much attention to preparations for life after death because they wanted to ensure that it would be at least as good as their lives in Egypt. Death itself is in God’s hand. There is no underworld god who can ultimately defeat the God of life. Both life and death belong to the Lord.",
+          "refs": [
+            "EXO.11.1-9"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EXO",
+  "chapter": 11
+}

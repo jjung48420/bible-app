@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "id": "concept:human-perplexity-and-god-s-purpose",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "HAB.1.2-3.19",
+    "DEU.29.29",
+    "PSA.47.9",
+    "PSA.139.6",
+    "PSA.145.3",
+    "ISA.55.8-9",
+    "DAN.4.25",
+    "DAN.4.35",
+    "HAB.1.2-11",
+    "HAB.2.2-20",
+    "HAB.3.2-19",
+    "ACT.17.24-26",
+    "ROM.11.33-34",
+    "ROM.13.1",
+    "EPH.1.3-10",
+    "COL.1.15-20",
+    "2PE.3.15"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:HAB.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.29"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.47"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.139"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.145"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.55"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HAB.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Human Perplexity and God’s Purpose"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Human Perplexity and God’s Purpose",
+      "summary": "God is not an absent deity, or one who only intervenes on a rare occasion. He is intimately involved and active in what comes to pass in this world so that everything might work toward his purpose (2:3, 14; see also Ps 47:9; Acts 17:24-26; Col 1:15-20).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "God is not an absent deity, or one who only intervenes on a rare occasion. He is intimately involved and active in what comes to pass in this world so that everything might work toward his purpose ([2:3](ref:HAB.2.3), [14](ref:HAB.2.14); see also [Ps 47:9](ref:PSA.47.9); [Acts 17:24-26](ref:ACT.17.24-26); [Col 1:15-20](ref:COL.1.15-20)). The Lord is a holy and merciful God who acts in history to redeem his people ([Hab 3:2-15](ref:HAB.3.2-15); see also [Eph 1:3-10](ref:EPH.1.3-10); [2 Pet 3:15](ref:2PE.3.15)) so that all may ultimately see his glory ([Hab 2:14](ref:HAB.2.14)).\n\nBut often the ways in which God works out his purposes are confusing to his people. Such perplexity is evidenced in the prophetic book of Habakkuk. Habakkuk had a candid relationship with God: The prophet felt free to bring his honest concerns to the Lord, and God did not rebuke him for doing so. From Habakkuk’s perspective, God seemed inactive in the face of the violence and social injustice plaguing Judah ([Hab 1:2-4](ref:HAB.1.2-4)). God then revealed that he would take action: He was going to raise up the Babylonians—a nation even more wicked than Judah—to punish Judah ([1:5-11](ref:HAB.1.5-11)). This further perplexed Habakkuk. Yet God’s assurance that justice would be done, along with a vision of God’s glory, brought the prophet to settled faith and praise ([3:16-19](ref:HAB.3.16-19)).\n\nHabakkuk’s journey is similar to that of most believers. When times of doubt and discouragement come, believers can approach the Lord and pour out their questions and concerns to him. He may not provide all the answers, and the answers he does provide may not be what we want to hear. But like Habakkuk, we may receive a fresh glimpse of who God is and what he is like, which will enable us to renew our trust in the One who is in control.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "DEU.29.29"
+        },
+        {
+          "ref": "PSA.47.9"
+        },
+        {
+          "ref": "PSA.139.6"
+        },
+        {
+          "ref": "PSA.145.3"
+        },
+        {
+          "ref": "ISA.55.8-9"
+        },
+        {
+          "ref": "DAN.4.25"
+        },
+        {
+          "ref": "DAN.4.35"
+        },
+        {
+          "ref": "HAB.1.2-11"
+        },
+        {
+          "ref": "HAB.2.2-20"
+        },
+        {
+          "ref": "HAB.3.2-19"
+        },
+        {
+          "ref": "ACT.17.24-26"
+        },
+        {
+          "ref": "ROM.11.33-34"
+        }
+      ]
+    }
+  },
+  "order": 1180,
+  "book": "HAB"
+}

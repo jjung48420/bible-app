@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:GEN.42",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GEN.42"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:GEN"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Genesis 42"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Genesis 42",
+      "summary": "God used the famine to bring Israel to Egypt under Joseph’s rule, thus fulfilling two prophecies (15:13; 37:7-11).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Genesis 42:1-2",
+          "body": "God used the famine to bring Israel to Egypt under Joseph’s rule, thus fulfilling two prophecies ([15:13](ref:GEN.15.13); [37:7-11](ref:GEN.37.7-11)).",
+          "refs": [
+            "GEN.42.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 42:1–44:34",
+          "body": "Joseph did several unusual things to his brothers when they came looking for grain. The last time Joseph had been with them, they were filled with jealousy, hatred, and anger; they attempted to destroy their brother, and they deceived their father. Joseph put them through various tests, similar to the trying situations they had put him through, to see if they had changed.",
+          "refs": [
+            "GEN.42.1-44.34"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 42:6-7",
+          "body": "Joseph’s first dream ([37:5-11](ref:GEN.37.5-11)) was partially fulfilled when his brothers *bowed* down to him without recognizing him (see also [43:26](ref:GEN.43.26); [44:14](ref:GEN.44.14)). It was totally fulfilled in [50:18](ref:GEN.50.18). Joseph recognized his brothers immediately, but he could not reveal himself because he did not yet trust them to be the honest men they claimed to be ([42:10](ref:GEN.42.10)).",
+          "refs": [
+            "GEN.42.6-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 42:15-17",
+          "body": "Joseph put the brothers in jail for three days to see if they had a conscience functioning about what they had done ([42:21-23](ref:GEN.42.21-23)). The brothers had similarly thrown Joseph into a cistern-prison while they decided what to do with him ([37:24](ref:GEN.37.24)).",
+          "refs": [
+            "GEN.42.15-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 42:18-20",
+          "body": "Rather than keep all but one, Joseph would release all but one to take *grain* home to their *starving families.*",
+          "refs": [
+            "GEN.42.18-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 42:21-23",
+          "body": "*Clearly we are being punished:* The brothers sensed that having to bring Benjamin back to Egypt against their father’s wishes was God’s punishment for their having sold Joseph to the traders. The sense of divine retribution began to awaken feelings of remorse that Joseph’s cries for mercy and their father’s tears ([37:34-35](ref:GEN.37.34-35)) had failed to arouse.",
+          "refs": [
+            "GEN.42.21-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 42:25-28",
+          "body": "Joseph cared for his brothers’ needs; he had forgiven them (see study note on 42:24) and was fulfilling his role to provide for them. God used Joseph’s care to convict the brothers even more fully of their sin.",
+          "refs": [
+            "GEN.42.25-28"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 42:29-34",
+          "body": "The brothers’ account focused on the accusation that they were spies and on the need to take Benjamin back to Egypt with them. They omitted their growing realization of divine retribution for their crime against Joseph.",
+          "refs": [
+            "GEN.42.29-34"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "GEN",
+  "chapter": 42
+}

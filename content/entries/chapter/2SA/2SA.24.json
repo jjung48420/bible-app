@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "chapter:2SA.24",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2SA.24"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2SA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.29"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.31"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Samuel 24"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Samuel 24",
+      "summary": "The final chapters of 2 Samuel are a coda, a concluding section that summarizes the important themes from the preceding material. , 22:1).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "2 Samuel 21:1–24:25",
+          "body": "The final chapters of 2 Samuel are a coda, a concluding section that summarizes the important themes from the preceding material. These chapters are thematic, not chronological, and not all the events described here happened at the end of David’s reign (e.g., [22:1](ref:2SA.22.1)). The materials are arranged according to a common Hebrew literary device, a chiasm (mirror-image): A: Saul’s sin against the Gibeonites and its collective punishment ([21:1-14](ref:2SA.21.1-14)); B: David’s heroes and their exploits ([21:15-22](ref:2SA.21.15-22)); C: David’s Psalm ([22:1-51](ref:2SA.22.1-51)); C′: David’s Psalm ([23:1-7](ref:2SA.23.1-7)); B′: David’s heroes and their exploits ([23:8-39](ref:2SA.23.8-39)); A′: David’s sin against the census taboo and its collective punishment ([24:1-25](ref:2SA.24.1-25)). A chiasm highlights the central section—here David’s hymns, which focus not on David but on David’s God.",
+          "refs": [
+            "2SA.21.1-24.25"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2SA",
+  "chapter": 24
+}

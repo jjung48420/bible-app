@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "id": "concept:dealing-with-conflict",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "NEH.2.9-20",
+    "GEN.13.5-13",
+    "GEN.26.12-35",
+    "EXO.32.1-35",
+    "1SA.7.3-8",
+    "2SA.12.1-31",
+    "2SA.19.41-43",
+    "2CH.20.1-37",
+    "2CH.34.3-7",
+    "NEH.2.19-20",
+    "NEH.4.1-23",
+    "NEH.5.1-13",
+    "NEH.6.1-14",
+    "NEH.13.4-28",
+    "PSA.140.1-2",
+    "PRO.13.10",
+    "PRO.17.14",
+    "PRO.17.19",
+    "PRO.25.8",
+    "PRO.26.17",
+    "PRO.26.21",
+    "PRO.29.22",
+    "HAB.1.3",
+    "ACT.23.6-11",
+    "2CO.7.5-6",
+    "EPH.6.10-18",
+    "PHP.2.3",
+    "1TI.6.4",
+    "2TI.2.14",
+    "2TI.2.23-26",
+    "TIT.2.15",
+    "JAS.3.13-18"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:NEH.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.34"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Dealing with Conflict"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Dealing with Conflict",
+      "summary": "God’s people often have to deal with conflict, either from those outside the community who are opposed to God and his purposes or from those inside the community who cause strife and division. Dealing with conflict requires a great deal of wisdom and tact, as even the smallest conflicts can turn disastrous.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "God’s people often have to deal with conflict, either from those outside the community who are opposed to God and his purposes or from those inside the community who cause strife and division. Dealing with conflict requires a great deal of wisdom and tact, as even the smallest conflicts can turn disastrous. Paul faced opposition from government ([Acts 16:22-24](ref:ACT.16.22-24)) and community leaders ([Acts 19:23-34](ref:ACT.19.23-34)). Moses dealt with the grumbling and dissatisfied people of Israel ([e.g., Exod 17:1-4](ref:EXO.19.23-34)). The book of Nehemiah provides perhaps the most comprehensive example of how a godly person can respond to conflict.\n\nNehemiah faced both external and internal opposition to all that God was directing him to do. External opposition came from foreigners such as Sanballat, Geshem, and Tobiah. They fiercely opposed the rebuilding of Jerusalem’s walls and mocked Nehemiah’s leadership ([Neh 2:10](ref:NEH.2.10), [2:19](ref:NEH.2.19); [4:1-3](ref:NEH.4.1-3)). The opposition gradually grew to include other Arabs, Ammonites, and people from Ashdod, who plotted to attack the builders ([4:7-9](ref:NEH.4.7-9), [11](ref:NEH.4.11)). To meet this opposition, Nehemiah posted guards, prayed for God’s help, developed an emergency warning system, and kept working ([4:6-23](ref:NEH.4.6-23)). Israel’s frustrated enemies made several attempts to disgrace or kill Nehemiah ([6:1-14](ref:NEH.6.1-14)). However, Nehemiah had the wisdom to avoid or frustrate their plots while focusing on the task God had given him.\n\nNehemiah also faced internal problems. Wealthy Jews were mistreating the poor by charging high interest ([5:1-13](ref:NEH.5.1-13)). Jews had married foreigners who worshiped other gods ([13:23-30](ref:NEH.13.23-30)). Many were not tithing or keeping the Sabbath holy ([10:31-39](ref:NEH.10.31-39); [13:10-22](ref:NEH.13.10-22)). Finally, he had to oppose the priest Eliashib, who had allowed Tobiah to use one of the Temple storerooms ([13:4-9](ref:NEH.13.4-9)). Confronting these problems required a firm commitment to the principles explained in Scripture, boldness in insisting that people follow these divine instructions, and compassion in restoring people to fellowship after the confrontation.\n\nIn each of these cases, Nehemiah courageously followed the example of earlier leaders such as Moses, who opposed the worship of the gold calf ([Exod 32](ref:EXO.32.1-35)); Samuel, who opposed those involved with Baal worship ([1 Sam 7:3-8](ref:1SA.7.3-8)); Nathan, who opposed David’s sins ([2 Sam 12:1-14](ref:2SA.12.1-14)); and Jehoshaphat, who trusted in God to defeat a much stronger enemy ([2 Chr 20:1-37](ref:2CH.20.1-37)). Like these earlier men of God, Nehemiah took a stand for what was right instead of letting those for whom he was responsible go their own ways. He refused to be discouraged or intimidated by internal difficulties or external threats against him. He consistently depended on God for wisdom and for blessing on his work.\n\nJesus and Paul both outlined some strategies for dealing with internal conflict ([Matt 5:23-26](ref:MAT.5.23-26); [18:15-17](ref:MAT.18.15-17); [1 Cor 6:1-8](ref:1CO.6.1-8); [10:23-33](ref:1CO.10.23-33)) and external conflict ([Matt 5:43-47](ref:MAT.5.43-47); [Rom 12:14-21](ref:ROM.12.14-21)). Unfortunately, the actions of believers, no matter how upstanding, will sometimes be met with continued—or even increased—opposition. Nonetheless, we are called to handle opposition in a way similar to Nehemiah—with wisdom, patience, prayer, and resolve.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.13.5-13"
+        },
+        {
+          "ref": "GEN.26.12-35"
+        },
+        {
+          "ref": "EXO.32.1-35"
+        },
+        {
+          "ref": "1SA.7.3-8"
+        },
+        {
+          "ref": "2SA.12.1-31"
+        },
+        {
+          "ref": "2SA.19.41-43"
+        },
+        {
+          "ref": "2CH.20.1-37"
+        },
+        {
+          "ref": "2CH.34.3-7"
+        },
+        {
+          "ref": "NEH.2.19-20"
+        },
+        {
+          "ref": "NEH.4.1-23"
+        },
+        {
+          "ref": "NEH.5.1-13"
+        },
+        {
+          "ref": "NEH.6.1-14"
+        }
+      ]
+    }
+  },
+  "order": 1095,
+  "book": "NEH"
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "chapter:DEU.32",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "DEU.32"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:DEU"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HAB.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Deuteronomy 32"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Deuteronomy 32",
+      "summary": "In ancient times, the validity of a treaty arrangement between individuals or nations was secured by both parties’ vows. Israel’s promise was in the song of witness that Moses composed under divine inspiration (31:19-22).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Deuteronomy 31:30–32:47",
+          "body": "In ancient times, the validity of a treaty arrangement between individuals or nations was secured by both parties’ vows. Israel’s promise was in the song of witness that Moses composed under divine inspiration ([31:19-22](ref:DEU.31.19-22)). When Israel sang the song (presumably as part of a regular covenant-renewal ceremony; [31:21](ref:DEU.31.21)), they invoked upon themselves the covenant’s judgments and reminded themselves of its promises.",
+          "refs": [
+            "DEU.31.30-32.47"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "DEU",
+  "chapter": 32
+}

@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:JOB.15",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOB.15"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JOB"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HOS.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JON.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.22"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Job 15"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Job 15",
+      "summary": "You are nothing but a windbag (literally You fill your belly with the east wind): Since the east wind was hot, it might represent heated (Exod 14:21; Hos 13:15; Jon 4:8) or violent (Job 27:21; Jer 18:17) speech.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Job 15:2-3",
+          "body": "*You are nothing but a windbag* (literally You fill your belly with the east wind): Since the east wind was hot, it might represent heated ([Exod 14:21](ref:EXO.14.21); [Hos 13:15](ref:HOS.13.15); [Jon 4:8](ref:JON.4.8)) or violent ([Job 27:21](ref:JOB.27.21); [Jer 18:17](ref:JER.18.17)) speech.",
+          "refs": [
+            "JOB.15.2-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 15:7-8",
+          "body": "When the Lord himself later issued a similar challenge, Job found it convicting ([38:1-11](ref:JOB.38.1-11)).",
+          "refs": [
+            "JOB.15.7-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 15:9-10",
+          "body": "*Aged, gray-haired men* claim a monopoly on wisdom ([8:8-10](ref:JOB.8.8-10); [12:20](ref:JOB.12.20); see [12:2](ref:JOB.12.2)).",
+          "refs": [
+            "JOB.15.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 15:17-19",
+          "body": "*before any foreigners arrived:* Eliphaz’s contempt for foreign ideas is ironic because wisdom literature has a more international flavor than is characteristic of other Old Testament writings.",
+          "refs": [
+            "JOB.15.17-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 15:20-35",
+          "body": "*The wicked* also suffer everything that happened to Job (see [1:16-19](ref:JOB.1.16-19))—attacks by marauders ([15:21](ref:JOB.15.21)), loss of possessions ([15:29](ref:JOB.15.29)), crumbled houses ([15:28](ref:JOB.15.28)), and fire ([15:30](ref:JOB.15.30), [34](ref:JOB.15.34)).",
+          "refs": [
+            "JOB.15.20-35"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JOB",
+  "chapter": 15
+}

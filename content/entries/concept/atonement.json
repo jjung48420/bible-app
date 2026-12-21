@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "id": "concept:atonement",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "LEV.16.1-34",
+    "EXO.25.17-22",
+    "EXO.30.10-16",
+    "LEV.1.1-17",
+    "LEV.4.1-6.7",
+    "LEV.17.10-14",
+    "LEV.23.26-32",
+    "NUM.15.22-29",
+    "NUM.29.7-11",
+    "PSA.51.7",
+    "PRO.16.6",
+    "EZK.43.18-27",
+    "DAN.9.24",
+    "JHN.1.29",
+    "EPH.1.7",
+    "COL.1.20",
+    "HEB.2.16-17",
+    "HEB.9.12-14"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:LEV.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.30"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.15"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Atonement"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Atonement",
+      "summary": "Leviticus 16 describes the Day of Atonement. On this day, the high priest presented the sins of the community to the Lord. Worshiping a holy God requires atonement, the removal of any uncleanness or sin that stands in the way.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Leviticus 16 describes the Day of Atonement. On this day, the high priest presented the sins of the community to the Lord. Worshiping a holy God requires atonement, the removal of any uncleanness or sin that stands in the way. God’s grace permitted the death of an animal to be accepted in exchange for the sinner’s life. In the atoning offerings, the sacrifice represented the life of the worshiper: The animal was sacrificed so that the worshiper might live. God designated the blood of the sacrifice—blood represents life—as the means of atonement ([Lev 17:11](ref:LEV.17.11)).\n\nAtonement provides both expiation and propitiation. Expiation is the payment of what is owed. For example, the guilt offering ([5:14–6:7](ref:LEV.5.14-6.7)) involves damages or loss to property, and the loss must be repaid with a 20 percent surcharge. Propitiation, on the other hand, involves appeasing or pacifying an offended party. For example, the whole burnt offering ([1:1-17](ref:LEV.1.1-17)) and the sin offering ([4:1–5:13](ref:LEV.4.1-5.13)) require no discernable payment of a debt.\n\nIn the atoning sacrifices, the act of laying hands on the victim ([4:4-35](ref:LEV.4.4-35); [16:21](ref:LEV.16.21)) indicates identification of the worshiper with the animal being sacrificed. The blood, representing the life of the animal ([17:14](ref:LEV.17.14)), is presented in place of the life of the worshiper ([17:11](ref:LEV.17.11)). The animal is killed, and its blood and certain parts are ceremonially presented to God, thus cleansing the worshiper and averting God’s wrath.\n\nThe blood of Jesus brings atonement ([Eph 1:7](ref:EPH.1.7); [Col 1:20](ref:COL.1.20)) and obtains eternal redemption for believers ([Heb 9:12](ref:HEB.9.12)). Christ, God’s lamb, reconciles us to God ([John 1:29](ref:JHN.1.29); [Heb 9:14](ref:HEB.9.14)). He paid our debt of sin (expiation) and satisfied God’s judgment against us (propitiation).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "EXO.25.17-22"
+        },
+        {
+          "ref": "EXO.30.10-16"
+        },
+        {
+          "ref": "LEV.1.1-17"
+        },
+        {
+          "ref": "LEV.4.1-6.7"
+        },
+        {
+          "ref": "LEV.16.1-34"
+        },
+        {
+          "ref": "LEV.17.10-14"
+        },
+        {
+          "ref": "LEV.23.26-32"
+        },
+        {
+          "ref": "NUM.15.22-29"
+        },
+        {
+          "ref": "NUM.29.7-11"
+        },
+        {
+          "ref": "PSA.51.7"
+        },
+        {
+          "ref": "PRO.16.6"
+        },
+        {
+          "ref": "EZK.43.18-27"
+        }
+      ]
+    }
+  },
+  "order": 1030,
+  "book": "LEV"
+}

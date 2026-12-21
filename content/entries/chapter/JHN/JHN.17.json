@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:JHN.17",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JHN.17"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JHN"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.123"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.10"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, John 17"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "John 17",
+      "summary": "This chapter records Jesus’ longest prayer, which is often called his “high priestly prayer.” It provides an intimate glimpse into his heart. In this prayer, which closes the farewell that began at 13:31, Jesus expressed his own concerns to his Father (17:1-8) and then turned to concerns for the church and its future (17:9-26).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "John 17:1-26",
+          "body": "This chapter records Jesus’ longest prayer, which is often called his “high priestly prayer.” It provides an intimate glimpse into his heart. In this prayer, which closes the farewell that began at [13:31](ref:JHN.13.31), Jesus expressed his own concerns to his Father ([17:1-8](ref:JHN.17.1-8)) and then turned to concerns for the church and its future ([17:9-26](ref:JHN.17.9-26)).",
+          "refs": [
+            "JHN.17.1-26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 17:9-19",
+          "body": "Jesus prayed for his disciples, who must carry on after his departure.",
+          "refs": [
+            "JHN.17.9-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 17:12-13",
+          "body": "Until now, Jesus had *guarded* his followers. Now he was concerned for their strength and survival in his absence, because the world would be hostile toward them ([15:18-27](ref:JHN.15.18-27)) and their mission of challenging the world by heralding the truth ([16:8-11](ref:JHN.16.8-11)). After Jesus’ departure, the Spirit would protect them ([15:26](ref:JHN.15.26)) and bring them joy.",
+          "refs": [
+            "JHN.17.12-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 17:16-18",
+          "body": "Being *holy* refers to purity gained by separation from the world, and living a life so aligned with God that it reflects his passions. Disciples are set apart by God, equipped by the Spirit, and readied by God’s word to enter the world without being victimized by its darkness.",
+          "refs": [
+            "JHN.17.16-18"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JHN",
+  "chapter": 17
+}

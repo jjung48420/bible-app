@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "id": "concept:ethnic-hatred",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EST.3.1-15",
+    "GEN.46.33-34",
+    "DEU.7.1-6",
+    "DEU.23.3-8",
+    "EST.3.1-9",
+    "MAT.15.22-28",
+    "LUK.4.27",
+    "ACT.10.34-35",
+    "ROM.9.1-11.36",
+    "GAL.3.26-29",
+    "EPH.2.14"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:EST.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.46"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.9"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Ethnic Hatred"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Ethnic Hatred",
+      "summary": "Selfish pride, a desire to maintain power, and hatred for those who stand in the way have often been the basis for the persecution of racial or religious groups. Many people have died through the centuries because of such hatred.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Selfish pride, a desire to maintain power, and hatred for those who stand in the way have often been the basis for the persecution of racial or religious groups. Many people have died through the centuries because of such hatred.\n\nIn the book of Esther, Haman hated Mordecai because Mordecai would not bow down as everyone else did when Haman passed by ([Esth 3:1-5](ref:EST.3.1-5)). Haman thus despised a man of integrity who would not obey laws that were against his convictions. This personal hatred of Mordecai the Jew developed into a murderous desire to destroy all Jews ([3:6](ref:EST.3.6)). His charge against the Jewish people was what he hated in Mordecai: They did not assimilate with other people, they had unique laws and customs, and they did not obey some of the laws of the king ([3:8](ref:EST.3.8)).\n\nThe Spanish Inquisition (1400s) and the Holocaust in Nazi Germany (1930s–40s) were other terrible attempts to wipe the Jewish people off the face of the earth. Religious and ethnic hatred still leads to diabolical plans today.\n\nGod disapproves of such hatred against any ethnic or religious group, and he will eventually hold accountable those who attempt to carry out such plots (see [Deut 30:7](ref:DEU.30.7); [Pss 21:7-11](ref:PSA.21.7-11); [34:19-21](ref:PSA.34.19-21); [44:7](ref:PSA.44.7)). God has repeatedly saved the Jewish people and defeated their enemies, for God is faithful to all his promises (see [Rom 9–11](ref:ROM.9.1-11.36)). He will similarly preserve his church through all persecution (see [Matt 16:18](ref:MAT.16.18); [Rom 8:26-39](ref:ROM.8.26-39)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.46.33-34"
+        },
+        {
+          "ref": "DEU.7.1-6"
+        },
+        {
+          "ref": "DEU.23.3-8"
+        },
+        {
+          "ref": "EST.3.1-9"
+        },
+        {
+          "ref": "MAT.15.22-28"
+        },
+        {
+          "ref": "LUK.4.27"
+        },
+        {
+          "ref": "ACT.10.34-35"
+        },
+        {
+          "ref": "ROM.9.1-11.36"
+        },
+        {
+          "ref": "GAL.3.26-29"
+        },
+        {
+          "ref": "EPH.2.14"
+        }
+      ]
+    }
+  },
+  "order": 1098,
+  "book": "EST"
+}

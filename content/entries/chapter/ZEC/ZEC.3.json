@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:ZEC.3",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ZEC.3"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ZEC"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.53"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZR.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZR.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HAG.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Zechariah 3"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Zechariah 3",
+      "summary": "The prophet’s vision depicts a heavenly courtroom with the prosecuting attorney (Satan) accusing the defendant (Jeshua the high priest) of being unfit for his priestly duties.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Zechariah 1:7–6:15",
+          "body": "These eight visions addressed the Judeans’ fears that prevented them from responding in faith to God’s promises. These visions, which occurred two months after Haggai’s final two messages ([Hag 2:10-19](ref:HAG.2.10-19), [20-23](ref:HAG.2.20-23)), suggest that Haggai’s prophecies were being fulfilled.",
+          "refs": [
+            "ZEC.1.7-6.15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Zechariah 3:1-10",
+          "body": "The prophet’s vision depicts a heavenly courtroom with the prosecuting attorney (Satan) accusing the defendant (Jeshua the high priest) of being unfit for his priestly duties.",
+          "refs": [
+            "ZEC.3.1-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Zechariah 3:2-3",
+          "body": "*The* Lord is both defense attorney and judge; he censures the prosecution’s arguments, dismisses the case, and declares Jeshua innocent because he has been chosen and cleansed by God.\n*Like a burning stick that has been snatched from the fire*, Jeshua and other Hebrew exiles were plucked by God from near destruction in Babylon.\nJeshua’s *filthy clothes* ([3:4](ref:ZEC.3.4)) symbolize the guilt and pollution of sin that prompted the divine judgment of exile. The *accusations* of *Satan* probably implied that just as a polluted priest was unfit for Temple service, the Hebrews were unfit to be God’s chosen people.",
+          "refs": [
+            "ZEC.3.2-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Zechariah 3:6-7",
+          "body": "Restoration was contingent upon obedience to God (see also [Deut 30:19-20](ref:DEU.30.19-20)).",
+          "refs": [
+            "ZEC.3.6-7"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ZEC",
+  "chapter": 3
+}

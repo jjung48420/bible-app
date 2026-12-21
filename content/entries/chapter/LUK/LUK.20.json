@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "chapter:LUK.20",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "LUK.20"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:LUK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HEB.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.110"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.20"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Luke 20"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Luke 20",
+      "summary": "In this series of controversies between Jesus and the religious leaders of Jerusalem, they repeatedly questioned and challenged him, and he repeatedly outmatched them with his spiritual wisdom, insight, and authority.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Luke 20:1-47",
+          "body": "In this series of controversies between Jesus and the religious leaders of Jerusalem, they repeatedly questioned and challenged him, and he repeatedly outmatched them with his spiritual wisdom, insight, and authority.",
+          "refs": [
+            "LUK.20.1-47"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 20:4-6",
+          "body": "Jesus’ question put the religious leaders in a double bind (see [20:5-6](ref:LUK.20.5-6)), as either answer would indict them.",
+          "refs": [
+            "LUK.20.4-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 20:7-8",
+          "body": "The Jewish authorities refused to answer Jesus’ question, so Jesus had no obligation to answer their question. Both their question and their refusal were guided by self-interest rather than integrity.",
+          "refs": [
+            "LUK.20.7-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 20:9-19",
+          "body": "*This story* adapts Isaiah’s Song of the Fruitful Vineyard ([Isa 5:1-7](ref:ISA.5.1-7)) to allegorize Jesus’ rejection by Israel’s leaders. In Isaiah’s allegory, the vineyard owner is God and Israel is the unfruitful vineyard that will be judged. Jesus added new characters—the tenant farmers were Israel’s unrighteous leaders, the servants were the Old Testament prophets (repeatedly rejected by Israel), and the son was Jesus. God would judge Israel’s leaders for rejecting and murdering his son.",
+          "refs": [
+            "LUK.20.9-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 20:20-26",
+          "body": "The religious leaders’ question was meant to trap Jesus, but he once again outwitted them.",
+          "refs": [
+            "LUK.20.20-26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 20:29-33",
+          "body": "*Well, suppose there were seven brothers:* A similar story of a woman married to seven husbands appears in the Old Testament Apocrypha (Tobit 3:7-17; [6:10–8:18](ref:LUK.6.10-8.18)).",
+          "refs": [
+            "LUK.20.29-33"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 20:41-44",
+          "body": "Having silenced his opponents, Jesus took the offensive in challenging the religious leaders’ concept of the Messiah.",
+          "refs": [
+            "LUK.20.41-44"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 20:42-43",
+          "body": "Jesus quotes [Ps 110:1](ref:PSA.110.1), which indicates that the Messiah is David’s Lord.",
+          "refs": [
+            "LUK.20.42-43"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 20:46-47",
+          "body": "Jesus continued on the offensive, warning against the hypocrisy and exploitation of the *teachers of religious law*.\n*respectful greetings... seats of honor:* See study note on 11:43.\n*head table at banquets:* See study notes on 5:30; 14:7.",
+          "refs": [
+            "LUK.20.46-47"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "LUK",
+  "chapter": 20
+}

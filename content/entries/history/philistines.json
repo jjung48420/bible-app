@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "id": "history:philistines",
+  "type": "historical_context",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JDG.13.1-16.31",
+    "GEN.10.13-14",
+    "JDG.3.1-3",
+    "1SA.5.1-6.18",
+    "1SA.13.16-14.23",
+    "1SA.21.10-15",
+    "1SA.23.1-5",
+    "1SA.23.26-28",
+    "1SA.31.1-10",
+    "2SA.5.17-25",
+    "2SA.8.1",
+    "2SA.21.15-22",
+    "2KI.18.8",
+    "2CH.17.10-11",
+    "2CH.21.16-17",
+    "2CH.26.6-7",
+    "2CH.28.18-19",
+    "ISA.2.6",
+    "EZK.25.15-17",
+    "AMO.1.6-8",
+    "AMO.9.7"
+  ],
+  "tags": [
+    "history"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:JDG.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.31"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: The Philistines"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Philistines",
+      "summary": "The Philistines, situated on the southeast coastal plain of the Mediterranean, were part of a larger group of maritime immigrants from the Aegean area known by the Egyptians as the “Sea Peoples.” They settled on Palestine’s lower coastal plain around 1200 BC and established the five cities of Ashdod, Ashkelon, Ekron, Gaza, and Gath.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The Philistines, situated on the southeast coastal plain of the Mediterranean, were part of a larger group of maritime immigrants from the Aegean area known by the Egyptians as the “Sea Peoples.” They settled on Palestine’s lower coastal plain around 1200 BC and established the five cities of Ashdod, Ashkelon, Ekron, Gaza, and Gath.\n\nFar from being unsophisticated, the Philistines were politically capable and technologically advanced. They were also fierce warriors. Their advances in iron technology made them an almost invincible foe (see [1 Sam 13:19-22](ref:1SA.13.19-22)). They were constant adversaries of the Israelites in the days of the judges (approximately 1350–1050 BC) and the early united monarchy (approximately 1050–970 BC). Saul eventually died in battle against the Philistines ([1 Sam 31:1-13](ref:1SA.31.1-13)). David, however, vanquished them before becoming king ([1 Sam 18:20-30](ref:1SA.18.20-30); [19:8](ref:1SA.19.8); [23:1-5](ref:1SA.23.1-5)) and continued to gain victory over them during his reign ([2 Sam 5:17-25](ref:2SA.5.17-25); [8:1](ref:2SA.8.1); [21:15-22](ref:2SA.21.15)). While the Philistines never completely disappeared while Israel was a nation ([2 Kgs 18:8](ref:2KI.18.8); [2 Chr 17:11](ref:2CH.17.11); [21:16-17](ref:2CH.21.16-17); [26:6-7](ref:2CH.26.6-7); [28:18](ref:2CH.28.18)), David effectively ended this menacing threat.\n\nIn 1 Samuel, God used the Philistines to eliminate the sinful family of Eli ([1 Sam 4:10-22](ref:1SA.4.10-22)). The Philistines were also God’s tool for building David’s military and political career ([1 Sam 17:32-58](ref:1SA.17.32-58); [18:20-30](ref:1SA.18.20-30)). They distracted Saul when he was about to capture David ([1 Sam 23:26-28](ref:1SA.23.26-28)), provided David with refuge from Saul ([1 Sam 21:10-15](ref:1SA.21.10-15); [27:1-12](ref:1SA.27.1-12)), prevented David from having to fight his own people ([1 Sam 29:1-11](ref:1SA.29.1-11)), and by killing Saul and his sons ([1 Sam 31:1-13](ref:1SA.31.1-13)), opened the way for David to become king. In the end, however, the Philistines experienced God’s judgment (see [Ezek 25:15-17](ref:EZK.25.15-17); [Amos 1:6-8](ref:AMO.1.6-8)).",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.10.13-14"
+        },
+        {
+          "ref": "JDG.3.1-3"
+        },
+        {
+          "ref": "JDG.13.1-16.31"
+        },
+        {
+          "ref": "1SA.5.1-6.18"
+        },
+        {
+          "ref": "1SA.13.16-14.23"
+        },
+        {
+          "ref": "1SA.21.10-15"
+        },
+        {
+          "ref": "1SA.23.1-5"
+        },
+        {
+          "ref": "1SA.23.26-28"
+        },
+        {
+          "ref": "1SA.31.1-10"
+        },
+        {
+          "ref": "2SA.5.17-25"
+        },
+        {
+          "ref": "2SA.8.1"
+        },
+        {
+          "ref": "2SA.21.15-22"
+        }
+      ]
+    }
+  },
+  "order": 28,
+  "book": "JDG"
+}

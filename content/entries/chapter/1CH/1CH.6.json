@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:1CH.6",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1CH.6"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1CH"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZR.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZR.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HAG.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.88"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Chronicles 6"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Chronicles 6",
+      "summary": "By its substantial scope and placement in the center of the genealogical lists, this section gives special significance to the priestly tribe of Levi.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "1 Chronicles 6:1-81",
+          "body": "By its substantial scope and placement in the center of the genealogical lists, this section gives special significance to the priestly tribe of *Levi*.",
+          "refs": [
+            "1CH.6.1-81"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Chronicles 6:1-48",
+          "body": "This section provides the genealogies of the three most significant groups of the tribe of Levi: the high priests ([6:1-15](ref:1CH.6.1-15)), the three clans of Levites ([6:16-30](ref:1CH.6.16-30)), and the singers ([6:31-47](ref:1CH.6.31-47)). Each genealogy begins with an introduction, followed by the list of names.",
+          "refs": [
+            "1CH.6.1-48"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Chronicles 6:2-15",
+          "body": "After the Exile, the community of Judea, for whom Chronicles was written, needed to establish unequivocally the legitimate ancestry of the priests. This genealogy of *Kohath* established continuity between the ancestors known from the Pentateuch and the later high priests down to the exile of Judah in 586 BC; other records connected the priests following the Exile with this line (see [Ezra 3:2](ref:EZR.3.2); [7:1-6](ref:EZR.7.1-6); [Hag 1:1](ref:HAG.1.1)). Not all who served as high priest were included in this listing.",
+          "refs": [
+            "1CH.6.2-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Chronicles 6:16-30",
+          "body": "The second introduction of the Levites ([6:16-19a](ref:1CH.6.16-19)) introduces the heads of all the Levitical families ([6:19b-30](ref:1CH.6.19-30)). The list contains the genealogies of *Gershon* ([6:20-21](ref:1CH.6.20-21)), *Kohath* ([6:22-24](ref:1CH.6.22-24)), *and Merari* ([6:29-30](ref:1CH.6.29-30)).",
+          "refs": [
+            "1CH.6.16-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Chronicles 6:31-47",
+          "body": "This genealogy names the lead singers from *Kohath* ([6:33](ref:1CH.6.33)), *Gershon* ([6:39](ref:1CH.6.39)), and *Merari* ([6:44](ref:1CH.6.44)), the chief Levitical families.",
+          "refs": [
+            "1CH.6.31-47"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Chronicles 6:50-53",
+          "body": "The list of priests from *Aaron* to *Ahimaaz* provides an introduction to the territorial list ([6:54-81](ref:1CH.6.54-81)). The list runs down to David’s time, when Ahimaaz served ([2 Sam 15:36](ref:2SA.15.36); [17:17-29](ref:2SA.17.17-29); [18:19-29](ref:2SA.18.19-29)).",
+          "refs": [
+            "1CH.6.50-53"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Chronicles 6:54-81",
+          "body": "The list of Levitical cities is derived from [Josh 21](ref:JOS.21.1-45), following a geographical logic, with families grouped in defined geographical districts. To show the unity and completeness of Israel, the territorial list presents the Levites as settled in the land to the same extent as the other tribes.",
+          "refs": [
+            "1CH.6.54-81"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1CH",
+  "chapter": 6
+}

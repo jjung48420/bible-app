@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "chapter:LUK.22",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "LUK.22"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:LUK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Luke 22"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Luke 22",
+      "summary": "The religious leaders who had been plotting against Jesus (see 19:47) found their opportunity when Judas Iscariot approached them with an offer to betray Jesus.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Luke 22:1-6",
+          "body": "The religious leaders who had been plotting against Jesus (see [19:47](ref:LUK.19.47)) found their opportunity when Judas Iscariot approached them with an offer to betray Jesus.",
+          "refs": [
+            "LUK.22.1-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 22:7-30",
+          "body": "Jesus celebrated the traditional Jewish Passover but transformed it with reference to his own sacrificial death as *the Passover lamb*. He also prepared his disciples for his coming death and the leadership role they would assume over his church.",
+          "refs": [
+            "LUK.22.7-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 22:11-12",
+          "body": "The text does not say whether Jesus exhibited supernatural foreknowledge or whether he had made arrangements for this room ahead of time (see also [19:30-34](ref:LUK.19.30-34)).",
+          "refs": [
+            "LUK.22.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 22:19-20",
+          "body": "Using the bread and cup as symbols of his body and blood, Jesus instituted the communion service that the disciples were to practice in remembrance of his death.\n*This is my body, which is given for you:* The unleavened bread of the Passover symbolized Jesus’ death as the Passover lamb. His death would pay for the sins of the world (cp. [1 Cor 11:24-25](ref:1CO.11.24-25)).",
+          "refs": [
+            "LUK.22.19-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 22:21-22",
+          "body": "*it has been determined:* Though wicked men betrayed and killed Jesus, it was part of God’s sovereign plan to accomplish salvation (see [Acts 2:23](ref:ACT.2.23)).",
+          "refs": [
+            "LUK.22.21-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 22:29-30",
+          "body": "*I now grant you the right to eat and drink at my table:* See “The Messianic Banquet” Theme Note.",
+          "refs": [
+            "LUK.22.29-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 22:45-46",
+          "body": "Jesus’ agonized prayer contrasted with the disciples’ failure to be vigilant against *temptation*.",
+          "refs": [
+            "LUK.22.45-46"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 22:67-68",
+          "body": "*If I tell you, you won’t believe me:* Jesus pointed out the hypocrisy of the question. They had already made up their minds that he was not the Messiah, so it would do no good to answer.",
+          "refs": [
+            "LUK.22.67-68"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "LUK",
+  "chapter": 22
+}

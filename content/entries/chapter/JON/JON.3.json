@@ -1,0 +1,315 @@
+{
+  "schema": 1,
+  "id": "chapter:JON.3",
+  "type": "chapter_overview",
+  "version": 2,
+  "updated": "2026-12-21",
+  "book": "JON",
+  "chapter": 3,
+  "refs": [
+    "JON.3"
+  ],
+  "tags": [
+    "nineveh",
+    "assyria",
+    "repentance",
+    "fasting",
+    "mercy",
+    "judgment",
+    "sign-of-jonah"
+  ],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JON"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.12",
+      "note": {
+        "ko": "예수님은 요나의 전도를 듣고 회개한 니느웨 사람들이 심판 때 완고한 세대를 정죄하리라고 말씀하셨다(마 12:41).",
+        "en": "Jesus said the Ninevites, who repented at Jonah's preaching, will condemn his unrepentant generation (Matt 12:41)."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.11",
+      "note": {
+        "ko": "누가복음 11:30, 32도 니느웨의 회개를 예수님 세대와 대비한다.",
+        "en": "Luke 11:30, 32 likewise contrasts Nineveh's repentance with Jesus' generation."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.18",
+      "note": {
+        "ko": "재앙을 선포받은 나라가 악에서 돌이키면 하나님이 뜻을 돌이키신다는 원리(렘 18:7–10).",
+        "en": "The principle that God relents when a nation warned of disaster turns from evil (Jer 18:7-10)."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOL.2",
+      "note": {
+        "ko": "요엘 2:14도 하나님이 뜻을 돌이키실지 누가 알겠느냐는 소망을 말한다. 니느웨 왕의 말(욘 3:9)과 같은 어조다.",
+        "en": "Joel 2:14 voices the same who-knows hope as the king of Nineveh (Jonah 3:9)."
+      }
+    },
+    {
+      "type": "related",
+      "target": "book:NAM",
+      "note": {
+        "ko": "니느웨의 회개는 오래가지 못했다. 한 세기쯤 뒤 나훔은 니느웨의 멸망을 선포한다.",
+        "en": "Nineveh's repentance did not last; about a century later Nahum announces its fall."
+      }
+    },
+    {
+      "type": "related",
+      "target": "concept:god-s-change-of-mind"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Jonah 3:1–4:11",
+      "supports": "second commission; irony that the city repents and Jonah is angry"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Jonah 3:1-2",
+      "supports": "second part opens as the first"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Jonah 3:3",
+      "supports": "three-day size; walled city smaller; message spread or surrounding villages"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Jonah 3:4",
+      "supports": "no contingency clause; Jonah knew God's desire"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Jonah 3:5-6",
+      "supports": "second favorable pagan response; fasting, sackcloth and ashes; similar Assyrian customs; Matt 12:41"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Jonah 3:6",
+      "supports": "king of Nineveh as governor or Assyrian king"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Jonah 3:7-8",
+      "supports": "animals included; violence topped the list"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Jonah 3:10",
+      "supports": "God's change of mind and foreknowledge"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Book introduction (Jonah) — Setting",
+      "supports": "repentance took no lasting root; Nahum; Nineveh destroyed 612 BC"
+    },
+    {
+      "source": "bible-text",
+      "locator": "JON.3; JER.18.7-10; JOL.2.14; MAT.12.41; LUK.11.30-32"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Jonah 3"
+    }
+  ],
+  "review": {
+    "status": "needs_review",
+    "flags": [
+      "ai_generated",
+      "needs_fact_check"
+    ],
+    "notes": "needs_fact_check: Tyndale's note on 3:3 says Nineveh's circumference was roughly three miles; the entry avoids the figure and says only that the walled city was smaller than a three-day walk implies."
+  },
+  "text": {
+    "ko": {
+      "origin": "authored",
+      "title": "베옷을 입은 원수의 도시",
+      "summary": "두 번째 부르심을 받은 요나는 이번에는 니느웨로 가서 짧은 경고를 외친다. 회개하면 살 수 있다는 단서조차 없었다. 그런데 백성부터 왕까지, 심지어 가축까지 굵은 베를 입고 금식한다. 왕은 혹시 하나님이 진노를 거두실지 모른다며 폭력에서 떠나라고 명하고, 하나님은 그 돌이킴을 보시고 재앙을 거두신다. 심판의 선포는 처음부터 긍휼로 향하는 문이었다.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "같은 말로 다시 시작되는 부르심",
+          "body": "3장은 1장과 같은 말로 시작한다. 여호와의 말씀이 요나에게 임하고, 일어나 큰 성읍 니느웨로 가라는 명령이 다시 주어진다. 차이는 하나다. 이번에는 말씀이 두 번째로 임했고, 요나는 순종한다. 물고기 뱃속에서 건짐 받은 선지자에게 하나님은 같은 사명을 다시 맡기신다.",
+          "basis": "scripture",
+          "refs": [
+            "JON.3.1-3",
+            "JON.1.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "한 문장의 경고, 도시 전체의 회개",
+          "body": "요나는 성에 들어가 하룻길을 걸으며 사십 일이 지나면 니느웨가 무너진다고 외친다(3:4). 니느웨 사람들은 하나님을 믿고 금식을 선포하며 신분의 높고 낮음 없이 굵은 베를 입는다(3:5). 소식을 들은 왕은 왕복을 벗고 베옷을 입고 재 위에 앉으며, 사람과 짐승 모두 금식하고 하나님께 부르짖고 악한 길과 폭력에서 떠나라고 명한다(3:6–9). 하나님은 그들이 돌이킨 것을 보시고 말씀하신 재앙을 내리지 않으신다(3:10).",
+          "basis": "scripture",
+          "refs": [
+            "JON.3.4-10"
+          ]
+        },
+        {
+          "kind": "background",
+          "heading": "사흘 길의 큰 성읍과 이름 없는 왕",
+          "body": "본문은 니느웨를 사흘 길이 걸리는 매우 큰 성읍이라고 말한다. 틴데일 주석은 성벽 안의 도시만 돌아보는 데 사흘이 걸리지는 않았을 것이라며, 이 표현이 요나가 도시 전체에 메시지를 전하는 데 걸린 시간을 가리키거나 주변 마을까지 포함한 것일 수 있다고 본다. 니느웨 왕은 이름이 밝혀지지 않는다. 도시를 다스리던 총독일 수도 있고, 니느웨를 정규 통치 거점으로 삼았을 수 있는 앗수르 왕일 수도 있다(왕하 19:9–13 참고).",
+          "basis": "historical",
+          "refs": [
+            "JON.3.3",
+            "JON.3.6"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "금식, 굵은 베, 재",
+          "body": "이스라엘에서 금식은 고난의 때에 기도와 회개에 흔히 따랐다(삼하 1:12; 느 1:4). 굵은 베를 입고 재 위에 앉는 것은 애도와 통회의 표현이었다(창 37:34; 욥 16:15; 애 2:10). 앗수르에도 비슷한 관습이 있었던 것으로 보인다. 이런 행동은 슬픔을 모두가, 그리고 하나님이 보시도록 몸으로 드러내는 방식이었다. 왕이 가축에게까지 금식과 베옷을 명한 것은 모든 일상을 멈추고 온 힘을 다해 기도하고 회개해야 할 비상사태라는 뜻이었다. 버려야 할 악 가운데 첫째로 꼽힌 것은 사회 전체에 스며든 폭력이었다.",
+          "basis": "historical",
+          "refs": [
+            "JON.3.5-8"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "단서 없는 경고, 처음부터 열려 있던 긍휼",
+          "body": "요나의 선포에는 회개하면 살려 주겠다는 단서가 없었다. 그래서 왕도 하나님이 뜻을 돌이키실지 확신하지 못한 채 소망을 걸었다(3:9). 그러나 요나는 하나님이 백성의 멸망보다 회개를 원하신다는 것을 이미 알고 있었다(4:2). 예레미야 18:7–10은 재앙을 선포받은 나라라도 악에서 돌이키면 하나님이 뜻을 돌이키신다는 원리를 밝힌다.\n\n하나님이 뜻을 돌이키셨다는 말(3:10)은 하나님이 실수를 바로잡으셨다는 뜻이 아니다. 틴데일 주석은 하나님의 마음에는 처음부터 긍휼의 가능성이 들어 있었기에 이것이 본래 뜻을 뒤집은 것이 아니라고 설명한다. 또한 하나님이 미래를 온전히 아신다는 교회의 오랜 믿음과도 모순되지 않는다고 본다. 심판의 경고는 회개로 부르는 초대였다.",
+          "basis": "interpretation",
+          "refs": [
+            "JON.3.4",
+            "JON.3.9-10",
+            "JON.4.2",
+            "JER.18.7-10"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "두 번째로 응답한 이방인, 오래가지 못한 회개",
+          "body": "이 짧은 책에서 이방인이 여호와께 바르게 응답하는 것은 이번이 두 번째다(1:16 참고). 마지못해 간 선지자의 짧은 경고에 원수의 도시가 엎드렸다는 사실은, 회개를 이끄는 힘이 설교자가 아니라 하나님께 있음을 보여 준다. 그러나 이 회개는 오래 뿌리내리지 못했다. 앗수르는 몇십 년 뒤 사마리아를 무너뜨렸고, 한 세기쯤 뒤 나훔은 니느웨의 멸망을 선포했으며, 니느웨는 주전 612년 바벨론에게 무너졌다. 하나님의 긍휼은 한 번의 회개를 귀하게 받으시지만, 그것이 영원한 면죄부는 아니다.",
+          "basis": "interpretation",
+          "refs": [
+            "JON.3.5",
+            "JON.1.16"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "예수님이 말씀하신 니느웨 사람들",
+          "body": "예수님은 표적을 구하는 세대를 향해, 요나의 전도를 듣고 회개한 니느웨 사람들이 심판 때 일어나 이 세대를 정죄하리라고 말씀하셨다. 요나보다 더 큰 이가 여기 있는데도 회개하지 않았기 때문이다(마 12:41; 눅 11:32). 니느웨 왕의 소망은 요엘 2:14의 어조와도 닮았다. 하나님이 뜻을 돌이키실지 누가 알겠느냐는 물음은 체념이 아니라 회개하는 자의 소망이다.",
+          "basis": "scripture",
+          "refs": [
+            "MAT.12.41",
+            "LUK.11.32",
+            "JOL.2.14",
+            "JON.3.9"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "JON.3.5",
+          "note": "원수의 도시가 하나님을 믿었다. 높은 자부터 낮은 자까지 예외가 없었다."
+        },
+        {
+          "ref": "JON.3.10",
+          "note": "하나님은 행위로 드러난 돌이킴을 보시고 재앙을 거두셨다. 심판의 경고는 긍휼로 열린 문이었다."
+        }
+      ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "The Enemy City in Sackcloth",
+      "summary": "Called a second time, Jonah goes to Nineveh and shouts a brief warning, with no hint that repentance could save the city. Yet everyone, from the king down to the livestock, puts on sackcloth and fasts. The king orders all to turn from violence in case God might relent, and God, seeing them turn, withholds the disaster. The announcement of judgment was a door to mercy all along.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "The call begins again",
+          "body": "Chapter 3 opens with the same words as chapter 1: the word of the Lord comes to Jonah, telling him to go to the great city of Nineveh. One thing has changed. The word comes a second time, and this time Jonah obeys. God entrusts the same mission again to the prophet he has just rescued.",
+          "basis": "scripture",
+          "refs": [
+            "JON.3.1-3",
+            "JON.1.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "One sentence, a whole city repents",
+          "body": "Jonah walks a day into the city announcing that in forty days Nineveh will be overthrown (3:4). The people believe God, proclaim a fast and put on sackcloth, from the greatest to the least (3:5). The king leaves his throne, puts on sackcloth, sits in ashes and decrees that people and animals fast, cry to God and turn from evil and violence (3:6-9). God sees them turn and does not bring the disaster he had announced (3:10).",
+          "basis": "scripture",
+          "refs": [
+            "JON.3.4-10"
+          ]
+        },
+        {
+          "kind": "background",
+          "heading": "A three-day city and a nameless king",
+          "body": "The text calls Nineveh an exceedingly great city, a three-day journey. Tyndale notes that walking around the walled city itself would not have taken three days; the phrase may describe how long it took Jonah to spread his message, or it may include the surrounding villages. The king of Nineveh is not named. He may have been the city's governor, or the king of Assyria, who may have used Nineveh as a regular seat of government (cp. 2 Kgs 19:9-13).",
+          "basis": "historical",
+          "refs": [
+            "JON.3.3",
+            "JON.3.6"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "Fasting, sackcloth and ashes",
+          "body": "In Israel, fasting often accompanied prayer and repentance in times of distress (2 Sam 1:12; Neh 1:4), and sackcloth and ashes expressed mourning and sorrow for sin (Gen 37:34; Job 16:15; Lam 2:10). The Assyrians apparently had similar customs. These acts made grief visible to everyone, including God. By extending the fast and sackcloth to animals, the king signaled an emergency in which all normal life stopped so that everyone could pray and repent. Topping the list of evils to abandon was the violence that pervaded their society.",
+          "basis": "historical",
+          "refs": [
+            "JON.3.5-8"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "No conditions given, mercy always open",
+          "body": "Jonah's message contained no clause promising rescue if the city repented, so the king could only hope that God might relent (3:9). Jonah, however, already knew that God would rather people repent than perish (4:2). Jeremiah 18:7-10 states the principle: when a nation warned of disaster turns from evil, God relents.\n\nThat God changed his mind (3:10) does not mean he corrected a mistake. Tyndale explains that God's disposition always included the possibility of mercy, so this did not reverse his original intention, nor does it contradict the church's historic belief that God fully knows the future. The warning of judgment was an invitation to repent.",
+          "basis": "interpretation",
+          "refs": [
+            "JON.3.4",
+            "JON.3.9-10",
+            "JON.4.2",
+            "JER.18.7-10"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "Outsiders respond again, but not for long",
+          "body": "For the second time in this short book, outsiders respond rightly to the Lord (cp. 1:16). That an enemy city humbled itself at a reluctant prophet's brief warning shows that the power to bring repentance lies with God, not the preacher. Yet the repentance did not take lasting root. Within decades Assyria destroyed Samaria; about a century later Nahum announced Nineveh's fall, and the Babylonians destroyed it in 612 BC. God treasures even one turning, but it is not a permanent pardon.",
+          "basis": "interpretation",
+          "refs": [
+            "JON.3.5",
+            "JON.1.16"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "The Ninevites in Jesus' words",
+          "body": "To a generation demanding signs, Jesus said the people of Nineveh, who repented at Jonah's preaching, will rise at the judgment and condemn it, because one greater than Jonah is here and still they did not repent (Matt 12:41; Luke 11:32). The king's hope also echoes Joel 2:14: asking who knows whether God will relent is not resignation but the hope of the repentant.",
+          "basis": "scripture",
+          "refs": [
+            "MAT.12.41",
+            "LUK.11.32",
+            "JOL.2.14",
+            "JON.3.9"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "JON.3.5",
+          "note": "The enemy city believed God, from the greatest to the least."
+        },
+        {
+          "ref": "JON.3.10",
+          "note": "God saw a turning shown in deeds and withheld disaster; the warning had been a door to mercy."
+        }
+      ],
+      "translatedFrom": "ko"
+    }
+  }
+}

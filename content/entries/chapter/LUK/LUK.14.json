@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:LUK.14",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "LUK.14"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:LUK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.13"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Luke 14"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Luke 14",
+      "summary": "don’t invite your friends: Jesus challenged the prevailing use of banquets to flaunt and elevate one’s status in the community. The host would invite friends of equal status and a few who were higher.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Luke 14:12-13",
+          "body": "*don’t invite your friends:* Jesus challenged the prevailing use of banquets to flaunt and elevate one’s status in the community. The host would invite friends of equal status and a few who were higher. These honored guests would then be expected to reciprocate, raising the first host’s social position and reputation. Jesus turned this hierarchy upside down by instructing his followers to invite those who had no social status and could not reciprocate. God invites sinful human beings to dine at his banquet table of salvation.",
+          "refs": [
+            "LUK.14.12-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 14:15-24",
+          "body": "This parable portrays what was happening in Jesus’ ministry. The rich, powerful, and elite rejected Jesus’ invitation to God’s salvation banquet and would be shut out. Meanwhile, poor people and outcasts responded to the invitation (see also [1:52-53](ref:LUK.1.52-53); [6:21](ref:LUK.6.21), [25](ref:LUK.6.25); [10:15](ref:LUK.10.15); [18:14](ref:LUK.18.14)).",
+          "refs": [
+            "LUK.14.15-24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 14:25-35",
+          "body": "*A large crowd was following Jesus:* Jesus’ popularity was high, but he was about to teach that the cost of following him was also very high.",
+          "refs": [
+            "LUK.14.25-35"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "LUK",
+  "chapter": 14
+}

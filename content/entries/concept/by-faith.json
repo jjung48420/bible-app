@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "id": "concept:by-faith",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "HEB.10.35-11.40",
+    "GEN.15.6",
+    "2CH.20.20",
+    "HAB.2.4",
+    "MAT.9.29",
+    "MAT.21.21",
+    "LUK.8.50",
+    "JHN.3.16",
+    "JHN.3.36",
+    "JHN.5.24",
+    "JHN.11.25",
+    "JHN.12.46",
+    "JHN.20.30-31",
+    "ROM.5.1",
+    "ROM.10.9",
+    "ROM.10.17",
+    "GAL.3.6",
+    "GAL.5.6",
+    "1TI.1.19",
+    "1TI.6.12",
+    "HEB.10.22",
+    "HEB.10.38",
+    "HEB.11.1-40",
+    "JAS.1.5-6",
+    "JAS.2.14-26",
+    "1JN.3.23",
+    "1JN.5.4"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:HEB.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HAB.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: By Faith"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "By Faith",
+      "summary": "Faith is a foundational theme in Scripture, yet misconceptions about faith abound. Some see faith as meaning any form of spirituality (“he/she is a person of faith”). Others understand it as a resolute belief that something good is going to happen to them—it is a ticket to health and wealth.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Faith is a foundational theme in Scripture, yet misconceptions about faith abound. Some see faith as meaning any form of spirituality (“he/she is a person of faith”). Others understand it as a resolute belief that something good is going to happen to them—it is a ticket to health and wealth. Still others think that faith is a blind leap against known facts. None of these ideas constitutes biblical faith.\n\n[Hebrews 11](ref:HEB.11.1-40), one of the most loved passages of Scripture, provides an extensive essay on faith. It describes faith as involving confident action in response to what God has made known. As seen in the examples listed throughout the chapter, faith comes into play in a variety of life’s circumstances. The results of faith also vary. Some people get rescued, achieve success in life, and get some of what God has promised in their lifetimes. Others get mocked, beaten, tortured, put in prison, and killed. Faith is sometimes rewarded sooner and sometimes later, but regardless, people of faith anticipate the rewards because of their confidence in God’s character.\n\nWhat does it mean to live by faith? It means that in our various circumstances we live out our belief “that God exists and that he rewards those who sincerely seek him” ([11:6](ref:HEB.11.6)). Those who live by faith take confident action based on what God has revealed about his character, seeking to do his will in all things.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.15.6"
+        },
+        {
+          "ref": "2CH.20.20"
+        },
+        {
+          "ref": "HAB.2.4"
+        },
+        {
+          "ref": "MAT.9.29"
+        },
+        {
+          "ref": "MAT.21.21"
+        },
+        {
+          "ref": "LUK.8.50"
+        },
+        {
+          "ref": "JHN.3.16"
+        },
+        {
+          "ref": "JHN.3.36"
+        },
+        {
+          "ref": "JHN.5.24"
+        },
+        {
+          "ref": "JHN.11.25"
+        },
+        {
+          "ref": "JHN.12.46"
+        },
+        {
+          "ref": "JHN.20.30-31"
+        }
+      ]
+    }
+  },
+  "order": 1284,
+  "book": "HEB"
+}

@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:ISA.42",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ISA.42"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ISA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.72"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.4"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Isaiah 42"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Isaiah 42",
+      "summary": "The servant here is not the people Israel (as in 41:8-28 and elsewhere in chs 41–48; see 49:5-6) but is a royal figure who accomplishes his mission with care for people, especially for those who are hurting.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Isaiah 42:1-4",
+          "body": "The *servant* here is not the people Israel (as in [41:8-28](ref:ISA.41.8-28) and elsewhere in chs [41–48](ref:ISA.41.1-48.22); see [49:5-6](ref:ISA.49.5-6)) but is a royal figure who accomplishes his mission with care for people, especially for those who are hurting. The passage is the first of four songs about this servant ([42:1-4](ref:ISA.42.1-4); [49:1-13](ref:ISA.49.1-13); [50:4-11](ref:ISA.50.4-11); [52:13–53:12](ref:ISA.52.13-53.12)). He brings in an era of universal justice. For the connection of the servant with Jesus Christ, see [Matt 12:18-21](ref:MAT.12.18-21).",
+          "refs": [
+            "ISA.42.1-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 42:8-9",
+          "body": "*I am the* Lord*:* As Creator of the world, and as the only one who can bring about the things he predicts, the Lord alone is glorious and worthy of *praise*.",
+          "refs": [
+            "ISA.42.8-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 42:10-11",
+          "body": "The various geographical regions represent the extremes of human habitation. The whole earth is called to praise God for his commitment to redeem humanity.\n*Kedar* and* Sela* ([42:11](ref:ISA.42.11); see also [16:1](ref:ISA.16.1); [21:16-17](ref:ISA.21.16-17)) were representative desert sites.",
+          "refs": [
+            "ISA.42.10-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 42:18-20",
+          "body": "The Israelites who refused to listen to what God said and to understand what they saw God doing in history were rendered spiritually *blind* and *deaf* (see [6:9-10](ref:ISA.6.9-10)). They had knowledge of the truth through God’s word and the prophets, but their closed minds refused to act upon it.",
+          "refs": [
+            "ISA.42.18-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 42:22-25",
+          "body": "Throughout its history, Israel’s sin ([42:24](ref:ISA.42.24)) made Israel *fair game* for foreign oppressors. Many nations, Assyria and Babylon in particular, became instruments God used to pour *out his fury* ([42:25](ref:ISA.42.25)) on his rebellious people.",
+          "refs": [
+            "ISA.42.22-25"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ISA",
+  "chapter": 42
+}

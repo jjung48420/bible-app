@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:JOS.8",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOS.8"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JOS"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.27"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.11"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Joshua 8"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Joshua 8",
+      "summary": "The first attempt to conquer Ai had been done without consulting God; the second attempt would be made at God’s command and direction. Before the second attempt, God spoke to Joshua again and gave him a strategy.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Joshua 8:1-13",
+          "body": "The first attempt to conquer Ai had been done without consulting God; the second attempt would be made at God’s command and direction. Before the second attempt, God spoke to Joshua again and gave him a strategy. More importantly, in light of Israel’s recent disaster, God gave him encouragement and a promise.",
+          "refs": [
+            "JOS.8.1-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 8:4-9",
+          "body": "Joshua told the select squad what to expect from Israel’s main army. Because this special unit would be separated from Joshua’s command for nearly forty-eight hours, they needed to understand exactly what to do. Israel’s success in this second attempt on Ai depended on the precise timing of their rush into the town.",
+          "refs": [
+            "JOS.8.4-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 8:11-13",
+          "body": "That the main army *marched in front of the town* indicates that *Joshua* did not try to hide them from the defenders of Ai. The main army came from the east and ended the day *camped on the north side of Ai*. The men in *ambush* were *west* of Ai, between Ai and Bethel.",
+          "refs": [
+            "JOS.8.11-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 8:18-19",
+          "body": "Israel succeeded in this second attack on Ai because this time God directed the battle.",
+          "refs": [
+            "JOS.8.18-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 8:30-31",
+          "body": "Archaeologists have recently discovered *an altar... on Mount Ebal* built of *uncut* stones and not *shaped with iron tools.* However, no inscription was found with it ([8:32](ref:JOS.8.32)).\n*Burnt offerings and peace offerings* were prescribed in the laws of sacrifice that God gave Moses while Israel was still at Mount Sinai ([Lev 1](ref:LEV.1.1-17), [3](ref:LEV.3.1-17)). *Moses* gave specific *commands* for this ceremony (see [Deut 11:26-32](ref:DEU.11.26-32); [27:1–28:68](ref:DEU.27.1-28.68)).",
+          "refs": [
+            "JOS.8.30-31"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Joshua 8:33-35",
+          "body": "This ceremony marked the formal possession of the land, even though major campaigns against the Canaanites were still to come. The ritual of sacrifice and reading of the law highlighted the promises and obligations of God’s covenant with them and anticipated the eventual possession of all of Canaan.",
+          "refs": [
+            "JOS.8.33-35"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JOS",
+  "chapter": 8
+}

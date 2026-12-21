@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "id": "concept:poor-and-needy-in-the-psalms",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.10.1-18",
+    "PSA.9.18",
+    "PSA.12.5",
+    "PSA.22.1-31",
+    "PSA.34.1-22",
+    "PSA.35.10",
+    "PSA.37.14",
+    "PSA.40.17",
+    "PSA.41.1",
+    "PSA.49.2",
+    "PSA.68.10",
+    "PSA.69.33",
+    "PSA.70.5",
+    "PSA.72.2-4",
+    "PSA.72.12-13",
+    "PSA.74.21",
+    "PSA.82.3-4",
+    "PSA.107.41",
+    "PSA.109.16",
+    "PSA.109.22",
+    "PSA.109.31",
+    "PSA.132.15",
+    "PSA.140.12"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:PSA.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.34"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.35"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.37"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.40"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Poor and Needy in the Psalms"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Poor and Needy in the Psalms",
+      "summary": "Throughout Scripture, God advocates for the poor and needy, who often experience oppression and persecution at the hands of societal structures or the rapacious people around them. The book of Psalms makes numerous references both to the plights of the oppressed and to God’s concern for those experiencing oppression.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Throughout Scripture, God advocates for the poor and needy, who often experience oppression and persecution at the hands of societal structures or the rapacious people around them. The book of Psalms makes numerous references both to the plights of the oppressed and to God’s concern for those experiencing oppression. In their distress, the poor and needy can take refuge in the Lord (see [Ps 76:9](ref:PSA.76.9); [107:4-9](ref:PSA.107.4-9)) and cry out to him (see [25:16-18](ref:PSA.25.16-18); [70:1-5](ref:PSA.70.1-5); [74:19](ref:PSA.74.19)), for he has promised to care for them. They can have faith in him and wait hopefully for him to appear and bring justice ([18:1-50](ref:PSA.18.1-50); [70:5](ref:PSA.70.5)).\n\nMuch of life might be lived in anguish ([88:13-15](ref:PSA.88.15); [90:15](ref:PSA.90.15); see [102:1-28](ref:PSA.102.1-28)). And affliction might be a form of discipline that gives training in righteousness ([119:71](ref:PSA.119.71), [75](ref:PSA.119.75)). Regardless of the duration, severity, and cause of the suffering, the Lord hears the cry of the poor, as many psalms testify ([10:17-18](ref:PSA.10.17-18); [12:5](ref:PSA.12.5); [22:24](ref:PSA.22.24); [35:10](ref:PSA.35.10); [109:31](ref:PSA.109.31); [113:5-7](ref:PSA.113.5-7); [140:12](ref:PSA.140.12)). In the end, the poor will be satisfied (see [22:26](ref:PSA.22.26); [132:15](ref:PSA.132.15)) and the godly will rejoice (see [34:1-2](ref:PSA.34.1-2); [69:32](ref:PSA.69.32)).\n\nWhile the Davidic kings were to bring justice to God’s afflicted people ([72:2](ref:PSA.72.2), [4](ref:PSA.72.4), [12](ref:PSA.72.12)), they ultimately failed to do so. The messianic king, Jesus, who has identified with our human situation ([Isa 53:4](ref:ISA.53.4), [7](ref:ISA.53.7)), has come bringing relief to the poor and downtrodden ([Luke 4:17-21](ref:LUK.4.17-21); see [Isa 61:1-3](ref:ISA.61.1-3)). He is the hope of those who recognize their need for him and who hunger and thirst for righteousness (see [Matt 5:3-12](ref:MAT.5.3-12)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "PSA.9.18"
+        },
+        {
+          "ref": "PSA.10.1-18"
+        },
+        {
+          "ref": "PSA.12.5"
+        },
+        {
+          "ref": "PSA.22.1-31"
+        },
+        {
+          "ref": "PSA.34.1-22"
+        },
+        {
+          "ref": "PSA.35.10"
+        },
+        {
+          "ref": "PSA.37.14"
+        },
+        {
+          "ref": "PSA.40.17"
+        },
+        {
+          "ref": "PSA.41.1"
+        },
+        {
+          "ref": "PSA.49.2"
+        },
+        {
+          "ref": "PSA.68.10"
+        },
+        {
+          "ref": "PSA.69.33"
+        }
+      ]
+    }
+  },
+  "order": 1108,
+  "book": "PSA"
+}

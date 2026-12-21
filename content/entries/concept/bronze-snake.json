@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "id": "concept:bronze-snake",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "NUM.21.4-9",
+    "2KI.18.1-4",
+    "JHN.3.14-15",
+    "JHN.6.32-40",
+    "JHN.8.28",
+    "JHN.12.30-34"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:NUM.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.12"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Bronze Snake"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Bronze Snake",
+      "summary": "Numbers 21:4-9 contains one of many incidents in which the Israelites spoke against God and Moses. When the Israelites complained about their lack of food and water and “this horrible manna” (21:5), the Lord sent poisonous snakes that fatally bit many of the people (cp.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "[Numbers 21:4-9](ref:NUM.21.4-9) contains one of many incidents in which the Israelites spoke against God and Moses. When the Israelites complained about their lack of food and water and “this horrible manna” ([21:5](ref:NUM.21.5)), the Lord sent poisonous snakes that fatally bit many of the people (cp. [Deut 8:15](ref:DEU.8.15)). When the Israelites realized their mistake in speaking against God as well as against Moses, they asked Moses to pray that the Lord would remove the snakes. In response, God instructed Moses to make a bronze replica of a snake; whenever the afflicted would look upon the snake, they would be healed ([Num 21:8](ref:NUM.21.8)). What kind of medical treatment was this? The power came from God, but it required an act of faith to look at the bronze image and trust that God would heal. Just as the serpent bites resulted from God’s wrath, the Lord provided deliverance through his own gracious will (see Wisdom of Solomon 16:5-7).\n\nWhen Hezekiah became king of Judah in 715 BC, the Israelites had begun using Moses’ bronze serpent as an idol (see [2 Kgs 18:1-4](ref:2KI.18.1-4)). They had probably kept the image as a reminder of God’s power, just as they kept other artifacts from the wilderness period (see [Deut 10:5](ref:DEU.10.5); [Heb 9:4-5](ref:HEB.9.4-5)). But they began worshiping it as another deity, so it had to be destroyed like other pagan shrines and sacred pillars. Such idolatry is a serious threat to the worship of the one true God (cp. [Exod 32](ref:EXO.32.1-35)).\n\nJesus referred to the incident of the bronze snake to predict the manner of his execution: He would be “lifted up” on the cross just as Moses had lifted up the snake on a pole ([John 3:14-15](ref:JHN.3.14-15); see also [8:28](ref:JHN.8.28); [12:32-33](ref:JHN.12.32-33)). The metal image of a snake offered an antidote to injected venom; by analogy, those who look at the cross and accept God’s sacrifice lay claim to an eternal promise ([John 3:14-16](ref:JHN.3.14-16)). The Lord sent the serpents to punish Israel because they complained about the manna God had sent them in the wilderness ([Num 21:4-9](ref:NUM.21.4-9)). Jesus referred to himself as the “true bread from heaven,” the manna that provides life for his people ([John 6:32-40](ref:JHN.6.32-40)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "NUM.21.4-9"
+        },
+        {
+          "ref": "2KI.18.1-4"
+        },
+        {
+          "ref": "JHN.3.14-15"
+        },
+        {
+          "ref": "JHN.6.32-40"
+        },
+        {
+          "ref": "JHN.8.28"
+        },
+        {
+          "ref": "JHN.12.30-34"
+        }
+      ]
+    }
+  },
+  "order": 1038,
+  "book": "NUM"
+}

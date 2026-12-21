@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "id": "chapter:EXO.33",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EXO.33"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EXO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.9"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Exodus 33"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Exodus 33",
+      "summary": "God would not lead the people up to Canaan as he had previously led them (see 33:3; but see also 33:14-17). Instead, he would send an angel (33:2).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Exodus 33:1-6",
+          "body": "God would not lead the people up to Canaan as he had previously led them (see [33:3](ref:EXO.33.3); but see also [33:14-17](ref:EXO.33.14-17)). Instead, he would send an angel ([33:2](ref:EXO.33.2)).",
+          "refs": [
+            "EXO.33.1-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 33:2-3",
+          "body": "*an angel.... But I will not travel:* This angel was possibly not the “angel of the Lord,” since in Exodus and other parts of the Old Testament, the angel of the Lord is closely associated with the presence of the Lord himself (see [3:2](ref:EXO.3.2); [23:20-23](ref:EXO.23.20-23)). Or, God might have been saying that while he would go *before* them in the person of the angel ([33:2](ref:EXO.33.2)), he would not dwell *among* them ([33:3](ref:EXO.33.3)) in the Tabernacle, as he had planned.\n*Canaanites... Jebusites:* See study note on 3:8.",
+          "refs": [
+            "EXO.33.2-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 33:4-6",
+          "body": "The *jewelry and fine clothes* might have been worn while worshiping the gold calf. Here their removal signifies *mourning* ([33:4](ref:EXO.33.4)) and repentance.",
+          "refs": [
+            "EXO.33.4-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 33:7-11",
+          "body": "The means of communication between God and his people before the completion of the Tabernacle are probably recorded here to explain the communications in [33:1-6](ref:EXO.33.1-6) and [33:12-23](ref:EXO.33.12-23).",
+          "refs": [
+            "EXO.33.7-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 33:8-11",
+          "body": "*get up and stand... stand and bow down:* The people were awed by the thought that Moses was talking directly to God, *face to face* ([33:11](ref:EXO.33.11)).",
+          "refs": [
+            "EXO.33.8-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 33:12-23",
+          "body": "*Moses* begged for God to go with him and the people to the Promised Land. In these verses the word *personally* ([33:14-15](ref:EXO.33.14-15)) usually reflects a Hebrew term literally rendered face. Moses wanted to continue experiencing the “face to face” relationship he had begun to have ([33:11](ref:EXO.33.11)). He also wanted the people to have that experience in some sense.",
+          "refs": [
+            "EXO.33.12-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 33:15-16",
+          "body": "*Moses* made his request even more direct. Again he showed his understanding of what God was doing. The Exodus was not merely about getting the Israelites out of Egypt so they could go to Canaan. It was about a personal experience of God that would change how they lived. If that was not possible, then they might just as well have stayed at Sinai. Going on to Canaan would be disastrous without the Lord.",
+          "refs": [
+            "EXO.33.15-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 33:20-23",
+          "body": "God longs to show us his character, but to see his *face* (his essence) and his *glorious presence* ([33:22](ref:EXO.33.22)) would be to die. Moses was permitted a glimpse of that, but nothing more.",
+          "refs": [
+            "EXO.33.20-23"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EXO",
+  "chapter": 33
+}

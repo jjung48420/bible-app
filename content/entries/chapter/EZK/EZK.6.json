@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "id": "chapter:EZK.6",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EZK.6"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EZK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.6"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Ezekiel 6"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Ezekiel 6",
+      "summary": "The two oracles of judgment in this chapter (6:2-10 and 6:11-14) present two alternatives—a positive future through repentance, or continued rebellion and a dark future of total annihilation. Either way, the Lord’s power and holiness would be manifested.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Ezekiel 4:1–7:27",
+          "body": "These chapters focus on words and actions that proclaimed doom to the city of Jerusalem (chs [4–5](ref:EZK.4.1-5.17)) and to the surrounding land of Judah (chs [6–7](ref:EZK.6.1-7.27)).",
+          "refs": [
+            "EZK.4.1-7.27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 6:1-14",
+          "body": "The two oracles of judgment in this chapter ([6:2-10](ref:EZK.6.2-10) and [6:11-14](ref:EZK.6.11-14)) present two alternatives—a positive future through repentance, or continued rebellion and a dark future of total annihilation. Either way, the Lord’s power and holiness would be manifested.",
+          "refs": [
+            "EZK.6.1-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 6:1-3",
+          "body": "The circle of judgment broadened out from Jerusalem to include *the mountains of Israel*, which were Israel’s political heartland. This territory had belonged to Israel continuously since the time of Joshua, and it had been infected by idolatry. The hill country had become home to many *pagan shrines* (literally high places)—raised stone platforms that often housed idols or became the location for sacrifices and pagan festivities. Most predated Israel’s entry into the land, and God had commanded Israel to destroy them ([Deut 12:2-3](ref:DEU.12.2-3)). However, in many cases, the Israelites had permitted them to remain in place, and the political and religious leaders had ignored or even encouraged those who worshiped there.",
+          "refs": [
+            "EZK.6.1-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 6:4-7",
+          "body": "The *corpses* and *bones* of the dead worshipers scattered around an altar would defile the altar and make it unfit for use.\n*idols:* The Hebrew term for idols (literally round things) probably alludes to dung; when used in this way, it is a term of strong derision.",
+          "refs": [
+            "EZK.6.4-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 6:8-10",
+          "body": "A remnant would be *scattered among the nations of the world* to bear witness to God’s faithfulness to his covenant. They would recognize the reality of their own *unfaithful hearts* and *hate themselves for all their detestable sins*, and *they will know* that God’s threat of *calamity* on covenant breakers was absolutely serious. Some of those who *know that I alone am the* Lord might even experience the other side of God’s faithfulness: his swiftness to forgive those who repent. In the book of Exodus, Israel came to know that God is the Lord through his mighty acts of rescue (see [Exod 6:7](ref:EXO.6.7)). Unfortunately, Israel’s behavior throughout their history showed that they had forgotten. They would come again to that knowledge through God’s acts of judgment.",
+          "refs": [
+            "EZK.6.8-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 6:13-14",
+          "body": "*Riblah* was located on the northern border of Israel and is well known from other biblical books. At Riblah, Nebuchadnezzar set up his tribunal and executed the sons of Zedekiah and many other leading citizens of Judah ([2 Kgs 25:6](ref:2KI.25.6), [21](ref:2KI.25.21)).",
+          "refs": [
+            "EZK.6.13-14"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EZK",
+  "chapter": 6
+}

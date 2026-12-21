@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:1KI.13",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1KI.13"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1KI"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.44"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.45"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MIC.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.42"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Kings 13"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Kings 13",
+      "summary": "The account of the unnamed man of God who denounced Jeroboam’s false altar at Bethel emphasizes the authority of God’s word.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "1 Kings 13:1-10",
+          "body": "The account of the unnamed *man of God* who denounced Jeroboam’s false altar at Bethel emphasizes the authority of God’s word. Like Isaiah’s prophecy of Cyrus’s coming ([Isa 44:28](ref:ISA.44.28); [45:1](ref:ISA.45.1)) and Micah’s prophecy about Bethlehem as the Messiah’s birthplace ([Mic 5:2](ref:MIC.5.2)), this prophecy gave a distinctive proper name associated with an event long before it happened ([2 Kgs 23:15-20](ref:2KI.23.15-20)). Such prophecies give assurance of God’s sovereignty and omniscience (see [Isa 42:9](ref:ISA.42.9)).",
+          "refs": [
+            "1KI.13.1-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 13:4-5",
+          "body": "The paralysis of Jeroboam’s shoulder and arm and the fulfillment of the prophetic sign concerning the altar confirmed God’s omnipotence as well as his direct displeasure with Jeroboam’s apostate religion.",
+          "refs": [
+            "1KI.13.4-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 13:11-19",
+          "body": "Whatever the old prophet’s motives were for seeking out the *man of God,* he clearly lied about receiving God’s message through an angel. The man of God knew that what the *old prophet* asked was contrary to the Lord’s instructions ([13:8-10](ref:1KI.13.8-10), [16-17](ref:1KI.13.16-17); cp. [Gal 1:8](ref:GAL.1.8)).",
+          "refs": [
+            "1KI.13.11-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 13:20-22",
+          "body": "Although the old prophet had lied, God communicated through him. The severe pronouncement against the *man of God* was that because of his disobedience, he would be denied burial in his ancestral tomb. This death sentence was quickly carried out. Disobedience to the clear command of God is a serious offense ([Num 14:21-23](ref:NUM.14.21-23); [Deut 11:26-28](ref:DEU.11.26-28)).",
+          "refs": [
+            "1KI.13.20-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 13:23-26",
+          "body": "The *donkey* did not run away and the *lion* did not eat the man’s body, a supernatural event. The *old prophet* immediately understood that God had clearly *fulfilled his word* ([13:21-22](ref:1KI.13.21-22)) by judging disobedience.",
+          "refs": [
+            "1KI.13.23-26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 13:33-34",
+          "body": "Apparently, *Jeroboam* knew what had happened to the man of God, but it did nothing to change his spiritual outlook. Jeroboam’s persistently apostate religion, despite God’s denunciation of it, doomed his *dynasty* to destruction ([14:7-11](ref:1KI.14.7-11), [15-16](ref:1KI.14.15-16); [15:27-30](ref:1KI.15.27-30)). As succeeding Israelite kings perpetuated his sin, it brought about the complete demise of the northern kingdom ([2 Kgs 17:20-23](ref:2KI.17.20-23)).",
+          "refs": [
+            "1KI.13.33-34"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1KI",
+  "chapter": 13
+}

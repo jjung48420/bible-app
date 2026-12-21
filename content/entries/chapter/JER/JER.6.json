@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "id": "chapter:JER.6",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.6"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JER"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MIC.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.58"
+    },
+    {
+      "type": "related",
+      "target": "chapter:AMO.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.25"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Jeremiah 6"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jeremiah 6",
+      "summary": "The invasion from the north, probably by the Babylonians in 605 BC, was moving toward the kingdom of Judah. As the Lord’s messenger, Jeremiah had the duty of arousing the people so that they could find shelter.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 6:1-9",
+          "body": "The invasion from the *north*, probably by the Babylonians in 605 BC, was moving toward the kingdom of Judah. As the Lord’s messenger, Jeremiah had the duty of arousing the people so that they could find shelter.",
+          "refs": [
+            "JER.6.1-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 6:2-5",
+          "body": "Jeremiah portrayed the commanding officers of the invading army as *shepherds* who led their flocks of soldiers to camp *around the city*. The initial plan was to strike the city walls *at noon*, when the attackers could see their work. But the people in the city were so weakened that the *attack at night* was just as effective (see [2 Kgs 25:1-4](ref:2KI.25.1-4)).",
+          "refs": [
+            "JER.6.2-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 6:6-7",
+          "body": "The Lord was orchestrating the attack by the Babylonians. He instructed the invading enemy to construct *battering rams* for breaking through the *walls*, and to build dirt ramps against the walls for easy access ([32:24](ref:JER.32.24)).",
+          "refs": [
+            "JER.6.6-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 6:10-15",
+          "body": "In a series of rhetorical questions, Jeremiah, the messenger-prosecutor, revealed his love for the people; he then expressed his disbelief when the people responded with scorn. After presenting evidence of sins committed by the people from the lowest level of society to the highest, the prophet transmitted a divine decree. The future tense of his indictment suggests that the message was given before the invasion.",
+          "refs": [
+            "JER.6.10-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 6:11-12",
+          "body": "Jeremiah shared the Lord’s *fury* toward the people; he could not contain his feelings.",
+          "refs": [
+            "JER.6.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 6:16-21",
+          "body": "The Lord again appealed to the people to repent and warned them of the terrible consequences that awaited them if they refused.",
+          "refs": [
+            "JER.6.16-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 6:18-19",
+          "body": "All the *nations* would know that *disaster* had come upon the Lord’s people because they had *rejected* his *word* ([19:3](ref:JER.19.3); [Prov 1:31](ref:PRO.1.31); [Isa 1:2](ref:ISA.1.2)).",
+          "refs": [
+            "JER.6.18-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 6:22-30",
+          "body": "This dialogue between Jeremiah and the Lord probably took place at the beginning of the Babylonian invasion in 605 BC. In these three poems, Jeremiah declares the Lord’s message ([6:22-23](ref:JER.6.22-23)), identifies with his people’s fear, and urges them to repent quickly ([6:24-26](ref:JER.6.24-26)). He then receives a heart-to-heart message from the Lord ([6:27-30](ref:JER.6.27-30)).",
+          "refs": [
+            "JER.6.22-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 6:22-23",
+          "body": "The Lord reminded the people that the impending invasion was not fictitious; the soldiers had real *bows and spears* ([Isa 13:18](ref:ISA.13.18)).\n*sound like a roaring sea:* The sound of tens of thousands of soldiers with cavalry and chariots must have been terrifying ([Isa 5:27-30](ref:ISA.5.27-30)).",
+          "refs": [
+            "JER.6.22-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 6:27-30",
+          "body": "The Lord interrupted Jeremiah’s lamentation and brought him back to his commissioned task. God depicted the prophet as a silversmith working with raw ore. The refining process was going to reveal that the silver content of the ore was so small as to be worthless.",
+          "refs": [
+            "JER.6.27-30"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JER",
+  "chapter": 6
+}

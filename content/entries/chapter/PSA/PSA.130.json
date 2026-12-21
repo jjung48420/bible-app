@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.130",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.130"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.51"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.27"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.43"
+    },
+    {
+      "type": "related",
+      "target": "chapter:TIT.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 130"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 130",
+      "summary": "Beginning with himself as a representative of the community, the psalmist cries for God’s mercy (130:1-3) out of deep distress. He places his hope in the Lord (130:4-6), knowing that the Lord will rescue when and as he chooses.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Psalms 120:1–134:3",
+          "body": "These short, appealing songs were sung during pilgrims’ journeys to Jerusalem for the national festivals three times per year ([Deut 16:16](ref:DEU.16.16)). The title of these psalms includes the Hebrew word for stairs, which some take to mean “ascending to Jerusalem.” These psalms (sometimes called the Songs of Ascents) take the reader on a pilgrimage to Jerusalem to praise God for his goodness to Israel throughout history.",
+          "refs": [
+            "PSA.120.1-134.3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 130:1-8",
+          "body": "Beginning with himself as a representative of the community, the psalmist cries for God’s mercy ([130:1-3](ref:PSA.130.1-3)) out of deep distress. He places his hope in the Lord ([130:4-6](ref:PSA.130.4-6)), knowing that the Lord will rescue when and as he chooses. Based on this confidence, the psalmist invites Israel to wait for the Lord ([130:7-8](ref:PSA.130.7-8)).",
+          "refs": [
+            "PSA.130.1-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 130:1-3",
+          "body": "A *cry* from *the depths* is from a place of deep distress (cp. [69:2](ref:PSA.69.2), [14](ref:PSA.69.14); [Isa 51:10](ref:ISA.51.10); [Ezek 27:34](ref:EZK.27.34)). Out of the frailty of his being, the psalmist prays for divine favor.",
+          "refs": [
+            "PSA.130.1-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 130:4-6",
+          "body": "The good news comes in God’s readiness to forgive sinners. His grace encourages people to fear him and hope in him.",
+          "refs": [
+            "PSA.130.4-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 130:7-8",
+          "body": "*Israel* is invited to *hope in the *Lord ([9:18](ref:PSA.9.18); [27:14](ref:PSA.27.14); [131:3](ref:PSA.131.3)) because the Lord pays the costly price for *redemption* and covers whatever *sin* separates humans from him (see also [111:9](ref:PSA.111.9); [Exod 6:6-8](ref:EXO.6.6-8); [2 Sam 7:23-24](ref:2SA.7.23-24); [Isa 43:1-4](ref:ISA.43.1-4); [Titus 2:14](ref:TIT.2.14); [Heb 9:12](ref:HEB.9.12); [1 Pet 1:18](ref:1PE.1.18)).",
+          "refs": [
+            "PSA.130.7-8"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 130
+}

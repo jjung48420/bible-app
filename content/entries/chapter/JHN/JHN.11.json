@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:JHN.11",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JHN.11"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JHN"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.9"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, John 11"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "John 11",
+      "summary": "The raising of Lazarus foreshadows Jesus’ own coming death and resurrection. Even the description of Lazarus’ grave (11:38, 44) prefigures Jesus’ grave (20:1, 7). Shortly after this event, Jesus was anointed for burial (12:3) and the hour of his glorification began (12:23).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "John 11:1-57",
+          "body": "The raising of Lazarus foreshadows Jesus’ own coming death and resurrection. Even the description of Lazarus’ grave ([11:38](ref:JHN.11.38), [44](ref:JHN.11.44)) prefigures Jesus’ grave ([20:1](ref:JHN.20.1), [7](ref:JHN.20.7)). Shortly after this event, Jesus was anointed for burial ([12:3](ref:JHN.12.3)) and the hour of his glorification began ([12:23](ref:JHN.12.23)).",
+          "refs": [
+            "JHN.11.1-57"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 11:26-27",
+          "body": "*Do you believe this?* Jesus was not asking if Martha believed he could bring Lazarus from the grave. Rather, did she believe that life itself is linked to Jesus?\n*“Yes, Lord”:* Even though the full implications were beyond her comprehension, she acknowledged that Jesus was indeed *the Messiah*. Yet she was surprised at the power he held.",
+          "refs": [
+            "JHN.11.26-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 11:28-32",
+          "body": "Mary now joined the scene on the edge of the village, repeating her sister’s plaintive cry. She fell at Jesus’ feet, not in worship but in desperate grief.",
+          "refs": [
+            "JHN.11.28-32"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 11:45-46",
+          "body": "As news of the miracle spread rapidly into the city of Jerusalem ([12:9](ref:JHN.12.9), [17](ref:JHN.12.17)), public opinion was again divided ([6:66-69](ref:JHN.6.66-69); [7:43](ref:JHN.7.43); [9:16](ref:JHN.9.16); [10:19](ref:JHN.10.19); [11:37](ref:JHN.11.37)). Jesus’ reputation as a healer and as one who could raise the dead was known in Galilee (see [Matt 9:24-26](ref:MAT.9.24-26); [10:8](ref:MAT.10.8); [11:5](ref:MAT.11.5)). Now he had brought this power to Judea.",
+          "refs": [
+            "JHN.11.45-46"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 11:50-51",
+          "body": "*it’s better... that one man should die:* Caiaphas’s words were ironic. He meant that it was better for a revolutionary to die than to have the Romans crush the entire Jewish *nation*. But Caiaphas was correct in a way that he could not perceive. The salvation that Judaism needed had little to do with Rome; it would come through the cross of Christ. John notes that Caiaphas’s inspiration was not *his own* but came from God.",
+          "refs": [
+            "JHN.11.50-51"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 11:53-54",
+          "body": "When *the Jewish leaders began to plot Jesus’ death*, Jesus made a judicious political move in response ([11:54](ref:JHN.11.54)).\n*Ephraim* was a village about twelve miles north of Jerusalem, where Jesus was safe from the Sanhedrin but close enough to walk to the upcoming Passover festival ([11:55](ref:JHN.11.55)).",
+          "refs": [
+            "JHN.11.53-54"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 11:55-57",
+          "body": "As crowds arrived in Jerusalem on pilgrimage for *Passover* (see [2:13](ref:JHN.2.13)), the city was buzzing with talk about Jesus and his miracle of raising Lazarus from the dead. People wondered if Jesus would be obedient to the law and come to the city to celebrate or play it safe in the countryside. The *priests and Pharisees* knew that Jesus was faithful to the law and would attend the festival, so they tried to make the city a trap for him.",
+          "refs": [
+            "JHN.11.55-57"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JHN",
+  "chapter": 11
+}

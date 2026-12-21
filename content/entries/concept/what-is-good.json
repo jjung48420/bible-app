@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "id": "concept:what-is-good",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MIC.6.6-8",
+    "EXO.33.19",
+    "EXO.34.6-7",
+    "DEU.8.3",
+    "DEU.16.19-20",
+    "1KI.3.11",
+    "EZR.7.25",
+    "NEH.9.31",
+    "ISA.2.9",
+    "ISA.5.15",
+    "ISA.30.18",
+    "ISA.38.15",
+    "DAN.9.18",
+    "HOS.6.6",
+    "AMO.5.12",
+    "AMO.5.15",
+    "MIC.6.8",
+    "MAL.2.17",
+    "MAL.3.15"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:MIC.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.33"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.34"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZR.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NEH.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: What Is Good"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "What Is Good",
+      "summary": "Micah 6:8, a well-known and oft-memorized verse, answers a series of questions put forth by a confused people who had lost their moral and spiritual bearings.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "[Micah 6:8](ref:MIC.6.8), a well-known and oft-memorized verse, answers a series of questions put forth by a confused people who had lost their moral and spiritual bearings.\n\nThe people of Israel wanted to know what they could do to be acceptable to the Lord. In an oppressive and deceitful society, they had lost their sense of what the Lord regards as good. God gave them a concrete answer: He is not seeking mechanical, ritualistic worship ([6:6-7](ref:MIC.6.6-7)), but that his people do what is right in relationship with him and in their relationships with each other. As they are motivated by love, their actions will be marked by justice, mercy, and humility. God’s people are not to oppress others, but to do what is just, righteous, and honest toward one another.\n\n[Micah 6:8](ref:MIC.6.8) summarizes what God had already made known in the past to Israel: Humility, faith, and obedience are pleasing to him. God declared this message to Abraham ([Gen 15:6](ref:GEN.15.6); [17:1](ref:GEN.17.1), [9](ref:GEN.17.9)), to Moses at Sinai ([Exod 20–23](ref:EXO.20.1-23.33)), through his prophets (e.g., [Deut 6:1-8](ref:DEU.6.1-8); [Hos 6:6](ref:HOS.6.6)), and through Israel’s wise men ([Prov 1:7](ref:PRO.1.7)).\n\nIt pleases God when his people walk humbly in faith before him, as exemplified by Moses ([Num 12:3](ref:NUM.12.3)), Habakkuk ([Hab 3:17-19](ref:HAB.3.17-19)), Daniel ([Dan 9:1-19](ref:DAN.9.1-19)), and Ezra ([Ezra 9:5-15](ref:EZR.9.5-15)). Real spirituality and devotion result in doing good, seeking justice, relieving oppression, defending orphans, and aiding widows (see [Exod 22:21-24](ref:EXO.22.21-24); [23:2-12](ref:EXO.23.2-12); [Deut 15:4-11](ref:DEU.15.4-11); [24:12-15](ref:DEU.24.12-15); [Neh 5:1-13](ref:NEH.5.1-13); [Jer 22:16](ref:JER.22.16); [Dan 4:27](ref:DAN.4.27); [Amos 5:7-24](ref:AMO.5.7-24); [Jas 1:27](ref:JAS.1.27)). These acts are marks of God’s own character ([Ps 146:9](ref:PSA.146.9); [Matt 11:5](ref:MAT.11.5)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "EXO.33.19"
+        },
+        {
+          "ref": "EXO.34.6-7"
+        },
+        {
+          "ref": "DEU.8.3"
+        },
+        {
+          "ref": "DEU.16.19-20"
+        },
+        {
+          "ref": "1KI.3.11"
+        },
+        {
+          "ref": "EZR.7.25"
+        },
+        {
+          "ref": "NEH.9.31"
+        },
+        {
+          "ref": "ISA.2.9"
+        },
+        {
+          "ref": "ISA.5.15"
+        },
+        {
+          "ref": "ISA.30.18"
+        },
+        {
+          "ref": "ISA.38.15"
+        },
+        {
+          "ref": "DAN.9.18"
+        }
+      ]
+    }
+  },
+  "order": 1179,
+  "book": "MIC"
+}

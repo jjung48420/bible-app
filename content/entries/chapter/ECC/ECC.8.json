@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:ECC.8",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ECC.8"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ECC"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EPH.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Ecclesiastes 8"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Ecclesiastes 8",
+      "summary": "Plotting against the king is futile because he has great power and can do whatever he wants.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Ecclesiastes 8:3-4",
+          "body": "Plotting against the *king* is futile because he has *great power* and can *do whatever he wants*.",
+          "refs": [
+            "ECC.8.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ecclesiastes 8:7-8",
+          "body": "Since our strength, goodness, and wisdom cannot forestall calamity, turning to *wickedness* would *certainly* be futile.",
+          "refs": [
+            "ECC.8.7-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ecclesiastes 8:9-11",
+          "body": "In this world, injustice often prevails. The apparent success of the *wicked* can be frustrating.",
+          "refs": [
+            "ECC.8.9-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ecclesiastes 8:12-13",
+          "body": "Injustice is momentary and does not upset God’s plans for justice ([3:16-17](ref:ECC.3.16-17); [12:14](ref:ECC.12.14)). In reality, wickedness does not pay.",
+          "refs": [
+            "ECC.8.12-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ecclesiastes 8:16–9:12",
+          "body": "Another generalization from lifelong observation is that death appears to be meaningless. Why do some die and others live longer? God’s sovereign decision in this matter is unpredictable ([7:13-14](ref:ECC.7.13-14)).",
+          "refs": [
+            "ECC.8.16-9.12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ecclesiastes 8:16-17",
+          "body": "A person could spend night and day looking for the answers to every question, but the reasons for *everything* will not be apparent. God’s justice, for example, is sometimes mysterious.",
+          "refs": [
+            "ECC.8.16-17"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ECC",
+  "chapter": 8
+}

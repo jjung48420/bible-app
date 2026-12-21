@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "chapter:EST.10",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EST.10"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EST"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Esther 10"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Esther 10",
+      "summary": "King Xerxes imposed a tribute: Persian taxes on the provinces were heavy. This burden supported the Persian government’s free spending.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Esther 10:1-2",
+          "body": "*King Xerxes imposed a tribute:* Persian taxes on the provinces were heavy. This burden supported the Persian government’s free spending.",
+          "refs": [
+            "EST.10.1-2"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EST",
+  "chapter": 10
+}

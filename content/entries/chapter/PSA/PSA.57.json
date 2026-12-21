@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.57",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.57"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.6"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 57"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 57",
+      "summary": "The psalmist’s cry for mercy and protection quickly turns into an affirmation of trust and confidence in the Lord (57:1-4). When the wicked fall into their own traps (57:6), the psalmist will praise the Lord (57:7-10).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Psalms 51:1–65:13",
+          "body": "These psalms of David share a common thread in their reflection on the experience of evil. In [Ps 51](ref:PSA.51.1-19), the psalmist confesses the evil he has done and asks God’s forgiveness. [Psalms 52–64](ref:PSA.52.1-64.10) lament specific evils that David experienced. A song of praise ([Ps 65](ref:PSA.65.1-13)) brings David’s laments to an end.",
+          "refs": [
+            "PSA.51.1-65.13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 57:1-11",
+          "body": "The psalmist’s cry for mercy and protection quickly turns into an affirmation of trust and confidence in the Lord ([57:1-4](ref:PSA.57.1-4)). When the wicked fall into their own traps ([57:6](ref:PSA.57.6)), the psalmist will praise the Lord ([57:7-10](ref:PSA.57.7-10)).",
+          "refs": [
+            "PSA.57.1-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 57:3-4",
+          "body": "These verses are a prayer for rescue from powerful enemies. The metaphor of *fierce lions* describes human enemies; the psalmist feels unable to escape them without God’s intervention (see also [35:11-21](ref:PSA.35.11-21); [124:6](ref:PSA.124.6)).",
+          "refs": [
+            "PSA.57.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 57:7-11",
+          "body": "This section is repeated with a few modifications in [108:1-5](ref:PSA.108.1-5).",
+          "refs": [
+            "PSA.57.7-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 57:7-8",
+          "body": "The psalmist is *confident* that God will end the night of evil (cp. [56:13](ref:PSA.56.13)).",
+          "refs": [
+            "PSA.57.7-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 57:10-11",
+          "body": "God’s glory extends to the whole universe, as will praise for his *unfailing love* and *faithfulness*.",
+          "refs": [
+            "PSA.57.10-11"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 57
+}

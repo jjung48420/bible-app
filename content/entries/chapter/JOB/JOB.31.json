@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "chapter:JOB.31",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOB.31"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JOB"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1TI.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.12"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Job 31"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Job 31",
+      "summary": "Job called down curses on himself if he were guilty of the accusations made against him. Except for his mention of idolatry (31:26-27), Job addressed his fidelity to God in terms of the second half of the Ten Commandments, summarized by the command to “love your neighbor as yourself” (Lev 19:18; Rom 13:9).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Job 29:1–31:40",
+          "body": "Job contrasts his former happiness, honor, and wealth (ch [29](ref:JOB.29.1-25)) with his loss of social dignity and divine friendship (ch [30](ref:JOB.30.1-31)). He concludes his speech with wide-ranging oaths of innocence (ch [31](ref:JOB.31.1-40)).",
+          "refs": [
+            "JOB.29.1-31.40"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 31:1-40",
+          "body": "Job called down curses on himself if he were guilty of the accusations made against him. Except for his mention of idolatry ([31:26-27](ref:JOB.31.26-27)), Job addressed his fidelity to God in terms of the second half of the Ten Commandments, summarized by the command to “love your neighbor as yourself” ([Lev 19:18](ref:LEV.19.18); [Rom 13:9](ref:ROM.13.9)).",
+          "refs": [
+            "JOB.31.1-40"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 31:5-8",
+          "body": "If Job had *lied to anyone* as part of a business deal, it would violate the eighth commandment ([Deut 5:19](ref:DEU.5.19)); if it occurred in court, it would violate the ninth ([Deut 5:20](ref:DEU.5.20)). This sin would merit fiery judgment ([Rev 21:8](ref:REV.21.8)).\nIf Job *lusted for what* his *eyes* had *seen*, he would violate the tenth commandment ([Deut 5:21](ref:DEU.5.21)).\n*then let someone else eat:* This was a self-curse.",
+          "refs": [
+            "JOB.31.5-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 31:9-10",
+          "body": "Whether she *seduced* him or he waited for her ([24:15-16](ref:JOB.24.15-16)), if Job *lusted for* his *neighbor’s wife* he would break the seventh ([Deut 5:18](ref:DEU.5.18), [Matt 5:27-28](ref:MAT.5.27-28)) and tenth ([Deut 5:21](ref:DEU.5.21)) commandments.\n*serve:* Literally grind for. This might refer to servitude ([Exod 11:5](ref:EXO.11.5)) or to sexual intercourse.",
+          "refs": [
+            "JOB.31.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 31:13-15",
+          "body": "*unfair to... servants:* This might refer to violations of the fourth commandment ([Deut 5:12-15](ref:DEU.5.12-15)).\n*God created both me and my servants:* Job extended the implications of being created in God’s image to the poor ([Prov 14:31](ref:PRO.14.31); [22:2](ref:PRO.22.2)) and even to slaves.",
+          "refs": [
+            "JOB.31.13-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 31:22-23",
+          "body": "If an *arm* was used in sinful action ([31:21](ref:JOB.31.21)), having it *torn from its socket* would be a fitting punishment and *better than facing God’s judgment* (cp. [Matt 5:28-30](ref:MAT.5.28-30)).",
+          "refs": [
+            "JOB.31.22-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 31:26-28",
+          "body": "Like adultery (cp. [31:1](ref:JOB.31.1), [9-12](ref:JOB.31.9-12)), worshiping the sun and moon was a capital crime. Both were sins of the eye that enticed the heart, and both types of sin were tried before judges.",
+          "refs": [
+            "JOB.31.26-28"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 31:29-30",
+          "body": "*rejoiced when disaster struck my enemies:* See [Prov 24:17-18](ref:PRO.24.17-18); cp. [2 Sam 16:5-8](ref:2SA.16.5-8).\n*Cursing anyone* violated the spirit of the sixth commandment ([Deut 5:17](ref:DEU.5.17); see [Matt 5:21-22](ref:MAT.5.21-22)).\nIt was against God’s will to ask *for revenge* ([Matt 5:43-44](ref:MAT.5.43-44); [Rom 12:14](ref:ROM.12.14); [Jas 3:6-10](ref:JAS.3.6-10); [1 Pet 3:9](ref:1PE.3.9)).",
+          "refs": [
+            "JOB.31.29-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 31:31-32",
+          "body": "*never turned away a stranger:* The Old Testament values hospitality ([Gen 18:1-13](ref:GEN.18.1-13); [19:2-3](ref:GEN.19.2-3); [Judg 19:20-21](ref:JDG.19.20-21)), and the New Testament commands it ([Matt 25:35](ref:MAT.25.35); [Rom 12:13](ref:ROM.12.13); [1 Tim 3:2](ref:1TI.3.2); [Heb 13:2](ref:HEB.13.2); [1 Pet 4:9](ref:1PE.4.9)).",
+          "refs": [
+            "JOB.31.31-32"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JOB",
+  "chapter": 31
+}

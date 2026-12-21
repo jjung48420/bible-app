@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:REV.11",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "REV.11"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:REV"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.37"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.9"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Revelation 11"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Revelation 11",
+      "summary": "This section pictures the willful rejection of God’s continuing call for repentance. The many attempts to silence his witnesses ultimately fail, and God triumphs. Many attempts have been made to identify the two witnesses of this chapter.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Revelation 10:1–11:14",
+          "body": "This interlude between the sixth and seventh trumpets is divided into two parts: (1) the seven thunders and the small scroll ([10:1-11](ref:REV.10.1-11)), and (2) the two witnesses ([11:1-13](ref:REV.11.1-13)). The interlude ends with the announcement that the second terror is finished ([11:14](ref:REV.11.14)).",
+          "refs": [
+            "REV.10.1-11.14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 11:1-13",
+          "body": "This section pictures the willful rejection of God’s continuing call for repentance. The many attempts to silence his witnesses ultimately fail, and God triumphs.\nMany attempts have been made to identify the *two witnesses* of this chapter. Moses and Elijah, who appeared with Jesus at the transfiguration ([Matt 17:3](ref:MAT.17.3); [Mark 9:4](ref:MRK.9.4); [Luke 9:30](ref:LUK.9.30)), are likely candidates (see [Rev 11:6](ref:REV.11.6)); they represent the law and the prophets. Others have suggested Enoch and Elijah because they did not die (see [Gen 5:21-24](ref:GEN.5.21-24); [2 Kgs 2:11-12](ref:2KI.2.11-12)). Other possibilities include Peter and Paul, or James and John. More important than their identities is their role of confirming God’s message by the testimony of “two or three witnesses” (see [Deut 17:6](ref:DEU.17.6)). God provides a twofold witness to the world about the impending judgment, making it clear that his word is certain to be fulfilled ([Deut 19:15](ref:DEU.19.15); [Matt 18:15-16](ref:MAT.18.15-16)).",
+          "refs": [
+            "REV.11.1-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 11:2-3",
+          "body": "*The outer courtyard* in the Jerusalem Temple, outside the stone warning fence, was regarded as the place for the Gentile *nations*. John makes a clear distinction between the people God recognizes and those he does not.\nThe *42 months* and *1,260 days* refer to a period of three and a half years, or a broken seven (see study notes on Dan 7:24-25; 8:26; 9:24-27). John repeatedly uses these time designations in Revelation when persecution is evident and evil appears to dominate the world. God’s people will be secure in him (see study note on Rev 11:1) even though God allows evil forces to persecute them (see [13:7](ref:REV.13.7); [Mark 10:30](ref:MRK.10.30)).",
+          "refs": [
+            "REV.11.2-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 11:7-8",
+          "body": "When the witnesses finish *their testimony*, the scene changes dramatically. *The beast* (cp. [13:1](ref:REV.13.1)) is introduced for the first time; it is associated with *the bottomless pit*. Like all enemies of God, the beast engages in *war* against God’s witnesses, and he kills them.",
+          "refs": [
+            "REV.11.7-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 11:15-19",
+          "body": "The *seventh* trumpet (“the third terror,” [11:14](ref:REV.11.14); see also [9:12](ref:REV.9.12)) presents a scene of final judgment and the eternal Kingdom. As in [7:9-17](ref:REV.7.9-17), this scene provides a dramatic window into the ultimate Christian hope with God. In the midst of a picture of judgment, the reader is reminded of eternity with God.",
+          "refs": [
+            "REV.11.15-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 11:16-18",
+          "body": "*The twenty-fourelders*, representing the people of God, confirm God’s victorious enthronement (see study note on 4:4). Their worship acknowledges God’s sovereign rule as *the Almighty* (see [4:10-11](ref:REV.4.10-11); [5:8-10](ref:REV.5.8-10)).",
+          "refs": [
+            "REV.11.16-18"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "REV",
+  "chapter": 11
+}

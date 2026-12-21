@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "id": "chapter:GEN.32",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GEN.32"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:GEN"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.33"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Genesis 32"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Genesis 32",
+      "summary": "Apparently inspired by the vision of angels (32:1, Hebrew mal’akim), Jacob sent messengers (mal’akim) into Edom to meet Esau.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Genesis 32:3-5",
+          "body": "Apparently inspired by the vision of angels ([32:1](ref:GEN.32.1), Hebrew *mal’akim*), *Jacob sent messengers* (*mal’akim*) into Edom to meet Esau.",
+          "refs": [
+            "GEN.32.3-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 32:7-8",
+          "body": "Jacob *divided* his company *into two groups* or camps (Hebrew *makhanoth*, related to “Mahanaim” in [32:2](ref:GEN.32.2)) because he was afraid, remembering Esau’s character and his threat to kill Jacob (see [25:25](ref:GEN.25.25); [27:41](ref:GEN.27.41)).",
+          "refs": [
+            "GEN.32.7-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 32:9-12",
+          "body": "Jacob’s prayer is a wonderful example of how to address God. He based his appeal on God’s will, reminding God of his relationship with him, his command for him to return to the land, and his promise ([32:9](ref:GEN.32.9)). He had a correct attitude of genuine humility and total dependence on God ([32:10](ref:GEN.32.10)). Finally, he asked that God *rescue* him from his brother, and he repeated God’s promises (see [22:17](ref:GEN.22.17)).",
+          "refs": [
+            "GEN.32.9-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 32:13-21",
+          "body": "Taking a large portion of the wealth God had blessed him with (some 550 animals), Jacob prepared a gift to appease Esau’s anger and gain his favor.",
+          "refs": [
+            "GEN.32.13-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 32:22-32",
+          "body": "Before Jacob returned to the land God had promised him, God met him, crippled him, and blessed him, changing his name to Israel. This episode was a significant turning point for him.",
+          "refs": [
+            "GEN.32.22-32"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 32:22-24",
+          "body": "*The Jabbok River* flows westward to the Jordan Valley, dividing the region of Bashan on the north from Gilead on the south. Wordplays on Jacob’s name and character preserve the memory of this encounter. *Jacob* (Hebrew *ya‘aqob*), while at *Jabbok* (Hebrew *yabboq*), *wrestled* (Hebrew *wayye’abeq*). Through his fight with an adversary to receive the blessing, Jacob’s name would be changed, and his deceptive striving would partially give way to faith as his way of life.",
+          "refs": [
+            "GEN.32.22-24"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "GEN",
+  "chapter": 32
+}

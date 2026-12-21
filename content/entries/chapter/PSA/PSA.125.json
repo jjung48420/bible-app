@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.125",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.125"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ZEC.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 125"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 125",
+      "summary": "The psalmist expresses the community’s confidence in the Lord’s protection (125:1-2) and prays for peace (125:3-5).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Psalms 120:1–134:3",
+          "body": "These short, appealing songs were sung during pilgrims’ journeys to Jerusalem for the national festivals three times per year ([Deut 16:16](ref:DEU.16.16)). The title of these psalms includes the Hebrew word for stairs, which some take to mean “ascending to Jerusalem.” These psalms (sometimes called the Songs of Ascents) take the reader on a pilgrimage to Jerusalem to praise God for his goodness to Israel throughout history.",
+          "refs": [
+            "PSA.120.1-134.3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 125:1-5",
+          "body": "The psalmist expresses the community’s confidence in the Lord’s protection ([125:1-2](ref:PSA.125.1-2)) and prays for peace ([125:3-5](ref:PSA.125.3-5)).",
+          "refs": [
+            "PSA.125.1-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 125:4-5",
+          "body": "People who reject the straight path of the upright are fools ([Prov 2:12-15](ref:PRO.2.12-15)). God pours out his goodness on the godly (see [Ps 122:6-9](ref:PSA.122.6-9)).",
+          "refs": [
+            "PSA.125.4-5"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 125
+}

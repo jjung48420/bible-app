@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:EZR.3",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EZR.3"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EZR"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HAG.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ZEC.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NEH.12"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Ezra 3"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Ezra 3",
+      "summary": "After resettling in various towns in Judah, the community turned to restoring the worship of God at Jerusalem. They quickly rebuilt the altar and began regular sacrifices in time to celebrate the Jewish festivals (3:4), and then they began the more difficult task of rebuilding the Temple itself (3:8).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Ezra 3:1–4:5",
+          "body": "After resettling in various towns in Judah, the community turned to restoring the worship of God at Jerusalem. They quickly rebuilt the altar and began regular sacrifices in time to celebrate the Jewish festivals ([3:4](ref:EZR.3.4)), and then they began the more difficult task of rebuilding the Temple itself ([3:8](ref:EZR.3.8)). Soon they faced opposition from local foreigners ([4:1-5](ref:EZR.4.1-5)).",
+          "refs": [
+            "EZR.3.1-4.5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezra 3:5-6",
+          "body": "The catalog of sacrifices, offered even before the Temple’s foundation was laid, showed the people’s enthusiasm for faithfully worshiping God at every opportunity. They did everything exactly as they were instructed in the law.\nThe *new moon celebrations* took place on the first day of every Hebrew month; the sacrifices and blowing of trumpets reminded the people of God’s covenant with them ([Num 10:10](ref:NUM.10.10); [28:11-15](ref:NUM.28.11-15)).\n*Voluntary offerings* were such gifts as money for building the Temple ([Exod 35:29](ref:EXO.35.29); [36:3](ref:EXO.36.3)). The Hebrew term can also refer to peace offerings of meat or bread that were eaten to celebrate fellowship with God ([Lev 7:11-21](ref:LEV.7.11-21)).",
+          "refs": [
+            "EZR.3.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezra 3:10-11",
+          "body": "The music at this dedication ceremony sounded similar to the singing when Solomon first brought the Ark into the Temple ([2 Chr 5:12-13](ref:2CH.5.12-13)). Both events caused the worshipers to give*singpraise and thanks... to the* Lord for his faithful covenant love and goodness.\n*as King David had prescribed:* See [1 Chr 25:1-7](ref:1CH.25.1-7).",
+          "refs": [
+            "EZR.3.10-11"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EZR",
+  "chapter": 3
+}

@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:JER.2",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.2"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JER"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.34"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HOS.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.10"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Jeremiah 2"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jeremiah 2",
+      "summary": "Jeremiah used images of marriage, infidelity, and divorce to represent Judah’s spiritual apostasy.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 2:1-13",
+          "body": "Jeremiah used images of marriage, infidelity, and divorce to represent Judah’s spiritual apostasy.",
+          "refs": [
+            "JER.2.1-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 2:14-22",
+          "body": "This historical review of Israel’s sin further emphasizes the folly, violence, arrogance, and despair of turning away from the true God to worship false pagan gods.",
+          "refs": [
+            "JER.2.14-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 2:20-21",
+          "body": "*Long ago:* Lessons from Israel’s history concerning the Israelites’ rescue from *slavery* in Egypt had little effect, and the people of Israel defiantly refused to *serve* God ([Exod 19:8](ref:EXO.19.8); [34:15](ref:EXO.34.15); [Lev 26:13](ref:LEV.26.13); [Deut 12:2](ref:DEU.12.2); [Josh 24:16](ref:JOS.24.16); [Judg 10:16](ref:JDG.10.16); [Isa 57:5](ref:ISA.57.5), [7](ref:ISA.57.7)).\n*you have prostituted yourselves:* This metaphor was especially apt regarding the Israelites’ *bowing down to idols*. The Israelites backed their defiant words with rebellious behavior. They repeatedly worshiped fertility deities in hopes of good crops and green pastures. Their rituals were useless because the Lord is the one who had *planted* the Israelites in Canaan, and he creates life and fertility.",
+          "refs": [
+            "JER.2.20-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 2:23–3:5",
+          "body": "Instead of acting like a faithful wife, Israel behaved like a wild animal in heat ([2:23-25](ref:JER.2.23-25)), a thief ([2:26-30](ref:JER.2.26-30)), and a prostitute ([2:31–3:5](ref:JER.2.31-3.5)).",
+          "refs": [
+            "JER.2.23-3.5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 2:33-34",
+          "body": "The Israelites would *plot and scheme* with their *lovers*, their neighbors with powerful armies, by making treaties to gain the protection that the Lord had already promised them. God considered this an act of prostitution that left a stain of *blood* on Israel’s character. Like their pagan neighbors, Israel now crushed its own *innocent* and *poor* ([7:6](ref:JER.7.6); [2 Kgs 21:16](ref:2KI.21.16); [24:4](ref:2KI.24.4)).",
+          "refs": [
+            "JER.2.33-34"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JER",
+  "chapter": 2
+}

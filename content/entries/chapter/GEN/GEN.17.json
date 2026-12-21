@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "chapter:GEN.17",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GEN.17"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:GEN"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GAL.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GAL.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.17"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Genesis 17"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Genesis 17",
+      "summary": "God now gave the family signs that the promises would be fulfilled. He changed Abram’s name to Abraham (17:1-8), instituted the rite of circumcision as the sign of the covenant (17:9-14, 23-27), and changed Sarai’s name to Sarah (17:15-22).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Genesis 17:1-27",
+          "body": "God now gave the family signs that the promises would be fulfilled. He changed Abram’s name to Abraham ([17:1-8](ref:GEN.17.1-8)), instituted the rite of circumcision as the sign of the covenant ([17:9-14](ref:GEN.17.9-14), [23-27](ref:GEN.17.23-27)), and changed Sarai’s name to Sarah ([17:15-22](ref:GEN.17.15-22)).",
+          "refs": [
+            "GEN.17.1-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 17:4-5",
+          "body": "God guaranteed his promise by changing Abram’s name. *Abram* referred to his noble lineage, as Terah was the “exalted father” ([11:27](ref:GEN.11.27)). His new name, *Abraham* (Hebrew *’ab hamon*) was a wordplay on the promise of his own progeny (see also [John 8:31-59](ref:JHN.8.31-59); [Rom 4:16-17](ref:ROM.4.16-17); [Gal 3:7](ref:GAL.3.7), [15-19](ref:GAL.3.15-19), [29](ref:GAL.3.29)). Whenever the new name was used, he and his household would remember that a multitude of nations would issue from him.",
+          "refs": [
+            "GEN.17.4-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 17:7-8",
+          "body": "The land of Canaan was to be an *everlasting* possession for the descendants of Abraham; the Lord would be their *God* forever (see [Jer 31:31-40](ref:JER.31.31-40); [Zech 8:8](ref:ZEC.8.8); [Luke 1:68-79](ref:LUK.1.68-79); [Rev 21:1-4](ref:REV.21.1-4)).",
+          "refs": [
+            "GEN.17.7-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 17:9-14",
+          "body": "God gave circumcision as a confirming sign that reminded all households of loyalty to *the covenant*.",
+          "refs": [
+            "GEN.17.9-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 17:15-16",
+          "body": "*Sarah:* The new name, fitting for one who would be the mother of kings, was a milestone in Sarah’s calling and brought attention to the promise.",
+          "refs": [
+            "GEN.17.15-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 17:17-18",
+          "body": "Abraham *laughed* (Hebrew *yitskhaq*) because the promise seemed unbelievable; he had begun to believe that his line would come through *Ishmael*. But Abraham and Sarah would have a son of their own.",
+          "refs": [
+            "GEN.17.17-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 17:20-21",
+          "body": "*Ishmael* would not be abandoned; his family would prosper (see [25:13-16](ref:GEN.25.13-16)), but the *covenant* promises were for *Isaac*.",
+          "refs": [
+            "GEN.17.20-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 17:23-27",
+          "body": "Having received God’s word about Isaac, Abraham immediately complied with God’s instructions. He implemented the rite of circumcision as an act of faith; it signified their participation in the covenant (cp. [Rom 4:11-12](ref:ROM.4.11-12); [Gal 5:2-6](ref:GAL.5.2-6), [11](ref:GAL.5.11); [6:15](ref:GAL.6.15); [Phil 3:2-3](ref:PHP.3.2-3); [Col 2:11-12](ref:COL.2.11-12); [1 Pet 3:21](ref:1PE.3.21)).",
+          "refs": [
+            "GEN.17.23-27"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "GEN",
+  "chapter": 17
+}

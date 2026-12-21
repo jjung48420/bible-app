@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:DEU.2",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "DEU.2"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:DEU"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.11"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Deuteronomy 2"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Deuteronomy 2",
+      "summary": "Num 21:10-20 covers the same time period.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Deuteronomy 1:6–3:29",
+          "body": "Secular treaties typically included a section detailing the past relations between the treaty partners. The purpose here was to point out Israel’s successes and failures since the Exodus and to remind the people that God had been true to his word regardless of how they had acted toward him. In order to prepare the Israelites for life in Canaan, Moses reminded them of life in Egypt, of the forty years of wandering in the wilderness, and of their past blunders. He warned them to obey God’s covenant and assured them that God’s grace would follow them as they learned to trust and obey the Lord.",
+          "refs": [
+            "DEU.1.6-3.29"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Deuteronomy 2:2-25",
+          "body": "[Num 21:10-20](ref:NUM.21.10-20) covers the same time period.",
+          "refs": [
+            "DEU.2.2-25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Deuteronomy 2:20-21",
+          "body": "The *Zamzummites* are probably the same as the Zuzites ([Gen 14:5](ref:GEN.14.5)). The Lord had removed them from the land in the past so that the Ammonites could occupy their lands. The God of Israel is also the God of all the earth; he is mindful of all nations and has a place and purpose for each.",
+          "refs": [
+            "DEU.2.20-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Deuteronomy 2:26-37",
+          "body": "See [Num 21:21-32](ref:NUM.21.21-32).",
+          "refs": [
+            "DEU.2.26-37"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "DEU",
+  "chapter": 2
+}

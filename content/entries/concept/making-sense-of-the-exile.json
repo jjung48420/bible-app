@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "id": "concept:making-sense-of-the-exile",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.89.1-52",
+    "LEV.26.27-45",
+    "DEU.28.36-37",
+    "DEU.28.63-68",
+    "DEU.30.1-5",
+    "2KI.17.5-23",
+    "2KI.24.1-25.21",
+    "EZR.5.12",
+    "PSA.107.1-43",
+    "PSA.126.1-6",
+    "ISA.5.13",
+    "ISA.27.13",
+    "ISA.52.1-12",
+    "ISA.59.10",
+    "JER.2.37",
+    "JER.3.18",
+    "JER.4.13",
+    "EZK.6.9",
+    "EZK.20.41",
+    "EZK.37.1-14",
+    "AMO.5.11",
+    "MIC.6.14-15"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:PSA.89"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.30"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZR.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.107"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Making Sense of the Exile"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Making Sense of the Exile",
+      "summary": "Israel’s kings and the people of Israel repeatedly rebelled against God and broke their covenant with him. God therefore declared that he would bring the curses of the covenant upon them (see Deut 28:15-68; cp. Jer 4:13; Amos 5:11; Mic 6:14-15).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Israel’s kings and the people of Israel repeatedly rebelled against God and broke their covenant with him. God therefore declared that he would bring the curses of the covenant upon them (see [Deut 28:15-68](ref:DEU.28.15-68); cp. [Jer 4:13](ref:JER.4.13); [Amos 5:11](ref:AMO.5.11); [Mic 6:14-15](ref:MIC.6.14-15)). God sent the Assyrian and Babylonian armies to execute this sentence, and a large number of the Israelites were taken into exile (see [2 Kgs 24:1–25:21](ref:2KI.24.1-25.21)).\n\nThe Exile shaped many of the psalms; we see its impact working behind the scenes in various images and themes. In [Psalm 89](ref:PSA.89.1-52) the grief, anguish, and confusion of the Exile are distilled into several questions that the psalmist raises: Has God abandoned David’s royal line ([89:38-39](ref:PSA.89.38-39))? How long will God’s anger last ([Ps 89:46](ref:PSA.89.46))? Does God understand human frailty ([89:47-48](ref:PSA.89.47-48))? Is God true to his nature ([89:49](ref:PSA.89.49))? Is God just in not avenging his people ([89:50-51](ref:PSA.89.50-51))?\n\nThese questions were on the minds of God’s people during and after the Exile. Some of their doubts raise questions concerning God’s ability to rule. Rather than dismissing these questions, wise readers listen, reflect, and study the answers that Scripture gives.\n\nThe definitive answer came in the Lord Jesus Christ (see [Isa 52–54](ref:ISA.52.1-54.17); [Luke 1:46-55](ref:LUK.1.46-55), [67-79](ref:LUK.1.67-79); [4:18-19](ref:LUK.4.18-19); [Rom 6:6](ref:ROM.6.6), [16-23](ref:ROM.6.16-23); [Heb 12:22-24](ref:HEB.12.22-24)). But those who experienced the Exile could only dimly foresee a hopeful future. They asked these hard questions and lived without clear answers.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "LEV.26.27-45"
+        },
+        {
+          "ref": "DEU.28.36-37"
+        },
+        {
+          "ref": "DEU.28.63-68"
+        },
+        {
+          "ref": "DEU.30.1-5"
+        },
+        {
+          "ref": "2KI.17.5-23"
+        },
+        {
+          "ref": "2KI.24.1-25.21"
+        },
+        {
+          "ref": "EZR.5.12"
+        },
+        {
+          "ref": "PSA.89.1-52"
+        },
+        {
+          "ref": "PSA.107.1-43"
+        },
+        {
+          "ref": "PSA.126.1-6"
+        },
+        {
+          "ref": "ISA.5.13"
+        },
+        {
+          "ref": "ISA.27.13"
+        }
+      ]
+    }
+  },
+  "order": 1119,
+  "book": "PSA"
+}

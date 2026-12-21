@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "chapter:EST.4",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EST.4"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EST"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZR.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JON.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.12"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Esther 4"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Esther 4",
+      "summary": "Don’t think... you will escape: Mordecai did not back down and did not excuse her because of the danger, and he reminded her that it would be more dangerous for her to say nothing to the king.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Esther 4:13-14",
+          "body": "*Don’t think... you will escape:* Mordecai did not back down and did not excuse her because of the danger, and he reminded her that it would be more dangerous for her to say nothing to the king.\n*deliverance and relief for the Jews will arise from some other place:* Mordecai knew God’s promises and realized that God would not allow his chosen people to be annihilated (see [Gen 12:3](ref:GEN.12.3); [22:18](ref:GEN.22.18); [28:14](ref:GEN.28.14); [Isa 60:1-5](ref:ISA.60.1-5)).\n*perhaps you were made queen for just such a time as this:* Esther’s rise to power at this precise time was not just a lucky chance of fate—her position as Xerxes’ favored wife and queen was a role that God had given her to influence history for the Jewish people.",
+          "refs": [
+            "EST.4.13-14"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EST",
+  "chapter": 4
+}

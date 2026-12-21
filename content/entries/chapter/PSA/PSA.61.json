@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.61",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.61"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.15"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 61"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 61",
+      "summary": "In these royal prayers, the psalmist longs for God’s presence. All three psalms concern themselves with the king’s security.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Psalms 51:1–65:13",
+          "body": "These psalms of David share a common thread in their reflection on the experience of evil. In [Ps 51](ref:PSA.51.1-19), the psalmist confesses the evil he has done and asks God’s forgiveness. [Psalms 52–64](ref:PSA.52.1-64.10) lament specific evils that David experienced. A song of praise ([Ps 65](ref:PSA.65.1-13)) brings David’s laments to an end.",
+          "refs": [
+            "PSA.51.1-65.13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 61:1–63:11",
+          "body": "In these royal prayers, the psalmist longs for God’s presence. All three psalms concern themselves with the king’s security.",
+          "refs": [
+            "PSA.61.1-63.11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 61:1-8",
+          "body": "The lamenting psalmist petitions God to protect him and lead him into his presence ([61:4-5](ref:PSA.61.4-5)). He prays for God to extend and protect the king’s rule and makes vows to praise God.",
+          "refs": [
+            "PSA.61.1-8"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 61
+}

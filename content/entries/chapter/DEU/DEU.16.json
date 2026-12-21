@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:DEU.16",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "DEU.16"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:DEU"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.34"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Deuteronomy 16"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Deuteronomy 16",
+      "summary": "The Passover (Hebrew pesakh) was the festival marking Israel’s deliverance from the tenth plague and from bondage in Egypt (see Exod 11–12; Lev 23:5-8). The Exodus was such a significant event in Israel’s history that the month of Abib, when the Exodus took place, became the beginning of Israel’s annual calendar (see Exod 12:2).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Deuteronomy 16:1-8",
+          "body": "The *Passover* (Hebrew pesakh) was the festival marking Israel’s deliverance from the tenth plague and from bondage in Egypt (see [Exod 11–12](ref:EXO.11.1-12.51); [Lev 23:5-8](ref:LEV.23.5-8)).\nThe Exodus was such a significant event in Israel’s history that *the month of Abib*, when the Exodus took place, became the beginning of Israel’s annual calendar (see [Exod 12:2](ref:EXO.12.2)).",
+          "refs": [
+            "DEU.16.1-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Deuteronomy 16:13-17",
+          "body": "The *Festival of Shelters* is called this because the people of Israel were instructed to camp out for a week in crude huts made of tree limbs as a memorial to their years of wilderness wandering ([Lev 23:33-43](ref:LEV.23.33-43)). It was also a celebration of the fall harvests.",
+          "refs": [
+            "DEU.16.13-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Deuteronomy 16:18–17:13",
+          "body": "The community of Israel, like any political entity, needed leaders of different kinds to provide cohesion and guidance. The Lord directed Moses to establish an appropriate leadership structure. He also laid out the criteria for selecting the leaders and the responsibilities of each office.",
+          "refs": [
+            "DEU.16.18-17.13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Deuteronomy 16:21-22",
+          "body": "*Asherah pole... sacred pillars:* See study note on 7:5; see also [12:3](ref:DEU.12.3); [Isa 27:8-9](ref:ISA.27.8-9); [Mic 5:13-15](ref:MIC.5.13-15).",
+          "refs": [
+            "DEU.16.21-22"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "DEU",
+  "chapter": 16
+}

@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "id": "concept:mantle-of-leadership",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2TI.4.1-5",
+    "JHN.13.15",
+    "ACT.20.35",
+    "2CO.4.8-12",
+    "EPH.5.2",
+    "COL.1.24",
+    "1TH.1.6-7",
+    "2TH.3.9",
+    "1TI.1.16",
+    "1TI.4.12",
+    "2TI.1.8",
+    "2TI.1.12",
+    "2TI.2.3",
+    "2TI.2.10-12",
+    "TIT.2.7",
+    "HEB.6.12",
+    "HEB.13.7",
+    "1PE.2.21",
+    "1PE.5.1-4"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:2TI.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CO.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EPH.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:COL.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1TH.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2TH.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1TI.1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Mantle of Leadership"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Mantle of Leadership",
+      "summary": "The mantle of Christian leadership is the garb of servants who suffer for those they lead (Mark 10:35-45). For Paul, the essence of good leadership was to provide an example that mirrored Christ’s own example. The cross of Christ was central for Paul, and it had total claim on his life.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The mantle of Christian leadership is the garb of servants who suffer for those they lead ([Mark 10:35-45](ref:MRK.10.35-45)). For Paul, the essence of good leadership was to provide an example that mirrored Christ’s own example. The cross of Christ was central for Paul, and it had total claim on his life. When he said, “I want to suffer with him, sharing in his death” ([Phil 3:10](ref:PHP.3.10); see [Col 1:24](ref:COL.1.24)), he was speaking of more than emotional turmoil or even of dealing with sin. He meant suffering violently and bodily. Paul endured suffering for the sake of those to whom he proclaimed the Good News, always putting their salvation before his own physical well-being ([2 Tim 2:10](ref:2TI.2.10); [2 Cor 4:8-12](ref:2CO.4.8-12)). The Christian leader’s life is a proclamation of Christ crucified, of God’s power through human weakness ([2 Cor 12:8-10](ref:2CO.12.8-10)), and of God’s wisdom despite human foolishness ([1 Cor 1:18-31](ref:1CO.1.18-31)). As Paul summoned Timothy to take up the mantle of leadership ([2 Tim 4:1-5](ref:2TI.4.1-5)), he was also summoning Timothy to suffer with him ([1:8](ref:2TI.1.8); [2:3](ref:2TI.2.3); [4:5](ref:2TI.4.5)), scorning the shame of the cross ([1:8](ref:2TI.1.8)).\n\nIf leadership does not orbit faithfully around Christ as its self-giving center, it ceases to be leadership in Christ and fails to understand the Good News, as it tends to revolve around self. But leadership that is modeled after Christ is other-directed and sacrificial (see [Phil 2:3-8](ref:PHP.2.3-8)). Such a leader is willing to endure suffering, knowing that those who have died with Christ will live with him and that those who endure hardship will reign with him ([2 Tim 2:11-12](ref:2TI.2.11-12)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "JHN.13.15"
+        },
+        {
+          "ref": "ACT.20.35"
+        },
+        {
+          "ref": "2CO.4.8-12"
+        },
+        {
+          "ref": "EPH.5.2"
+        },
+        {
+          "ref": "COL.1.24"
+        },
+        {
+          "ref": "1TH.1.6-7"
+        },
+        {
+          "ref": "2TH.3.9"
+        },
+        {
+          "ref": "1TI.1.16"
+        },
+        {
+          "ref": "1TI.4.12"
+        },
+        {
+          "ref": "2TI.1.8"
+        },
+        {
+          "ref": "2TI.1.12"
+        },
+        {
+          "ref": "2TI.2.3"
+        }
+      ]
+    }
+  },
+  "order": 1275,
+  "book": "2TI"
+}

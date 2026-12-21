@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:NEH.10",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "NEH.10"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:NEH"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZR.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.34"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.28"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Nehemiah 10"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Nehemiah 10",
+      "summary": "The eighty-four names included the governor: Nehemiah (10:1), and a group of priests (10:2-8; cp. 12:1-7), Levites (10:9-13; cp. 9:4-5; 12:8-9), and leaders (10:14-27; cp. 3:4-31).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Nehemiah 7:73–10:39",
+          "body": "This section, perhaps originally a part of Ezra’s personal memoirs, describes how Ezra’s teaching of God’s law brought renewal of the people’s commitment to serve God and follow his instructions. Spiritual revival accompanied the civic work of Ezra and Nehemiah.",
+          "refs": [
+            "NEH.7.73-10.39"
+          ]
+        },
+        {
+          "kind": "context",
+          "heading": "Nehemiah 9:38–10:39",
+          "body": "*The people*, embracing the prayer, renewed their dedication to God and his word. They signed their names to indicate their commitment ([9:38–10:27](ref:NEH.9.38-10.27)) and took an oath to live by the covenant ([10:28-39](ref:NEH.10.28-39)).",
+          "refs": [
+            "NEH.9.38-10.39"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Nehemiah 10:1-27",
+          "body": "The eighty-four names included *the governor: Nehemiah* ([10:1](ref:NEH.10.1)), and a group of *priests* ([10:2-8](ref:NEH.10.2-8); cp. [12:1-7](ref:NEH.12.1-7)), *Levites* ([10:9-13](ref:NEH.10.9-13); cp. [9:4-5](ref:NEH.9.4-5); [12:8-9](ref:NEH.12.8-9)), and *leaders* ([10:14-27](ref:NEH.10.14-27); cp. [3:4-31](ref:NEH.3.4-31)).",
+          "refs": [
+            "NEH.10.1-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Nehemiah 10:30-39",
+          "body": "Although the community had committed itself broadly to all the instructions in the law of Moses, some specific issues were being addressed in this commitment. These issues related to maintaining the purity of the community and worship at the Temple.",
+          "refs": [
+            "NEH.10.30-39"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Nehemiah 10:35-37",
+          "body": "Offerings from the community provided food for *the priests* and *Levites*, who had no allocations of agricultural land and no means of providing for themselves. These provisions came from *the first part of every harvest* (see [Exod 23:19](ref:EXO.23.19); [34:26](ref:EXO.34.26); [Num 18:12-13](ref:NUM.18.12-13); [Deut 26:1-11](ref:DEU.26.1-11)), the redemption money of five shekels paid for the *oldest sons* and the *firstborn* of all the *herds and flocks* (see [Exod 13:13](ref:EXO.13.13); [34:20](ref:EXO.34.20); [Num 18:15-17](ref:NUM.18.15-17)), as well as *a tenth of everything* (see [Num 18:21-24](ref:NUM.18.21-24); [Deut 14:22-29](ref:DEU.14.22-29)).",
+          "refs": [
+            "NEH.10.35-37"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Nehemiah 10:37-39",
+          "body": "The *Levites* collected the tithes *in all... rural towns* and sent a tenth of that collection to the Temple in Jerusalem (see [Num 18:25-32](ref:NUM.18.25-32)).",
+          "refs": [
+            "NEH.10.37-39"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "NEH",
+  "chapter": 10
+}

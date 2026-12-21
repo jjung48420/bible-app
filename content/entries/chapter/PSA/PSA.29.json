@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.29",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.29"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOL.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.6"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 29"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 29",
+      "summary": "This nature hymn in praise of the Creator declares that the Lord holds all power over nature. God uses the same unsurpassed strength to care for his people.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Psalms 29:1-11",
+          "body": "This nature hymn in praise of the Creator declares that the Lord holds all power over nature. God uses the same unsurpassed strength to care for his people.",
+          "refs": [
+            "PSA.29.1-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 29:1-2",
+          "body": "The psalmist issues a call to *honor* the Lord for his power (cp. [96:7-8](ref:PSA.96.7-8)).\n*you heavenly beings:* Angels or deities who, some believed, held special powers. The psalmist did not believe in other deities but called on people who thought they were real to look to the Lord as the only God.",
+          "refs": [
+            "PSA.29.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 29:3-9",
+          "body": "The word translated *voice* (Hebrew *qol*) can also mean “noise” ([1 Kgs 1:45](ref:1KI.1.45)) or “thunder” ([Joel 3:16](ref:JOL.3.16)). The Lord’s voice is awe-inspiring, and it dominates whatever rumblings people might attribute to other deities.",
+          "refs": [
+            "PSA.29.3-9"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 29
+}

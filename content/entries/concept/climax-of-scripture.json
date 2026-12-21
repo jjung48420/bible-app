@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "concept:climax-of-scripture",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "LUK.18.31-34",
+    "LUK.24.13-49",
+    "ROM.10.4"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:LUK.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.10"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Climax of Scripture"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Climax of Scripture",
+      "summary": "The account of the two disciples on the road to Emmaus is significant not only as a resurrection appearance—and so as proof of Jesus’ victory over death—but also as a key moment of revelation concerning the role of the Messiah and the Old Testament prophecies about him.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The account of the two disciples on the road to Emmaus is significant not only as a resurrection appearance—and so as proof of Jesus’ victory over death—but also as a key moment of revelation concerning the role of the Messiah and the Old Testament prophecies about him.\n\nThe two disciples pointed out to their anonymous traveling companion that this man named Jesus had shown himself to be a great prophet through his teaching and miracles. But they had hoped that he might be even more—the Messiah! Their hopes were shattered, however, when he was arrested and crucified.\n\nJesus responded by rebuking them for not reading the Scriptures attentively enough. The suffering of the Messiah was predicted all along in Scripture. Luke then relates how Jesus took the two disciples on a tour of Scripture, explaining to them “from all the Scriptures the things concerning himself” ([Luke 24:27](ref:LUK.24.27)).\n\nAlthough Jesus does not specify which Old Testament passages speak of the suffering Messiah, various texts are cited elsewhere. Jesus is the rejected stone that becomes the cornerstone, the foundation for a new temple of God ([Ps 118:22](ref:PSA.118.22), cited in [Luke 20:17](ref:LUK.20.17)); the suffering Servant of the Lord, who is treated like a common criminal ([Isa 53:12](ref:ISA.53.12), cited in [Luke 22:37](ref:LUK.22.37)) and who is mocked, insulted and spit upon by his opponents ([Isa 50:6](ref:ISA.50.6), alluded to in [Luke 18:32](ref:LUK.18.32)); the anointed king rejected by rulers and the people of Israel, but vindicated by God ([Ps 2:1–2](ref:PSA.2.1-2), cited in [Acts 4:25–28](ref:ACT.4.25-28)); the descendant of David who will not be abandoned to the grave by God ([Ps 16:8–11](ref:PSA.16.8-11), cited in [Acts 2:25–28](ref:ACT.2.25-28)).\n\nAccording to [Luke 24:27](ref:LUK.24.27), Jesus surveyed the whole story of Israel’s history and showed how it all leads to and climaxes in the coming of Jesus the Messiah, God’s agent of salvation. This is similar to how Paul describes Christ as having “accomplished the purpose for which the law was given” ([Rom 10:4](ref:ROM.10.4)). All the Old Testament Scriptures—including the law of Moses, the prophets, and the Psalms ([Luke 24:44](ref:LUK.24.44))—point to God’s story of salvation, which reaches its climax and ultimate purpose in the life, death, and resurrection of Jesus.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "LUK.24.13-49"
+        },
+        {
+          "ref": "ROM.10.4"
+        }
+      ]
+    }
+  },
+  "order": 1213,
+  "book": "LUK"
+}

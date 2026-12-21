@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "chapter:DEU.5",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "DEU.5"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:DEU"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HEB.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.19"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Deuteronomy 5"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Deuteronomy 5",
+      "summary": "The rest of the covenant laws expand and comment upon the Ten Commandments (5:6-21), on which they are based. Moses had first given the Ten Commandments to the people of Israel nearly forty years earlier (Exod 20:2-17).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Deuteronomy 5:1-32",
+          "body": "The rest of the covenant laws expand and comment upon the Ten Commandments ([5:6-21](ref:DEU.5.6-21)), on which they are based. Moses had first given the Ten Commandments to the people of Israel nearly forty years earlier ([Exod 20:2-17](ref:EXO.20.2-17)).",
+          "refs": [
+            "DEU.5.1-32"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Deuteronomy 5:16-20",
+          "body": "Jesus quoted these five commands in response to the question, “What must I do to inherit eternal life?” ([Matt 19:17-19](ref:MAT.19.17-19); [Mark 10:19](ref:MRK.10.19); [Luke 18:20](ref:LUK.18.20)).",
+          "refs": [
+            "DEU.5.16-20"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "DEU",
+  "chapter": 5
+}

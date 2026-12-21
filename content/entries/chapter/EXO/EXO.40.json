@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "chapter:EXO.40",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EXO.40"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EXO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.12"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Exodus 40"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Exodus 40",
+      "summary": "The report on setting up the Tabernacle begins with the Lord’s commands to do so (40:1-15) and continues with the report on how Moses obeyed those commands (40:16-33).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Exodus 40:1-33",
+          "body": "The report on setting up the Tabernacle begins with the Lord’s commands to do so ([40:1-15](ref:EXO.40.1-15)) and continues with the report on how Moses obeyed those commands ([40:16-33](ref:EXO.40.16-33)).\nThe repeated statement that Moses did everything *just as the* Lord* had commanded him* ([40:16](ref:EXO.40.16), [19](ref:EXO.40.19), [21](ref:EXO.40.21), [23](ref:EXO.40.23), [25](ref:EXO.40.25), [27](ref:EXO.40.27), [29](ref:EXO.40.29), [32](ref:EXO.40.32)) is in radical contrast to Aaron’s self-serving statement in [32:22-24](ref:EXO.32.22-24). God wishes to share his presence with us, but his holiness is such that this can occur only if we renounce our own efforts to secure his presence and gifts.",
+          "refs": [
+            "EXO.40.1-33"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 40:34-38",
+          "body": "The climax of the Exodus occurred when the *glory of the* Lord* filled the Tabernacle*. God’s goal from the outset was not merely to deliver his people from their bondage, but to bring them into a relationship with himself. Their real need was to know God personally in their lives. Without that, the Promised Land would not be a land of promise. Now it would be, because the glory that had been on Mount Sinai was in Israel’s midst; it would not be left behind but would travel with them wherever they might go.",
+          "refs": [
+            "EXO.40.34-38"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EXO",
+  "chapter": 40
+}

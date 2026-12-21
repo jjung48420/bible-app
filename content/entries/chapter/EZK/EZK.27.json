@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:EZK.27",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EZK.27"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EZK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.25"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Ezekiel 27"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Ezekiel 27",
+      "summary": "The second panel of the prophet’s address to Tyre (see study note on 26:1–28:19) is a funeral song that contrasts past glory with present loss.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Ezekiel 25:1–32:32",
+          "body": "This section contains a series of oracles against surrounding nations. There are six shorter oracles against Judah’s immediate neighbors, in clockwise geographical order, followed by a climactic seventh oracle against Egypt (chs [30–32](ref:EZK.30.1-32.32)). Through their experience of God’s judgment, the nations would recognize God’s sovereignty over all things. The nations might be used to bring about God’s judgment of his people, but that would not exempt them from judgment.\nOne of the key purposes of these oracles against the nations was to affirm that the negative side of God’s covenant with Abraham (“I will... curse those who treat you with contempt,” [Gen 12:3](ref:GEN.12.3)) was in force. No one can assault God’s people and escape unscathed, even when God’s people are themselves under his judgment.",
+          "refs": [
+            "EZK.25.1-32.32"
+          ]
+        },
+        {
+          "kind": "context",
+          "heading": "Ezekiel 26:1–28:19",
+          "body": "The message against *Tyre*, Israel’s northwestern neighbor, is much more substantial than the short oracles preceding it. It takes the form of three nearly parallel panels ([26:2-21](ref:EZK.26.2-21); [27:1-36](ref:EZK.27.1-36); [and 28:1-19](ref:EZK.28.1-19)), each presenting a variation on the same message—that Tyre would *come to a horrible end* and *exist no more* ([27:36](ref:EZK.27.36)).",
+          "refs": [
+            "EZK.26.1-28.19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 27:1-36",
+          "body": "The second panel of the prophet’s address to Tyre (see study note on 26:1–28:19) is a *funeral song* that contrasts past glory with present loss. It is connected with the previous chapter by being addressed to Tyre, by its imagery of a gateway and a trading center (see [26:1-2](ref:EZK.26.1-2)), and by the common conclusion *you have come to a horrible end and will exist no more* (cp. [26:21](ref:EZK.26.21)).",
+          "refs": [
+            "EZK.27.1-36"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 27:4-7",
+          "body": "Tyre’s past greatness is described in great detail under the metaphor of a mighty sailing ship created out of the very best resources from the surrounding nations.",
+          "refs": [
+            "EZK.27.4-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 27:8-11",
+          "body": "The ship of Tyre was manned by a crew gathered from the most famously *skilled men* in the world.\nThe locations described in this account cover most of the known world at the time. Tyre’s influence was vast.",
+          "refs": [
+            "EZK.27.8-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 27:8-9",
+          "body": "*Sidon*, *Arvad*, and *Gebal* were Mediterranean coastal towns.",
+          "refs": [
+            "EZK.27.8-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 27:12-25",
+          "body": "This vast system of transport was all at the service of Tyre’s insatiable appetite for trade. The list of Tyre’s trading partners goes on and on; Tyre was the source of a wide variety of commodities from slaves to horses, saddle blankets to silver, dyes to figs (cp. [Rev 18:11-13](ref:REV.18.11-13)). The cargo list for the ship is organized according to the different geographic regions with which she conducted trade, covering all points of the compass and including every trading center, major and minor. Virtually every precious object that could be bought or sold found a place somewhere on the list of Tyre’s goods.",
+          "refs": [
+            "EZK.27.12-25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 27:13-14",
+          "body": "*Tubal*, *Meshech*, and neighboring *Beth-togarmah* were regions in Anatolia (modern Turkey).",
+          "refs": [
+            "EZK.27.13-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 27:20-21",
+          "body": "*Kedar* was a region of Arabia named for a son of Ishmael ([Gen 25:13](ref:GEN.25.13)).",
+          "refs": [
+            "EZK.27.20-21"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EZK",
+  "chapter": 27
+}

@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:GEN.44",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GEN.44"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:GEN"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.15"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Genesis 44"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Genesis 44",
+      "summary": "The brothers appeared to have changed; they had shown remorse over what they had done to Joseph, and they showed integrity in returning the money and in bringing Benjamin. Given a chance to get rid of Rachel’s other son, Benjamin, would they do it?",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Genesis 42:1–44:34",
+          "body": "Joseph did several unusual things to his brothers when they came looking for grain. The last time Joseph had been with them, they were filled with jealousy, hatred, and anger; they attempted to destroy their brother, and they deceived their father. Joseph put them through various tests, similar to the trying situations they had put him through, to see if they had changed.",
+          "refs": [
+            "GEN.42.1-44.34"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 44:1-34",
+          "body": "The brothers appeared to have changed; they had shown remorse over what they had done to Joseph, and they showed integrity in returning the money and in bringing Benjamin. Given a chance to get rid of Rachel’s other son, Benjamin, would they do it?",
+          "refs": [
+            "GEN.44.1-34"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 44:9-10",
+          "body": "The punishment that the brothers proposed was harsher than necessary; it was normal in antiquity to stake your life on what you said. The palace manager was agreeable but enforced a punishment that matched Joseph’s intentions ([44:17](ref:GEN.44.17)).",
+          "refs": [
+            "GEN.44.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 44:11-12",
+          "body": "The *palace manager* knew where the cup was, but he created more anxiety by beginning with the oldest.",
+          "refs": [
+            "GEN.44.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 44:18-34",
+          "body": "*Judah* made good on his promise to pay for Benjamin’s safety ([43:8-10](ref:GEN.43.8-10)). His lengthy plea to be imprisoned in place of the lad ([44:33](ref:GEN.44.33)) is one of the most moving acts of intercession in Scripture. It demonstrated Judah’s concern for their father and his willingness to give up everything for the sake of his brother. With this kind of integrity (see [John 15:13](ref:JHN.15.13)), Judah showed himself to be a true leader, qualified to receive the blessing of the firstborn. Through him the kings of Israel would come (see [Gen 49:10](ref:GEN.49.10)).\nThe brothers had fully repented, as expressed by Judah’s intercession. Because of their change, Joseph could make himself known to them ([45:1-15](ref:GEN.45.1-15)) and arrange for the family to join him in Egypt where there was food ([45:16](ref:GEN.45.16); [47:12](ref:GEN.47.12)).",
+          "refs": [
+            "GEN.44.18-34"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 44:32-34",
+          "body": "Judah was willing to give up his family, his future, and his freedom for others.",
+          "refs": [
+            "GEN.44.32-34"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "GEN",
+  "chapter": 44
+}

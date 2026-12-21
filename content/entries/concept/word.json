@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "concept:word",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JHN.1.1-18",
+    "GEN.1.3-28",
+    "PSA.33.6",
+    "PSA.33.9",
+    "PRO.8.22-31",
+    "ISA.40.8",
+    "1JN.1.1",
+    "REV.19.13"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:JHN.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.33"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.40"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1JN.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.19"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Word"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Word",
+      "summary": "John raises the curtain on his Gospel with a stunning description of Jesus Christ as “the Word” (Greek logos, John 1:1). Both Greek and Jewish listeners in the first century would immediately recognize the profound meaning of this title.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "John raises the curtain on his Gospel with a stunning description of Jesus Christ as “the Word” (Greek *logos*, [John 1:1](ref:JHN.1.1)). Both Greek and Jewish listeners in the first century would immediately recognize the profound meaning of this title. Greeks would have thought of the seminal forces that sustain the universe. Jewish minds would have thought back to God creating the world with his word ([Gen 1:3-28](ref:GEN.1.3-28); [Ps 33:6](ref:PSA.33.6), [9](ref:PSA.33.9)). In Jesus’ day, the Word of God had taken on creative personal attributes. Jews viewed God’s Word as personifying divine Wisdom. Through Wisdom, God extended himself into the cosmos, creating the world ([Prov 8:22-31](ref:PRO.8.22-31)).\n\nJohn makes it clear that Jesus shares the same essence as God; the Son existed before time, and he was the agent of all creation. John anchors the divinity of Jesus in this ancient Jewish concept of Wisdom. The divine Wisdom that has existed with God from before time can now be known in Jesus Christ. In perhaps the most striking verse penned by an apostle, John writes that this Logos, this Wisdom, became flesh and lived among us as a human ([John 1:14](ref:JHN.1.14)). What God is, the Logos is, and the Logos is Jesus Christ.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.1.3-28"
+        },
+        {
+          "ref": "PSA.33.6"
+        },
+        {
+          "ref": "PSA.33.9"
+        },
+        {
+          "ref": "PRO.8.22-31"
+        },
+        {
+          "ref": "ISA.40.8"
+        },
+        {
+          "ref": "JHN.1.1-18"
+        },
+        {
+          "ref": "1JN.1.1"
+        },
+        {
+          "ref": "REV.19.13"
+        }
+      ]
+    }
+  },
+  "order": 1215,
+  "book": "JHN"
+}

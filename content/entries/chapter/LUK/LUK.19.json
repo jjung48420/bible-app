@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:LUK.19",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "LUK.19"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:LUK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ZEC.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.118"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.22"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Luke 19"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Luke 19",
+      "summary": "The story of Zacchaeus is a fitting climax to Jesus’ ministry to the outcasts of Israel on his journey to Jerusalem (9:51–19:44). The final verse of the episode (19:10) is often viewed as the theme verse of Luke’s Gospel.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Luke 19:1-10",
+          "body": "The story of Zacchaeus is a fitting climax to Jesus’ ministry to the outcasts of Israel on his journey to Jerusalem ([9:51–19:44](ref:LUK.9.51-19.44)). The final verse of the episode ([19:10](ref:LUK.19.10)) is often viewed as the theme verse of Luke’s Gospel.",
+          "refs": [
+            "LUK.19.1-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 19:11-27",
+          "body": "This parable has two main purposes: (1) to teach stewardship, the need to manage gifts and resources well while the king (Jesus) is away (cp. [Matt 25:14-30](ref:MAT.25.14-30)); and (2) to correct the impression that the *Kingdom of God would begin right away* upon Jesus’ entrance into Jerusalem. Most Jews of Jesus’ day expected that when the Messiah came, God’s Kingdom would be established physically on earth, with Jerusalem at its center (see [Isa 2:2-4](ref:ISA.2.2-4); [35:1-10](ref:ISA.35.1-10); [65:17-25](ref:ISA.65.17-25); [Jer 30–31](ref:JER.30.1-31.40); [Ezek 37](ref:EZK.37.1-28), [40-48](ref:EZK.40.1-48.35); [Mic 4:1-5](ref:MIC.4.1-5)).",
+          "refs": [
+            "LUK.19.11-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 19:28-40",
+          "body": "Jesus’ triumphant entry into Jerusalem fulfilled [Zech 9:9-10](ref:ZEC.9.9-10) and symbolically announced that he was the Messiah, the King of Israel.",
+          "refs": [
+            "LUK.19.28-40"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 19:43-44",
+          "body": "Jesus foretold the siege and destruction of Jerusalem by the Romans in AD 70. The Jewish historian Josephus describes the horrific suffering of the inhabitants of Jerusalem during the Roman siege (War 5.1.1–7.1.1).\n*will not leave a single stone in place:* This is an image of total devastation.",
+          "refs": [
+            "LUK.19.43-44"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 19:45-48",
+          "body": "Having just entered Jerusalem as the Messiah, Jesus performed a messianic action (cp. [Mal 3:1](ref:MAL.3.1)) by driving money changers and merchants selling animals for sacrifices out of the Temple. This cleansing was to restore true worship to the Temple. It was also symbolic of the judgment that Jesus had just pronounced against Israel ([19:41-44](ref:LUK.19.41-44)).",
+          "refs": [
+            "LUK.19.45-48"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "LUK",
+  "chapter": 19
+}

@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.129",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.129"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 129"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 129",
+      "summary": "The psalmist briefly reviews Israel’s history of trouble (129:1-2) and redemption (129:3-4). He concludes with curses against the enemies and blessings on the godly (129:5-6).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Psalms 120:1–134:3",
+          "body": "These short, appealing songs were sung during pilgrims’ journeys to Jerusalem for the national festivals three times per year ([Deut 16:16](ref:DEU.16.16)). The title of these psalms includes the Hebrew word for stairs, which some take to mean “ascending to Jerusalem.” These psalms (sometimes called the Songs of Ascents) take the reader on a pilgrimage to Jerusalem to praise God for his goodness to Israel throughout history.",
+          "refs": [
+            "PSA.120.1-134.3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 129:1-8",
+          "body": "The psalmist briefly reviews Israel’s history of trouble ([129:1-2](ref:PSA.129.1-2)) and redemption ([129:3-4](ref:PSA.129.3-4)). He concludes with curses against the enemies and blessings on the godly ([129:5-6](ref:PSA.129.5-6)).",
+          "refs": [
+            "PSA.129.1-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 129:1-2",
+          "body": "Israel’s *earliest youth* as a nation was during its sojourn in Egypt.",
+          "refs": [
+            "PSA.129.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 129:3-4",
+          "body": "*the* Lord* is good:* He rescued Israel from Egypt, from many enemy attacks, and from the Babylonian exile.",
+          "refs": [
+            "PSA.129.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 129:6-8",
+          "body": "*Grass on a rooftop* had shallow roots and would scorch easily. A crop was *ignored by the harvester* when the yield was low. The enemies who had sown hurt among God’s people would gain little.",
+          "refs": [
+            "PSA.129.6-8"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 129
+}

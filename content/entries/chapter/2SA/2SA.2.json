@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:2SA.2",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2SA.2"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2SA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.30"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.10"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Samuel 2"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Samuel 2",
+      "summary": "After Saul died, those loyal to David (the tribe of Judah) clashed with those loyal to Saul’s son Ishbosheth (the remaining tribes of Israel).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 2:1-32",
+          "body": "After Saul died, those loyal to David (the tribe of Judah) clashed with those loyal to Saul’s son Ishbosheth (the remaining tribes of Israel). The Philistines, who at this time were essentially overlords of all Palestine west of the Jordan River, likely favored and encouraged this division because it made it easier for them to divide and conquer.",
+          "refs": [
+            "2SA.2.1-32"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 2:4-7",
+          "body": "Once established in Hebron, *David* made good faith gestures to those still loyal to Saul, such as *the men of Jabesh-gilead.* However, because they were *loyal to... Saul* and his dynasty, they rejected David as king ([2:8-11](ref:2SA.2.8-11)). David was also in league with Nahash, king of the Ammonites (see [10:2](ref:2SA.10.2); [17:27-29](ref:2SA.17.27-29)), who had caused havoc in Jabesh-gilead ([1 Sam 11:1-15](ref:1SA.11.1-15)).",
+          "refs": [
+            "2SA.2.4-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 2:10-11",
+          "body": "*Ishbosheth... ruled from Mahanaim for two years* at some point during David’s 7½-year reign from Hebron. Apparently a gap of five years occurred in which the northern tribes were without a king.",
+          "refs": [
+            "2SA.2.10-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 2:12-32",
+          "body": "A protracted civil war ensued between Judah (led by David) and the northern tribes (led by Saul’s dynasty). These events set the stage for Abner’s murder ([3:22-39](ref:2SA.3.22-39)).",
+          "refs": [
+            "2SA.2.12-32"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 2:20-22",
+          "body": "*Go fight someone else!... Get away from here!* Abner’s words reflect respect between peers trained for the same career, as well as a sense of fair play. The youthful *Asahel* would have been no match for the more experienced Abner. Abner also knew that if he killed Asahel, the conflict with David would escalate and David’s forces would seek revenge (see [3:22-39](ref:2SA.3.22-39)).",
+          "refs": [
+            "2SA.2.20-22"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2SA",
+  "chapter": 2
+}

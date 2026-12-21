@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:1PE.4",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1PE.4"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1PE"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PHP.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JAS.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.22"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Peter 4"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Peter 4",
+      "summary": "Peter urges Christians to decisively turn their backs on the former sinful way of life from which Christ in his suffering delivered us.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "1 Peter 4:1-6",
+          "body": "Peter urges Christians to decisively turn their backs on the former sinful way of life from which Christ in his suffering delivered us.",
+          "refs": [
+            "1PE.4.1-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Peter 4:7-11",
+          "body": "With this paragraph of miscellaneous exhortations, Peter concludes the third major section of the letter ([3:13–4:11](ref:1PE.3.13-4.11)).",
+          "refs": [
+            "1PE.4.7-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Peter 4:12-19",
+          "body": "Peter instructs Christians one last time about the way to face the trials that will inevitably come.",
+          "refs": [
+            "1PE.4.12-19"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1PE",
+  "chapter": 4
+}

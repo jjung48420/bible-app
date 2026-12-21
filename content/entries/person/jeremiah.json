@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "id": "person:jeremiah",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.1.1-52.34",
+    "2CH.35.25",
+    "2CH.36.12",
+    "2CH.36.21",
+    "JER.1.1-10",
+    "JER.13.1-14",
+    "JER.18.1-12",
+    "JER.19.1-20.6",
+    "JER.24.1-10",
+    "JER.26.1-29.32",
+    "JER.32.1-15",
+    "JER.36.1-44.30",
+    "DAN.9.2",
+    "MAT.16.14",
+    "MAT.27.9"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:JER.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.35"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.36"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.26"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Jeremiah"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jeremiah",
+      "summary": "Jeremiah, a prophet in Jerusalem before its destruction in 586 BC, is sometimes called the “weeping prophet” because he shared his personal struggles and sorrows as he delivered God’s messages.",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "Jeremiah, a prophet in Jerusalem before its destruction in 586 BC, is sometimes called the “weeping prophet” because he shared his personal struggles and sorrows as he delivered God’s messages.\n\nJeremiah was born in Anathoth, near Jerusalem, during Manasseh’s reign. His father was Hilkiah of Benjamin. Jeremiah received his calling as a prophet during the thirteenth year of Josiah’s reign (627 BC). At first, Jeremiah retreated from his call ([Jer 1:6](ref:JER.1.6)), but God assured Jeremiah that he would tell him what to say and would guide and protect him despite opposition ([Jer 1:7-8](ref:JER.1.7-8), [18-19](ref:JER.1.18-19)).\n\nJeremiah warned the kings and people of Judah to repent in order to avoid exile. They had broken God’s covenant, primarily through idolatry ([Jer 10:1-16](ref:JER.10.1-16)), and as a result, they were subject to the consequences ([Deut 27–28](ref:DEU.27.1-28.68)). They rejected God’s invitation to repent, so Jeremiah later delivered messages that God’s judgment had become inevitable.\n\nJeremiah was particularly hated by Judah’s leaders. King Jehoiakim held Jeremiah in contempt and tried to silence him. King Zedekiah secretly sought Jeremiah’s advice, but bowed to his administrators when they wanted to silence the prophet. God’s word could not be silenced, however. The promised judgment came in 586 BC: Jerusalem was sacked, the Temple was destroyed, and Judah’s leaders were killed or exiled to Babylon.\n\nNebuchadnezzar, king of Babylon, knew of Jeremiah and was favorably disposed toward him ([Jer 39:11-12](ref:JER.39.11-12)). As a result, the captain of the Babylonian army allowed Jeremiah to stay with the remnant in Judah. Jeremiah counseled those who remained behind to submit to Babylon, even when Judean terrorists killed Gedaliah, the governor appointed by Babylon. The Judeans rejected Jeremiah’s advice and fled to Egypt. Jeremiah was taken with them, and little more is ever heard about Jeremiah. According to tradition, he was stoned to death by Jewish exiles in Tahpanhes, Egypt.\n\nJeremiah suffered continual rejection, imprisonment, and physical abuse during his life, but his ministry was not entirely negative. He foretold that the Exile would be temporary ([25:1-14](ref:JER.25.1-14)) and that God would establish a new covenant with his people ([31:31-34](ref:JER.31.31-34)). This promise was fulfilled in Jesus Christ ([Luke 22:20](ref:LUK.22.20)).",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "2CH.35.25"
+        },
+        {
+          "ref": "2CH.36.12"
+        },
+        {
+          "ref": "2CH.36.21"
+        },
+        {
+          "ref": "JER.1.1-10"
+        },
+        {
+          "ref": "JER.13.1-14"
+        },
+        {
+          "ref": "JER.18.1-12"
+        },
+        {
+          "ref": "JER.19.1-20.6"
+        },
+        {
+          "ref": "JER.24.1-10"
+        },
+        {
+          "ref": "JER.26.1-29.32"
+        },
+        {
+          "ref": "JER.32.1-15"
+        },
+        {
+          "ref": "JER.36.1-44.30"
+        },
+        {
+          "ref": "DAN.9.2"
+        }
+      ]
+    }
+  },
+  "order": 73,
+  "book": "JER"
+}

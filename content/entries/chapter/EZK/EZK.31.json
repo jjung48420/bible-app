@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:EZK.31",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EZK.31"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EZK"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Ezekiel 31"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Ezekiel 31",
+      "summary": "Ezekiel called on the Egyptians to compare themselves to Assyria, which was like a great tree in Eden (31:9). If that tree was felled and sent down to the underworld, how did Egypt, whose glory could never compare to Assyria’s, think it could stand?",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Ezekiel 25:1–32:32",
+          "body": "This section contains a series of oracles against surrounding nations. There are six shorter oracles against Judah’s immediate neighbors, in clockwise geographical order, followed by a climactic seventh oracle against Egypt (chs [30–32](ref:EZK.30.1-32.32)). Through their experience of God’s judgment, the nations would recognize God’s sovereignty over all things. The nations might be used to bring about God’s judgment of his people, but that would not exempt them from judgment.\nOne of the key purposes of these oracles against the nations was to affirm that the negative side of God’s covenant with Abraham (“I will... curse those who treat you with contempt,” [Gen 12:3](ref:GEN.12.3)) was in force. No one can assault God’s people and escape unscathed, even when God’s people are themselves under his judgment.",
+          "refs": [
+            "EZK.25.1-32.32"
+          ]
+        },
+        {
+          "kind": "context",
+          "heading": "Ezekiel 29:1–32:32",
+          "body": "The climactic seventh oracle against the nations is against Egypt, Israel’s old enemy and ally. This is the longest of the oracles, and like the oracle against Tyre it addresses both the land of Egypt and its ruler.\nEgypt played a central role through the centuries in tempting Israel and Judah away from their allegiance to the Lord. Israel had no sooner departed from Egypt than Egypt’s idolatry became a snare for them. Egypt caused Judah to trust in chariots and horses instead of in the Lord, but Egypt proved unreliable when the moment of truth arrived. The Lord judged Egypt for tempting his people (cp. [Luke 17:1-2](ref:LUK.17.1-2)).",
+          "refs": [
+            "EZK.29.1-32.32"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 31:1-18",
+          "body": "Ezekiel called on the Egyptians to compare themselves to Assyria, which was like a great tree in Eden ([31:9](ref:EZK.31.9)). If that tree was felled and sent down to the underworld, how did Egypt, whose glory could never compare to Assyria’s, think it could stand?",
+          "refs": [
+            "EZK.31.1-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 31:2-4",
+          "body": "The *cedar of Lebanon* is a tree that was known for its visual splendor and commercial and military value.\nLike a tree whose crown was *among the clouds*, Assyria’s military had once been strong beyond comparison to any other army.",
+          "refs": [
+            "EZK.31.2-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 31:10-11",
+          "body": "*Egypt* forgot that God had created her beauty, and she *became proud and arrogant*. As with Tyre, such pride would inevitably lead to a fall. The God who set Egypt in such an exalted position would send a divine lumberjack, in the form of *a mighty nation that* would *destroy it as its wickedness* deserved.\n*I have already discarded it:* The human agent would simply be carrying out God’s decree.",
+          "refs": [
+            "EZK.31.10-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 31:12-14",
+          "body": "Egypt’s fate would teach the other nations that however high they set themselves, eventually they were all *doomed to die* and go down to *the pit*.",
+          "refs": [
+            "EZK.31.12-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 31:16-17",
+          "body": "*The nations* all shook *with fear* at the shock waves created by Assyria’s *fall*. The great nations that had preceded it on the road to destruction and death were gratified to find it joining them in their disgrace, while its allies followed in its dangerous course.",
+          "refs": [
+            "EZK.31.16-17"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EZK",
+  "chapter": 31
+}

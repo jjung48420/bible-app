@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "chapter:EXO.26",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EXO.26"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EXO"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Exodus 26"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Exodus 26",
+      "summary": "The Tabernacle proper (as distinct from the surrounding courtyard) was not very large. It was approximately 15 feet wide and 45 feet long. The supporting framework consisted of 48 vertical frames, 15 feet high and 27 inches wide (26:16).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Exodus 26:1-37",
+          "body": "The *Tabernacle* proper (as distinct from the surrounding courtyard) was not very large. It was approximately 15 feet wide and 45 feet long. The supporting *framework* consisted of 48 vertical frames, *15 feet high and 27 inches wide* ([26:16](ref:EXO.26.16)). They were made of *acacia wood* overlaid with *gold* ([26:15](ref:EXO.26.15), [29](ref:EXO.26.29)). The frames were locked together with horizontal *crossbars* to form a three-sided rectangle with an open end ([26:26-28](ref:EXO.26.26-28)). Two large linen *curtains* (each composed of five smaller ones) were then linked together into one and draped across the top of this *framework*. The combined total was long enough to hang down on the sides and rear ([26:1-6](ref:EXO.26.1-6)), forming coverings for the walls as well as the roof. Over the linen curtain was draped a curtain of *goat-hair cloth* constructed in the same way. It was three feet wider and six feet longer than the linen curtain ([26:7-13](ref:EXO.26.7-13)), so that it hung down further than the linen curtain on all sides. Over these two curtains were two *protective* coverings, one of *tanned ram skins* and one of *fine goatskin leather* ([26:14](ref:EXO.26.14)). The space so enclosed was divided in two with another beautifully *embroidered* curtain hanging crosswise on *four posts of acacia wood*. The resulting two spaces were *the Holy Place* and *the Most Holy Place* ([26:31-33](ref:EXO.26.31-33)).",
+          "refs": [
+            "EXO.26.1-37"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 26:2-6",
+          "body": "*42 feet long and 6 feet wide:* A width of *6 feet* may have been dictated by the size of the largest loom available. Five of the six-foot strips were joined, probably by being sewn together, making one continuous piece of cloth 42 feet long and 30 feet wide. When joined to each other with the *loops* and *clasps* ([26:5-6](ref:EXO.26.5-6)), the two cloths formed a single unit 42 feet by 60 feet.",
+          "refs": [
+            "EXO.26.2-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 26:36-37",
+          "body": "The *curtain* that covered the opening at the eastern end of the structure was similar to the one separating the Holy Place and the Most Holy Place. The *bases* of these supporting *posts* were of *bronze* instead of silver.",
+          "refs": [
+            "EXO.26.36-37"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EXO",
+  "chapter": 26
+}

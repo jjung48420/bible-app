@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "chapter:LUK.17",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "LUK.17"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:LUK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JAS.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.119"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Luke 17"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Luke 17",
+      "summary": "In Greco-Roman culture, servants existed to serve their masters faithfully. Faith (17:5-6) entails obedient submission to Christ and his commands.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Luke 17:7-10",
+          "body": "In Greco-Roman culture, servants existed to serve their masters faithfully. Faith ([17:5-6](ref:LUK.17.5-6)) entails obedient submission to Christ and his commands.",
+          "refs": [
+            "LUK.17.7-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 17:11-19",
+          "body": "This healing reveals Jesus’ compassion and power; in Luke, the blessings of salvation are joyfully received by many outside Israel.",
+          "refs": [
+            "LUK.17.11-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 17:20-37",
+          "body": "This is the first of two discourses in Luke’s Gospel on the coming of the Kingdom and the return of the Son of Man (see also ch [21](ref:LUK.21.1-38)).",
+          "refs": [
+            "LUK.17.20-37"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 17:20-21",
+          "body": "*When will the Kingdom of God come?* The common understanding among Jews was that the Messiah would establish God’s Kingdom in Jerusalem; he would defeat Israel’s enemies and bring in a period of peace, prosperity, justice, and righteousness (see [3:15](ref:LUK.3.15); cp. [Acts 1:6](ref:ACT.1.6)). The Pharisees were apparently challenging Jesus’ claim to be the Messiah because he was not defeating the Romans or establishing his Kingdom physically on earth. Jesus did not reject this future manifestation of the Kingdom (see [Luke 21:27](ref:LUK.21.27); [Matt 24:30-31](ref:MAT.24.30-31)) but pointed out that the Kingdom of God was being revealed to them through his ministry, though they were missing it.\n*The Kingdom of God can’t be detected by visible signs:* Jewish apocalyptic literature of Jesus’ day looked for visible signs in the heavens to signal the coming of the Messiah’s kingdom. Jesus elsewhere affirmed that such signs would appear (see [Luke 17:24](ref:LUK.17.24); [21:25](ref:LUK.21.25); [Acts 2:19-20](ref:ACT.2.19-20)), but the Pharisees were missing the manifestation of the Kingdom in Jesus’ immediate ministry (cp. [Luke 7:22](ref:LUK.7.22)).\n*the Kingdom of God is already among you* (or is within you, or is in your grasp): The Kingdom of God was already being revealed through Jesus’ words and actions. It is unlikely that Jesus would say, “The Kingdom of God is within you,” to those who were rejecting his message.",
+          "refs": [
+            "LUK.17.20-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 17:23-24",
+          "body": "*People will tell you, ‘Look, there is the Son of Man’:* False Messiahs have arisen throughout history, but expectations for the Messiah were particularly high in the first century, as a variety of figures claimed to be God’s agents of deliverance (see [Acts 5:36-37](ref:ACT.5.36-37); [21:38](ref:ACT.21.38)). Jesus warned his disciples not to follow these imposters.\n*For as the lightning flashes:* Lightning lights up the whole sky and is visible to everyone in the area. Similarly, when Jesus suddenly returns, it will be evident to everyone.",
+          "refs": [
+            "LUK.17.23-24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 17:26-29",
+          "body": "*in Noah’s day... in the days of Lot:* See [Gen 6–9](ref:GEN.6.1-9.29) for Noah and [Gen 18:16–19:29](ref:GEN.18.16-19.29) for Lot; both are stories of God’s cataclysmic judgment against human wickedness.",
+          "refs": [
+            "LUK.17.26-29"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 17:32-33",
+          "body": "*Lot’s wife* turned into a pillar of salt when she looked longingly back at Sodom ([Gen 19:26](ref:GEN.19.26)). She exemplifies those who *cling to*... *life*.",
+          "refs": [
+            "LUK.17.32-33"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 17:34-35",
+          "body": "*one will be taken, the other left:* Some consider this separation to refer to the Rapture of the church, but the parallels drawn to God’s judgment in the Flood and against Sodom ([17:26-29](ref:LUK.17.26-29)), as well as the reference to vultures and a dead body ([17:37](ref:LUK.17.37)), suggest that it occurs at the final judgment (see [Mal 3:18](ref:MAL.3.18); [Matt 25:32](ref:MAT.25.32)).",
+          "refs": [
+            "LUK.17.34-35"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "LUK",
+  "chapter": 17
+}

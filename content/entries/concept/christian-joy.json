@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "concept:christian-joy",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PHP.3.1",
+    "JHN.15.11",
+    "JHN.16.24",
+    "ROM.5.3-4",
+    "ROM.8.28",
+    "GAL.5.22",
+    "EPH.5.18",
+    "PHP.4.4",
+    "1TH.5.16"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:PHP.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GAL.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EPH.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PHP.4"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Christian Joy"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Christian Joy",
+      "summary": "In the last hours of his life, Jesus expressed a desire that his disciples “be filled with [his] joy” (see John 15:11; 16:20-24). The subject of joy emerges in a number of Paul’s letters and is a major theme in Philippians.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "In the last hours of his life, Jesus expressed a desire that his disciples “be filled with [his] joy” (see [John 15:11](ref:JHN.15.11); [16:20-24](ref:JHN.16.20-24)). The subject of joy emerges in a number of Paul’s letters and is a major theme in Philippians. Often when Paul encourages believers to be filled with joy, his words are directed toward those who are experiencing persecution—for example, believers in Philippi and Thessalonica ([Phil 3:1](ref:PHP.3.1); [4:4](ref:PHP.4.4); [1 Thes 5:16](ref:1TH.5.16)).\n\nSuperficial happiness is dependent on circumstances. Christian joy is clearly different; it is rooted in a person’s relationship with the Lord, and it is resilient even in the midst of suffering and death. Joy comes in knowing that whatever happens, God will use everything for our ultimate good (see [Rom 5:3-4](ref:ROM.5.3-4); [8:28](ref:ROM.8.28)). Believers also have joy from the dynamic presence of God’s Spirit in their hearts (see [Gal 5:22](ref:GAL.5.22)). The real secret to a joyful life is in continuously being “filled with the Holy Spirit” (see [Eph 5:18](ref:EPH.5.18)). The attitudes of believers are not defined by outward circumstances, but by a relationship with the living God.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "JHN.15.11"
+        },
+        {
+          "ref": "JHN.16.24"
+        },
+        {
+          "ref": "ROM.5.3-4"
+        },
+        {
+          "ref": "ROM.8.28"
+        },
+        {
+          "ref": "GAL.5.22"
+        },
+        {
+          "ref": "EPH.5.18"
+        },
+        {
+          "ref": "PHP.3.1"
+        },
+        {
+          "ref": "PHP.4.4"
+        },
+        {
+          "ref": "1TH.5.16"
+        }
+      ]
+    }
+  },
+  "order": 1267,
+  "book": "PHP"
+}

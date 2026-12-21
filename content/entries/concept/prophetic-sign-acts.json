@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "id": "concept:prophetic-sign-acts",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EZK.2.8-3.11",
+    "JER.13.1-11",
+    "JER.19.1-15",
+    "JER.25.15",
+    "EZK.2.6-3.3",
+    "EZK.3.4-9",
+    "EZK.4.1-17",
+    "EZK.5.1-6.14",
+    "EZK.12.1-28",
+    "EZK.21.19-23",
+    "EZK.24.1-14",
+    "EZK.24.16-27",
+    "EZK.37.15-28",
+    "HOS.1.2-9",
+    "HOS.3.1-3",
+    "MAT.26.26-28",
+    "MAT.27.45-54",
+    "MRK.6.11",
+    "MRK.11.12-21",
+    "LUK.22.17-20",
+    "ROM.6.3-5",
+    "1CO.10.16-17",
+    "1CO.11.23-32"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:EZK.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.12"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Prophetic Sign Acts"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Prophetic Sign Acts",
+      "summary": "The prophets of Israel occasionally communicated through sign acts, which were dramatic visual aids performed in public to increase the impact of the message and help people feel the truth as much as hear it. Their purpose was to present an unforgettable message.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The prophets of Israel occasionally communicated through sign acts, which were dramatic visual aids performed in public to increase the impact of the message and help people feel the truth as much as hear it. Their purpose was to present an unforgettable message. These acts were unusual, even outlandish—and not just from a modern perspective. Unlike modern readers, however (who might think that the prophet was psychologically disturbed), ancient observers understood these sign acts as a regular part of a prophet’s communication style.\n\nEzekiel was required to act out his message more frequently than any other prophet, perhaps because he was communicating to a particularly hardened audience ([Ezek 2:6-7](ref:EZK.2.6-7)). The sign acts reinforced the content of his message and underlined the depth of his personal commitment to it. For example, after he swallowed the word of God ([2:8–3:3](ref:EZK.2.8-3.3)), Ezekiel embodied it for the exiles ([3:4-9](ref:EZK.3.4-9)) in a series of judgment scenes (chs [4–6](ref:EZK.4.1-6.14)). This dramatic form of communication is difficult for even a hostile audience to ignore or forget.\n\nThe ultimate sign act was performed by Jesus Christ on the cross (see [Matt 27:32-54](ref:MAT.27.32-54)). There God visibly depicted his wrath against sin in the darkness, the earthquake, and the agony of the sinless one who was apparently abandoned by his Father. God also depicted his profound love for the world in that he would rather die than let his people go. The cross is a confrontational message of God’s love and wrath that is hard to ignore or forget.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "JER.13.1-11"
+        },
+        {
+          "ref": "JER.19.1-15"
+        },
+        {
+          "ref": "JER.25.15"
+        },
+        {
+          "ref": "EZK.2.6-3.3"
+        },
+        {
+          "ref": "EZK.3.4-9"
+        },
+        {
+          "ref": "EZK.4.1-17"
+        },
+        {
+          "ref": "EZK.5.1-6.14"
+        },
+        {
+          "ref": "EZK.12.1-28"
+        },
+        {
+          "ref": "EZK.21.19-23"
+        },
+        {
+          "ref": "EZK.24.1-14"
+        },
+        {
+          "ref": "EZK.24.16-27"
+        },
+        {
+          "ref": "EZK.37.15-28"
+        }
+      ]
+    }
+  },
+  "order": 1162,
+  "book": "EZK"
+}

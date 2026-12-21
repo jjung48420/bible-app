@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "id": "chapter:PRO.24",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PRO.24"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PRO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.29"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Proverbs 24"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Proverbs 24",
+      "summary": "Saying 19: See 1:8-19.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Proverbs 22:17–24:22",
+          "body": "This section is ascribed to a group called *the wise*. Who they were is unknown. There is a reference to *thirty sayings* ([22:20](ref:PRO.22.20)), and the wisdom sayings that follow can be divided into thirty sections that are similar to an Egyptian composition called the Instruction of Amenemope, which is also divided into thirty chapters.",
+          "refs": [
+            "PRO.22.17-24.22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 24:1-2",
+          "body": "Saying 19: See [1:8-19](ref:PRO.1.8-19).",
+          "refs": [
+            "PRO.24.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 24:3-4",
+          "body": "Saying 20: See [14:11](ref:PRO.14.11).",
+          "refs": [
+            "PRO.24.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 24:5-6",
+          "body": "Saying 21: See [21:22](ref:PRO.21.22).",
+          "refs": [
+            "PRO.24.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 24:8-9",
+          "body": "Saying 23: Fools are alienated from the community because of their evil actions.",
+          "refs": [
+            "PRO.24.8-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 24:11-12",
+          "body": "Saying 25: The wise do what they can to prevent injustice and suffering (e.g., [Job 29:12-17](ref:JOB.29.12-17)).",
+          "refs": [
+            "PRO.24.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 24:13-14",
+          "body": "Saying 26: Both *honey* and *wisdom* are sweet. Wisdom improves the *soul*, enhancing opportunities for the *future*.",
+          "refs": [
+            "PRO.24.13-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 24:15-16",
+          "body": "Saying 27: Those who are godly will not allow a setback to keep them down.\n*Seven times* is symbolic for “many times.”",
+          "refs": [
+            "PRO.24.15-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 24:17-18",
+          "body": "Saying 28: This saying leads to Jesus’ call to love our *enemies* ([Matt 5:43-48](ref:MAT.5.43-48)).",
+          "refs": [
+            "PRO.24.17-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 24:19-20",
+          "body": "Saying 29: *Don’t envy* the apparent prosperity of *the wicked* (see [24:1-2](ref:PRO.24.1-2)), because their success is fleeting.\n*snuffed out:* Cp. [13:9](ref:PRO.13.9); [20:20](ref:PRO.20.20).",
+          "refs": [
+            "PRO.24.19-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 24:21-22",
+          "body": "Saying 30: *The king* is associated with *the* Lord, reflecting his power and sovereignty on the earth (see [1 Sam 12](ref:1SA.12.1-25); [Ps 2](ref:PSA.2.1-12)).",
+          "refs": [
+            "PRO.24.21-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 24:23-34",
+          "body": "This addendum to the thirty sayings *of the wise* ([22:17–24:22](ref:PRO.22.17-24.22)) includes five *further sayings*.",
+          "refs": [
+            "PRO.24.23-34"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 24:23-25",
+          "body": "Saying 1: Truthfulness in rendering *judgment* is a hallmark of wisdom (see [6:19](ref:PRO.6.19); [12:17](ref:PRO.12.17); [19:28](ref:PRO.19.28); [24:28-29](ref:PRO.24.28-29); [25:18](ref:PRO.25.18)).",
+          "refs": [
+            "PRO.24.23-25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 24:28-29",
+          "body": "Saying 4: The truth should not be bent, not even for revenge (see [6:19](ref:PRO.6.19); [12:17](ref:PRO.12.17); [14:25](ref:PRO.14.25); [19:28](ref:PRO.19.28); [24:23-24](ref:PRO.24.23-24); [25:18](ref:PRO.25.18)).",
+          "refs": [
+            "PRO.24.28-29"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 24:30-34",
+          "body": "Saying 5: Laziness and love for *sleep* lead to *poverty* (see [10:4-5](ref:PRO.10.4-5), [26](ref:PRO.10.26); [12:11](ref:PRO.12.11); [13:4](ref:PRO.13.4); [15:19](ref:PRO.15.19); [18:9](ref:PRO.18.9); [19:15](ref:PRO.19.15), [24](ref:PRO.19.24); [20:4](ref:PRO.20.4), [13](ref:PRO.20.13)).",
+          "refs": [
+            "PRO.24.30-34"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 24:33-34",
+          "body": "This proverb repeats [6:10-11](ref:PRO.6.10-11).",
+          "refs": [
+            "PRO.24.33-34"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PRO",
+  "chapter": 24
+}

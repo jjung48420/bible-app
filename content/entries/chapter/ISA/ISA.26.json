@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:ISA.26",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ISA.26"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ISA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.46"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.63"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2PE.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Isaiah 26"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Isaiah 26",
+      "summary": "This section of the Little Apocalypse (see study note on 24:1–27:13) is a song of praise and a prayer for redemption.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Isaiah 24:1–27:13",
+          "body": "This section is often referred to as the “Little Apocalypse” because of its similarities to the book of Revelation. In these chapters Isaiah takes readers out of the present into a vision of the future world. The universal imagery of the Little Apocalypse makes it difficult to assign the events described to any precise historical situation. That means that these chapters cannot be used to outline a sequence of events or create a historical blueprint for the future. Instead, the imagery is intended to create an impressionistic drama of an unfolding world that is both like and unlike the present. The combination of aspects of the old era with aspects of the new era (for instance, people of Zion will all be righteous [new], but still long for their redemption [old]) is consistent with the New Testament concept of the future age breaking into and overlapping with the present evil age ([2 Cor 4:4](ref:2CO.4.4); [Gal 1:4](ref:GAL.1.4)). Peter, for example, wrote of believers as living in the last days ([1 Pet 1:12](ref:1PE.1.12); [2 Pet 3:3](ref:2PE.3.3)) even though the last day remains yet future ([2 Pet 3:10](ref:2PE.3.10)).",
+          "refs": [
+            "ISA.24.1-27.13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 26:1-21",
+          "body": "This section of the Little Apocalypse (see study note on 24:1–27:13) is a song of praise and a prayer for redemption.",
+          "refs": [
+            "ISA.26.1-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 26:1-6",
+          "body": "The new community of God’s people is likened to the citizens of a city, securely held together by the Lord. They are righteous, faithful, peaceful, and trusting.",
+          "refs": [
+            "ISA.26.1-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 26:7-21",
+          "body": "The godly pray for the end of oppression and the full establishment of God’s kingdom. Isaiah encouraged the godly to persevere as they wait for their final vindication and the resurrection of the body.",
+          "refs": [
+            "ISA.26.7-21"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ISA",
+  "chapter": 26
+}

@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:HAB.3",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "HAB.3"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:HAB"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.77"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Habakkuk 3"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Habakkuk 3",
+      "summary": "Habakkuk’s prophecy concludes with a psalm-like prayer.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Habakkuk 3:1-19",
+          "body": "Habakkuk’s prophecy concludes with a psalm-like *prayer*.",
+          "refs": [
+            "HAB.3.1-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Habakkuk 3:3-15",
+          "body": "The prophet praises God’s power to save. These two praise stanzas ([3:3-7](ref:HAB.3.3-7) and [3:8-15](ref:HAB.3.8-15)) are a poetic reflection upon Israel’s exodus experience. Although Habakkuk’s focus is upon God’s redemption of his people, his imagery occasionally reflects ideas found in ancient Near Eastern tales concerning the gods (e.g., pestilence and plague, [3:5](ref:HAB.3.5); river and sea, [3:8](ref:HAB.3.8); sun and moon, [3:11](ref:HAB.3.11)). This imagery reminds Habakkuk’s original readers that the Lord alone is the one true God who is sovereign over all these things.",
+          "refs": [
+            "HAB.3.3-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Habakkuk 3:5-6",
+          "body": "God is the divine warrior who intervenes on behalf of his own (see [3:8-15](ref:HAB.3.8-15); see also [Isa 63:1-6](ref:ISA.63.1-6)).",
+          "refs": [
+            "HAB.3.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Habakkuk 3:8-15",
+          "body": "The Lord is a divine warrior for his people, moving in redemptive power on their behalf. The motif of God as divine warrior spans both Old Testament and New Testament: It is seen in Israel’s exodus from Egypt, their movement to Mount Sinai ([Exod 15:1-18](ref:EXO.15.1-18)), their approach to the Promised Land from the south, and their triumphs in the early conquest period (e.g., [Judg 5:4-5](ref:JDG.5.4-5); [Pss 18:8-16](ref:PSA.18.8-16); [77:16-20](ref:PSA.77.16-20); a key New Testament example is [Rev 19:11-21](ref:REV.19.11-21)).",
+          "refs": [
+            "HAB.3.8-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Habakkuk 3:9-11",
+          "body": "Only God controls the forces of the natural world.",
+          "refs": [
+            "HAB.3.9-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Habakkuk 3:17-19",
+          "body": "After recounting God’s mighty acts of redemption ([3:2-15](ref:HAB.3.2-15)), and pausing to consider them ([3:16](ref:HAB.3.16)), Habakkuk now reaffirms his trust in God as he closes his prayer.\n*Even though... yet I will rejoice:* Even if God never pours out material blessing on his people again, he is still worthy of all the trust and praise they can give. Come what may, the prophet could *rejoice*, knowing that the Lord is not only Israel’s Redeemer, but also the source of his own *salvation*.",
+          "refs": [
+            "HAB.3.17-19"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "HAB",
+  "chapter": 3
+}

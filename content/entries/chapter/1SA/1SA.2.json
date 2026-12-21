@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:1SA.2",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1SA.2"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1SA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.72"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Samuel 2"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Samuel 2",
+      "summary": "Hannah’s Prayer of Praise celebrates Samuel’s dedication to the Lord’s service by rejoicing in God’s uniqueness (2:1-2), his ability to reverse fortunes (2:3-9), and his ability to strengthen his chosen king (2:10).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 2:1-10",
+          "body": "Hannah’s Prayer of Praise celebrates Samuel’s dedication to the Lord’s service by rejoicing in God’s uniqueness ([2:1-2](ref:1SA.2.1-2)), his ability to reverse fortunes ([2:3-9](ref:1SA.2.3-9)), and his ability to strengthen his chosen king ([2:10](ref:1SA.2.10)). Like Mary’s Song of Praise ([Luke 1:46-55](ref:LUK.1.46-55)), Hannah’s prayer emphasizes God bringing down the rich and powerful and exalting the poor and the downtrodden ([1 Sam 2:7-8](ref:1SA.2.7-8); [Luke 1:52-53](ref:LUK.1.52-53)). David’s prayer in [2 Sam 22](ref:2SA.22.1-51) is another beautiful proclamation of God’s saving power as it relates to his chosen king ([1 Sam 2:10](ref:1SA.2.10)). The rich, unrighteous rulers of the land (Eli, Saul, Herod) will be brought down, while the leaders who fulfill God’s purposes (Samuel, David, Jesus) will be exalted.",
+          "refs": [
+            "1SA.2.1-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 2:4-8",
+          "body": "Hannah celebrated God’s sovereign ability to radically reverse human circumstances.",
+          "refs": [
+            "1SA.2.4-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 2:7-8",
+          "body": "Cp. [Ps 113:7-9](ref:PSA.113.7-9).",
+          "refs": [
+            "1SA.2.7-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 2:13-17",
+          "body": "The priests were supposed to receive their portion of the meat only after it had been boiled (see [Num 6:19](ref:NUM.6.19)). Eli’s sons disregarded God’s instructions ([1 Sam 2:13-14](ref:1SA.2.13-14), [17](ref:1SA.2.17)).",
+          "refs": [
+            "1SA.2.13-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 2:22-25",
+          "body": "Eli’s weak attempts to change his sons’ behavior (cp. [2:29](ref:1SA.2.29)) indicate that he had raised them without discipline ([3:13](ref:1SA.3.13)).",
+          "refs": [
+            "1SA.2.22-25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 2:32-33",
+          "body": "*live out their days:* In the Old Testament, a short life often expresses God’s disfavor, while long life represents God’s blessing (cp. [Gen 15:15](ref:GEN.15.15); [1 Kgs 3:14](ref:1KI.3.14); [Ps 91:16](ref:PSA.91.16)).",
+          "refs": [
+            "1SA.2.32-33"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1SA",
+  "chapter": 2
+}

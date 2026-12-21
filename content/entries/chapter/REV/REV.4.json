@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:REV.4",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "REV.4"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:REV"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.20"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Revelation 4"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Revelation 4",
+      "summary": "This section introduces the visions and judgments to come. John presents God in his heavenly court—the scene of the drama of Revelation (4:1-11)—and the Lamb, who has a central role (5:1-14). John contrasts the majesty of God with the so-called majesty of Caesar.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Revelation 4:1–5:14",
+          "body": "This section introduces the visions and judgments to come. John presents God in his heavenly court—the scene of the drama of Revelation ([4:1-11](ref:REV.4.1-11))—and the Lamb, who has a central role ([5:1-14](ref:REV.5.1-14)). John contrasts the majesty of God with the so-called majesty of Caesar. God’s power and splendor is unequaled by the ceremonial court of any earthly ruler.",
+          "refs": [
+            "REV.4.1-5.14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 4:1-11",
+          "body": "The description of God’s throne room stretches the imagination. It builds on the visions of [Isa 6:1-4](ref:ISA.6.1-4), [Ezek 1:4-28](ref:EZK.1.4-28), and [Dan 7:9-10](ref:DAN.7.9-10), where God is seen enthroned in power and majesty. God’s throne dominates Revelation, and the worship in the rest of the book flows from this scene. God’s magnificence, grace, and glory are fundamental to the church’s worship.",
+          "refs": [
+            "REV.4.1-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 4:9-11",
+          "body": "The antiphonal chorus of twenty-four elders provides divine perspective on creation.\n*The one sitting on the throne* is typical Jewish indirection to avoid speaking God’s name.",
+          "refs": [
+            "REV.4.9-11"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "REV",
+  "chapter": 4
+}

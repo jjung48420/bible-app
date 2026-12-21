@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:EXO.31",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EXO.31"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EXO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.41"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.16"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Exodus 31"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Exodus 31",
+      "summary": "God gave instructions for the Tabernacle complex and for those who would serve in it. He also chose and empowered those who would do the work.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Exodus 31:1-11",
+          "body": "God gave instructions for the Tabernacle complex and for those who would serve in it. He also chose and empowered those who would do the work.",
+          "refs": [
+            "EXO.31.1-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 31:12-18",
+          "body": "The Sabbath was understood to be the unique *sign of the covenant* ([31:13](ref:EXO.31.13), [16](ref:EXO.31.16), [17](ref:EXO.31.17); see also [20:8-11](ref:EXO.20.8-11); [Isa 58:13-14](ref:ISA.58.13-14); [Jer 17:21-27](ref:JER.17.21-27); [Neh 13:15-22](ref:NEH.13.15-22)). The Sabbath is also said to figure significantly in the achievement of God’s underlying purpose of making his people *holy*, that is, set apart for his exclusive use and sharing his character ([Exod 31:13](ref:EXO.31.13), [14](ref:EXO.31.14), [15](ref:EXO.31.15)). Resting from their own work ([31:15](ref:EXO.31.15), [17](ref:EXO.31.17)) was also a practical way of demonstrating genuine dependence on God to meet their needs (see [20:8-11](ref:EXO.20.8-11) and study notes).",
+          "refs": [
+            "EXO.31.12-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 31:14-15",
+          "body": "It is absolutely important to learn that we can find life in God only by coming to him in his way. This is underlined by the death sentence for disobedience (see also [Num 15:32-36](ref:NUM.15.32-36)). This is not to say that followers of God must always punish those who commit these offenses in this way; but here at the outset, it was vital to make this truth clear (see [Acts 5:1-11](ref:ACT.5.1-11)). If the spiritual truth of this lesson has not been learned, mere ritual obedience will be of no value (see [Col 2:16-19](ref:COL.2.16-19)).",
+          "refs": [
+            "EXO.31.14-15"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EXO",
+  "chapter": 31
+}

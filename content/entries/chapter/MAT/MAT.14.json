@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:MAT.14",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MAT.14"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:MAT"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.16"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Matthew 14"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Matthew 14",
+      "summary": "2). Years after John’s execution, the Jews viewed Herod’s military defeat at the hands of Aretas (AD 36) as a just recompense for putting an innocent man to death.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Matthew 14:3-12",
+          "body": "The popular appeal of John’s message posed a political threat (see Josephus, Antiquities 18.5.2). Years after John’s execution, the Jews viewed Herod’s military defeat at the hands of Aretas (AD 36) as a just recompense for putting an innocent man to death.",
+          "refs": [
+            "MAT.14.3-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 14:13-21",
+          "body": "Jesus’ actions consistently fulfilled Old Testament promises regarding the Kingdom and the Messiah ([11:5-6](ref:MAT.11.5-6); [12:28](ref:MAT.12.28)). Here Jesus evoked the memory of God’s provision of manna for the Israelites ([Exod 16](ref:EXO.16.1-36); see [John 6:32](ref:JHN.6.32)), demonstrating that he is the promised end-time prophet (see [Deut 18:15-16](ref:DEU.18.15-16)).",
+          "refs": [
+            "MAT.14.13-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 14:22-33",
+          "body": "Jesus’ power over nature presented the disciples with the opportunity to trust in him as the *Son of God* ([14:33](ref:MAT.14.33); see also [8:23-27](ref:MAT.8.23-27); [Ps 8:6](ref:PSA.8.6); [Heb 2:8-9](ref:HEB.2.8-9)).",
+          "refs": [
+            "MAT.14.22-33"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 14:34-36",
+          "body": "On the purpose of Jesus’ miracles, see study notes on Matt 11:5; 12:28.",
+          "refs": [
+            "MAT.14.34-36"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "MAT",
+  "chapter": 14
+}

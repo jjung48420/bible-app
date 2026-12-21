@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:ISA.41",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ISA.41"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ISA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.31"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.15"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Isaiah 41"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Isaiah 41",
+      "summary": "The Lord here invited the nations to a trial where he would prove that he alone is God. They were defenseless as he declared that a king from the east (41:2) would crush Babylon, opening the way for Israel to return.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Isaiah 41:1-7",
+          "body": "The Lord here invited the nations to a trial where he would prove that he alone is God. They were defenseless as he declared that a *king from the east* ([41:2](ref:ISA.41.2)) would crush Babylon, opening the way for Israel to return.",
+          "refs": [
+            "ISA.41.1-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 41:5-7",
+          "body": "This taunt against idolatry was a response to God’s raising up of Cyrus; the nations hope to find protection in their idols.",
+          "refs": [
+            "ISA.41.5-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 41:8-16",
+          "body": "These two prophecies of salvation for God’s servant Israel ([41:8-13](ref:ISA.41.8-13), [14-16](ref:ISA.41.14-16)) prepare for the first of the suffering servant songs (see study note on 42:1-4).",
+          "refs": [
+            "ISA.41.8-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 41:21-29",
+          "body": "This trial scene develops the Lord’s case against idolatry. Idols are nothing but a human creation, whereas God is the Creator of all things. Idols cannot speak, act, accomplish anything, or save their worshipers.",
+          "refs": [
+            "ISA.41.21-29"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ISA",
+  "chapter": 41
+}

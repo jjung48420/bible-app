@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "id": "concept:coming-of-god-s-kingdom",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MRK.1.14-15",
+    "JER.31.31-34",
+    "JOL.2.28-32",
+    "MAT.4.23",
+    "MAT.5.3",
+    "MAT.6.10",
+    "MAT.25.31-46",
+    "MRK.4.11",
+    "MRK.4.26-32",
+    "MRK.8.31-38",
+    "MRK.9.1",
+    "MRK.9.47",
+    "MRK.10.23-25",
+    "MRK.10.29-31",
+    "MRK.13.24-27",
+    "MRK.13.32-37",
+    "MRK.14.25",
+    "MRK.14.62",
+    "LUK.2.25-38",
+    "LUK.4.18-19",
+    "LUK.4.42-43",
+    "LUK.6.20",
+    "LUK.10.18-20",
+    "LUK.11.20",
+    "ACT.1.6-8",
+    "ACT.2.16-21",
+    "1CO.15.22-28",
+    "TIT.2.11-14"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:MRK.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.31"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOL.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.4"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Coming of God’s Kingdom"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Coming of God’s Kingdom",
+      "summary": "A central component of Jesus’ message was that God’s Kingdom had arrived.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "A central component of Jesus’ message was that God’s Kingdom had arrived. The arrival of God’s Kingdom was eagerly awaited by the people of Israel, for it would fulfill the many promises of God that had not yet been realized:\n\n– The Spirit would not only come again, as he had in the past, but he would come upon each individual believer in fulfillment of [Joel 2:28-32](ref:JOL.2.28-32) (cp. [Acts 2:16-21](ref:ACT.2.16-21)).\n\n– Satan would be defeated ([Mark 3:27](ref:MRK.3.27); [Luke 10:17-18](ref:LUK.10.17-18)), as was already being demonstrated by Jesus’ exorcisms ([Mark 1:21-28](ref:MRK.1.21-28); [5:1-20](ref:MRK.5.1-20); [Luke 11:20](ref:LUK.11.20)).\n\n– The new covenant promised in [Jer 31:31-34](ref:JER.31.31-34) would be established ([Mark 14:24](ref:MRK.14.24)).\n\n– The resurrection from the dead would produce its firstfruits ([Mark 8:31](ref:MRK.8.31); [9:9](ref:MRK.9.9), [31](ref:MRK.9.31); [10:33-34](ref:MRK.10.33-34); [16:6](ref:MRK.16.6); [1 Cor 15:20](ref:1CO.15.20), [23](ref:1CO.15.23)).\n\n– God’s Anointed, the promised Son of David ([Matt 2:1-12](ref:MAT.2.1-12); [Luke 2:25-38](ref:LUK.2.25-38)) would arrive.\n\nThese dimensions of God’s Kingdom have already been fulfilled in the birth, ministry, death, resurrection, and ascension of Jesus. People are to repent and believe the gospel because God’s Kingdom has arrived in the person of Jesus ([Matt 4:23](ref:MAT.4.23); [6:10](ref:MAT.6.10); [Mark 1:14-15](ref:MRK.1.14-15); [4:26-32](ref:MRK.4.26-32); [Luke 4:42-43](ref:LUK.4.42-43)).\n\nWith the coming of the Kingdom through Jesus, things radically changed in Israel. The Spirit was once again active in the land, working through the prophet John the Baptist and in the ministry of Jesus. For those with eyes to see, the promised Messiah, or Christ, had appeared. Because God’s Kingdom was with them in the person of Jesus, the disciples could not fast like the Pharisees and the disciples of John the Baptist ([Mark 2:18-20](ref:MRK.2.18-20)). Fasting became inappropriate, for the Old Testament promises were being fulfilled. It was time to celebrate and feast ([Mark 2:19-20](ref:MRK.2.19-20)), because God’s reign had begun. People were already entering into the Kingdom ([Mark 10:23-31](ref:MRK.10.23-31)) and experiencing its manifestations ([Mark 9:1](ref:MRK.9.1)).\n\nThere is a future, not-yet-realized dimension of God’s Kingdom that awaits Christ’s return ([Mark 14:25](ref:MRK.14.25)). The ultimate judgment of evil, the final establishment of justice, and the eradication of disease, poverty, and even death will find their fulfillment when Jesus, the Son of Man, returns in glory, gathers his elect ([Mark 13:24-27](ref:MRK.13.24-27); [Titus 2:11-14](ref:TIT.2.11-14)), judges the world ([Mark 8:38](ref:MRK.8.38); [14:62](ref:MRK.14.62); [Matt 25:31-46](ref:MAT.25.31-46); [2 Tim 4:1](ref:2TI.4.1); [Rev 14:14-20](ref:REV.14.14-20)), and resurrects the dead ([1 Cor 15:12-57](ref:1CO.15.12-57); [1 Thes 4:13–5:11](ref:1TH.4.13-5.11)). Although the time of Christ’s return is unknown ([Mark 13:32](ref:MRK.13.32)), his followers are to be alert and watch for his coming ([13:33-37](ref:MRK.13.33-37)) in anticipation of their blessed hope ([Titus 2:13](ref:TIT.2.13)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "JER.31.31-34"
+        },
+        {
+          "ref": "JOL.2.28-32"
+        },
+        {
+          "ref": "MAT.4.23"
+        },
+        {
+          "ref": "MAT.5.3"
+        },
+        {
+          "ref": "MAT.6.10"
+        },
+        {
+          "ref": "MAT.25.31-46"
+        },
+        {
+          "ref": "MRK.1.14-15"
+        },
+        {
+          "ref": "MRK.4.11"
+        },
+        {
+          "ref": "MRK.4.26-32"
+        },
+        {
+          "ref": "MRK.8.31-38"
+        },
+        {
+          "ref": "MRK.9.1"
+        },
+        {
+          "ref": "MRK.9.47"
+        }
+      ]
+    }
+  },
+  "order": 1199,
+  "book": "MRK"
+}

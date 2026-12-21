@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "id": "person:women-named-mary",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MAT.27.55-61",
+    "MAT.28.1",
+    "MRK.15.40-47",
+    "MRK.16.1-11",
+    "LUK.8.2-3",
+    "LUK.10.38-42",
+    "LUK.24.1-10",
+    "JHN.11.1-6",
+    "JHN.11.17-24",
+    "JHN.12.3-8",
+    "JHN.19.25",
+    "JHN.20.1-2",
+    "JHN.20.11-18",
+    "ACT.12.12"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:MAT.27"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.11"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Women Named Mary"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Women Named Mary",
+      "summary": "Four other Marys, apart from the mother of Jesus, are mentioned in the Gospels:",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "Four other Marys, apart from the mother of Jesus, are mentioned in the Gospels:\n\n(1) Mary Magdalene (probably from Magdala in Galilee) was freed from demon possession by Jesus ([Mark 16:9](ref:MRK.16.9)) and became a faithful follower and financial supporter of Jesus and his disciples ([Luke 8:1-3](ref:LUK.8.1-3); see also [Matt 27:55-56](ref:MAT.27.55-56); [Mark 15:40-41](ref:MRK.15.40-41)). She was present when Jesus was crucified and buried ([Matt 27:55-61](ref:MAT.27.55-61); [Mark 15:40-47](ref:MRK.15.40-47); [John 19:25](ref:JHN.19.25); cp. [Luke 23:49](ref:LUK.23.49), [55-56](ref:LUK.23.55-56)), and she went to the tomb early on Sunday morning with burial spices. She was among the first to be told of his resurrection ([Matt 28:1-8](ref:MAT.28.1-8); [Mark 16:1-8](ref:MRK.16.1-8); [Luke 24:1-11](ref:LUK.24.1-11), [22-24](ref:LUK.24.22-24)), and she was the first to see the resurrected Jesus ([Matt 28:9-10](ref:MAT.28.9-10); [Mark 16:9-11](ref:MRK.16.9-11); [John 20:1-2](ref:JHN.20.1-2), [11-18](ref:JHN.20.11-18)).\n\n(2) Mary the mother of James the younger (not the same person as James the apostle) and Joseph was also among the women who were present when Jesus was crucified and buried ([Matt 27:55-61](ref:MAT.27.55-61); [Mark 15:40-47](ref:MRK.15.40-47); cp. [Luke 23:49](ref:LUK.23.49), [55](ref:LUK.23.55)). Like Mary Magdalene, she was among the first who heard the news of his resurrection ([Matt 28:1-8](ref:MAT.28.1-8); [Mark 16:1-8](ref:MRK.16.1-8); [Luke 24:1-11](ref:LUK.24.1-11)), and she was one of the first to see the risen Jesus ([Matt 28:9-10](ref:MAT.28.9-10)).\n\n(3) Mary of Bethany was the sister of Martha and Lazarus; their family was much loved by Jesus ([John 11:5](ref:JHN.11.5)). Jesus commended Mary for her eagerness to learn from him ([Luke 10:38-42](ref:LUK.10.38-42)). Soon after Jesus had raised her brother from the dead ([John 11:32-45](ref:JHN.11.32-45)), Mary anointed Jesus’ feet with very expensive perfume, an act defended by Jesus when others criticized it as extravagant ([John 12:1-11](ref:JHN.12.1-11); cp. [Matt 26:6-13](ref:MAT.26.6-13); [Mark 14:3-9](ref:MRK.14.3-9)).\n\n(4) Mary the wife of Clopas was also among the women watching when Jesus was crucified ([John 19:25](ref:JHN.19.25)). Her husband, Clopas, is not mentioned elsewhere in the New Testament.",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "MAT.27.55-61"
+        },
+        {
+          "ref": "MAT.28.1"
+        },
+        {
+          "ref": "MRK.15.40-47"
+        },
+        {
+          "ref": "MRK.16.1-11"
+        },
+        {
+          "ref": "LUK.8.2-3"
+        },
+        {
+          "ref": "LUK.10.38-42"
+        },
+        {
+          "ref": "LUK.24.1-10"
+        },
+        {
+          "ref": "JHN.11.1-6"
+        },
+        {
+          "ref": "JHN.11.17-24"
+        },
+        {
+          "ref": "JHN.12.3-8"
+        },
+        {
+          "ref": "JHN.19.25"
+        },
+        {
+          "ref": "JHN.20.1-2"
+        }
+      ]
+    }
+  },
+  "order": 90,
+  "book": "MAT"
+}

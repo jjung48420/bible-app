@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.118",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.118"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HEB.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.28"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 118"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 118",
+      "summary": "With an exultant testimony, the psalmist gives thanks for the Lord’s goodness and encourages others to trust in his faithful love (118:1-4, 29). This poem is the last of the Egyptian Hallel (Pss 113–118).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Psalms 113:1–118:29",
+          "body": "These psalms form what is known as the “Egyptian Hallel” (hallel means “praise”) because Jews use the collection in the celebration of Passover, which was instituted at the beginning of the exodus from Egypt. [Psalms 113–114](ref:PSA.113.1-114.8) are recited before the Passover meal and [Pss 115–118](ref:PSA.115.1-118.29) afterward.",
+          "refs": [
+            "PSA.113.1-118.29"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 118:1-29",
+          "body": "With an exultant testimony, the psalmist gives thanks for the Lord’s goodness and encourages others to trust in his faithful love ([118:1-4](ref:PSA.118.1-4), [29](ref:PSA.118.29)). This poem is the last of the Egyptian Hallel ([Pss 113–118](ref:PSA.113.1-118.29)).",
+          "refs": [
+            "PSA.118.1-29"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 118:2-4",
+          "body": "*Israel... Aaron’s descendants... all who fear the* Lord*:* These three groups represent the whole of the covenant community (cp. [115:9-11](ref:PSA.115.9-11); [135:19-20](ref:PSA.135.19-20)).",
+          "refs": [
+            "PSA.118.2-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 118:5-9",
+          "body": "The Lord alone is the psalmist’s helper.",
+          "refs": [
+            "PSA.118.5-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 118:6-7",
+          "body": "*The* Lord* is for me:* Cp. [Rom 8:31](ref:ROM.8.31); [Heb 13:6](ref:HEB.13.6).\nGod’s presence cancels out the need to fear *mere people* ([Ps 56:11](ref:PSA.56.11)). The psalmist joyfully expects God’s rescue ([59:10](ref:PSA.59.10); [112:8](ref:PSA.112.8)).",
+          "refs": [
+            "PSA.118.6-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 118:8-9",
+          "body": "Trusting in the Lord is better than placing confidence in even the most powerful human leaders ([118:6](ref:PSA.118.6); [146:3](ref:PSA.146.3)).",
+          "refs": [
+            "PSA.118.8-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 118:10-12",
+          "body": "Strength comes in the name of the Lord, declared by the threefold mention of the attackers, the Lord’s name, and victory.\nEven when hostile people *blazed... like a crackling fire*, the Lord caused them to subside like burning thorns (see [Isa 9:18](ref:ISA.9.18); [10:17](ref:ISA.10.17)).",
+          "refs": [
+            "PSA.118.10-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 118:14-18",
+          "body": "The psalmist celebrates the victory of the Lord’s *strong right arm*, which kept him from death.",
+          "refs": [
+            "PSA.118.14-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 118:17-21",
+          "body": "God has restored the psalmist from death to life, so he praises the Lord publicly (cp. [116:6](ref:PSA.116.6), [12-19](ref:PSA.116.12-19)).",
+          "refs": [
+            "PSA.118.17-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 118:22-24",
+          "body": "The psalmist sees his own salvation as the beginning of a new day in which the Lord will do great things.",
+          "refs": [
+            "PSA.118.22-24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 118:25-29",
+          "body": "The psalmist concludes with prayer and thanksgiving, anticipating an even greater revelation of God’s victory and rescue.",
+          "refs": [
+            "PSA.118.25-29"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 118
+}

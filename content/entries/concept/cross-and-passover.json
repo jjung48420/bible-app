@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "id": "concept:cross-and-passover",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JHN.19.17-36",
+    "EXO.12.1-13.16",
+    "EXO.29.38-46",
+    "NUM.9.1-14",
+    "DEU.16.1-8",
+    "2KI.23.21-23",
+    "2CH.30.1-27",
+    "EZR.6.19-21",
+    "ISA.53.7",
+    "EZK.45.21-22",
+    "MAT.26.2",
+    "MAT.26.17-19",
+    "MRK.14.17-31",
+    "LUK.22.14-30",
+    "JHN.1.29",
+    "JHN.1.36",
+    "ACT.8.32-35",
+    "ACT.12.3-4",
+    "1CO.5.7-8",
+    "HEB.11.28",
+    "REV.5.5-14"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:JHN.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.29"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.30"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZR.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.53"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Cross and Passover"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Cross and Passover",
+      "summary": "At the beginning of John’s Gospel, John the Baptist introduced Jesus by calling him the “Lamb of God” (John 1:29, 36). This phrase might be a reference to the sacrificial lamb that was killed daily in the Temple (Exod 29:38-46) or to the sacrificial lamb of Isaiah 53:7 (cp.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "At the beginning of John’s Gospel, John the Baptist introduced Jesus by calling him the “Lamb of God” ([John 1:29](ref:JHN.1.29), [36](ref:JHN.1.36)). This phrase might be a reference to the sacrificial lamb that was killed daily in the Temple ([Exod 29:38-46](ref:EXO.29.38-46)) or to the sacrificial lamb of [Isaiah 53:7](ref:ISA.53.7) (cp. [Acts 8:32-35](ref:ACT.8.32-35); [Rev 5:5-14](ref:REV.5.5-14)). Both of these sacrifices spoke of rescue and forgiveness from sin.\n\nHowever, this was not all that John had in mind. John presented Jesus as the Passover lamb whose death marks the central event of the Passover season (see [Exod 12:43-47](ref:EXO.12.43-47); [Luke 22:7](ref:LUK.22.7); [1 Cor 5:7](ref:1CO.5.7)). In the first century, Jews made a pilgrimage to Jerusalem each spring to celebrate the Passover and to reread the story of the Exodus (see [Exod 12–15](ref:EXO.12.1-15.27)). When Israel was being rescued from Egypt, the blood of a lamb was sprinkled on the doorposts of each Jewish home in Egypt, an act which saved those inside from death ([Exod 12](ref:EXO.12.1-51)). Jews who came to Jerusalem to celebrate the Passover needed to supply a perfect young lamb for sacrifice (the animal could not be diseased or have broken bones).\n\nJesus used his final Passover meal to show that his sacrificial death would give new meaning to the festival ([Mark 14:17-25](ref:MRK.14.17-25)). At his crucifixion, Jesus’ legs were not broken, as was often done to fulfill a Passover rule ([John 19:31-33](ref:JHN.19.31-33); see [Exod 12:46](ref:EXO.12.46)). Blood ran freely from his wound ([John 19:34](ref:JHN.19.34)), showing that his life was being exchanged for others. Just as a lamb died to save the lives of Jewish families at the Passover in Egypt, so too, the death of the Son of God on the cross serves to bring salvation to the world.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "EXO.12.1-13.16"
+        },
+        {
+          "ref": "EXO.29.38-46"
+        },
+        {
+          "ref": "NUM.9.1-14"
+        },
+        {
+          "ref": "DEU.16.1-8"
+        },
+        {
+          "ref": "2KI.23.21-23"
+        },
+        {
+          "ref": "2CH.30.1-27"
+        },
+        {
+          "ref": "EZR.6.19-21"
+        },
+        {
+          "ref": "ISA.53.7"
+        },
+        {
+          "ref": "EZK.45.21-22"
+        },
+        {
+          "ref": "MAT.26.2"
+        },
+        {
+          "ref": "MAT.26.17-19"
+        },
+        {
+          "ref": "MRK.14.17-31"
+        }
+      ]
+    }
+  },
+  "order": 1225,
+  "book": "JHN"
+}

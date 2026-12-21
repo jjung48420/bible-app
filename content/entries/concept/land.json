@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "id": "concept:land",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1KI.8.33-51",
+    "GEN.12.1-3",
+    "GEN.13.14-17",
+    "LEV.26.1-46",
+    "DEU.28.1-68",
+    "1KI.8.29-51",
+    "1KI.9.3-9",
+    "2KI.17.18-23",
+    "PSA.24.1",
+    "PSA.89.11",
+    "1PE.1.4",
+    "REV.21.1-7"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:1KI.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.24"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Land"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Land",
+      "summary": "Land is extremely important to a largely agrarian society such as ancient Israel. Israel was given the privilege and responsibility of living in the land of Canaan, as a key provision of God’s covenant with them (1 Kgs 8:33-40; see also Deut 28).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Land is extremely important to a largely agrarian society such as ancient Israel. Israel was given the privilege and responsibility of living in the land of Canaan, as a key provision of God’s covenant with them ([1 Kgs 8:33-40](ref:1KI.8.33-40); see also [Deut 28](ref:DEU.28.1-68)). The land was part of Israel’s relationship with God: God had promised this land to Abraham and his descendants ([Gen 12:1-3](ref:GEN.12.1-3); [13:14-17](ref:GEN.13.14-17)). The nation of Israel lived in the land as its custodians and earthly possessors. The land was Israel’s “special possession” ([Deut 4:21](ref:DEU.4.21)), given by God, who required their fidelity ([Deut 4:40](ref:DEU.4.40)). God expected the people to be proper stewards of the land and to serve him faithfully.\n\nUnfortunately, God’s people turned to their own ways, serving pagan gods and themselves ([2 Kgs 17:7-17](ref:2KI.17.7-17)). So God allowed foreign nations to gradually take away Israel’s ownership of the land (e.g., [2 Kgs 8:20-22](ref:2KI.8.20-22); [13:1-3](ref:2KI.13.1-3); [17:3](ref:2KI.17.3)). Eventually, Assyria launched a full-scale invasion of the northern kingdom, sending the Israelites into exile ([17:5-6](ref:2KI.17.5-6), [22-23](ref:2KI.17.22-23)). Through these events God warned the people of Judah, the southern kingdom, that if they, too, failed to respond, they would forfeit their land ([2 Kgs 21:8](ref:2KI.21.8)). Sadly, they refused to listen ([2 Kgs 21:9](ref:2KI.21.9)), and their unfaithfulness eventually resulted in expulsion from the land at the hands of the Babylonians ([25:1-21](ref:2KI.25.1-7)).\n\nIsrael’s rebellion and failure to properly manage the land that God entrusted to them serves as a warning to us. God has redeemed us in Christ Jesus so that we may live faithful and productive lives ([John 15:16](ref:JHN.15.16); [Eph 2:4-10](ref:EPH.2.4-10)). Our infidelity and lack of productivity may cause us to lose our place of service for Christ ([John 15:1-2](ref:JHN.15.1-2), [6](ref:JHN.15.6)). It is by abiding in him that we “produce much fruit” and grow in our faith ([John 15:5](ref:JHN.15.5)).\n\nGod’s people always have a propensity to sin (see [Rom 3:23](ref:ROM.3.23); [1 Jn 1:8](ref:1JN.1.8), [10](ref:1JN.1.10)). Nevertheless, God always stands ready to forgive and restore those who turn back to him (see [1 Jn 1:9](ref:1JN.1.9)) and to reinstate the blessings of his covenant. The one who mediates the new covenant between God and his people ([Matt 26:27-28](ref:MAT.26.27-28)) is also their advocate in heaven ([1 Jn 2:1](ref:1JN.2.1)). In the end, those who remain faithful to God will inherit the blessings of the new heaven and the new earth ([1 Pet 1:3-5](ref:1PE.1.3-5); [Rev 21:1-7](ref:REV.21.1-7)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.12.1-3"
+        },
+        {
+          "ref": "GEN.13.14-17"
+        },
+        {
+          "ref": "LEV.26.1-46"
+        },
+        {
+          "ref": "DEU.28.1-68"
+        },
+        {
+          "ref": "1KI.8.29-51"
+        },
+        {
+          "ref": "1KI.9.3-9"
+        },
+        {
+          "ref": "2KI.17.18-23"
+        },
+        {
+          "ref": "PSA.24.1"
+        },
+        {
+          "ref": "PSA.89.11"
+        },
+        {
+          "ref": "1PE.1.4"
+        },
+        {
+          "ref": "REV.21.1-7"
+        }
+      ]
+    }
+  },
+  "order": 1072,
+  "book": "1KI"
+}

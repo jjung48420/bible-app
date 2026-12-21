@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "id": "concept:praise-and-rejoicing-in-luke-acts",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "LUK.1.44-55",
+    "ISA.55.12",
+    "LUK.1.44-47",
+    "LUK.1.64",
+    "LUK.1.68",
+    "LUK.2.13-14",
+    "LUK.2.38",
+    "LUK.5.25-26",
+    "LUK.7.16",
+    "LUK.13.13",
+    "LUK.17.15-18",
+    "LUK.18.43",
+    "LUK.19.37-40",
+    "LUK.24.51-53",
+    "ACT.2.47",
+    "ACT.3.8-9",
+    "ACT.4.21",
+    "ACT.11.18",
+    "ACT.13.48",
+    "ACT.21.20"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:LUK.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.55"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.18"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Praise and Rejoicing in Luke–Acts"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Praise and Rejoicing in Luke–Acts",
+      "summary": "Throughout Luke’s Gospel, the recipients of God’s grace praise him for his wonderful deeds (Luke 1:44, 46, 64, 68; 2:13, 38; 5:25-26; 7:16; 13:13; 17:15-18; 18:43; 19:37; 24:53). In Acts, praise accompanies healings (3:8-9; 4:21-22) and the salvation of the Gentiles (Acts 11:18; 13:48; 21:19-20).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Throughout Luke’s Gospel, the recipients of God’s grace praise him for his wonderful deeds ([Luke 1:44](ref:LUK.1.44), [46](ref:LUK.1.46), [64](ref:LUK.1.64), [68](ref:LUK.1.68); [2:13](ref:LUK.2.13), [38](ref:LUK.2.38); [5:25-26](ref:LUK.5.25-26); [7:16](ref:LUK.7.16); [13:13](ref:LUK.13.13); [17:15-18](ref:LUK.17.15-18); [18:43](ref:LUK.18.43); [19:37](ref:LUK.19.37); [24:53](ref:LUK.24.53)). In Acts, praise accompanies healings ([3:8-9](ref:ACT.3.8-9); [4:21-22](ref:ACT.4.21-22)) and the salvation of the Gentiles ([Acts 11:18](ref:ACT.11.18); [13:48](ref:ACT.13.48); [21:19-20](ref:ACT.21.19-20)).\n\nThis motif of praise is closely linked to a key theme in Luke, that the fulfillment of God’s promise in the coming of Jesus the Messiah is a cause for joy and rejoicing. This theme emerges toward the beginning of the Gospel in the songs of Mary ([Luke 1:46-55](ref:LUK.1.46-55)) and Zechariah ([Luke 1:67-79](ref:LUK.1.67-79)). The Old Testament prophets had predicted that nature itself would break forth in songs of praise when God’s salvation arrived (see [Isa 55:12](ref:ISA.55.12)). When Jesus entered Jerusalem at the end of his ministry, his disciples shouted and sang, “praising God for all the wonderful miracles they had seen” ([Luke 19:37](ref:LUK.19.37)). The Pharisees called on Jesus to rebuke his disciples, but he responded, “If they kept quiet, the stones along the road would burst into cheers!” ([19:37-40](ref:LUK.19.37-40)). At the end of the Gospel, the disciples “returned to Jerusalem filled with great joy. And they spent all of their time in the Temple, praising God” ([24:52-53](ref:LUK.24.52-53)). The arrival of God’s marvelous salvation is a cause for rejoicing and praise.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "ISA.55.12"
+        },
+        {
+          "ref": "LUK.1.44-47"
+        },
+        {
+          "ref": "LUK.1.64"
+        },
+        {
+          "ref": "LUK.1.68"
+        },
+        {
+          "ref": "LUK.2.13-14"
+        },
+        {
+          "ref": "LUK.2.38"
+        },
+        {
+          "ref": "LUK.5.25-26"
+        },
+        {
+          "ref": "LUK.7.16"
+        },
+        {
+          "ref": "LUK.13.13"
+        },
+        {
+          "ref": "LUK.17.15-18"
+        },
+        {
+          "ref": "LUK.18.43"
+        },
+        {
+          "ref": "LUK.19.37-40"
+        }
+      ]
+    }
+  },
+  "order": 1206,
+  "book": "LUK"
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "chapter:HAG.1",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "HAG.1"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:HAG"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZR.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.41"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.51"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZR.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NEH.7"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Haggai 1"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Haggai 1",
+      "summary": "The first message calls the people of Jerusalem to focus on restoring proper worship of God.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Haggai 1:1-15",
+          "body": "The first *message* calls the people of Jerusalem to focus on restoring proper worship of God.",
+          "refs": [
+            "HAG.1.1-15"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "HAG",
+  "chapter": 1
+}

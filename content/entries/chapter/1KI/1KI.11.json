@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "id": "chapter:1KI.11",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1KI.11"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1KI"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.89"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.7"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Kings 11"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Kings 11",
+      "summary": "In spite of his God-given wisdom, Solomon blatantly violated the law of Moses with his excessive wealth and many wives (see Exod 34:12-17; Deut 7:3-4; 17:17). Taking wives to form foreign alliances compromised Solomon’s spiritual commitment, as predicted, and turned his heart away from the Lord.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "1 Kings 11:1-3",
+          "body": "In spite of his God-given wisdom, Solomon blatantly violated the law of Moses with his excessive wealth and many wives (see [Exod 34:12-17](ref:EXO.34.12-17); [Deut 7:3-4](ref:DEU.7.3-4); [17:17](ref:DEU.17.17)). Taking wives to form foreign alliances compromised Solomon’s spiritual commitment, as predicted, and turned *his heart away from the* Lord. The spiritual and political consequences for his people were disastrous (see [1 Kgs 11:4-13](ref:1KI.11.4-13); [12:4](ref:1KI.12.4), [16](ref:1KI.12.16); [2 Kgs 17:5-23](ref:2KI.17.5-23); [25:1-23](ref:2KI.25.1-23)).",
+          "refs": [
+            "1KI.11.1-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 11:4-8",
+          "body": "*instead of being completely faithful:* Although *David* had committed grievous sin, he genuinely repented when rebuked by God’s prophet ([2 Sam 11:1–12:23](ref:2SA.11.1-12.23); [Ps 51:1-4](ref:PSA.51.1-4)). However, *Solomon* failed to heed God’s warnings ([1 Kgs 3:14](ref:1KI.3.14); [6:12-13](ref:1KI.6.12-13); [9:4-9](ref:1KI.9.4-9)) or to learn from Israel’s past; instead, he reproduced their sins.",
+          "refs": [
+            "1KI.11.4-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 11:9-10",
+          "body": "*The* Lord*... had appeared to him twice* ([3:5-15](ref:1KI.3.5-15); [9:1-9](ref:1KI.9.1-9)): On both occasions, God reminded *Solomon* of the need to be faithful. When the king failed to heed the Lord’s warning *about worshiping other gods*, he clearly violated the first commandment ([Exod 20:3](ref:EXO.20.3)) and God’s covenants with both Moses and David.",
+          "refs": [
+            "1KI.11.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 11:11-13",
+          "body": "God announced that *the kingdom* would be divided, although Solomon’s descendants would retain part of it (see [11:32-36](ref:1KI.11.32-36)).",
+          "refs": [
+            "1KI.11.11-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 11:14-40",
+          "body": "God delivered Solomon’s punishment through three political adversaries, *Hadad*, *Rezon*, and *Jeroboam* (see [11:40](ref:1KI.11.40)).",
+          "refs": [
+            "1KI.11.14-40"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 11:14-22",
+          "body": "Solomon’s first adversary was *Hadad.* David had fought against the Edomites and defeated them with a great slaughter ([2 Sam 8:13-14](ref:2SA.8.13-14); [1 Chr 18:13-14](ref:1CH.18.13-14)). Hadad was the only member of the *Edomite* royal house to survive and escape. He had gone to *Egypt* with a number of followers, where the Egyptian king received him as a potential ally and *gave him his wife’s sister in marriage.* When *David and... Joab* died, Hadad returned to Edom, awaiting an opportunity to retaliate against Israel.",
+          "refs": [
+            "1KI.11.14-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 11:23-25",
+          "body": "Solomon’s second adversary was *Rezon*, an Aramean who had served under *King Hadadezer* of Aram-zobah. When *David* had defeated Hadadezer ([2 Sam 8:3-7](ref:2SA.8.3-7)), Rezon escaped, gained a group of followers, and went *to Damascus.* He maintained himself there when Solomon campaigned in Hamath-zobah ([2 Chr 8:3-4](ref:2CH.8.3-4)) and eventually *became king* of Damascus. Like Hadad, Rezon remained a bitter enemy of *Israel* and was troublesome to Solomon.",
+          "refs": [
+            "1KI.11.23-25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 11:26-40",
+          "body": "Information about Solomon’s third adversary, *Jeroboam son of Nebat*, provides background for the division of the kingdom of Israel (chs [12–14](ref:1KI.12.1-14.31)).",
+          "refs": [
+            "1KI.11.26-40"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 11:27-28",
+          "body": "*Solomon* noted the work ethic of *Jeroboam* during the repair of the city’s structures and *put him in charge*. Jeroboam’s status among the laborers may have made him aware of brewing discontent in northern sections of Solomon’s kingdom. Jeroboam showed leadership on this occasion, as well as during the empire’s division and reorganization of the northern tribes ([12:12-19](ref:1KI.12.12-19), [25-33](ref:1KI.12.25-33)). Unfortunately, he did not always use his abilities wisely and later proved unfaithful to the Lord ([12:25–13:10](ref:1KI.12.25-13.10); [14:14-16](ref:1KI.14.14-16); [2 Kgs 17:21-23](ref:2KI.17.21-23)).",
+          "refs": [
+            "1KI.11.27-28"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 11:29-39",
+          "body": "The meeting between *Jeroboam* and *the prophet Ahijah* set in motion God’s judgment on the dynasty of Solomon. *Ahijah* reappears in the account of Jeroboam’s sick son ([14:1-18](ref:1KI.14.1-18)). He authored an unpreserved work containing information about Solomon’s deeds ([2 Chr 9:29](ref:2CH.9.29)).",
+          "refs": [
+            "1KI.11.29-39"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 11:29-32",
+          "body": "Ahijah’s symbolic tearing of his cloak into *twelve pieces* and giving *ten of these pieces* to *Jeroboam* symbolized God’s plans for Jeroboam and Israel following Solomon’s death (see “Prophetic Sign Acts” Theme Note). *Ten of the tribes* would defect; *one tribe* (Judah) would remain with Solomon’s heir. The twelfth tribe was probably Benjamin (see [1 Kgs 12:21](ref:1KI.12.21)). Benjamin consistently acted in tandem with Judah (see [2 Chr 11:3](ref:2CH.11.3), [23](ref:2CH.11.23); [14:8](ref:2CH.14.8); [15:2-9](ref:2CH.15.2-9); [17:17](ref:2CH.17.17)). Simeon, the other southern tribe, seems to have allied with the north ([2 Chr 15:9](ref:2CH.15.9); [34:6](ref:2CH.34.6)).",
+          "refs": [
+            "1KI.11.29-32"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 11:34-39",
+          "body": "Ahijah further described the coming division of the kingdom and delivered God’s offer of blessing and perpetuity to Jeroboam, who was required to obey the Lord in order to receive the offer.",
+          "refs": [
+            "1KI.11.34-39"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 11:41-43",
+          "body": "The brief closing summary of *Solomon’s reign* and death is similar to that of his father David ([2:10-12](ref:1KI.2.10-12)). These summaries provide a typical formula for the accounts of succeeding kings.\n*The Book of the Acts of Solomon* was likely kept in a prophetic center or in palace and Temple archives. It served as a source of information for the author of Kings but is now lost (cp. [14:19](ref:1KI.14.19), [29](ref:1KI.14.29)).\n*Solomon* reigned from 971 to 931 BC.",
+          "refs": [
+            "1KI.11.41-43"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1KI",
+  "chapter": 11
+}

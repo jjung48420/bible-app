@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.113",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.113"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.57"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PHP.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.16"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 113"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 113",
+      "summary": "These psalms form what is known as the “Egyptian Hallel” (hallel means “praise”) because Jews use the collection in the celebration of Passover, which was instituted at the beginning of the exodus from Egypt.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Psalms 111:1–117:2",
+          "body": "The refrain *Praise the* Lord*!* (Hebrew *haleluyah*) characterizes this group of psalms.",
+          "refs": [
+            "PSA.111.1-117.2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 113:1–118:29",
+          "body": "These psalms form what is known as the “Egyptian Hallel” (hallel means “praise”) because Jews use the collection in the celebration of Passover, which was instituted at the beginning of the exodus from Egypt. [Psalms 113–114](ref:PSA.113.1-114.8) are recited before the Passover meal and [Pss 115–118](ref:PSA.115.1-118.29) afterward.",
+          "refs": [
+            "PSA.113.1-118.29"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 113:1-9",
+          "body": "This hymn of praise exalts the greatness of the Lord’s name and glory. God is greatly exalted and glorious in heaven ([113:4](ref:PSA.113.4)); he also stoops down to take care of the lowly and needy on earth ([113:5-9](ref:PSA.113.5-9)).",
+          "refs": [
+            "PSA.113.1-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 113:1-3",
+          "body": "*The name of the* Lord (Hebrew Yahweh; see [Exod 3:15](ref:EXO.3.15)) reveals his being, character, and reputation. He is exalted in time (*now and forever*) and in space (*from east to west*).",
+          "refs": [
+            "PSA.113.1-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 113:5-9",
+          "body": "The incomparable Lord intimately involves himself in caring for people on earth.",
+          "refs": [
+            "PSA.113.5-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 113:7-8",
+          "body": "These phrases are a quotation from Hannah’s prayer of praise ([1 Sam 2:8-9a](ref:1SA.2.8-9)).",
+          "refs": [
+            "PSA.113.7-8"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 113
+}

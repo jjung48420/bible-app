@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:NUM.10",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "NUM.10"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:NUM"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HOS.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOL.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Numbers 10"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Numbers 10",
+      "summary": "Israel needed signals that were loud and clear so that the tribes could receive instructions. Two silver trumpets provided a simple, effective means to signal all the tribes to move. , Josh 6:4-6); they were fashioned by Israelite craftsmen from hammered silver brought out of Egypt.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Numbers 10:1-10",
+          "body": "Israel needed signals that were loud and clear so that the tribes could receive instructions. Two silver trumpets provided a simple, effective means to signal all the tribes to move.\nThese trumpets were not the ram’s horns (Hebrew *shopar*) mentioned frequently in the Old Testament (e.g., [Josh 6:4-6](ref:JOS.6.4-6)); they were fashioned by Israelite craftsmen from *hammered silver* brought out of Egypt.",
+          "refs": [
+            "NUM.10.1-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 10:2-4",
+          "body": "The *two trumpets* were used to get people’s attention for important pronouncements (cp. [Rev 8–11](ref:REV.8.1-11.19)).",
+          "refs": [
+            "NUM.10.2-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 10:5-8",
+          "body": "When it was time to *break camp*, the sound of the trumpets supplemented the movement of the pillar of cloud (cp. [9:15-22](ref:NUM.9.15-22)) by signaling when to camp and when to move on (see ch [2](ref:NUM.2.1-34)).",
+          "refs": [
+            "NUM.10.5-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 10:9-10",
+          "body": "*The trumpets* marked holy events that might not readily be recognized as such. Trumpets that sounded a call to arms ([Hos 5:8](ref:HOS.5.8); [Joel 2:1](ref:JOL.2.1)) would *remind... the* Lord to rescue the Hebrews from their enemies.",
+          "refs": [
+            "NUM.10.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 10:11-36",
+          "body": "Leaving Sinai was a pivotal moment in Israel’s history. Now the Israelites had the law and would be tested as to how they would keep it. The departure from Sinai was the beginning of the march toward Canaan, though it turned into a long journey (cp. [Deut 1:6-8](ref:DEU.1.6-8), [19](ref:DEU.1.19)). This passage summarizes the daily procedures on the journey.",
+          "refs": [
+            "NUM.10.11-36"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 10:13-28",
+          "body": "The order of march is different here than in [2:3-34](ref:NUM.2.3-34), which specifies that all three clans of Levites were to carry the Tabernacle and its furnishings in the middle of the troop, between the groups headed by Judah and Reuben and the groups headed by Ephraim and Dan. Here, the Gershonites and Merarites carried the components of the Tabernacle structure between Judah and Reuben, and the Kohathites carried the most sacred furniture between Reuben and Ephraim. This useful arrangement allowed time for the Gershonites and Merarites to set up the Tabernacle before the Kohathites arrived with the sacred objects. It also provided security for their special cargo, and it spread the Levites out among the tribes, perhaps enhancing the leavening effect of their influence (cp. [Matt 13:33](ref:MAT.13.33); [16:6](ref:MAT.16.6), [11-12](ref:MAT.16.11-12); [1 Cor 5:6-7](ref:1CO.5.6-7)).",
+          "refs": [
+            "NUM.10.13-28"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 10:29-32",
+          "body": "After the trek toward Paran had begun, Moses took the practical step of asking *his brother-in-law, Hobab* (cp. [Judg 4:11](ref:JDG.4.11)), to join the Israelites as their *guide* (literally to serve as Israel’s eyes) and so to share in their promised blessings. As a Midianite shepherd, Hobab knew the routes and possible sources of food and water in this region of the Sinai Peninsula.\n*Reuel the Midianite:* See “Jethro (Reuel)” Profile.\n*my own land and family:* Midian was probably in northwestern Arabia. [Judges 1:16](ref:JDG.1.16) suggests that Hobab accepted the appeal.",
+          "refs": [
+            "NUM.10.29-32"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "NUM",
+  "chapter": 10
+}

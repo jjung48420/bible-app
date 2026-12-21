@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "id": "chapter:GEN.45",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GEN.45"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:GEN"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.8"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Genesis 45"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Genesis 45",
+      "summary": "In one of the most dramatic scenes of the book, Joseph revealed his identity to his brothers, bringing the process of reconciling with them to a climax (see also 50:14-21).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Genesis 45:1-15",
+          "body": "In one of the most dramatic scenes of the book, *Joseph* revealed his identity to his brothers, bringing the process of reconciling with them to a climax (see also [50:14-21](ref:GEN.50.14-21)).",
+          "refs": [
+            "GEN.45.1-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 45:5-8",
+          "body": "*God... sent me* is the central message of the account of Jacob’s family ([37:2](ref:GEN.37.2)). As the Lord had told Abraham, he was leading the Israelites into Egypt ([15:13](ref:GEN.15.13)). God had sent Joseph to Egypt to prepare for his family’s rescue during the famine. In what has become a classic statement of God’s sovereignty, Joseph explained that God had been working through all of the circumstances and human acts to bring about his plan. The certainty of God’s will is the basis for forgiveness and reconciliation with those who do wrong, cause hurt, or bring harm. If people do not believe that God is sovereign, then they will blame others and retaliate. Those who are spiritual will trust that God is at work even through human wickedness (see also [Rom 8:28-30](ref:ROM.8.28-30)).",
+          "refs": [
+            "GEN.45.5-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 45:9-13",
+          "body": "Joseph instructed his brothers to inform Jacob. The whole family was to move to *Egypt* and live in *Goshen*, a fertile region in the Nile delta (see [47:1-12](ref:GEN.47.1-12)). If they did not come to Egypt, they would not survive the *five years of famine ahead.*",
+          "refs": [
+            "GEN.45.9-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 45:14-15",
+          "body": "Joseph was reunited with his brothers—first with *Benjamin* and then with the rest. Their previous hatred and jealousy of Joseph ([37:4-11](ref:GEN.37.4-11)) had come to an end. The brothers experienced forgiveness from God and from Joseph. Far from commanding *his brothers* to bow down to him (see [42:6-7](ref:GEN.42.6-7)), Joseph welcomed them. Joseph held no grudge because he accepted what had happened as God’s work and saw the good that had resulted (see [50:14-21](ref:GEN.50.14-21)). This is how wisdom rules: The wise leader will forgive and restore (see study note on 37:2–50:26).",
+          "refs": [
+            "GEN.45.14-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 45:16–47:12",
+          "body": "This section is transitional, as the family moved from Canaan to Goshen, where they would live for the next four centuries.",
+          "refs": [
+            "GEN.45.16-47.12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 45:16-25",
+          "body": "Joseph sent his brothers with instructions to bring Jacob and the entire family to Egypt. Out of gratitude for Joseph’s having saved all of Egypt ([45:18](ref:GEN.45.18); see [47:20](ref:GEN.47.20)), Pharaoh promised the *best of all the land of Egypt,* and Joseph gave them *the finest products of Egypt*.",
+          "refs": [
+            "GEN.45.16-25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 45:26-28",
+          "body": "As might be expected, *Jacob was stunned* when he heard that his son *Joseph* was *still alive* and ruling *all the land of Egypt.* As he heard the details of their story and saw all that *Joseph had sent* him, he was convinced that it was *true*. He immediately prepared to move to Egypt and reunite with his son Joseph, whom he had not seen for twenty-two years.",
+          "refs": [
+            "GEN.45.26-28"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "GEN",
+  "chapter": 45
+}

@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "id": "concept:returning-to-the-lord",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ZEC.1.2-4",
+    "1SA.7.2-11",
+    "ISA.1.16-20",
+    "ISA.55.7",
+    "HOS.6.1-3",
+    "HOS.14.1-7",
+    "HAG.1.12",
+    "ZEC.1.3",
+    "ZEC.7.9-14",
+    "ZEC.8.16-17",
+    "MAL.3.7",
+    "MAT.3.2-10",
+    "MAT.22.34-40",
+    "ACT.17.24-31"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:ZEC.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.55"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HOS.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HOS.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HAG.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ZEC.7"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Returning to the Lord"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Returning to the Lord",
+      "summary": ", Isa 55:6-7; Hos 6:1-3; Hag 1:12; Mal 3:7). Their abandonment of the true God—and their turning toward other gods—precipitated his judgment, which culminated in the destruction of the Temple and exile from their land. The future restoration and blessing of God’s people was dependent on their returning to him.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The Old Testament prophets often communicated—both before and after the Exile—the need for the people of Israel to return to the Lord (see, e.g., [Isa 55:6-7](ref:ISA.55.6-7); [Hos 6:1-3](ref:HOS.6.1-3); [Hag 1:12](ref:HAG.1.12); [Mal 3:7](ref:MAL.3.7)). Their abandonment of the true God—and their turning toward other gods—precipitated his judgment, which culminated in the destruction of the Temple and exile from their land. The future restoration and blessing of God’s people was dependent on their returning to him.\n\nThis is the core message of Zechariah to those returning to Jerusalem from exile, as seen in his opening statement: “Return to me, and I will return to you, says the Lord of Heaven’s Armies” ([Zech 1:3](ref:ZEC.1.3)). Zechariah’s call to repentance was a call for the people of Israel to renew their commitment to their covenant relationship with God. Zechariah warned his audience to learn from their ancestors’ past violation of the covenant, which had devastating consequences ([7:11-14](ref:ZEC.7.11-14)).\n\nZechariah’s interest in Israel’s covenant relationship with God extended to issues of social justice. Returning to the Lord leads naturally to obedience and to the practice of justice, honesty, fairness, mercy, and kindness ([7:9-10](ref:ZEC.7.9-10); [8:16-17](ref:ZEC.8.16-17)). Zechariah’s concern for right relationship with God and others anticipated Jesus’ later teaching on the most important commandments: to love God above all, and to love one’s neighbor as oneself ([Matt 22:34-40](ref:MAT.22.34-40)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "1SA.7.2-11"
+        },
+        {
+          "ref": "ISA.1.16-20"
+        },
+        {
+          "ref": "ISA.55.7"
+        },
+        {
+          "ref": "HOS.6.1-3"
+        },
+        {
+          "ref": "HOS.14.1-7"
+        },
+        {
+          "ref": "HAG.1.12"
+        },
+        {
+          "ref": "ZEC.1.3"
+        },
+        {
+          "ref": "ZEC.7.9-14"
+        },
+        {
+          "ref": "ZEC.8.16-17"
+        },
+        {
+          "ref": "MAL.3.7"
+        },
+        {
+          "ref": "MAT.3.2-10"
+        },
+        {
+          "ref": "MAT.22.34-40"
+        }
+      ]
+    }
+  },
+  "order": 1182,
+  "book": "ZEC"
+}

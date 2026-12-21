@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "id": "chapter:GEN.41",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GEN.41"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:GEN"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.27"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.105"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Genesis 41"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Genesis 41",
+      "summary": "God had used two dreams to identify Joseph as a leader among his brothers (37:5-11). He used two dreams to test Joseph’s faith in prison (40:5-14). Now he would use two dreams to elevate Joseph from prison to preeminence.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Genesis 41:1-46",
+          "body": "God had used two dreams to identify Joseph as a leader among his brothers ([37:5-11](ref:GEN.37.5-11)). He used two dreams to test Joseph’s faith in prison ([40:5-14](ref:GEN.40.5-14)). Now he would use two dreams to elevate Joseph from prison to preeminence. Joseph had repeatedly proven faithful in small matters; now he would be put in charge of great things.",
+          "refs": [
+            "GEN.41.1-46"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 41:1-4",
+          "body": "Pharaoh’s first dream was about *cows*. Cows liked to stand half-submerged among the reeds in the Nile River to take refuge from the heat and flies. They would come out of the water to find pasture. The second group of cows disturbed Pharaoh because they were scrawny yet able to swallow the *fat cows*.",
+          "refs": [
+            "GEN.41.1-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 41:5-7",
+          "body": "Pharaoh’s *second dream* carried a similar message. Seven *plump... heads of grain* on *a single stalk* were *swallowed up* by seven *shriveled and withered* heads that sprouted after them.",
+          "refs": [
+            "GEN.41.5-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 41:9-13",
+          "body": "The *chief cup-bearer* finally remembered Joseph and testified that his interpretations were true.",
+          "refs": [
+            "GEN.41.9-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 41:14-15",
+          "body": "*Pharaoh* immediately summoned *Joseph* from prison to interpret his dreams.\n*He shaved,* as was the Egyptian custom.",
+          "refs": [
+            "GEN.41.14-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 41:17-24",
+          "body": "*Pharaoh* recounted his dreams and testified that no human wisdom could interpret them.",
+          "refs": [
+            "GEN.41.17-24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 41:25-32",
+          "body": "Both dreams predicted that *seven years* of abundant crops would be followed by *seven years* of severe *famine*.",
+          "refs": [
+            "GEN.41.25-32"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 41:33-36",
+          "body": "God’s revelation demanded a response—it was not given just to satisfy curiosity about the future. Joseph’s advice about planning and preparing showed that he was the kind of *intelligent and wise man* that Pharaoh needed ([41:37-40](ref:GEN.41.37-40)).\nJoseph instituted central planning and control with a supervisor, local managers, a 20 percent tax on grain, and a rationing system. Later wisdom literature (see study note on 37:2–50:26) teaches the principle of planning ahead rather than living just for the moment (see [Prov 6:6-8](ref:PRO.6.6-8); [27:12](ref:PRO.27.12)).",
+          "refs": [
+            "GEN.41.33-36"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 41:37-40",
+          "body": "Pharaoh recognized that Joseph was the man for the job; he had *the spirit of God* and was *intelligent* and *wise*. God showed his sovereign rule in Egypt; Israelites who later read the account could be confident that God would save them as he had promised.",
+          "refs": [
+            "GEN.41.37-40"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 41:41-46",
+          "body": "Joseph was made the acting ruler or manager of Egypt.",
+          "refs": [
+            "GEN.41.41-46"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 41:43-44",
+          "body": "Pharaoh made Joseph *second-in-command*; all the people had to submit to him. Cp. [Ps 105:16-22](ref:PSA.105.16-22).",
+          "refs": [
+            "GEN.41.43-44"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 41:47-57",
+          "body": "Pharaoh’s dreams were fulfilled in keeping with Joseph’s interpretation.",
+          "refs": [
+            "GEN.41.47-57"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 41:50-52",
+          "body": "In spite of his position and authority, *Joseph* never abandoned his heritage; he gave Hebrew names to his *two sons*.\n*Manasseh:* Joseph’s prosperity and success made him “forget” the misery of separation from his family.\n*Ephraim:* In so naming him, Joseph proclaimed his gratitude to God for making him “fruitful” in Egypt.",
+          "refs": [
+            "GEN.41.50-52"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 41:53-57",
+          "body": "Joseph’s wisdom paid off, for the seven years of plenty were followed by seven years of severe famine, *but throughout Egypt there was plenty of food*. Joseph had grain to sell to the Egyptians and to people from other countries as well.",
+          "refs": [
+            "GEN.41.53-57"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "GEN",
+  "chapter": 41
+}

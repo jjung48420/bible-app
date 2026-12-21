@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "id": "chapter:1KI.2",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1KI.2"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1KI"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.89"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.7"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Kings 2"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Kings 2",
+      "summary": "David gave his final charge to Solomon in two sections: personal advice for spiritual living (2:2-4) and instructions about people David had dealt with (2:5-9).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "1 Kings 1:1–2:12",
+          "body": "The book of 1 Kings opens by emphasizing the continuity of the Lord’s covenant with David (see [2 Sam 7:11-16](ref:2SA.7.11-16)). Solomon was the legitimate and divinely chosen heir to what God had granted his father David. The challenges to Solomon’s succession to the throne ([1 Kgs 1:1–2:46](ref:1KI.1.1-2.46)) foreshadowed challenges to his kingship at the end of his reign ([11:1-43](ref:1KI.11.1-43)) and the continuing struggles between Israel and Judah thereafter.",
+          "refs": [
+            "1KI.1.1-2.12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 2:1-12",
+          "body": "David gave his final charge to Solomon in two sections: personal advice for spiritual living ([2:2-4](ref:1KI.2.2-4)) and instructions about people David had dealt with ([2:5-9](ref:1KI.2.5-9)).",
+          "refs": [
+            "1KI.2.1-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 2:2-4",
+          "body": "David’s advice to Solomon combined the spiritual and ethical standards of Deuteronomy, the standards of the covenant through Moses (see [Lev 18:4-5](ref:LEV.18.4-5); [Deut 5:33](ref:DEU.5.33); [6:4-5](ref:DEU.6.4-5); [8:6](ref:DEU.8.6); [10:12](ref:DEU.10.12)), and the promises of the covenant with David ([2 Sam 7:12-16](ref:2SA.7.12-16), [25](ref:2SA.7.25)). If Solomon would keep God’s standards of righteousness, the promises would be transmitted to his heir, who in turn could claim God’s blessings and convey them to subsequent generations ([Ps 89:3-4](ref:PSA.89.3-4), [20](ref:PSA.89.20), [24](ref:PSA.89.24), [27-37](ref:PSA.89.27-37)).\nThe preeminent heir of David, the Messiah, would embody true righteousness ([Isa 11:1-5](ref:ISA.11.1-5)), receive the full benefits of the covenant ([Jer 33:14-16](ref:JER.33.14-16)), and enact a new covenant with the people of Israel and Judah ([Jer 31:31-34](ref:JER.31.31-34); [Ezek 34:24-31](ref:EZK.34.24-31); [37:24-28](ref:EZK.37.24-28)). The New Testament reveals Jesus as that son of David who has come ([Matt 1:1](ref:MAT.1.1); [Rom 1:1-4](ref:ROM.1.1-4)); he will come again to fulfill Old Testament prophecies and bless all people ([Luke 1:67-79](ref:LUK.1.67-79); [Gal 3:26-29](ref:GAL.3.26-29); [Rev 3:21](ref:REV.3.21)).",
+          "refs": [
+            "1KI.2.2-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 2:5-6",
+          "body": "*Joab* had supported David’s bid for kingship but had become too ambitious. He had murdered former military rivals *Abner* ([2 Sam 3:22-30](ref:2SA.3.22-30)) and *Amasa* ([2 Sam 20:10](ref:2SA.20.10)), as well as David’s son Absalom ([2 Sam 18:1-18](ref:2SA.18.1-18)). A party to David’s murder of Uriah the Hittite ([2 Sam 11:14-27](ref:2SA.11.14-27)), Joab had grown very powerful ([2 Sam 20:23](ref:2SA.20.23)), and his backing of Adonijah posed a serious threat to Solomon.",
+          "refs": [
+            "1KI.2.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 2:7-9",
+          "body": "*Barzillai* unwaveringly supported David during his trouble with *Absalom*, while *Shimei* openly opposed David ([2 Sam 16:5-13](ref:2SA.16.5-13); [19:6-23](ref:2SA.19.6-23)).",
+          "refs": [
+            "1KI.2.7-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 2:10-12",
+          "body": "*David died* peacefully after a forty-year reign, knowing that the kingdom was *firmly established* in *Solomon*, his designated heir. Various locations have been proposed for David’s tomb, but none has been confirmed (cp. [Acts 2:29](ref:ACT.2.29)). Royal tombs were used at least until Hezekiah’s days ([2 Kgs 20:21](ref:2KI.20.21)).",
+          "refs": [
+            "1KI.2.10-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 2:13-15",
+          "body": "*Adonijah* contradicted his supposed *peaceful intentions* when he declared, *the kingdom was rightfully mine.*",
+          "refs": [
+            "1KI.2.13-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 2:16-18",
+          "body": "*let me marry Abishag:* Possessing the king’s concubine was a mark of royal legitimacy. When David became king, he was given Saul’s wives ([2 Sam 12:7-8](ref:2SA.12.7-8)). The rebellious Absalom claimed David’s concubines ([2 Sam 16:20-22](ref:2SA.16.20-22)).",
+          "refs": [
+            "1KI.2.16-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 2:19-21",
+          "body": "*Solomon* understood the intentions behind Adonijah’s *small request*. Adonijah’s desire to *marry Abishag* could have launched a claim to the throne, whether or not she was officially in David’s harem.",
+          "refs": [
+            "1KI.2.19-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 2:22-25",
+          "body": "Because *Adonijah* violated his terms of submission to *Solomon* ([1:52-53](ref:1KI.1.52-53)), the king ordered *Benaiah* (see [1:8](ref:1KI.1.8), [26](ref:1KI.1.26), [38](ref:1KI.1.38)) to execute him.",
+          "refs": [
+            "1KI.2.22-25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 2:26-35",
+          "body": "Solomon presumed that Adonijah’s chief supporters, *Abiathar* and *Joab*, remained involved in *Adonijah*’s schemes, so *Solomon* dealt with them as well.",
+          "refs": [
+            "1KI.2.26-35"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 2:26-27",
+          "body": "*Abiathar* had treasonously supported Adonijah ([1:7](ref:1KI.1.7), [25](ref:1KI.1.25)). But he was *deposed* rather than killed because he had *carried the Ark* ([2 Sam 15:24](ref:2SA.15.24), [29](ref:2SA.15.29), [35](ref:2SA.15.35)), had supported David, and had *shared all his hardships*. Abiathar’s removal from the priesthood fulfilled the Lord’s word about the house of *Eli* in Ithamar’s line ([1 Sam 2:30-35](ref:1SA.2.30-35)). Zadok’s appointment ([1 Kgs 4:2](ref:1KI.4.2)) returned the high priesthood to Eleazar’s line as it had been before Eli ([Num 20:22-28](ref:NUM.20.22-28); [25:11-13](ref:NUM.25.11-13); [2 Sam 8:17](ref:2SA.8.17); [1 Chr 6:1-8](ref:1CH.6.1-8), [50-53](ref:1CH.6.50-53); [Ezra 7:2-5](ref:EZR.7.2-5)) and as it continued throughout the divided monarchy ([2 Chr 31:10](ref:2CH.31.10); [Ezek 43:19](ref:EZK.43.19)).",
+          "refs": [
+            "1KI.2.26-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 2:28-29",
+          "body": "Following Adonijah’s example ([1:50](ref:1KI.1.50)), *Joab* hoped to find mercy by grasping *the horns of the altar* according to the provisions of the law of Moses ([Exod 21:12-14](ref:EXO.21.12-14); [Num 35:22-25](ref:NUM.35.22-25); [Deut 19:4-5](ref:DEU.19.4-5)). But because Joab was a murderer, he could not claim clemency (see [2 Sam 3:27](ref:2SA.3.27); [18:14](ref:2SA.18.14); [20:10](ref:2SA.20.10)).",
+          "refs": [
+            "1KI.2.28-29"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 2:36-38",
+          "body": "The confinement of *Shimei* prevented him from reaching his kinsmen in Benjamin to stir up trouble for the king.",
+          "refs": [
+            "1KI.2.36-38"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 2:39-46",
+          "body": "*Shimei’s* journey to *Gath*, ostensibly to recover his runaway *slaves*, violated his agreement. Technically, he did not cross the Kidron Valley in going to Gath, but the penalty was understood by both parties to apply to Shimei’s going *anywhere else*. Because Shimei violated his *oath to the* Lord ([2:43](ref:1KI.2.43)) and because of his past hostilities toward David ([2 Sam 16:5-13](ref:2SA.16.5-13); [19:16-23](ref:2SA.19.16-23)), Solomon instructed *Benaiah* to execute him.",
+          "refs": [
+            "1KI.2.39-46"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1KI",
+  "chapter": 2
+}

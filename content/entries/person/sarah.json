@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "id": "person:sarah",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GEN.17.15-22",
+    "GEN.11.29-31",
+    "GEN.12.10-20",
+    "GEN.18.9-15",
+    "GEN.20.1-18",
+    "GEN.21.1-13",
+    "GEN.23.1-20",
+    "ISA.51.2",
+    "ROM.4.19",
+    "ROM.9.6-9",
+    "GAL.4.21-31",
+    "HEB.11.11-12",
+    "1PE.3.6"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:GEN.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.51"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Sarah"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Sarah",
+      "summary": "Sarah was Abraham’s wife and half sister (Gen 11:29; 20:12). She accompanied Abraham from Ur to Haran to Canaan (11:31; 12:5). On two occasions, in Egypt (12:10-20) and Gerar (20:1-18), Abraham asked Sarah to say that she was his sister rather than his wife because he was afraid that he would be killed as her husband.",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "Sarah was Abraham’s wife and half sister ([Gen 11:29](ref:GEN.11.29); [20:12](ref:GEN.20.12)). She accompanied Abraham from Ur to Haran to Canaan ([11:31](ref:GEN.11.31); [12:5](ref:GEN.12.5)). On two occasions, in Egypt ([12:10-20](ref:GEN.12.10-20)) and Gerar ([20:1-18](ref:GEN.20.1-18)), Abraham asked Sarah to say that she was his sister rather than his wife because he was afraid that he would be killed as her husband. In both cases, despite Abraham’s lack of faith, God protected Sarah, thus preserving the chosen line through whom he promised to multiply the Israelite nation ([12:2](ref:GEN.12.2); [17:19](ref:GEN.17.19)).\n\nSarah is one of several women in Scripture who were barren but miraculously bore a son (see also [Gen 30:22-24](ref:GEN.30.22-24); [1 Sam 1:9-20](ref:1SA.1.9-20); [2 Kgs 4:14-17](ref:2KI.4.14-17); [Luke 1:5-25](ref:LUK.1.5-25)). After a series of promises from God, Sarah eventually conceived and gave birth to Isaac. Because Sarah was ninety years old when this happened (cp. [Gen 17:17](ref:GEN.17.17); [21:1-5](ref:GEN.21.1-5)), she testifies to God’s ability to do what is humanly impossible. Her name Sarai was changed to Sarah on one of the occasions when Isaac’s birth was promised ([17:15-16](ref:GEN.17.15-16)). Sarah is honored for her faithfulness, even though she laughed at the prediction of Isaac’s birth ([18:10-15](ref:GEN.18.10-15)), twenty-five years after God’s original promise to Abraham.\n\nSarah died at age 127 and was buried in the cave that Abraham purchased ([Gen 23](ref:GEN.23.1-20)) at Machpelah. She is known as the mother of the nation of Israel ([Isa 51:2](ref:ISA.51.2)), just as Abraham is its father. She is a key player in accounts of Abraham’s faith (see [Rom 4:19](ref:ROM.4.19)). She represents the freedom that Christians have (as children of Sarah the free woman) through faith in Christ (see [Gal 4:21-31](ref:GAL.4.21-31)). Peter cites her as an example of holy submission ([1 Pet 3:5-6](ref:1PE.3.5-6)). The writer of Hebrews presents Sarah as an example of faith, for she believed in God’s ability to keep his promises ([Heb 11:11-12](ref:HEB.11.11-12)). Her life demonstrates that God is indeed faithful, though his timing may not always match our expectations.",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.11.29-31"
+        },
+        {
+          "ref": "GEN.12.10-20"
+        },
+        {
+          "ref": "GEN.17.15-22"
+        },
+        {
+          "ref": "GEN.18.9-15"
+        },
+        {
+          "ref": "GEN.20.1-18"
+        },
+        {
+          "ref": "GEN.21.1-13"
+        },
+        {
+          "ref": "GEN.23.1-20"
+        },
+        {
+          "ref": "ISA.51.2"
+        },
+        {
+          "ref": "ROM.4.19"
+        },
+        {
+          "ref": "ROM.9.6-9"
+        },
+        {
+          "ref": "GAL.4.21-31"
+        },
+        {
+          "ref": "HEB.11.11-12"
+        }
+      ]
+    }
+  },
+  "order": 5,
+  "book": "GEN"
+}

@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "id": "person:zerubbabel",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "HAG.1.1",
+    "EZR.2.1-6.22",
+    "NEH.7.7",
+    "HAG.1.12-2.23",
+    "ZEC.4.1-14",
+    "MAT.1.12"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:HAG.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZR.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NEH.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ZEC.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Zerubbabel"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Zerubbabel",
+      "summary": "Zerubbabel, a Babylonian-born Jew, relocated to Judea in 538 BC as governor of Jerusalem under Persian rule. Cyrus, the king of Persia, had declared that Jews captured and exiled from Judah might return to their homeland; Zerubbabel led one of the first groups of returning exiles.",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "Zerubbabel, a Babylonian-born Jew, relocated to Judea in 538 BC as governor of Jerusalem under Persian rule. Cyrus, the king of Persia, had declared that Jews captured and exiled from Judah might return to their homeland; Zerubbabel led one of the first groups of returning exiles.\n\nZerubbabel came to Judea with the mission of rebuilding the Temple, and he began by constructing the altar. Sacrifice could begin again once the Holy Place was restored. However, the community of Judea soon ran into opposition from the people in the land, who effectively shut down construction. The Judeans were distracted from the project until the preaching of Haggai and Zechariah encouraged them to begin working again. Zerubbabel was instrumental in leading and organizing the Temple rebuilding effort, which took about six years (520–515 BC).\n\nExuberant hope surrounded Zerubbabel, who was a direct descendant of King David ([1 Chr 3:1-19](ref:1CH.3.1-19)). Zechariah and Haggai both describe Zerubbabel in messianic terms as the one chosen by God to bring restoration to Israel ([Hag 2:21-23](ref:HAG.2.21-23); [Zech 4:6-7](ref:ZEC.4.6-7)). But Zerubbabel soon disappears from the biblical narrative without explanation. This early governor of Judea was not the Messiah. Rather, Jesus Christ, one of Zerubbabel’s descendants ([Matt 1:12](ref:MAT.1.12)), would assume that glorious position.",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "EZR.2.1-6.22"
+        },
+        {
+          "ref": "NEH.7.7"
+        },
+        {
+          "ref": "HAG.1.12-2.23"
+        },
+        {
+          "ref": "ZEC.4.1-14"
+        },
+        {
+          "ref": "MAT.1.12"
+        }
+      ]
+    }
+  },
+  "order": 81,
+  "book": "HAG"
+}

@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "id": "chapter:NUM.4",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "NUM.4"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:NUM"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.14"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Numbers 4"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Numbers 4",
+      "summary": "This section expands the discussion begun in 3:21-37 on the duties of the three clans of Levites. The Levites—on the march and encamped—carried and cared for the Tabernacle and were always surrounded by the other tribes so that they and their precious cargo would be safe (2:17).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Numbers 3:1–4:49",
+          "body": "The duties of Israel’s priests and Levites included the transportation, assembly, safety, and upkeep of the Tabernacle. The physical arrangement of Israel’s tribes reflected concern for these activities.",
+          "refs": [
+            "NUM.3.1-4.49"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 4:1-49",
+          "body": "This section expands the discussion begun in [3:21-37](ref:NUM.3.21-37) on the duties of the three clans of Levites. The Levites—on the march and encamped—carried and cared for the Tabernacle and were always surrounded by the other tribes so that they and their precious cargo would be safe ([2:17](ref:NUM.2.17)). The sacred things associated with God were placed in the middle of the tribes, and the role of the priests and their Levitical assistants was to keep them holy by keeping them separate.\nGod, in his holiness, is worthy of attention to the details of his will. His Tabernacle and its furnishings were sacred, and the tribe of Levi was responsible to maintain the distinction between holy and common, between clean and unclean. This explains why so much information is provided about the duties of the three clans of Levites.",
+          "refs": [
+            "NUM.4.1-49"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 4:4-20",
+          "body": "*The duties of the Kohathites* (see [3:27-32](ref:NUM.3.27-32)) are listed first because they performed a special service related to *the most sacred objects* (perhaps because Aaron and the priests came from this clan; [1 Chr 6:2-3](ref:1CH.6.2-3)). The tasks of carrying, setting up, and disassembling these sacred coverings and furnishings were extremely important. All the things entrusted to Kohath’s descendants—*the Ark of the Covenant*, the table of *the Bread of the Presence*, *the lampstand* (Hebrew *menorah*), *the gold incense altar*, and *the altar for sacrifices*—held tremendous value. These objects are first described in [Exod 25–30](ref:EXO.25.1-30.38), but Numbers shows how they were integrated into Hebrew life. The Kohathites carried these items on poles or in frames, and they were not to *touch* them or *enter the sanctuary to look at* them on penalty of death.",
+          "refs": [
+            "NUM.4.4-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 4:21-28",
+          "body": "The men of the *Gershonite* clan (see [3:21-26](ref:NUM.3.21-26)) were *responsible for general service and carrying loads* ([4:24](ref:NUM.4.24)). This involved handling the curtains and coverings, ropes, and related equipment that was less central to Israel’s worship. Their duties focused on the Tabernacle in general instead of on the sacred objects of the inner sanctuary that were the responsibility of Kohath’s clan.",
+          "refs": [
+            "NUM.4.21-28"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 4:29-33",
+          "body": "Even this assignment to the *Merarite* clan, which focused on items of lesser priority than those handled by the Kohathites and Gershonites, had to be done in a specific way, and *the various loads* were assigned *to each man by name* ([4:32](ref:NUM.4.32); cp. [1 Cor 14:40](ref:1CO.14.40)). While the Gershonites and Merarites lacked the status of Kohath’s family, each group contributed to the process of moving and erecting the Tabernacle.",
+          "refs": [
+            "NUM.4.29-33"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 4:34-49",
+          "body": "The process of numbering and recording the Levites’ names and making sure that each man understood his assignment was an important step in organizing Israel to travel and camp in the correct manner and in safeguarding the Tabernacle.",
+          "refs": [
+            "NUM.4.34-49"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "NUM",
+  "chapter": 4
+}

@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "id": "chapter:ISA.3",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ISA.3"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ISA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.18"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Isaiah 3"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Isaiah 3",
+      "summary": "These verses continue the subject of judgment against Israel’s leadership (see 1:23-25). The removal of leadership at all levels would allow the mob to gain control. Chaos and famine would turn Judah and Jerusalem into a social wasteland.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Isaiah 2:5–4:1",
+          "body": "Isaiah condemned Israel’s and Judah’s arrogance and self-exaltation, warning them that only God was to be exalted. All attempts by humans to lift themselves up will actually result in humiliation.",
+          "refs": [
+            "ISA.2.5-4.1"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 3:1-12",
+          "body": "These verses continue the subject of judgment against Israel’s leadership (see [1:23-25](ref:ISA.1.23-25)). The removal of leadership at all levels would allow the mob to gain control. Chaos and famine would turn Judah and Jerusalem into a social wasteland.",
+          "refs": [
+            "ISA.3.1-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 3:2-3",
+          "body": "Regardless of their status, all military, civil, judicial, and religious leaders would be removed in the day of judgment ([39:7](ref:ISA.39.7); [2 Kgs 24:14-16](ref:2KI.24.14-16)). God would eventually give his people good leaders again ([Isa 1:26](ref:ISA.1.26)) but not diviners and others who used pagan forms of revelation ([47:9](ref:ISA.47.9), [12-13](ref:ISA.47.12-13); see [Deut 18:10-12](ref:DEU.18.10-12)).",
+          "refs": [
+            "ISA.3.2-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 3:6-7",
+          "body": "Things would be so bad (a *heap of ruins*) that no one would want to take leadership. The people would become so desperate that anyone providing *food or clothes* ([3:7](ref:ISA.3.7)) could be the leader of the people. In fact, however, no one would have food or clothing (see [4:1](ref:ISA.4.1)).",
+          "refs": [
+            "ISA.3.6-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 3:8-9",
+          "body": "The failure of human strength and societal organization can be a form of divine judgment.\n*to his face:* The people of Judah had become bold in their wickedness *like the people of Sodom* ([3:9](ref:ISA.3.9); see also [1:9-10](ref:ISA.1.9-10)).",
+          "refs": [
+            "ISA.3.8-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 3:16–4:1",
+          "body": "This passage applies the prophet’s teaching on arrogance (see [2:11-12](ref:ISA.2.11-12)) to the people of Jerusalem. An alternate understanding is that this passage applies specifically to the women of Jerusalem.",
+          "refs": [
+            "ISA.3.16-4.1"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 3:17-25",
+          "body": "In a reversal of fortune, the affluent and proud people of Jerusalem would suffer disgrace. Some of their *ornaments* ([3:18](ref:ISA.3.18)) likely were amulets to keep evil away, but they could not ward off the calamity of judgment. These items of beauty were status symbols and represented financial security.",
+          "refs": [
+            "ISA.3.17-25"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ISA",
+  "chapter": 3
+}

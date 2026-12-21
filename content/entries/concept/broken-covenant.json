@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "concept:broken-covenant",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.2.1-3.10",
+    "EXO.6.7",
+    "JER.4.4",
+    "JER.22.8-9",
+    "JER.31.31-34",
+    "EZK.16.1-63",
+    "HOS.2.2-13",
+    "HOS.3.1",
+    "HOS.4.1-5.15"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:JER.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.31"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HOS.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HOS.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Broken Covenant"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Broken Covenant",
+      "summary": "A central issue in the Lord’s relationship with Israel was whether the covenant made at Sinai (see Exod 20–24), which the people had broken, was still valid. In the politics of the ancient Near East, covenantal agreements were common.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "A central issue in the Lord’s relationship with Israel was whether the covenant made at Sinai (see [Exod 20–24](ref:EXO.20.1-24.18)), which the people had broken, was still valid. In the politics of the ancient Near East, covenantal agreements were common. When one of the partners in a covenant broke the terms of the agreement, the result was usually war. The Sinai covenant was unique because the Lord was one of the covenant partners. The covenant was patterned after secular covenants—it required the Lord and Israel to seal the agreement with solemn oaths of faithfulness ([Exod 24:1-11](ref:EXO.24.1-11); [Deut 29–30](ref:DEU.29.1-30.20); [Josh 8:30-35](ref:JOS.8.30-35); [24:1-28](ref:JOS.24.1-28)). The Lord always remained faithful to his covenant commitment, but the Israelite people repeatedly broke the covenant as Canaanite polytheism lured them away from the Lord. They broke the laws banning the worship of idols, engaged in immoral sexual rituals, mistreated the poor and needy, and ignored God’s requirements for righteousness.\n\nFor centuries, the Israelites swung back and forth between worship of the Lord God and worship of Canaanite deities. Whenever they repented and returned to the Lord, he mercifully took them back into the covenant relationship. However, by the mid-700s BC, the Israelites of the northern kingdom of Israel had become stubbornly resolute in their idol worship. So the Lord let the Assyrians destroy the kingdom and take many people into captivity.\n\nAt the time of Jeremiah’s ministry, over one hundred years later, Judah was headed down the same road. Jeremiah likened this tragedy to the breakup of a marriage relationship, much as Hosea had pictured it earlier for Israel ([Jer 2–3](ref:JER.2.1-3.25); cp. [Hos 1–2](ref:HOS.1.1-2.23)). Israel’s bond with the Lord is portrayed as a marriage in which the bride forsook her husband and took up with other lovers. The Lord charged his people with violating the marriage bond and acting like a prostitute ([Jer 3:1](ref:JER.3.1)), and he warned them to return to him or face destruction. God could no longer say of the Israelites, “I will be their God, and they will be my people” (see [Jer 31:33](ref:JER.31.33); see also [Exod 6:7](ref:EXO.6.7); [Hos 1:9](ref:HOS.1.9)).\n\nJust as breaking the covenant had cost the northern kingdom its existence, so it later destroyed the kingdom of Judah. Jerusalem was torn apart, and the Temple was destroyed. This punishment cut deeply and painfully into God’s heart. The ever-merciful Lord promised a new covenant to replace the broken Sinai covenant ([Jer 31:31-34](ref:JER.31.31-34)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "EXO.6.7"
+        },
+        {
+          "ref": "JER.2.1-3.10"
+        },
+        {
+          "ref": "JER.4.4"
+        },
+        {
+          "ref": "JER.22.8-9"
+        },
+        {
+          "ref": "JER.31.31-34"
+        },
+        {
+          "ref": "EZK.16.1-63"
+        },
+        {
+          "ref": "HOS.2.2-13"
+        },
+        {
+          "ref": "HOS.3.1"
+        },
+        {
+          "ref": "HOS.4.1-5.15"
+        }
+      ]
+    }
+  },
+  "order": 1150,
+  "book": "JER"
+}

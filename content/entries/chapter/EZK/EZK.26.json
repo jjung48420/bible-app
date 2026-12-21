@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:EZK.26",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EZK.26"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EZK"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Ezekiel 26"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Ezekiel 26",
+      "summary": "The message against Tyre, Israel’s northwestern neighbor, is much more substantial than the short oracles preceding it. It takes the form of three nearly parallel panels (26:2-21; 27:1-36; and 28:1-19), each presenting a variation on the same message—that Tyre would come to a horrible end and exist no more (27:36).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Ezekiel 25:1–32:32",
+          "body": "This section contains a series of oracles against surrounding nations. There are six shorter oracles against Judah’s immediate neighbors, in clockwise geographical order, followed by a climactic seventh oracle against Egypt (chs [30–32](ref:EZK.30.1-32.32)). Through their experience of God’s judgment, the nations would recognize God’s sovereignty over all things. The nations might be used to bring about God’s judgment of his people, but that would not exempt them from judgment.\nOne of the key purposes of these oracles against the nations was to affirm that the negative side of God’s covenant with Abraham (“I will... curse those who treat you with contempt,” [Gen 12:3](ref:GEN.12.3)) was in force. No one can assault God’s people and escape unscathed, even when God’s people are themselves under his judgment.",
+          "refs": [
+            "EZK.25.1-32.32"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 26:1–28:19",
+          "body": "The message against *Tyre*, Israel’s northwestern neighbor, is much more substantial than the short oracles preceding it. It takes the form of three nearly parallel panels ([26:2-21](ref:EZK.26.2-21); [27:1-36](ref:EZK.27.1-36); [and 28:1-19](ref:EZK.28.1-19)), each presenting a variation on the same message—that Tyre would *come to a horrible end* and *exist no more* ([27:36](ref:EZK.27.36)).",
+          "refs": [
+            "EZK.26.1-28.19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 26:3-6",
+          "body": "The *many nations* with which Tyre wanted to trade would instead come against her equipped for war, and like Jerusalem, she would become plunder for their armies.\n*waves of the sea crashing against your shoreline:* This is a particularly apt metaphor for an assault on Tyre, which lay on a small coastal island.",
+          "refs": [
+            "EZK.26.3-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 26:7-11",
+          "body": "Tyre’s projected destruction is described in great detail, conveying certainty as to the conflict’s outcome.",
+          "refs": [
+            "EZK.26.7-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 26:12-14",
+          "body": "The end result was exactly as the prophet had described earlier in metaphorical language. Tyre would become *a bare rock*, a desolate haunt for local *fishermen to spread their nets* to dry, instead of a bustling center for long-distance trading vessels and caravans from the east ([26:2](ref:EZK.26.2)). According to Josephus, Tyre was besieged by Nebuchadnezzar for thirteen years, although it was not finally destroyed until the time of Alexander the Great (332 BC).",
+          "refs": [
+            "EZK.26.12-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 26:15-16",
+          "body": "The economic impact of Tyre’s fall would spread out to her trading partners along *the whole coastline*, causing their *rulers* to abdicate.",
+          "refs": [
+            "EZK.26.15-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 26:17-18",
+          "body": "The *funeral song* (see study note on 19:1-14) for Tyre would be taken up and repeated from place to place.\n*naval power... spread fear:* Tyre’s trading practices were apparently based on conquest, subjugation, and exploitation (see [28:16](ref:EZK.28.16), [18](ref:EZK.28.18)).",
+          "refs": [
+            "EZK.26.17-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 26:19-21",
+          "body": "God would demonstrate his sovereign power by utterly destroying Tyre. It would be as though that great city had sunk into the depths of the chaotic ocean *waves*, with its inhabitants condemned to the *pit* where the unrighteous *dead* reside, never to return.",
+          "refs": [
+            "EZK.26.19-21"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EZK",
+  "chapter": 26
+}

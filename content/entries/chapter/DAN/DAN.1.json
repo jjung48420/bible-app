@@ -1,0 +1,434 @@
+{
+  "schema": 1,
+  "id": "chapter:DAN.1",
+  "type": "chapter_overview",
+  "version": 2,
+  "updated": "2026-12-21",
+  "book": "DAN",
+  "chapter": 1,
+  "refs": [
+    "DAN.1"
+  ],
+  "tags": [
+    "exile",
+    "babylon",
+    "faithfulness",
+    "wisdom",
+    "food-laws",
+    "sovereignty",
+    "old-testament"
+  ],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:DAN"
+    },
+    {
+      "type": "background",
+      "target": "history:babylonian-exile",
+      "note": {
+        "ko": "다니엘이 끌려간 주전 605년 첫 포로와 그 뒤의 역사",
+        "en": "The first deportation of 605 BC and what followed"
+      }
+    },
+    {
+      "type": "background",
+      "target": "chapter:2KI.24",
+      "note": {
+        "ko": "여호야김 시대 느부갓네살의 침공",
+        "en": "Nebuchadnezzar’s invasion in Jehoiakim’s reign"
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.39",
+      "note": {
+        "ko": "왕족 자손이 바벨론 왕궁에서 섬기리라는 이사야의 경고",
+        "en": "Isaiah’s warning that royal sons would serve in Babylon’s palace"
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.25",
+      "note": {
+        "ko": "바벨론을 통한 심판과 칠십 년 예언",
+        "en": "Judgment through Babylon and the seventy-year prophecy"
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.29",
+      "note": {
+        "ko": "포로지에서 살아가는 법을 가르친 예레미야의 편지",
+        "en": "Jeremiah’s letter on how to live in exile"
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.11",
+      "note": {
+        "ko": "시날 땅, 바벨탑이 세워진 곳",
+        "en": "Shinar, where the Tower of Babel was built"
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.11",
+      "note": {
+        "ko": "부정한 음식에 관한 규례",
+        "en": "Laws on unclean food"
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.41",
+      "note": {
+        "ko": "이방 궁정에서 꿈을 해석하고 높아진 요셉",
+        "en": "Joseph, who interpreted dreams and rose in a foreign court"
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.5",
+      "note": {
+        "ko": "바벨론으로 옮겨진 성전 기구가 벨사살의 잔치에서 더럽혀진다",
+        "en": "The Temple articles are profaned at Belshazzar’s feast"
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZR.1",
+      "note": {
+        "ko": "성전 기구가 고레스의 명으로 예루살렘에 돌아온다",
+        "en": "The Temple articles return to Jerusalem under Cyrus"
+      }
+    },
+    {
+      "type": "mentions",
+      "target": "person:daniel"
+    },
+    {
+      "type": "mentions",
+      "target": "person:nebuchadnezzar-ii"
+    },
+    {
+      "type": "mentions",
+      "target": "person:cyrus-ii"
+    },
+    {
+      "type": "mentions",
+      "target": "history:babylon"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Introduction to Daniel: Setting",
+      "supports": "605 BC siege; Nebuchadnezzar II (605–562 BC); enculturation threatening Israel’s identity"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Introduction to Daniel: Authorship and Date",
+      "supports": "late-500s BC view vs. c. 164 BC view; argument from Daniel 11"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Introduction to Daniel: Meaning and Message",
+      "supports": "God’s sovereignty as the book’s major theme"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Daniel 1:1",
+      "supports": "Jehoiakim (609–598 BC) a vassal of Egypt; 605 exile prefigures 597 and 586; Nebuchadnezzar as unwitting servant"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Daniel 1:2",
+      "supports": "victory given by the Lord, not Marduk; Deut 28:64, Jer 25:8-14; vessels in Dan 5 and Ezra 1; Shinar and Babel"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Daniel 1:3-7",
+      "supports": "fulfilment of Isa 39:7; enculturation by education, pressure and renaming"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Daniel 1:3",
+      "supports": "saris likely means high officials"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Daniel 1:4",
+      "supports": "scope of Babylonian literature; comparison with Moses"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Daniel 1:5",
+      "supports": "royal food creating dependence and loyalty"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Daniel 1:6-7",
+      "supports": "meanings of the Hebrew and Babylonian names"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Daniel 1:8",
+      "supports": "food probably unclean and dedicated to Babylonian gods"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Daniel 1:8-14",
+      "supports": "reliance on God as a motif of the book"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Daniel 1:11-13",
+      "supports": "wise solution protecting Daniel’s integrity and Ashpenaz"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Daniel 1:12",
+      "supports": "vegetables and water as a kind of fast and mourning"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Daniel 1:17",
+      "supports": "Daniel’s gift compared with Joseph"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Daniel 1:21",
+      "supports": "Cyrus ruled Babylon from 539 BC"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Daniel",
+      "supports": "court career of nearly seventy years"
+    },
+    {
+      "source": "bible-text",
+      "locator": "DAN.1"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Daniel 1"
+    }
+  ],
+  "review": {
+    "status": "needs_review",
+    "flags": [
+      "ai_generated",
+      "disputed_topic"
+    ]
+  },
+  "text": {
+    "ko": {
+      "origin": "authored",
+      "title": "바벨론 왕궁에서 지킨 정체성",
+      "summary": "유다의 소년 다니엘과 세 친구는 포로로 끌려가 바벨론 왕궁에서 새 이름과 새 학문, 왕의 음식을 받는다. 그들은 배움은 받아들이되 왕의 진미로 자신을 더럽히지는 않기로 하고, 정중하고 지혜로운 방법으로 그 길을 연다. 1장은 나라를 잃은 하나님의 백성이 낯선 제국 한가운데서 어떻게 신실하게 살 수 있는지 보여 주는, 다니엘서 전체의 출발점이다.",
+      "sections": [
+        {
+          "kind": "background",
+          "heading": "주전 605년, 첫 번째 포로",
+          "body": "다니엘서는 바벨론 왕 느부갓네살이 예루살렘을 에워싼 사건으로 문을 연다. 틴데일 주석은 이를 주전 605년의 일로 본다. 그해 느부갓네살 2세(재위 주전 605–562년)는 예루살렘을 치고 성전 기구 일부와 유다 왕족·귀족 출신 젊은이들을 바벨론으로 데려갔다. 유다 왕 여호야김(재위 주전 609–598년)은 그 전까지 애굽의 봉신이었고, 열왕기와 역대기는 그의 통치를 악했다고 평가한다. 다니엘과 친구들이 끌려간 이 첫 포로는 주전 597년의 두 번째 포로와 주전 586년의 예루살렘 멸망을 미리 보여 주는 사건이었다.",
+          "basis": "historical",
+          "refs": [
+            "DAN.1.1-2",
+            "2KI.23.36-24.6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "낯선 왕궁의 네 소년",
+          "body": "느부갓네살은 환관장 아스부나스에게 명하여 흠이 없고 총명한 이스라엘 소년들을 뽑아, 삼 년 동안 갈대아 사람의 학문과 방언을 가르치고 왕의 음식과 포도주로 기르게 한다. 그중에 유다 자손 다니엘, 하나냐, 미사엘, 아사랴가 있었고, 이들은 벨드사살, 사드락, 메삭, 아벳느고라는 새 이름을 받는다. 다니엘은 왕의 진미로 자신을 더럽히지 않기로 뜻을 정하고, 열흘 동안 채식과 물만 먹게 해 보자고 청한다. 열흘 뒤 네 소년은 오히려 더 건강해 보였고, 하나님은 그들에게 지식과 지혜를, 다니엘에게는 이상과 꿈을 깨닫는 능력을 더하신다. 왕의 시험에서 그들은 온 나라의 박수와 술객보다 열 배나 낫다는 평가를 받는다.",
+          "basis": "scripture",
+          "refs": [
+            "DAN.1.3-21"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "이름·학문·식탁: 바벨론 사람 만들기",
+          "body": "느부갓네살의 교육은 단순한 인재 양성이 아니었다. 틴데일 주석은 이를 교육과 사회적·종교적 압력, 그리고 이름 바꾸기를 통해 포로 엘리트를 바벨론 사람으로 만들려는 강력한 시도로 본다. 갈대아의 학문은 지혜 문헌과 창조 이야기, 주술 주문, 신들의 계보, 법전, 역사, 꿈 기록, 수학과 점성술 자료까지 아우르는 방대한 것이었다. 왕의 식탁에서 음식을 내려 준 것은 왕에게 기대고 감사하며 충성하게 만드는 끈이었다.\n\n이름도 마찬가지다. 다니엘(하나님은 나의 재판장)은 벨드사살(벨 신이 그의 생명을 지킨다)이 되었다. 하나냐(여호와는 은혜로우시다), 미사엘(누가 하나님이신가), 아사랴(여호와께서 도우신다)의 이름도 아쿠나 느보 같은 바벨론 신을 가리키는 이름으로 바뀌었다. 이스라엘의 하나님을 고백하던 이름 위에 이방 신의 이름이 덮인 것이다. 한편 환관장으로 번역된 히브리어 사리스는 여기서 고위 관리를 뜻할 가능성이 크다고 주석은 설명한다.",
+          "basis": "historical",
+          "refs": [
+            "DAN.1.3-7"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "왜 음식에서 선을 그었을까",
+          "body": "다니엘은 바벨론의 학문도, 새 이름도 거부하지 않았다. 그가 선을 그은 곳은 왕의 식탁이었다. 틴데일 주석에 따르면 왕의 고기와 포도주는 유대인의 기준으로 부정했을 가능성이 크다. 바벨론 사람들은 돼지고기처럼 율법이 금한 고기를 먹었고(레 11장; 신 14장), 그 고기와 포도주는 바벨론 신들에게 먼저 바쳐졌을 것이다. 채식과 물은 이런 음식을 피하는 방법이었을 뿐 아니라, 일종의 금식으로서 이방 땅에 끌려온 슬픔을 드러내는 표현이었을 수도 있다.",
+          "basis": "historical",
+          "refs": [
+            "DAN.1.8-16",
+            "LEV.11.1-23"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "타협하지 않되 무례하지 않은 지혜",
+          "body": "이 장이 주는 가장 큰 가르침은 신실함과 지혜가 함께 간다는 점이다. 다니엘은 거부만 하지 않고 대안을 내놓았다. 왕을 두려워하는 환관장의 처지를 헤아리고, 감독하는 자에게 정중하게 열흘의 시험을 청했다. 그 결과 자기 신앙도 지키고 환관장의 목숨도 위태롭게 하지 않았다. 9절은 환관장이 다니엘에게 호의를 품게 된 것이 하나님의 일하심이었다고 밝힌다. 다니엘과 친구들이 하나님을 의지하는 모습은 2장, 3장, 6장에서 거듭 나오는 이 책의 중요한 주제다. 낯선 문화 한가운데서 배우고 섬기되, 하나님께 속한 정체성은 내주지 않는 삶의 본보기다.",
+          "basis": "interpretation",
+          "refs": [
+            "DAN.1.8-14"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "패배의 순간에도 주권은 하나님께",
+          "body": "2절은 이 장, 나아가 다니엘서 전체를 읽는 열쇠다. 겉으로 보면 바벨론이 이기고, 바벨론의 최고신 마르둑이 이스라엘의 하나님을 꺾은 것처럼 보였다. 성전 기구가 바벨론 신의 보고에 들어간 장면은 그 인상을 더 굳힌다. 그러나 본문은 이 승리를 느부갓네살의 힘이 아니라 주께서 넘겨주신 일로 설명한다. 틴데일 주석은 이것을 율법(신 28:64)과 선지자들(렘 25:8-14)이 경고한 심판의 성취로 보고, 하나님이 느부갓네살을 자기도 모르는 종으로 쓰셨다고 해석한다. 17절이 네 소년의 탁월함을 하나님이 주신 선물로 말하는 것도 같은 흐름이다. 하나님이 역사와 제국 위에 계신 주권자라는 다니엘서의 중심 주제가 첫 장부터 놓여 있다.",
+          "basis": "interpretation",
+          "refs": [
+            "DAN.1.2",
+            "DAN.1.17"
+          ]
+        },
+        {
+          "kind": "date",
+          "heading": "사건의 배경과 기록 시기",
+          "body": "1장의 사건은 주전 605년의 바벨론을 배경으로 하고, 21절은 다니엘이 고레스 왕 원년까지 있었다고 말한다. 고레스는 주전 539년에 바벨론을 차지했으므로, 다니엘의 궁정 생활은 바벨론 제국의 전성기부터 바사 제국의 시작까지 거의 칠십 년에 걸친 셈이다. 그러나 이야기의 배경과 책이 지금의 형태로 기록된 시기는 구별해야 한다. 틴데일 주석을 비롯한 보수적 학자들은 다니엘이 주전 500년대 후반에 이 책을 썼다고 보며, 하나님이 미래를 미리 알리실 수 있다는 것이 이 책의 주장이라고 강조한다. 반면 다른 학자들은 11장의 예언이 주전 190–164년 사이의 사건을 지나치게 자세히 묘사한다는 이유로 책이 주전 164년경 완성되었다고 본다. 이 문제는 지금도 학자들 사이에서 의견이 갈린다.",
+          "basis": "scholarly",
+          "refs": [
+            "DAN.1.21",
+            "DAN.11.1-35"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "앞뒤로 이어지는 이야기",
+          "body": "왕족의 자손이 바벨론 왕궁에서 섬기게 되리라는 이사야의 경고(사 39:7)가 여기서 이루어진다. 바벨론으로 옮겨진 성전 기구는 5장에서 벨사살의 잔치에 쓰여 더럽혀지고, 에스라 1장에서 고레스의 명으로 예루살렘에 돌아온다. 본문이 바벨론을 시날 땅이라고 부르는 것은 교만한 인류가 바벨탑을 쌓은 곳(창 11:2)을 떠올리게 한다. 언약을 거역한 백성이 바벨이 시작된 곳으로 되돌아간 셈이다. 이방 궁정에서 꿈을 해석하고 높은 자리에 오른 다니엘은 애굽의 요셉(창 41장)을, 이방의 학문을 깊이 배운 모습은 애굽에서 교육받은 모세를 떠올리게 한다. 예레미야가 말한 칠십 년(렘 25:11-12; 29:10)은 9장에서 다니엘의 기도로 다시 등장한다.",
+          "basis": "interpretation",
+          "refs": [
+            "ISA.39.7",
+            "DAN.5.1-4",
+            "EZR.1.7-11",
+            "GEN.11.2",
+            "GEN.41.37-40",
+            "JER.29.10",
+            "DAN.9.1-2"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "DAN.1.2",
+          "note": "예루살렘의 패배조차 하나님의 손 안에 있었다는 다니엘서의 관점이 처음 드러난다."
+        },
+        {
+          "ref": "DAN.1.8",
+          "note": "배움은 받되 정체성은 내주지 않은 다니엘의 결단이 이야기의 전환점이다."
+        },
+        {
+          "ref": "DAN.1.17",
+          "note": "네 소년의 탁월함이 바벨론 교육의 성과가 아니라 하나님의 선물임을 밝힌다."
+        }
+      ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "Keeping Faith in Babylon’s Palace",
+      "summary": "Daniel and his three friends, young captives from Judah, receive new names, a new education, and food from the king’s table in Babylon’s palace. They accept the learning but refuse to defile themselves with the king’s food, and they find a respectful, wise way to do it. Daniel 1 opens the whole book by showing how God’s people, stripped of their nation, can stay faithful in the heart of a foreign empire.",
+      "sections": [
+        {
+          "kind": "background",
+          "heading": "605 BC: the first deportation",
+          "body": "Daniel opens with King Nebuchadnezzar of Babylon besieging Jerusalem. The Tyndale notes date this to 605 BC, when Nebuchadnezzar II (reigned 605–562 BC) attacked Jerusalem and took some of the Temple articles and young men of Judah’s royal and noble families to Babylon. Judah’s king, Jehoiakim (609–598 BC), had until then been a vassal of Egypt, and Kings and Chronicles judge his reign as wicked. This first deportation, which swept up Daniel and his friends, foreshadowed the second deportation of 597 BC and the destruction of Jerusalem in 586 BC.",
+          "basis": "historical",
+          "refs": [
+            "DAN.1.1-2",
+            "2KI.23.36-24.6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Four young men in a foreign court",
+          "body": "Nebuchadnezzar orders Ashpenaz, his chief official, to select flawless, gifted young Israelites, teach them the language and literature of the Chaldeans for three years, and feed them from the king’s food and wine. Among them are Daniel, Hananiah, Mishael, and Azariah, who are renamed Belteshazzar, Shadrach, Meshach, and Abednego. Daniel resolves not to defile himself with the king’s food and asks for a ten-day trial of vegetables and water. Afterward the four look healthier than the rest, and God gives them knowledge and wisdom—and Daniel insight into visions and dreams. When the king examines them, he finds them ten times better than all the magicians and enchanters of his realm.",
+          "basis": "scripture",
+          "refs": [
+            "DAN.1.3-21"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "Names, schooling, and the king’s table",
+          "body": "Nebuchadnezzar’s program was more than talent development. The Tyndale notes describe it as a powerful attempt to turn the captive elite into Babylonians through education, social and religious pressure, and new names. Babylonian literature was vast: wisdom texts, creation stories, incantations, genealogies of the gods, law collections, histories, dream journals, mathematics, and astrology. Food from the king’s own kitchens was meant to create dependence, gratitude, and loyalty.\n\nThe names did the same work. Daniel (“God is my Judge”) became Belteshazzar (“Bel protects his life”). Hananiah (“the LORD is grace”), Mishael (“who is God?”), and Azariah (“the LORD helps”) received names pointing to Babylonian gods such as Aku and Nebo. Names that confessed Israel’s God were overwritten with the names of foreign gods. The Hebrew word often rendered “eunuch” (saris) probably means a high government official here.",
+          "basis": "historical",
+          "refs": [
+            "DAN.1.3-7"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "Why draw the line at food?",
+          "body": "Daniel did not refuse Babylonian learning or his new name. He drew the line at the king’s table. According to the Tyndale notes, the king’s meat and wine were probably unclean by Jewish standards: Babylonians ate meats the Law forbade, such as pork (Lev 11; Deut 14), and their meat and wine had likely been dedicated to Babylonian gods. Vegetables and water avoided these foods and may also have served as a kind of fast, expressing mourning over exile in a foreign land.",
+          "basis": "historical",
+          "refs": [
+            "DAN.1.8-16",
+            "LEV.11.1-23"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "Uncompromising, yet never rude",
+          "body": "The chapter’s central lesson is that faithfulness and wisdom go together. Daniel did not simply refuse; he offered an alternative. He understood the chief official’s fear of the king and courteously proposed a ten-day test to the attendant. That way he kept his faith without endangering the official’s life. Verse 9 makes clear that the official’s goodwill toward Daniel was God’s doing. This reliance on God recurs throughout the book (chs 2, 3, 6). It models a life that learns and serves in a foreign culture without surrendering an identity that belongs to God.",
+          "basis": "interpretation",
+          "refs": [
+            "DAN.1.8-14"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "God is sovereign even in defeat",
+          "body": "Verse 2 is the key to this chapter and to the whole book. On the surface Babylon had won, and Marduk, Babylon’s high god, seemed to have defeated Israel’s God; the Temple articles placed in his treasure-house reinforced that impression. Yet the text attributes the victory not to Nebuchadnezzar’s might but to the Lord’s handing Judah over. The Tyndale notes read this as the fulfillment of judgment threatened in the Law (Deut 28:64) and the prophets (Jer 25:8-14), with God using Nebuchadnezzar as his unwitting servant. Verse 17, which credits the young men’s excellence to God, follows the same line. Daniel’s central theme—God rules over history and empires—is set out from the first chapter.",
+          "basis": "interpretation",
+          "refs": [
+            "DAN.1.2",
+            "DAN.1.17"
+          ]
+        },
+        {
+          "kind": "date",
+          "heading": "When it happened vs. when it was written",
+          "body": "The events of chapter 1 are set in Babylon in 605 BC, and verse 21 says Daniel remained until the first year of King Cyrus, who took Babylon in 539 BC—a court career of nearly seventy years spanning Babylon’s height and the start of the Persian Empire. But the setting of the stories should be distinguished from when the book reached its present form. Conservative scholars, including the Tyndale notes, hold that Daniel wrote it in the late 500s BC and stress the book’s claim that God can reveal the future. Other scholars date its completion to around 164 BC, chiefly because the predictions of chapter 11 describe events of 190–164 BC in great detail. The question remains debated.",
+          "basis": "scholarly",
+          "refs": [
+            "DAN.1.21",
+            "DAN.11.1-35"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "Threads before and after",
+          "body": "Isaiah’s warning that royal descendants would serve in Babylon’s palace (Isa 39:7) is fulfilled here. The Temple articles taken to Babylon are profaned at Belshazzar’s feast in chapter 5 and returned to Jerusalem under Cyrus in Ezra 1. Calling Babylonia the land of Shinar recalls where proud humanity built the Tower of Babel (Gen 11:2): a rebellious people is sent back to where Babel began. Daniel interpreting dreams and rising in a foreign court recalls Joseph in Egypt (Gen 41), and his immersion in foreign learning recalls Moses, educated in Egypt. Jeremiah’s seventy years (Jer 25:11-12; 29:10) return in Daniel’s prayer in chapter 9.",
+          "basis": "interpretation",
+          "refs": [
+            "ISA.39.7",
+            "DAN.5.1-4",
+            "EZR.1.7-11",
+            "GEN.11.2",
+            "GEN.41.37-40",
+            "JER.29.10",
+            "DAN.9.1-2"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "DAN.1.2",
+          "note": "Even Jerusalem’s defeat is in God’s hands—the book’s outlook in a single verse."
+        },
+        {
+          "ref": "DAN.1.8",
+          "note": "Daniel accepts the learning but not the loss of identity; the story turns here."
+        },
+        {
+          "ref": "DAN.1.17",
+          "note": "The young men’s excellence is God’s gift, not merely Babylon’s training."
+        }
+      ],
+      "translatedFrom": "ko"
+    }
+  }
+}

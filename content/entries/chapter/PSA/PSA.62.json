@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.62",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.62"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.25"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 62"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 62",
+      "summary": "This psalm expresses confidence in the king and offers prayer for him. The king rests in God despite his difficulties. Although his deceptive and powerful adversaries push hard against him, he remains undaunted.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Psalms 51:1–65:13",
+          "body": "These psalms of David share a common thread in their reflection on the experience of evil. In [Ps 51](ref:PSA.51.1-19), the psalmist confesses the evil he has done and asks God’s forgiveness. [Psalms 52–64](ref:PSA.52.1-64.10) lament specific evils that David experienced. A song of praise ([Ps 65](ref:PSA.65.1-13)) brings David’s laments to an end.",
+          "refs": [
+            "PSA.51.1-65.13"
+          ]
+        },
+        {
+          "kind": "context",
+          "heading": "Psalms 61:1–63:11",
+          "body": "In these royal prayers, the psalmist longs for God’s presence. All three psalms concern themselves with the king’s security.",
+          "refs": [
+            "PSA.61.1-63.11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 62:1-12",
+          "body": "This psalm expresses confidence in the king and offers prayer for him. The king rests in God despite his difficulties. Although his deceptive and powerful adversaries push hard against him, he remains undaunted. He encourages himself and his people to trust in God and to see their human adversaries from God’s perspective, where they appear frail, fleeting, and deceptive ([62:9](ref:PSA.62.9)).",
+          "refs": [
+            "PSA.62.1-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 62:3-4",
+          "body": "The enemies desire to topple the king with lies and cunning.",
+          "refs": [
+            "PSA.62.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 62:5-8",
+          "body": "The psalmist encourages himself and others to place their hope in God.",
+          "refs": [
+            "PSA.62.5-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 62:9-12",
+          "body": "Unlike God, humans are transient beings. Even when they thrive, their prosperity is fleeting.",
+          "refs": [
+            "PSA.62.9-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 62:11-12",
+          "body": "Strength and *unfailing love* remain in balance only in God. He cares for his people by ridding the world of evildoers (see [1:6](ref:PSA.1.6)).",
+          "refs": [
+            "PSA.62.11-12"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 62
+}

@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:JER.41",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.41"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JER"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.16"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Jeremiah 41"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jeremiah 41",
+      "summary": "in midautumn: These events took place three months after the fall of Jerusalem. While they were eating together: With this attack, Ishmael viciously violated Gedaliah’s hospitality.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 41:1-2",
+          "body": "*in midautumn:* These events took place three months after the fall of Jerusalem.\n*While they were eating together:* With this attack, Ishmael viciously violated Gedaliah’s hospitality.",
+          "refs": [
+            "JER.41.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 41:4-5",
+          "body": "The murderers kept their deed secret until the *next day*, when men from *Shechem, Shiloh, and Samaria* to the north arrived on their way south to the ruins of Jerusalem. Their appearance and the offerings they carried indicated that they were on their way to plead for mercy from the Lord ([Lev 2:1](ref:LEV.2.1); [14:2-9](ref:LEV.14.2-9)). The annual Festival of Shelters was held at this time of year at the Temple ([Lev 23:33-36](ref:LEV.23.33-36)), and the *eighty* worshipers were probably unarmed.",
+          "refs": [
+            "JER.41.4-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 41:11-12",
+          "body": "*Johanan* and his companions learned of Gedaliah’s death in time to attack Ishmael’s party at the *pool near Gibeon*, which was only a few miles south of Mizpah.",
+          "refs": [
+            "JER.41.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 41:17-18",
+          "body": "The group led by Johanan headed south, past the ruins of Jerusalem to *Geruth-kimham*, a small village *near Bethlehem*. During this trip, the leaders decided that they would be safe from Babylonian reprisals if they fled to *Egypt*. The *Babylonians* were cruel, and no one trusted them to seek out the true culprit in Gedaliah’s death.",
+          "refs": [
+            "JER.41.17-18"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JER",
+  "chapter": 41
+}

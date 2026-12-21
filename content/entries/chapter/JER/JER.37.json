@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "id": "chapter:JER.37",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.37"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JER"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JAS.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.19"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Jeremiah 37"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jeremiah 37",
+      "summary": "The focus now returns to Zedekiah, who succeeded his nephew Jehoiachin as king of Judah. These chapters record encounters between Zedekiah and Jeremiah that make plain Zedekiah’s inability to commit himself wholeheartedly to God’s word (cp.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 37:1–38:28",
+          "body": "The focus now returns to Zedekiah, who succeeded his nephew Jehoiachin as king of Judah. These chapters record encounters between Zedekiah and Jeremiah that make plain Zedekiah’s inability to commit himself wholeheartedly to God’s word (cp. [Deut 10:12-13](ref:DEU.10.12-13)). Zedekiah is a classic example of a “person with divided loyalty” ([Jas 1:6-8](ref:JAS.1.6-8)).",
+          "refs": [
+            "JER.37.1-38.28"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 37:1-2",
+          "body": "These verses summarize Zedekiah’s reign and his entire response to the Lord’s messages through Jeremiah.",
+          "refs": [
+            "JER.37.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 37:3-4",
+          "body": "In asking for prayer, *Zedekiah* apparently hoped that Jeremiah’s petitions would magically defeat the enemy (see [14:7-9](ref:JER.14.7-9) and corresponding study note).",
+          "refs": [
+            "JER.37.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 37:6-10",
+          "body": "The Lord answered Jeremiah’s prayer ([37:3](ref:JER.37.3)) with a warning for Zedekiah. The Egyptians would provide no lasting help, and the Babylonians would return to destroy Jerusalem—a prophecy that was fulfilled in 586 BC.",
+          "refs": [
+            "JER.37.6-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 37:11-12",
+          "body": "When the Babylonians went to face the Egyptians, Jeremiah decided to walk three miles north to his hometown, Anathoth, *to claim his share of the property among his relatives there.* He wanted to see his newly purchased property ([32:1-25](ref:JER.32.1-25)).",
+          "refs": [
+            "JER.37.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 37:13-16",
+          "body": "*The sentry* and other *officials* of Judah misinterpreted Jeremiah’s action as desertion.",
+          "refs": [
+            "JER.37.13-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 37:18-20",
+          "body": "Jeremiah evidently assumed that Zedekiah was involved in his arrest and imprisonment. The prophet would have been in poor physical condition after being flogged and confined without medical treatment and with little food.",
+          "refs": [
+            "JER.37.18-20"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JER",
+  "chapter": 37
+}

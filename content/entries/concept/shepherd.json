@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "id": "concept:shepherd",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.23.1-6",
+    "GEN.29.1-10",
+    "NUM.27.16-18",
+    "2SA.7.7",
+    "1KI.22.17",
+    "1CH.11.2",
+    "PSA.77.20",
+    "PSA.80.1",
+    "ISA.40.11",
+    "ISA.44.28",
+    "ISA.56.10-11",
+    "JER.10.21",
+    "JER.25.34-36",
+    "EZK.34.1-31",
+    "MIC.7.14",
+    "ZEC.10.2-3",
+    "ZEC.11.4-17",
+    "ZEC.13.7",
+    "MAT.2.6",
+    "MAT.18.12-14",
+    "MAT.26.31",
+    "JHN.10.1-16",
+    "1PE.2.25",
+    "1PE.5.1-4",
+    "JUD.1.12",
+    "REV.7.17"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:PSA.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.29"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.27"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.77"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.80"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Shepherd"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Shepherd",
+      "summary": "In the Jewish economy, the shepherd who tended a flock of sheep or goats held a position of importance. Shepherding was fundamental to ancient Near Eastern society.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "In the Jewish economy, the shepherd who tended a flock of sheep or goats held a position of importance. Shepherding was fundamental to ancient Near Eastern society. The shepherd’s task was to lead the flock out of the fold each morning ([John 10:2-4](ref:JHN.10.2-4)), to find grass and water for the flock, to protect them from wild animals ([Amos 3:12](ref:AMO.3.12)), to look for and restore those that strayed ([Ezek 34:8](ref:EZK.34.8); [Matt 18:12](ref:MAT.18.12)), and to return the flock to the fold every evening.\n\nThe word shepherd became a common term for a ruler. The kings of Assyria, Babylon, and Egypt were often referred to as shepherds who protected their people. This metaphorical use is also prevalent in the Old Testament ([Num 27:17](ref:NUM.27.17); [1 Kgs 22:17](ref:1KI.22.17); [Jer 10:21](ref:JER.10.21); [23:1-2](ref:JER.23.1-2); [Ezek 34:1-10](ref:EZK.34.1-10)).\n\nIn the Old Testament, God is pictured as the Shepherd of Israel, concerned for every aspect of his people’s welfare ([Gen 49:24](ref:GEN.49.24); [Pss 23:1](ref:PSA.23.1); [80:1](ref:PSA.80.1); [Isa 40:11](ref:ISA.40.11)). God himself would provide for his flock ([Jer 23:3](ref:JER.23.3); [31:10](ref:JER.31.10); [Ezek 34:11-22](ref:EZK.34.11-22)), and he promised to provide faithful shepherds who showed concern for his people ([Jer 3:15](ref:JER.3.15); [23:4](ref:JER.23.4)). When Israel’s early leaders proved to be unfaithful shepherds, God intervened and appointed his servant David as a faithful shepherd to lead them. He later promised that he would establish David’s offspring as shepherd over them (see [Ezek 34:23-24](ref:EZK.34.23-24)). By the time of the prophet Jeremiah, shepherd began to be used with reference to the coming Messiah.\n\nIn the New Testament, Jesus referred to himself as the Shepherd ([Matt 25:31-33](ref:MAT.25.31-33); [Mark 14:27](ref:MRK.14.27); [John 10:1-30](ref:JHN.10.1-30)). He is the Good Shepherd who gives his life for the sheep ([John 10:11-18](ref:JHN.10.11-18); see also [Heb 13:20](ref:HEB.13.20)).\n\nThe leaders of the church are also called shepherds ([Eph 4:11](ref:EPH.4.11), translated “pastors”)—God gives them to the church to care for his people as a shepherd does their sheep, leading and teaching them in the ways of God. They are to be faithful shepherds until the Chief Shepherd, Jesus Christ, appears to lead his people directly ([1 Pet 5:1-4](ref:1PE.5.1-4)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.29.1-10"
+        },
+        {
+          "ref": "NUM.27.16-18"
+        },
+        {
+          "ref": "2SA.7.7"
+        },
+        {
+          "ref": "1KI.22.17"
+        },
+        {
+          "ref": "1CH.11.2"
+        },
+        {
+          "ref": "PSA.23.1-6"
+        },
+        {
+          "ref": "PSA.77.20"
+        },
+        {
+          "ref": "PSA.80.1"
+        },
+        {
+          "ref": "ISA.40.11"
+        },
+        {
+          "ref": "ISA.44.28"
+        },
+        {
+          "ref": "ISA.56.10-11"
+        },
+        {
+          "ref": "JER.10.21"
+        }
+      ]
+    }
+  },
+  "order": 1111,
+  "book": "PSA"
+}

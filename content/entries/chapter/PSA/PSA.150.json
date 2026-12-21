@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.150",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.150"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 150"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 150",
+      "summary": "Everything that breathes is commanded to praise the Lord as he deserves. The whole Psalter describes the greatness of the Lord, so this psalm is a fitting conclusion.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Psalms 146:1–150:6",
+          "body": "The Psalter ends with five hallelujah psalms, so named because each begins and ends with *Praise the* Lord*!* (Hebrew *haleluyah*).",
+          "refs": [
+            "PSA.146.1-150.6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 150:1-6",
+          "body": "Everything that breathes is commanded to *praise* the Lord as he deserves. The whole Psalter describes the greatness of the Lord, so this psalm is a fitting conclusion.",
+          "refs": [
+            "PSA.150.1-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 150:3-5",
+          "body": "The psalmist calls all people to praise God with instruments and dancing. *flutes:* These wind instruments are not mentioned as being used in Temple worship.\n*clanging cymbals:* Temple musicians clapped two bronze bowls together as percussion instruments.",
+          "refs": [
+            "PSA.150.3-5"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 150
+}

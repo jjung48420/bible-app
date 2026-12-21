@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:JAS.2",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JAS.2"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JAS"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GAL.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, James 2"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "James 2",
+      "summary": "James gives a realistic illustration to enforce his prohibition against favoring the wealthy.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "James 2:1-4",
+          "body": "James gives a realistic illustration to enforce his prohibition against favoring the wealthy.",
+          "refs": [
+            "JAS.2.1-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "James 2:3-4",
+          "body": "It is natural to *give special attention* to wealthy people because of their social status, political power, and potential generosity as patrons. By serving and publicly honoring the wealthy, the church could gain whatever economic benefits they wished to give. James warns that *this discrimination* reflects *evil motives*, a division between loyalty to God ([1:6](ref:JAS.1.6)) and a desire for the benefits of worldly wealth ([4:4](ref:JAS.4.4)).",
+          "refs": [
+            "JAS.2.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "James 2:8-13",
+          "body": "James applies biblical evidence to counter the common practice of favoring rich and powerful people.",
+          "refs": [
+            "JAS.2.8-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "James 2:14-26",
+          "body": "James explains why Christians need to be concerned about the judgment of their actions ([2:12-13](ref:JAS.2.12-13)): Real faith must be accompanied by good deeds (see [1:22-25](ref:JAS.1.22-25)).",
+          "refs": [
+            "JAS.2.14-26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "James 2:15-16",
+          "body": "*Suppose you see:* As in [2:2-4](ref:JAS.2.2-4), James gives an illustration of “faith” that is useless.\n*no food or clothing:* In first-century Palestine and the Roman world in general, many poverty-stricken persons lacked the bare necessities of life.\n*stay warm and eat well:* This sentence probably expresses a presumption that God would provide the needs of the poor person. The speaker might suppose that what is needed is simply an expression of faith that it will happen. But without participation (action), it is an empty wish.",
+          "refs": [
+            "JAS.2.15-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "James 2:18-19",
+          "body": "James demonstrates the futility of believing that something is true without acting upon it.\n*Now someone may argue:* James presents another diatribe (see study note on 1:13), in which he presents a hypothetical counterargument that one person may have the gift of faith while another person has the gift of works (see [1 Cor 12:7-9](ref:1CO.12.7-9)).",
+          "refs": [
+            "JAS.2.18-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "James 2:20-26",
+          "body": "James demonstrates from Scripture that genuine faith finds expression in action.",
+          "refs": [
+            "JAS.2.20-26"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JAS",
+  "chapter": 2
+}

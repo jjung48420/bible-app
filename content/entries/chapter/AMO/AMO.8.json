@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:AMO.8",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "AMO.8"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:AMO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MIC.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOL.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.19"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Amos 8"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Amos 8",
+      "summary": "This section expands the indictments and judgments listed earlier (read with 2:6–6:14).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Amos 7:1–9:10",
+          "body": "This section contains five visions. It is helpful to compare the progression of these five visions with the judgments listed in [4:6-11](ref:AMO.4.6-11) (famine, drought, crop devastation, plagues, destruction).",
+          "refs": [
+            "AMO.7.1-9.10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Amos 8:4-14",
+          "body": "This section expands the indictments and judgments listed earlier (read with [2:6–6:14](ref:AMO.2.6-6.14)).",
+          "refs": [
+            "AMO.8.4-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Amos 8:11-14",
+          "body": "*famine... of hearing the words of the* Lord*:* God sent prophets to Israel to speak his words directly to them, but Israel commanded the prophets not to prophesy ([2:11-12](ref:AMO.2.11-12)). Now they had what they wanted, but it was a silence more terrible than his roar and thunder: God became distant (see [Ezek 7:26](ref:EZK.7.26); [20:3](ref:EZK.20.3); [Mic 3:4](ref:MIC.3.4), [7](ref:MIC.3.7)). The time for speaking was over; the time of judgment had come.",
+          "refs": [
+            "AMO.8.11-14"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "AMO",
+  "chapter": 8
+}

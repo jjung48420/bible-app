@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "id": "chapter:1CO.7",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1CO.7"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1CO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAL.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Corinthians 7"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Corinthians 7",
+      "summary": "Paul consistently states his strong conviction that true Christians, as slaves of Christ, are wholly claimed by Christ the Lord for his own service. Because of this, he recommends that Christians remain single, but concedes that getting married is no sin.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 7:1-40",
+          "body": "Paul consistently states his strong conviction that true Christians, as slaves of Christ, are wholly claimed by Christ the Lord for his own service. Because of this, he recommends that Christians remain single, but concedes that getting married is no sin.",
+          "refs": [
+            "1CO.7.1-40"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 7:3-4",
+          "body": "Because of the temptation to sexual immorality, married Christians must always be considerate of the *sexual needs* of their spouses. Sexual intimacy is a mutual right for both spouses in a marriage and must not be withheld. Marriage includes yielding the *authority* over one’s body to one’s spouse, though such authority is clearly not to be abused.",
+          "refs": [
+            "1CO.7.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 7:6-7",
+          "body": "Paul’s preference is singleness, but he recognizes that both marriage and the single life are among the gifts that God gives to various people.",
+          "refs": [
+            "1CO.7.6-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 7:8-9",
+          "body": "Paul’s general advice is that *it’s better to stay unmarried* because of the opportunities it provides to serve Christ without distraction ([7:32-35](ref:1CO.7.32-35)). But even with its distractions, an honorable marriage is much better than living a life dominated by unsatisfied sexual desire.",
+          "refs": [
+            "1CO.7.8-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 7:10-11",
+          "body": "Paul advises Christian couples contemplating divorce.\n*a command that comes... from the Lord:* This doesn’t mean that Paul’s other instructions (see [7:12](ref:1CO.7.12), [25](ref:1CO.7.25), [40](ref:1CO.7.40)) have less authority. It means this particular counsel is grounded in known sayings of Jesus (see [Matt 5:32](ref:MAT.5.32); [19:9](ref:MAT.19.9); [Mark 10:11-12](ref:MRK.10.11-12); [Luke 16:18](ref:LUK.16.18)).\n*But if she does leave him:* Paul acknowledges that some couples have great difficulty in living together, but even in that case they must honor their marriage vows to be faithful to their spouse alone (see [1 Cor 7:27](ref:1CO.7.27); [Rom 7:2](ref:ROM.7.2)).",
+          "refs": [
+            "1CO.7.10-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 7:12-13",
+          "body": "Paul now turns to the case of a Christian married to an unbeliever.\n*I do not have a direct command from the Lord:* Paul knew of no saying of Jesus that was directly applicable, but his counsel is consistent: Believers must be faithful and honor their marriage commitment.",
+          "refs": [
+            "1CO.7.12-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 7:17-24",
+          "body": "Paul states as a general principle that Christians should accept their God-given lot in life.",
+          "refs": [
+            "1CO.7.17-24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 7:18-19",
+          "body": "Circumcision illustrates the general principle just stated ([7:17](ref:1CO.7.17)). All Jewish males were circumcised. Some, seeking acceptance in Gentile society, attempted to reverse the procedure surgically (see 1 Maccabees 1:14-15; Josephus, Antiquities 12.5.1), a practice Paul discourages. Circumcision has little importance (see also [Rom 2:28-29](ref:ROM.2.28-29); [4:9-12](ref:ROM.4.9-12); [Gal 5:2-6](ref:GAL.5.2-6); [6:12-15](ref:GAL.6.12-15); [Phil 3:2-3](ref:PHP.3.2-3)) compared with keeping *God’s commandments,* such as the commands to love God and others.",
+          "refs": [
+            "1CO.7.18-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 7:21-23",
+          "body": "Slavery illustrates the general principle stated in [7:17](ref:1CO.7.17), [20](ref:1CO.7.20), [24](ref:1CO.7.24). Slavery was widespread in the Greco-Roman world, and many Christian converts were slaves serving rich families. Like circumcision, one’s own slavery is, according to Paul, a relatively unimportant issue for the Christian. Even as a slave, the Christian is spiritually *free* from the power of sin, death, and the law (see [Rom 6:14](ref:ROM.6.14); [7:4-6](ref:ROM.7.4-6); [8:2](ref:ROM.8.2)). And as a freeman, the believer is still *a slave of Christ* (see [Eph 6:5-6](ref:EPH.6.5-6); [1 Pet 2:16](ref:1PE.2.16)).\nAs one who has been purchased at a *high price* (see [1 Cor 6:20](ref:1CO.6.20)), the free Christian ought not to *be enslaved by the world*.",
+          "refs": [
+            "1CO.7.21-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 7:25-35",
+          "body": "Paul gives three reasons why it is generally preferable for single people to remain *unmarried*. First, single people have fewer everyday *problems* than married people. Second, because the end is near, Christians ought not let marriage and the things of the world be their dominant concerns. Their primary concern should be Christ and eternity. Third, because marriage brings *earthly responsibilities* and *divided* interests, those who choose to remain single can devote their lives more fully to serving Christ.",
+          "refs": [
+            "1CO.7.25-35"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 7:36-38",
+          "body": "Paul recommends celibate life in preference to marriage, but he allows for marriage if a person’s sexual desires prove too much of a temptation. Those in firm *control* of their sexual desires are encouraged to choose the celibate life.",
+          "refs": [
+            "1CO.7.36-38"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1CO",
+  "chapter": 7
+}

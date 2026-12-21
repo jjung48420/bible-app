@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "id": "person:eleazar",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "NUM.26.1-4",
+    "EXO.6.23-25",
+    "LEV.10.6-7",
+    "NUM.3.1-4",
+    "NUM.16.36-40",
+    "NUM.20.22-26",
+    "JOS.14.1"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:NUM.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.14"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Eleazar"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Eleazar",
+      "summary": "Eleazar was the third son of Aaron, the first high priest (Exod 6:23). Eleazar’s two older brothers, Nadab and Abihu, offended God by offering incense in a different way than what God had commanded (Lev 10:1-7).",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "Eleazar was the third son of Aaron, the first high priest ([Exod 6:23](ref:EXO.6.23)). Eleazar’s two older brothers, Nadab and Abihu, offended God by offering incense in a different way than what God had commanded ([Lev 10:1-7](ref:LEV.10.1-7)). Because of their disobedience, God killed them. Since Eleazar was the next oldest son, he was now in line to succeed his father as high priest. He performed priestly duties during his father’s lifetime, and he helped his father and Moses when some Levites rebelled because they wanted equal status with Aaron’s priestly family ([Num 16:36-40](ref:NUM.16.36-40)).\n\nAaron died in the wilderness a short time before the Israelites entered the Promised Land. He was not allowed to enter because he and Moses had rebelled against God by striking the rock at Meribah ([20:1-13](ref:NUM.20.1-13)). Before Aaron’s death, he, Moses, and Eleazar went up on Mount Hor, where Moses removed the priestly garments from Aaron and put them on his son ([20:22-29](ref:NUM.20.22-29)).\n\nAfter this, Eleazar served as high priest for the rest of his life, which included the time of Canaan’s conquest. When it was time to divide the land among the tribes, Eleazar and Joshua cast the sacred lots to determine where each tribe would settle ([Josh 14:1-5](ref:JOS.14.1-5)). When Eleazar died, he was succeeded by his son Phinehas, who had distinguished himself by his covenant faithfulness when Israel had turned to the gods of Moab ([Num 25](ref:NUM.25.1-18)). Eleazar’s descendants included Zadok, the faithful priest who replaced Abiathar ([1 Kgs 2:26-27](ref:1KI.2.26-27), [35](ref:1KI.2.35); see [1 Chr 6:3-8](ref:1CH.6.3-8), [50-53](ref:1CH.6.50-53)), and Ezra, who was instrumental in reestablishing Judea after the Exile (see [Ezra 7:1-5](ref:EZR.7.1-5)). In Ezekiel’s ideal temple, only the descendants of Eleazar through Zadok would be permitted to serve ([Ezek 44:15](ref:EZK.44.15)).",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "EXO.6.23-25"
+        },
+        {
+          "ref": "LEV.10.6-7"
+        },
+        {
+          "ref": "NUM.3.1-4"
+        },
+        {
+          "ref": "NUM.16.36-40"
+        },
+        {
+          "ref": "NUM.20.22-26"
+        },
+        {
+          "ref": "NUM.26.1-4"
+        },
+        {
+          "ref": "JOS.14.1"
+        }
+      ]
+    }
+  },
+  "order": 22,
+  "book": "NUM"
+}

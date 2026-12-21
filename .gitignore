@@ -1,0 +1,20 @@
+node_modules/
+dist/
+dev-dist/
+*.log
+.DS_Store
+coverage/
+
+# secrets / local config
+.env
+.env.*
+!.env.example
+
+# pipeline working files (source caches, briefs and inbox contain non-redistributable text)
+pipeline/.cache/
+pipeline/briefs/
+pipeline/inbox/
+
+# personal-use translations — never commit or deploy
+public/data/bible/nkjv/
+public/data/bible/private.json

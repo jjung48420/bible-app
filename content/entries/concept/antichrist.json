@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "id": "concept:antichrist",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "REV.13.11-18",
+    "2TH.2.3-10",
+    "1JN.2.18",
+    "1JN.2.22",
+    "1JN.4.2-3",
+    "2JN.1.7",
+    "REV.13.11"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:REV.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2TH.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1JN.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1JN.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2JN.1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Antichrist"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Antichrist",
+      "summary": "The term antichrist appears only in John’s letters (1 Jn 2:18, 22; 4:3; 2 Jn 1:7). John expected many antichrists to appear in history (1 Jn 2:18), all of whom would deny that Jesus is both divine and human (1 Jn 2:22; 4:2-3; 2 Jn 1:7).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The term antichrist appears only in John’s letters ([1 Jn 2:18](ref:1JN.2.18), [22](ref:1JN.2.22); [4:3](ref:1JN.4.3); [2 Jn 1:7](ref:2JN.1.7)). John expected many antichrists to appear in history ([1 Jn 2:18](ref:1JN.2.18)), all of whom would deny that Jesus is both divine and human ([1 Jn 2:22](ref:1JN.2.22); [4:2-3](ref:1JN.4.2-3); [2 Jn 1:7](ref:2JN.1.7)).\n\nPaul speaks of a “man of lawlessness,” who will come in the last days to stir up rebellion against God ([2 Thes 2:1-12](ref:2TH.2.1-12)). This figure will “come to do the work of Satan,” chiefly by means of deception. Though not specifically labeled as “antichrist,” this “man of lawlessness,” like the “antichrists” described in John’s letters, will stand in opposition to the truth.\n\nIn [Revelation 13](ref:REV.13.1-18), the hostile spirit opposed to Christ is personified by “another beast” who serves the dragon (Satan) and the first beast. The number of this antichrist, 666, probably stood for Nero and perhaps for the emperor Domitian (see study note on 17:8). Emperor worship—which proclaimed “Caesar is Lord!”—was a pseudo-religion that stood in opposition to proclaiming Christ as Lord.\n\nWhether John expected a final antichrist even greater than a political figure like Nero or Domitian is uncertain. Either way, Christians must take seriously the presence of evil and its opposition to Christ in the people and power structures of the world. Resisting these enemies may lead to persecution and even death, but our hope rests in ultimate victory through Christ.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "2TH.2.3-10"
+        },
+        {
+          "ref": "1JN.2.18"
+        },
+        {
+          "ref": "1JN.2.22"
+        },
+        {
+          "ref": "1JN.4.2-3"
+        },
+        {
+          "ref": "2JN.1.7"
+        },
+        {
+          "ref": "REV.13.11"
+        }
+      ]
+    }
+  },
+  "order": 1296,
+  "book": "REV"
+}

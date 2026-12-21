@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "id": "chapter:GAL.3",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GAL.3"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:GAL"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EPH.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EPH.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.12"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Galatians 3"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Galatians 3",
+      "summary": "Paul now defends the truth of his message—that right relationship with God comes by faith in Christ alone—and proves the fallacy of the message that Gentiles must keep the law in order to be acceptable to God.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Galatians 3:1-5",
+          "body": "Paul now defends the truth of his message—that right relationship with God comes by faith in Christ alone—and proves the fallacy of the message that Gentiles must keep the law in order to be acceptable to God.",
+          "refs": [
+            "GAL.3.1-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Galatians 3:1-9",
+          "body": "Paul compares the Galatians’ spiritual experience ([3:1-5](ref:GAL.3.1-5)) with Abraham’s ([3:6-9](ref:GAL.3.6-9)), showing that they were made right with God in the same way, through faith and not through the law ([Eph 2:8-9](ref:EPH.2.8-9)).",
+          "refs": [
+            "GAL.3.1-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Galatians 3:6-9",
+          "body": "Abraham’s experience shows that faith has always been the basis for relationship with God and for receiving what God has promised.",
+          "refs": [
+            "GAL.3.6-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Galatians 3:10-12",
+          "body": "By relying on circumcision, the Galatians depended *on the law*. Those who look to the law for right standing with God are under a *curse*. They cannot keep the whole law, so they cannot receive blessing under its terms.",
+          "refs": [
+            "GAL.3.10-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Galatians 3:13-14",
+          "body": "In contrast with those who depend on the law ([3:10-12](ref:GAL.3.10-12)), those who look to God through faith in Christ freely receive God’s life and blessings.",
+          "refs": [
+            "GAL.3.13-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Galatians 3:15-18",
+          "body": "Christ, not the law, has fulfilled the promise and covenant given to Abraham.",
+          "refs": [
+            "GAL.3.15-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Galatians 3:19-22",
+          "body": "Paul’s argument so far might lead his readers to believe that the law had no purpose. Here, however, Paul emphasizes the law’s proper role in order to correct false teaching about the law.",
+          "refs": [
+            "GAL.3.19-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Galatians 3:21-25",
+          "body": "See [Rom 7:7-13](ref:ROM.7.7-13).",
+          "refs": [
+            "GAL.3.21-25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Galatians 3:23-29",
+          "body": "Paul contrasts the condition of God’s people under the law before Christ with their condition now under Christ.",
+          "refs": [
+            "GAL.3.23-29"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Galatians 3:26-29",
+          "body": "Because of Christ, our condition under faith contrasts with our condition under the law ([3:23-24](ref:GAL.3.23-24)).",
+          "refs": [
+            "GAL.3.26-29"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "GAL",
+  "chapter": 3
+}

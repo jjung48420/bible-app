@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "concept:enjoying-god-s-gifts",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ECC.5.18-20",
+    "ECC.2.24-25",
+    "ECC.3.12-13",
+    "ECC.3.22",
+    "ECC.4.6",
+    "ECC.6.9",
+    "ECC.8.15",
+    "ECC.9.7-9",
+    "ECC.11.7-10",
+    "ISA.22.13",
+    "ISA.56.12",
+    "LUK.12.19-20",
+    "PHP.4.4",
+    "COL.2.20-22",
+    "JAS.1.2",
+    "JAS.4.13-16"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:ECC.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ECC.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ECC.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ECC.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ECC.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ECC.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ECC.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ECC.11"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Enjoying God’s Gifts"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Enjoying God’s Gifts",
+      "summary": "The conclusion of many of the Teacher’s reflections in Ecclesiastes is that we are responsible for enjoying life because it is God’s gift (see 2:24-25; 3:12-13, 22; 5:18; 6:9; 8:15; 9:7-9; 11:7-10). Although there are conditions in which it would seemingly be better not to be alive, life is meant to be enjoyed with laughing, dancing, love, and peace.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The conclusion of many of the Teacher’s reflections in Ecclesiastes is that we are responsible for enjoying life because it is God’s gift (see [2:24-25](ref:ECC.2.24-25); [3:12-13](ref:ECC.3.12-13), [22](ref:ECC.3.22); [5:18](ref:ECC.5.18); [6:9](ref:ECC.6.9); [8:15](ref:ECC.8.15); [9:7-9](ref:ECC.9.7-9); [11:7-10](ref:ECC.11.7-10)). Although there are conditions in which it would seemingly be better not to be alive, life is meant to be enjoyed with laughing, dancing, love, and peace. It is especially worth living when old age and death challenge that joy ([9:4](ref:ECC.9.4), [10](ref:ECC.9.10); [11:7-9](ref:ECC.11.7-9); [12:1](ref:ECC.12.1)). We are to enjoy our food, drink, health, proper clothes, our loving spouse, children, daily work, and entertainment. It may be surprising to hear such joy in Ecclesiastes, a book that acknowledges such intense tragedy and frustration. But it is exactly this balance of joy and sorrow that characterizes the wise person who reflects on all of life and understands its complexities in a fallen world.\n\nIt is when we treat the things of life and their enjoyment as ends in themselves that they are deterrents to happiness. The Teacher speaks strongly against the pursuit of pleasure for its own sake as foolish and without profit ([2:1-2](ref:ECC.2.1-2); [7:4](ref:ECC.7.4); [10:16-19](ref:ECC.10.16-19); see also [Isa 22:13](ref:ISA.22.13); [56:12](ref:ISA.56.12); [Luke 12:19-20](ref:LUK.12.19-20)).\n\nThe New Testament encourages us to be joyful in all things, including trials and challenges ([Phil 4:4](ref:PHP.4.4); [Jas 1:2](ref:JAS.1.2)). One tradition in Christianity states that “the chief end of man is to glorify God and enjoy him forever” (Westminster Shorter Catechism, Question 1).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "ECC.2.24-25"
+        },
+        {
+          "ref": "ECC.3.12-13"
+        },
+        {
+          "ref": "ECC.3.22"
+        },
+        {
+          "ref": "ECC.4.6"
+        },
+        {
+          "ref": "ECC.5.18-20"
+        },
+        {
+          "ref": "ECC.6.9"
+        },
+        {
+          "ref": "ECC.8.15"
+        },
+        {
+          "ref": "ECC.9.7-9"
+        },
+        {
+          "ref": "ECC.11.7-10"
+        },
+        {
+          "ref": "ISA.22.13"
+        },
+        {
+          "ref": "ISA.56.12"
+        },
+        {
+          "ref": "LUK.12.19-20"
+        }
+      ]
+    }
+  },
+  "order": 1136,
+  "book": "ECC"
+}

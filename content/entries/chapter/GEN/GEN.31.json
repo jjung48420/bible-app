@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "id": "chapter:GEN.31",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GEN.31"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:GEN"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.15"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Genesis 31"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Genesis 31",
+      "summary": "Jacob’s return journey precipitated a confrontation with Laban that set a permanent boundary between Israel (Jacob) and Aram (Laban). God kept his word to Jacob by prospering him in Paddan-aram and protecting him on his journey home.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Genesis 29:1–31:55",
+          "body": "These chapters tell how God kept his promise by abundantly blessing Jacob with family and possessions. God also disciplined Jacob, leaving him to struggle with Laban for many years. Laban was Jacob’s match in deception, and thus a means of correction.\nThe story of Jacob and Laban parallels Israel’s later sojourn in Egypt. Jacob struggled while serving his uncle but finally emerged with a large family (the founders of the twelve tribes) and great wealth. In Egypt, the Israelites suffered under their oppressors, but they also flourished, becoming a great nation of twelve large tribes and escaping with great riches.",
+          "refs": [
+            "GEN.29.1-31.55"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 31:1-21",
+          "body": "Jacob’s return journey precipitated a confrontation with Laban that set a permanent boundary between Israel (Jacob) and Aram (Laban). God kept his word to Jacob by prospering him in Paddan-aram and protecting him on his journey home.",
+          "refs": [
+            "GEN.31.1-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 31:1-2",
+          "body": "The animosity of *Laban’s sons* against *Jacob* grew because his flocks were multiplying faster than Laban’s. They were jealous of God’s blessing on Jacob and afraid that he would completely overrun them.",
+          "refs": [
+            "GEN.31.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 31:4-13",
+          "body": "Jacob explained to his wives how God had blessed him despite Laban’s opposition. He was not sure they would want to leave Laban and go to Canaan. He wanted to take a willing family, so he had to make an effective appeal. He rehearsed God’s leading and provision over the years and then told them that he had to keep the vow he had made at Bethel ([28:20-22](ref:GEN.28.20-22)).",
+          "refs": [
+            "GEN.31.4-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 31:14-16",
+          "body": "The women responded immediately that they would go with Jacob because God had blessed him. They were very willing to leave Laban, who had squandered their wealth (the property that would have provided for them). They knew that what God had given to Jacob would also be theirs.",
+          "refs": [
+            "GEN.31.14-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 31:17-21",
+          "body": "Jacob left Laban secretly out of fear of reprisal ([31:31](ref:GEN.31.31)).",
+          "refs": [
+            "GEN.31.17-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 31:19-20",
+          "body": "*Rachel stole her father’s household idols:* Rachel probably wanted to regain some of the assets Laban had squandered; possibly she also worshiped idols (cp. [35:2-4](ref:GEN.35.2-4)). To have the idols may have signified claiming the family inheritance, as customs in subsequent periods indicate. Laban apparently felt vulnerable without them. Whatever her reasons, Rachel’s theft almost brought disaster on the fleeing family when Laban caught up with them.\nA wordplay shows that Rachel and Jacob were very much alike—Rachel *stole* (Hebrew *wattignob*) Laban’s household gods, and Jacob *outwitted* (Hebrew *wayyignob,* “stole the heart of, deceived”) *Laban*.",
+          "refs": [
+            "GEN.31.19-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 31:22-23",
+          "body": "The theft of the idols ([31:19](ref:GEN.31.19)) was probably the main reason that Laban and his men chased Jacob. It was one thing for Jacob to take his family and flocks—Laban probably still believed they were all his—but another matter entirely to take his household gods. Laban may have feared that Jacob would return someday to claim all of Laban’s estate. When he failed to find the gods, he asked for a treaty to keep Jacob away ([31:43-53](ref:GEN.31.43-53)).\nIt took Laban *seven days* to catch up with Jacob.",
+          "refs": [
+            "GEN.31.22-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 31:25-30",
+          "body": "The dispute between the two men used the language of legal controversies and lawsuits (see also [31:36](ref:GEN.31.36)). In his first argument, Laban presented himself as a wounded party that Jacob had robbed.",
+          "refs": [
+            "GEN.31.25-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 31:33-35",
+          "body": "*Laban* searched for the idols but *found nothing*. Laban never dreamed that a woman having her *monthly period* would desecrate the idols by *sitting on them* (cp. [Lev 15:19-24](ref:LEV.15.19-24)).",
+          "refs": [
+            "GEN.31.33-35"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 31:36-42",
+          "body": "Jacob retaliated by accusing Laban of false charges and humiliation. Laban now became the defendant, for his charges were demeaning and apparently groundless.",
+          "refs": [
+            "GEN.31.36-42"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 31:43-44",
+          "body": "*Laban* pushed for a treaty to settle the dispute—he felt vulnerable, so he wanted to secure the borders. Jacob did not need a treaty, since God had provided for him and protected him.",
+          "refs": [
+            "GEN.31.43-44"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 31:45-48",
+          "body": "The *stone* and the *heap* of stones were a *monument* to the border treaty between the two men, as a witness to future generations. Each man named the monument *witness pile* in his native language. It remained the perpetual border between Israel and the kingdom of Aram (Syria), two nations often at war.",
+          "refs": [
+            "GEN.31.45-48"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 31:50-53",
+          "body": "Laban added some face-saving stipulations to the treaty, using many words to cover up his own untrustworthiness and portray Jacob as the unethical party. He even took credit for the monument Jacob had erected (*this monument I have set*, [31:51](ref:GEN.31.51)). The women and children would be much safer and better cared for with Jacob than they ever were with Laban.",
+          "refs": [
+            "GEN.31.50-53"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "GEN",
+  "chapter": 31
+}

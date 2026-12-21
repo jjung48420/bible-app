@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "id": "concept:rich-and-poor-in-the-gospel-of-luke",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "LUK.18.18-30",
+    "MAT.5.3",
+    "LUK.1.52-53",
+    "LUK.4.18",
+    "LUK.6.20-25",
+    "LUK.12.13-34",
+    "LUK.14.12-23",
+    "LUK.16.19-31"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:LUK.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.16"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Rich and Poor in the Gospel of Luke"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Rich and Poor in the Gospel of Luke",
+      "summary": "Throughout Luke’s Gospel, a reversal of worldly fortunes characterizes entrance into, or exclusion from, the Kingdom of God. Mary announced that God would lift up the poor and humble and bring down the rich and powerful (1:52-53).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Throughout Luke’s Gospel, a reversal of worldly fortunes characterizes entrance into, or exclusion from, the Kingdom of God. Mary announced that God would lift up the poor and humble and bring down the rich and powerful ([1:52-53](ref:LUK.1.52-53)). Jesus announced at Nazareth that the gospel is “Good News to the poor” ([4:18](ref:LUK.4.18)). He pronounced blessings on the poor and hungry, and woes against the rich and satisfied ([6:20-26](ref:LUK.6.20-26)). This was a reversal of conventional wisdom, which held that God had blessed the rich and cursed the poor.\n\nA number of Jesus’ parables severely warn against the danger of riches. The parable of the rich fool ([12:13-21](ref:LUK.12.13-21)) reveals the consequence of storing up treasures on earth instead of having a rich relationship with God. The parable of the rich man and Lazarus ([16:19-31](ref:LUK.16.19-31)) shows the eternal cost of ignoring the poor and helpless while enjoying the good things in life. The rich man who asked Jesus the way to eternal life was devastated when Jesus said he must sell all that he had and give to the poor ([18:18-23](ref:LUK.18.18-23)).\n\nWho are the poor in Luke’s Gospel? Are they the physically poor or those that are poor in spirit (cp. [Matt 5:3](ref:MAT.5.3))? Almost certainly it is both. The physically poor, who have very little, are naturally dependent on God for their needs. The rich and powerful are likely to be self-sufficient, forgetting their need for God. It is impossible for rich people to enter God’s Kingdom as long as they trust in their riches to get them there ([16:25-26](ref:LUK.16.25-26)). God accepts those who put their faith in him alone.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "MAT.5.3"
+        },
+        {
+          "ref": "LUK.1.52-53"
+        },
+        {
+          "ref": "LUK.4.18"
+        },
+        {
+          "ref": "LUK.6.20-25"
+        },
+        {
+          "ref": "LUK.12.13-34"
+        },
+        {
+          "ref": "LUK.14.12-23"
+        },
+        {
+          "ref": "LUK.16.19-31"
+        },
+        {
+          "ref": "LUK.18.18-30"
+        }
+      ]
+    }
+  },
+  "order": 1212,
+  "book": "LUK"
+}

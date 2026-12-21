@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "chapter:EXO.38",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EXO.38"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EXO"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Exodus 38"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Exodus 38",
+      "summary": "This section reports on building the courtyard (38:9-20) and its equipment, including the altar of burnt offering (38:1-7) and the washbasin (38:8).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Exodus 38:1-20",
+          "body": "This section reports on building the courtyard ([38:9-20](ref:EXO.38.9-20)) and its equipment, including the altar of burnt offering ([38:1-7](ref:EXO.38.1-7)) and the washbasin ([38:8](ref:EXO.38.8)).",
+          "refs": [
+            "EXO.38.1-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 38:21-29",
+          "body": "The immense amount of metal reported in this inventory of materials (more than a ton of *gold*, almost four tons of *silver*, and two and a half tons of *bronze*) reflects the Egyptians’ eagerness to get the Israelites out of Egypt, giving the Israelites anything they asked for in order to hurry them on their way (see [12:35-36](ref:EXO.12.35-36)).",
+          "refs": [
+            "EXO.38.21-29"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EXO",
+  "chapter": 38
+}

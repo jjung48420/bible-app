@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "chapter:2PE.3",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2PE.3"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2PE"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.66"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HEB.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.9"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Peter 3"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Peter 3",
+      "summary": "Peter shifts from denunciation of false teachers to exhortation of believers. The false teachers’ skepticism about Christ’s return required clear teaching. Christians need to hold onto the apostolic message about the day of judgment and live godly lives in anticipation of that day.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Peter 3:1-13",
+          "body": "Peter shifts from denunciation of false teachers to exhortation of believers. The false teachers’ skepticism about Christ’s return required clear teaching. Christians need to hold onto the apostolic message about the day of judgment and live godly lives in anticipation of that day.",
+          "refs": [
+            "2PE.3.1-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Peter 3:17-18",
+          "body": "Peter restates his purpose: to protect his readers from false teachers so that they can *grow* in *grace*. He ends with a doxology to *our Lord and Savior Jesus Christ*.",
+          "refs": [
+            "2PE.3.17-18"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2PE",
+  "chapter": 3
+}

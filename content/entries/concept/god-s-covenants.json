@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "concept:god-s-covenants",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GEN.12.1-9",
+    "GEN.9.1-17",
+    "GEN.15.1-21",
+    "GEN.17.9-14",
+    "EXO.6.2-5",
+    "EXO.19.1-24.18",
+    "LEV.26.1-46",
+    "DEU.7.7-15",
+    "DEU.29.2-29",
+    "JOS.8.30-35",
+    "JOS.24.1-8",
+    "2SA.7.5-16",
+    "EZR.10.1-17",
+    "ISA.59.20-21",
+    "JER.31.31-34",
+    "JER.33.19-26",
+    "JER.34.12-20",
+    "EZK.16.1-63",
+    "LUK.22.20",
+    "GAL.4.21-31",
+    "EPH.2.11-13",
+    "HEB.8.6-13",
+    "HEB.10.11-18",
+    "HEB.12.24"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:GEN.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.7"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: God’s Covenants"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "God’s Covenants",
+      "summary": "Covenant (Hebrew berith) means “bond”: A covenant is a binding relationship rooted in a commitment that includes promises and obligations. , Josh 9:15-18), or God and humans, the covenant relationship calls for faithfulness and makes peace and harmony possible.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Covenant (Hebrew *berith*) means “bond”: A covenant is a binding relationship rooted in a commitment that includes promises and obligations. Whether between individuals (e.g., [Gen 21:27](ref:GEN.21.27)), whole nations (e.g., [Josh 9:15-18](ref:JOS.9.15-18)), or God and humans, the covenant relationship calls for faithfulness and makes peace and harmony possible.\n\nThe covenant theme in the Old Testament begins with Noah, through whom God made a covenant with all of creation. God promised to uphold the created order and gave the rainbow as the sign of this commitment ([Gen 9:1-17](ref:GEN.9.1-17)).\n\nGod later established a covenant relationship with Abraham and his family; the sign of this covenant was circumcision ([12:1-9](ref:GEN.12.1-9); [15:1-21](ref:GEN.15.1-21); [17:9-14](ref:GEN.17.9-14)). God’s covenant with Abraham promised descendants, land, rulers, and the blessing of all nations; these promises formed the basis for the covenants God later made with his people.\n\nGod’s covenant with Israel at Mount Sinai was a national covenant ([Exod 19–24](ref:EXO.19.1-24.18)) whose sign was the Sabbath; it addressed how Israel would be the chosen people of God. This covenant took the form of a suzerain-vassal treaty, an ancient relationship established between a great king and loyal subjects (see study note on Exod 20:1–23:33).\n\nThe Sinai covenant was renewed in Deuteronomy and in [Joshua 24:1-28](ref:JOS.24.1-28). The renewal focused on God’s promise of land and how Israel would conduct itself while inhabiting the land. Through his covenant with Israel, God affirmed that he was their God and they were his people, a relationship that required their complete loyalty ([Jer 11:4](ref:JER.11.4); [24:7](ref:JER.24.7); [Ezek 11:20](ref:EZK.11.20); [14:11](ref:EZK.14.11)). God, the great king, would bless and protect the nation Israel. Israel’s obligation was to keep God’s commands, decrees, and regulations ([Exod 19:5](ref:EXO.19.5), [8](ref:EXO.19.8); [24:3](ref:EXO.24.3), [7](ref:EXO.24.7); [Deut 30:15-20](ref:DEU.30.15-20)).\n\nGod later formed a covenant with King David ([2 Sam 7:5-16](ref:2SA.7.5-16)), which pertained to the line of kings promised to Abraham and Jacob ([Gen 17:6](ref:GEN.17.6), [16](ref:GEN.17.16); [35:11](ref:GEN.35.11)).\n\nYears later, at a low point in Israel’s history, the prophet Jeremiah foretold a “new covenant” in Israel’s future ([Jer 31:31-33](ref:JER.31.31-33)), in which the ideals of the covenants with Abraham and Israel would finally be realized. Jeremiah’s prophecy found fulfillment in the person and work of Jesus Christ (see [Luke 22:20](ref:LUK.22.20); [Heb 8:6-13](ref:HEB.8.6-13); [12:24](ref:HEB.12.24)). This new covenant provides the ultimate fulfillment of the previous promises that were made to God’s people.\n\nGod’s covenants were motivated by God’s faithful love (Hebrew *khesed*), which enabled a relationship to continue between God and his people. God initiated this relationship, announced its conditions, and rewarded his people accordingly. These covenants were not rewards but divine gifts. God may exclude people from the covenant relationship (see [Hos 1:9](ref:HOS.1.9)), but he will not break, revoke, or withdraw his covenants. If broken or annulled by the human parties, the covenant could be renewed only through a reapplication of God’s faithful love ([Exod 34:6-9](ref:EXO.34.6-9); [Jer 31:31-33](ref:JER.31.31-33)). But while God’s love preserves the relationship, his grace must not be mocked ([Isa 54:7-10](ref:ISA.54.7-10); [55:3](ref:ISA.55.3); [61:8](ref:ISA.61.8); [1 Cor 6:9-10](ref:1CO.6.9-10); [Gal 6:7](ref:GAL.6.7)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.9.1-17"
+        },
+        {
+          "ref": "GEN.12.1-9"
+        },
+        {
+          "ref": "GEN.15.1-21"
+        },
+        {
+          "ref": "GEN.17.9-14"
+        },
+        {
+          "ref": "EXO.6.2-5"
+        },
+        {
+          "ref": "EXO.19.1-24.18"
+        },
+        {
+          "ref": "LEV.26.1-46"
+        },
+        {
+          "ref": "DEU.7.7-15"
+        },
+        {
+          "ref": "DEU.29.2-29"
+        },
+        {
+          "ref": "JOS.8.30-35"
+        },
+        {
+          "ref": "JOS.24.1-8"
+        },
+        {
+          "ref": "2SA.7.5-16"
+        }
+      ]
+    }
+  },
+  "order": 1007,
+  "book": "GEN"
+}

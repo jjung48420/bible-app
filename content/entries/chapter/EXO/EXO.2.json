@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "chapter:EXO.2",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EXO.2"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EXO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.29"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.37"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.14"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Exodus 2"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Exodus 2",
+      "summary": "Chapter 1 established the need for rescue; ch 2 describes the preparation of Moses, the rescuer. God used the destruction of the Hebrew boy babies to ensure that the rescuer would be trained (see study note on 2:10) for his task.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Exodus 2:1-25",
+          "body": "[Chapter 1](ref:EXO.1.1-22) established the need for rescue; ch [2](ref:EXO.2.1-25) describes the preparation of Moses, the rescuer. God used the destruction of the Hebrew boy babies to ensure that the rescuer would be trained (see study note on 2:10) for his task.",
+          "refs": [
+            "EXO.2.1-25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 2:5-6",
+          "body": "Much like the Ganges River in modern India, the Nile was understood by the Egyptians to be a goddess who had life-giving and healing properties. When *Pharaoh’s daughter came down to bathe in the river*, she was not merely washing but completing her morning devotions. The discovery of the baby floating on the river, in the embrace of the Nile goddess (as she saw it), would be very significant to her. It is also natural for a young woman to feel *sorry* for a *crying* baby. The combination of factors may account for her rescuing the child, though she recognized that he was *Hebrew* (Hebrews and Egyptians practiced circumcision differently).",
+          "refs": [
+            "EXO.2.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 2:7-9",
+          "body": "It is evidence of God’s grace and sovereignty that Pharaoh’s daughter ironically paid Moses’ *mother* to nurse her own *baby* rather than having him killed according to Pharaoh’s command. The narrator seems to imply that the princess realized who the baby’s mother was (since she didn’t ask any embarrassing questions). If so, the two women chose to understand each other while maintaining a legal fiction. Moses was saved because God was at work, not because anyone was fooled.",
+          "refs": [
+            "EXO.2.7-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 2:11-15",
+          "body": "This section addresses Moses’ first abortive attempt to rescue Israel in his own strength. This incident shows Moses’ courage and decisiveness, but it also shows his tendency to assume the responsibility himself, which would later have tragic effects in his life ([Num 20:1-13](ref:NUM.20.1-13)). Moses’ concern for his people’s welfare was good; his timing and manner did not accord with God’s plan.",
+          "refs": [
+            "EXO.2.11-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 2:11-12",
+          "body": "*Moses* had a privileged upbringing as compared with the toil and hardship of *his own people, the Hebrews,* but he was willing to identify with them and help them to the point of jeopardizing his own privileges.",
+          "refs": [
+            "EXO.2.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 2:16-25",
+          "body": "This passage further reveals Moses’ concern for the oppressed and tells of his transition to a new land ([2:18-22](ref:EXO.2.18-22)). He married, had a child, and lived there for forty years ([Acts 7:30](ref:ACT.7.30)). From a human perspective, there was no way for the Israelites to be rescued through Moses, but it is the divine perspective that matters. The end of this section ([Exod 2:23-25](ref:EXO.2.23-25)) tells us that God had not forgotten his people; he was only waiting for the *time to act* ([2:25](ref:EXO.2.25)).",
+          "refs": [
+            "EXO.2.16-25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 2:18-20",
+          "body": "The father of seven daughters was not about to leave a generous and courageous male—excellent husband material—unaccounted for! We see here the well-known hospitality (see also [Gen 18:1-8](ref:GEN.18.1-8)) that characterizes the residents of this region to this day.",
+          "refs": [
+            "EXO.2.18-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 2:24-25",
+          "body": "The verbs here speak of a *God* who is sensitive to his people’s needs (*heard... looked down*), who is faithful and reliable (*remembered his covenant promise*), and who accepts his obligations in a relationship (*knew it was time to act*).",
+          "refs": [
+            "EXO.2.24-25"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EXO",
+  "chapter": 2
+}

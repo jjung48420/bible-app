@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.84",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.84"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.35"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.41"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.43"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.49"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.9"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 84"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 84",
+      "summary": "The psalmist expresses his deep spiritual longing for God’s presence. He faints with longing as he reflects on the Temple and on pilgrims making the journey to Jerusalem (84:1-7). He prays for himself and for the community (84:8-9).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Psalms 84:1-12",
+          "body": "The psalmist expresses his deep spiritual longing for God’s presence. He faints with longing as he reflects on the Temple and on pilgrims making the journey to Jerusalem ([84:1-7](ref:PSA.84.1-7)). He prays for himself and for the community ([84:8-9](ref:PSA.84.8-9)). The conclusion of the psalm ([84:10-12](ref:PSA.84.10-12)) clarifies that the Temple represents God—the psalmist truly longs for God’s presence. He knows that God’s goodness is greater than life and that only God can give his people favor and honor ([84:10-11](ref:PSA.84.10-11)).",
+          "refs": [
+            "PSA.84.1-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 84:1-4",
+          "body": "The psalmist is far from the Temple. He turns toward it in hopeful reflection.",
+          "refs": [
+            "PSA.84.1-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 84:5-7",
+          "body": "The pilgrimage to Jerusalem reenacted the Exodus, when God marvelously provided for his people (see [78:15-16](ref:PSA.78.15-16); [105:41](ref:PSA.105.41)). The psalmist imagines the pains of travel turning to the joy of arrival.",
+          "refs": [
+            "PSA.84.5-7"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 84
+}

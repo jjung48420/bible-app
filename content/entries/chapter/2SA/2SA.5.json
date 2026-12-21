@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:2SA.5",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2SA.5"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2SA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Samuel 5"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Samuel 5",
+      "summary": "After the murder of Abner and Ishbosheth, the elders of the northern tribes accepted David as their king. David thus obtained an extended empire (5:1-5), a new capital city (5:6-10), a new palace (5:11), a new family (5:13-16), and renewed confidence (5:17-25).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 5:1-25",
+          "body": "After the murder of Abner and Ishbosheth, the elders of the northern tribes accepted David as their king. David thus obtained an extended empire ([5:1-5](ref:2SA.5.1-5)), a new capital city ([5:6-10](ref:2SA.5.6-10)), a new palace ([5:11](ref:2SA.5.11)), a new family ([5:13-16](ref:2SA.5.13-16)), and renewed confidence ([5:17-25](ref:2SA.5.17-25)).",
+          "refs": [
+            "2SA.5.1-25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 5:4-5",
+          "body": "*Hebron:* See study note on 2:1.",
+          "refs": [
+            "2SA.5.4-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 5:6-10",
+          "body": "*David* acquired a new capital city, *Jerusalem*, for the newly extended kingdom.",
+          "refs": [
+            "2SA.5.6-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 5:13-16",
+          "body": "The expansion of David’s family reflected his growing success and power as Israel’s king. *Solomon* was David’s most important Jerusalem-born son (see [12:24-25](ref:2SA.12.24-25)).",
+          "refs": [
+            "2SA.5.13-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 5:17-25",
+          "body": "For the first time as king, *David* engaged *the Philistines* in battle.\nDavid’s life has been portrayed thus far in 2 Samuel with a repeated pattern: He was crowned king in Hebron ([2:4](ref:2SA.2.4)), won a battle ([2:12-17](ref:2SA.2.12-17)), became stronger ([3:1](ref:2SA.3.1)), and started a large family ([3:2-5](ref:2SA.3.2-5)). Now he was crowned in Jerusalem ([5:3](ref:2SA.5.3)), became stronger ([5:10](ref:2SA.5.10)), expanded his family ([5:13-14](ref:2SA.5.13-14)), and won a battle ([5:17-25](ref:2SA.5.17-25)). This parallel structure draws attention to both of David’s coronations with signs of divine blessing and prosperity.",
+          "refs": [
+            "2SA.5.17-25"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2SA",
+  "chapter": 5
+}

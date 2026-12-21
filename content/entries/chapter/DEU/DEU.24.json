@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "chapter:DEU.24",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "DEU.24"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:DEU"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAL.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.10"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Deuteronomy 24"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Deuteronomy 24",
+      "summary": "something wrong: This phrase indicates sexual impurity or some other impropriety. It does not pertain to adultery, which would have required the death penalty (22:22). a document of divorce: This procedure was a concession; initiating a divorce in such cases was optional and not necessarily desirable (see Mal 2:16; Matt 5:31-32; Mark 10:2-12).",
+      "sections": []
+    }
+  },
+  "book": "DEU",
+  "chapter": 24
+}

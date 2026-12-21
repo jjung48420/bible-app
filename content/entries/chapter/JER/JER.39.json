@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "chapter:JER.39",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.39"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JER"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.36"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.24"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Jeremiah 39"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jeremiah 39",
+      "summary": "Just as Jeremiah had predicted (34:1-7), the Lord’s judgment fell on Zedekiah and the kingdom of Judah. For other accounts of this event, see 52:4-16; 2 Kgs 25:1-21; 2 Chr 36:11-21; Ezek 24:1-14.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 39:1-10",
+          "body": "Just as Jeremiah had predicted ([34:1-7](ref:JER.34.1-7)), the Lord’s judgment fell on Zedekiah and the kingdom of Judah. For other accounts of this event, see [52:4-16](ref:JER.52.4-16); [2 Kgs 25:1-21](ref:2KI.25.1-21); [2 Chr 36:11-21](ref:2CH.36.11-21); [Ezek 24:1-14](ref:EZK.24.1-14).",
+          "refs": [
+            "JER.39.1-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 39:11-14",
+          "body": "These chapters describe the events that followed the destruction of Jerusalem, especially as they affected Jeremiah.",
+          "refs": [
+            "JER.39.11-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 39:11-14",
+          "body": "It is not fully known how Jeremiah and his urging the king to surrender to Babylon came to Nebuchadnezzar’s attention. Perhaps it was through the messages that Jeremiah sent to the exiles (ch [29](ref:JER.29.1-32); see [40:2-3](ref:JER.40.2-3)).",
+          "refs": [
+            "JER.39.11-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 39:15-17",
+          "body": "*Ebed-melech* had saved Jeremiah from death in the muddy cistern ([38:7-13](ref:JER.38.7-13)). This promise was a solemn decree (see study note on 2:2).",
+          "refs": [
+            "JER.39.15-17"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JER",
+  "chapter": 39
+}

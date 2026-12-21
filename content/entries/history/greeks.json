@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "history:greeks",
+  "type": "historical_context",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "DAN.8.5-8"
+  ],
+  "tags": [
+    "history"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:DAN.8"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: The Greeks"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Greeks",
+      "summary": "Greek civilization played a major role in the ancient world, and Greek culture was a primary influence on the world into which Jesus was born and in which the New Testament was written.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Greek civilization played a major role in the ancient world, and Greek culture was a primary influence on the world into which Jesus was born and in which the New Testament was written.\n\nMycenaean Civilization (1450–1200 BC)\n\nThe Mycenaeans lived during the “heroic age” that Greeks later immortalized in the epics of Homer. Their civilization was centered at Mycenae, about thirty miles south of the site of Corinth. The Mycenaeans traded extensively and were successful in war. The Greek gods and myths familiar from later literature have their roots in Mycenaean Greece. Mycenaean documents were written in Linear B, a syllabic script.\n\nMycenaean civilization ended violently around 1200 BC at the hands of Dorian Greek invaders. The several hundred years which followed have been called the “Greek Dark Ages”—Linear B usage ceased, and there are no written records.\n\nArchaic Age, City-States (850–546 BC)\n\nEventually Greek towns and villages began organizing into city-states that controlled entire areas. This era also saw a rise of cooperation and a shared sense of identity among the Greeks; for example, the first Olympic games were held in 776 BC.\n\nAs trade with the surrounding world increased, the Greeks made contact with the Phoenicians and adopted their script. Homer wrote the Iliad and Odyssey, chronicling the shared memories and myths of the earlier Mycenaean civilization and their gods.\n\nMany of the city-states looked to a dictator (Greek tyrannos, “tyrant”) to provide political stability. In many places there was also a written constitution that provided a basis for authority in law. Athens, for its part, developed an oligarchy led by the Areopagus Council. Later, Solon, an Athenian statesman, instituted reforms and created the context in which democracy bloomed in later decades.\n\nPersian Wars, Classical Period (546–336 BC)\n\nIn 546 BC, the Greek colonies in Asia Minor fell under the rule of Cyrus the Great of Persia. Ionia unsuccessfully attempted to revolt around 500 BC, prompting Darius I to invade the Greek mainland in 492 BC. In the wars that followed, Greek forces were badly outnumbered, but they often outmaneuvered the Persians with superior skill and strategy. In the Battle of Marathon in 490 BC, the Greeks soundly defeated the Persians. Ten years later, the Persian army under Xerxes famously crossed the Hellespont while the vast Persian fleet sailed into Greek waters. The Persians burned Athens, but in the end the Greeks were victorious, and Xerxes withdrew.\n\nAfter the Persian Wars ended, Athens was rebuilt and entered into a remarkable period of greatness. Pericles led Athens to establish a full democracy. Vast buildings were erected on the Acropolis. Athens became wealthy, and Athenian sea power grew. It was a golden age of spectacular achievement in art, thought, literature, and architecture.\n\nMacedonian Empire, Hellenistic Civilization (336–146 BC)\n\nPhilip II of Macedon, with ambitions of empire, overwhelmed Athens and Thebes in 338 BC and united Greece into the Macedonian Empire. After Philip was assassinated in 336 BC, his son Alexander took his place. Alexander brutally destroyed a rebellious Thebes in 335 BC, then set out to conquer Babylon and Persia, which he did with lightning speed (cp. [Dan 8:5-8](ref:DAN.8.5-8)). When Alexander suddenly died in 323 BC, his vast territories were divided among four generals. After a period of conflict, three major divisions emerged: Egypt; Asia Minor, Syria, and Babylon; and Macedonia and Achaia.\n\nAlexander’s conquest spread Greek culture and influence around the ancient world. The resulting conflict between Greek culture and Judaism eventually contributed to the Maccabean revolt in Judea in the 160s BC.\n\nRoman Rule (168 BC–AD 330)\n\nRome expanded its power and influence into Greece beginning in 198 BC. In 168 BC, Rome defeated the Macedonians at the battle of Pydna, and in 148 BC, Rome annexed Macedonia as a province. Then, in 146 BC, Rome destroyed Corinth. Greece was now firmly in the grip of Rome, as it continued to be until Constantine made Byzantium the capital of the Roman Empire in AD 330. Greek culture and Roman rule formed the context for the earthly life of Jesus and the beginning of Christianity.",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "DAN.8.5-8"
+        }
+      ]
+    }
+  },
+  "order": 79,
+  "book": "DAN"
+}

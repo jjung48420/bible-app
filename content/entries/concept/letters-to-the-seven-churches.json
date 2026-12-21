@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "concept:letters-to-the-seven-churches",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "REV.2.1-3.22"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:REV.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Letters to the Seven Churches"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Letters to the Seven Churches",
+      "summary": "In the letters to the seven churches of Asia (Rev 2–3), John uses a single literary pattern. Each letter begins with an address to the “angel of the church” in a particular city, followed by an aspect of Christ’s appearance taken from the vision of the Son of Man (1:12-18).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "In the letters to the seven churches of Asia ([Rev 2–3](ref:REV.2.1-3.22)), John uses a single literary pattern. Each letter begins with an address to the “angel of the church” in a particular city, followed by an aspect of Christ’s appearance taken from the vision of the Son of Man ([1:12-18](ref:REV.1.12-18)). Christ states that he knows each church and describes the state of the church in that city. He then gives advice or judgment for the church along with a promised reward for obedience. Each time, Christ emphasizes the need for full attention to the Spirit’s message to the churches.\n\nIt is common for interpreters to separate the seven letters into seven distinct messages and to make them symbolic of seven types of people or seven distinct periods of time. However, the seven letters were first of all letters from Christ to specific local churches in Asia. Christ knows each local congregation, and he encourages each to follow him faithfully. These letters also form a single, unified message that can speak to the church in all times and places, taking into account all its spots and wrinkles. In other words, any single body of Christians might be similar to one of these churches, and each community contains people who are like the Christians from these churches. Christ invites every community of believers to examine itself in the light of all of these messages.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "REV.2.1-3.22"
+        }
+      ]
+    }
+  },
+  "order": 1291,
+  "book": "REV"
+}

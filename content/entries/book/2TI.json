@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "book:2TI",
+  "type": "book_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2TI.1-4"
+  ],
+  "tags": [
+    "new-testament"
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "BookIntroSummaries & BookIntros — 2 Timothy"
+    },
+    {
+      "source": "tyndale-osn-ko",
+      "locator": "2TI"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed",
+      "needs_translation_review"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Timothy",
+      "summary": "Back in a Roman prison, Paul realized that he had reached the end of his race. His life, modeled on the death and resurrection of Jesus Christ, was nearing its conclusion, so Paul commissioned his delegate Timothy to carry on his work. When Paul died at the hands of the Romans, this letter essentially became his epitaph (see 4:7-8), and through it, he empowered the church to carry on in his absence.",
+      "facts": [
+        {
+          "key": "testament",
+          "label": "Testament",
+          "value": "New Testament"
+        },
+        {
+          "key": "purpose",
+          "label": "Purpose",
+          "value": "To commission Timothy to continue the work Paul had begun and to encourage Timothy to endure suffering"
+        },
+        {
+          "key": "author",
+          "label": "Author",
+          "value": "Paul"
+        },
+        {
+          "key": "date",
+          "label": "Date",
+          "value": "Likely around AD 64"
+        },
+        {
+          "key": "setting",
+          "label": "Setting",
+          "value": "Probably written during Paul’s second imprisonment in Rome, shortly before his death—which he understood to be imminent",
+          "basis": "historical"
+        }
+      ],
+      "sections": [
+        {
+          "kind": "overview",
+          "body": "Back in a Roman prison, Paul realized that he had reached the end of his race. His life, modeled on the death and resurrection of Jesus Christ, was nearing its conclusion, so Paul commissioned his delegate Timothy to carry on his work. When Paul died at the hands of the Romans, this letter essentially became his epitaph (see [4:7-8](ref:2TI.4.7-8)), and through it, he empowered the church to carry on in his absence. The mission of the Good News would continue."
+        },
+        {
+          "kind": "setting",
+          "heading": "Setting",
+          "body": "Following Paul’s conversion ([Acts 9:1-19](ref:ACT.9.1-19)), his work as an apostle extended from Jerusalem in the east to as far west as Italy ([Acts 28:30-31](ref:ACT.28.30-31); [Rom 15:19](ref:ROM.15.19)), including considerable time in Asia Minor, and especially Ephesus ([Acts 19:1–20:1](ref:ACT.19.1-20.1); [20:31](ref:ACT.20.31)). This period ended when Paul was arrested in Jerusalem ([Acts 21:27-36](ref:ACT.21.27-36)), detained in Caesarea ([Acts 23:23–26:32](ref:ACT.23.23-26.32)), and imprisoned in Rome ([Acts 28:16-31](ref:ACT.28.16-31)). Paul was eventually released, and he engaged in further ministry. He wrote 1 Timothy and Titus during this time. He was then arrested and imprisoned in Rome a second time ([1:8](ref:2TI.1.8), [16-17](ref:2TI.1.16-17); [2:9](ref:2TI.2.9)).\n\nThis letter, written from prison in Rome, came during the concluding episode of Paul’s life (see [4:6-18](ref:2TI.4.6-18)). It was written to Timothy, Paul’s faithful coworker and delegate. Timothy was in the province of Asia at that time, probably in Ephesus ([4:13](ref:2TI.4.13), [19](ref:2TI.4.19)). Paul was asking him to come to Rome as soon as possible. Suffering and persecution were likely for Timothy, too, if he came.",
+          "basis": "historical"
+        },
+        {
+          "kind": "summary",
+          "heading": "Summary",
+          "body": "After the traditional salutation ([1:1-2](ref:2TI.1.1-2)), thanksgiving, and prayer ([1:3-4](ref:2TI.1.3-4)), Paul charges Timothy to suffer with him for the Good News ([1:5-18](ref:2TI.1.5-18)). The resources for doing so include Timothy’s spiritual heritage and the Good News itself, as illustrated by Paul’s life and by both good and bad examples.\n\nPaul then charges Timothy again ([2:1-13](ref:2TI.2.1-13)) to be strong and to endure suffering along with him. Again, Timothy’s obedience is to be motivated by reflection on the Good News and on Paul’s example. Paul then instructs Timothy on conducting his ministry among the false teachers ([2:14-26](ref:2TI.2.14-26)).\n\nThe perspective then broadens to set Timothy’s task in the context of the last days ([3:1–4:8](ref:2TI.3.1-4.8)). These days will be difficult, but God will deal with troublemakers just as he has in the past. Timothy is to stay on track with the faith he has inherited and remain rooted in the Scriptures. He is to carry out his ministry with a sense of urgency in light of his hope and the increasing resistance of his listeners. He is not to be afraid of suffering for the Lord, and he is to consider Paul’s work as completed. Timothy must step into the gap and continue to follow the example of Paul.\n\nThe letter closes with an appeal for Timothy to come to Rome as soon as possible ([4:9-18](ref:2TI.4.9-18)). Paul gives greetings, news, and a final urging for Timothy to make his journey to Rome before winter ([4:19-21](ref:2TI.4.19-21)). Then Paul closes with a blessing ([4:22](ref:2TI.4.22))."
+        },
+        {
+          "kind": "authorship",
+          "heading": "Date of Writing",
+          "body": "It is possible that 2 Timothy was written during Paul’s first imprisonment in Rome ([Acts 28:1-31](ref:ACT.28.1-31)). The evidence, however, gives stronger support to a later date, during a second imprisonment in Rome that resulted in Paul’s death (see 1 Timothy Book Introduction, “Date of Writing”)."
+        },
+        {
+          "kind": "notes",
+          "heading": "Occasion of Writing",
+          "body": "We do not know the details of Paul’s second arrest. Perhaps Alexander ([4:14-15](ref:2TI.4.14-15)), a heretic whom Paul had disciplined earlier ([1 Tim 1:20](ref:1TI.1.20)), had a hand in the arrest (see [2 Tim 4:16-18](ref:2TI.4.16-18)). It might have occurred in Asia Minor (see [1:15](ref:2TI.1.15)); if so, Paul’s heretical opponents—the false teachers discussed in 1 Timothy and Titus—were not just making idle threats. The struggle in which Paul and Timothy were engaged ([2 Tim 2:3](ref:2TI.2.3); [4:7](ref:2TI.4.7); see also [1 Tim 1:18](ref:1TI.1.18); [6:12](ref:1TI.6.12)) was not simply metaphorical or spiritual. The directions on prayer for civil authorities ([1 Tim 2:1-7](ref:1TI.2.1-7); cp. [Titus 3:1](ref:TIT.3.1)) may be understood as relating to wider problems created for the churches by false teachers, problems that resulted in Paul’s final arrest and execution for the Good News. The false teachers were still on the prowl ([2 Tim 2:14–3:9](ref:2TI.2.14-3.9); [4:14-15](ref:2TI.4.14-15)). Paul viewed his ministry as being completed and knew that his death was imminent ([4:6-8](ref:2TI.4.6-8)), so he was encouraging Timothy to carry on the work. It is possible that a visit to Paul in Rome would have included some sort of formal commissioning of Timothy."
+        },
+        {
+          "kind": "message",
+          "heading": "Meaning and Message",
+          "body": "The apostle Paul had not only proclaimed the Good News of the death and resurrection of Jesus Christ; he had personally enacted it. The Good News gives rise to a way of life that takes up the cross and follows Jesus in the life-giving power of his resurrection. Paul had modeled his life after Christ’s, and now his death was at hand. God’s work will be completed right up to the day of Christ’s return ([1:12](ref:2TI.1.12)), and the continuing responsibility of God’s servants is great. Paul passed the torch to Timothy and challenged him to carry his work forward.\n\nAs with Timothy, all who take up the cross and follow Jesus are charged to complete the ministry that God has given them, through the life-giving power of Christ’s resurrection.",
+          "basis": "interpretation"
+        }
+      ]
+    },
+    "ko": {
+      "origin": "source_translation",
+      "translatedFrom": "en",
+      "title": "디모데후서",
+      "summary": "다시 로마의 옥에 갇힌 바울은 자기 달려갈 길의 끝에 이르렀음을 알았다. 예수 그리스도의 죽음과 부활을 본받은 그의 삶이 마무리에 다가가고 있었기에, 바울은 대리자 디모데에게 자기 일을 이어 가도록 맡겼다. 바울이 로마인의 손에 죽었을 때 이 편지는 사실상 그의 묘비명이 되었으며(4:7-8), 이를 통하여 그는 자기가 없는 자리에서도 교회가 이어 가도록 힘을 실어 주었다. 복음의 사명은 계속될 것이었다.",
+      "facts": [
+        {
+          "key": "testament",
+          "label": "구분",
+          "value": "신약"
+        },
+        {
+          "key": "purpose",
+          "label": "목적",
+          "value": "바울이 시작한 일을 이어 가도록 디모데를 세우고, 고난을 견디도록 북돋우려는 것"
+        },
+        {
+          "key": "author",
+          "label": "저자",
+          "value": "바울"
+        },
+        {
+          "key": "date",
+          "label": "기록 연대",
+          "value": "주후 64년경으로 보인다",
+          "disputed": true
+        },
+        {
+          "key": "setting",
+          "label": "배경",
+          "value": "로마에서의 두 번째 투옥 중, 임박했다고 여긴 자신의 죽음을 앞두고 기록된 것으로 보인다",
+          "basis": "historical"
+        }
+      ],
+      "sections": []
+    }
+  },
+  "book": "2TI"
+}

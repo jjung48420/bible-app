@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "id": "person:jehoshaphat",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2CH.17.1-21.2",
+    "1KI.15.24",
+    "1KI.22.1-50",
+    "2KI.3.1-27",
+    "2CH.17.1-19"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:2CH.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Jehoshaphat"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jehoshaphat",
+      "summary": "Jehoshaphat succeeded his father Asa to become the fourth king of Judah (872–848 BC). Like Hezekiah and Josiah after him, Jehoshaphat trusted the Lord throughout his life and worked to remove most forms of pagan worship from Israel (2 Chr 17:6).",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "Jehoshaphat succeeded his father Asa to become the fourth king of Judah (872–848 BC). Like Hezekiah and Josiah after him, Jehoshaphat trusted the Lord throughout his life and worked to remove most forms of pagan worship from Israel ([2 Chr 17:6](ref:2CH.17.6)).\n\nJehoshaphat continued his father Asa’s religious reforms but reversed his foreign policy. Jehoshaphat discontinued Judah’s war with Israel over their boundaries (see [1 Kgs 22:2](ref:1KI.22.2)) and made an alliance with Ahab. To confirm this alliance, he arranged for his son Jehoram to marry Ahab’s daughter Athaliah ([2 Chr 18:1-2](ref:2CH.18.1-2); [2 Kgs 8:18](ref:2KI.8.18)) and supported the north in its wars against the Arameans and Moabites ([2 Chr 18:3-34](ref:2CH.18.3-34); [1 Kgs 22](ref:1KI.22.1-53); [2 Kgs 3:4-27](ref:2KI.3.4-27)). The prophet Jehu rebuked Jehoshaphat for his unwise alliance with Israel ([2 Chr 19:1-3](ref:2CH.19.1-3)), which resulted in his son Jehoram falling under the influence of Ahab and Jezebel. Jehoram and his son Ahaziah turned Judah toward idol worship.\n\nYet during his reign, Jehoshaphat kept the worship of the Lord pure. He closed the temples of prostitution ([1 Kgs 22:46](ref:1KI.22.46)) and sent teachers of God’s law throughout the land ([2 Chr 17:7-9](ref:2CH.17.7-9)). He also established a system of judges and admonished them to function as the Lord’s representatives so that justice might prevail ([19:4-7](ref:2CH.19.4-7)). He appointed Levites, priests, and family heads to handle cases pertaining to religious practice and to negotiate disputes among citizens ([19:8-10](ref:2CH.19.8-10)).\n\nBefore going to battle, Jehoshaphat would insist on hearing from a true prophet of the Lord. And in one of the most stirring descriptions of war in the Old Testament, Jehoshaphat preached to the army before entering a battle. As a result, God caused the armies from Ammon, Moab, and their allies to turn against each other ([2 Chr 20](ref:2CH.20.1-37)).\n\nJehoshaphat died when he was about sixty years old and was buried in Jerusalem. His son Jehoram became Judah’s next king ([21:1](ref:2CH.21.1)).",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "1KI.15.24"
+        },
+        {
+          "ref": "1KI.22.1-50"
+        },
+        {
+          "ref": "2KI.3.1-27"
+        },
+        {
+          "ref": "2CH.17.1-19"
+        }
+      ]
+    }
+  },
+  "order": 62,
+  "book": "2CH"
+}

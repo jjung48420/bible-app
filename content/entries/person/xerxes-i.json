@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "person:xerxes-i",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EST.1.1-10.3",
+    "EZR.4.6",
+    "EST.1.1-22"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:EST.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZR.4"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Xerxes I"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Xerxes I",
+      "summary": "Xerxes I, who reigned over the Persian Empire from 486 to 465 BC, was the son and successor of Darius I (Hystaspes). He inherited a vast empire from his father and his maternal grandfather (Cyrus II), but he was unable to govern Persia effectively due to his cruelty and instability.",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "Xerxes I, who reigned over the Persian Empire from 486 to 465 BC, was the son and successor of Darius I (Hystaspes). He inherited a vast empire from his father and his maternal grandfather (Cyrus II), but he was unable to govern Persia effectively due to his cruelty and instability.\n\nEarly in Xerxes’ reign, Egypt and Babylon revolted against Persian rule. Xerxes crushed the revolts and kept the tax revenues flowing, but his brutal treatment of his subjects began cementing his reputation for despotism.\n\nIn the third year of his reign, Xerxes convened an assembly of his leaders to plan an invasion of Greece. (The book of Esther begins with a banquet that probably reflects that situation.) In 480 BC the legendary but ill-fated campaign to conquer Greece began. Xerxes’ tyrannical cruelty is exemplified by two accounts that Herodotus records from this campaign. When he and his armies reached the Hellespont (the waterway connecting the Black Sea with the Mediterranean), his engineers built a bridge so his armies could cross, but a storm destroyed the bridge. Xerxes responded by beheading the engineers and whipping the water before building a stronger bridge. Later in the campaign, after he had burned Athens, his fleet was defeated at Salamis. Xerxes responded by executing the admiral of the Phoenician fleet, and the Phoenicians and Egyptians deserted him. Only the Persian fleet remained, and it was defeated by the Greeks in 479 BC. Xerxes was forced to retreat. Afterward, Xerxes turned his attention to matters at home, such as massive building projects at Susa and Persepolis, and the events recorded in Esther.\n\nXerxes had reason to worry that assassins would try to kill him. According to [Esther 2:21-23](ref:EST.2.21-23), Mordecai thwarted an assassination plot, which later led to Xerxes publicly honoring Mordecai. After Xerxes was again defeated by the Greeks at the Battle of the Eurymedon in 466 BC and stripped of territory, another assassination plot by his court officials succeeded, and his reign ended ignominiously in 465 BC.",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "EZR.4.6"
+        },
+        {
+          "ref": "EST.1.1-22"
+        }
+      ]
+    }
+  },
+  "order": 70,
+  "book": "EST"
+}

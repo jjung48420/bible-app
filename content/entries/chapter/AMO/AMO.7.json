@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:AMO.7",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "AMO.7"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:AMO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.35"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LAM.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.10"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Amos 7"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Amos 7",
+      "summary": "This section contains five visions. It is helpful to compare the progression of these five visions with the judgments listed in 4:6-11 (famine, drought, crop devastation, plagues, destruction).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Amos 7:1–9:10",
+          "body": "This section contains five visions. It is helpful to compare the progression of these five visions with the judgments listed in [4:6-11](ref:AMO.4.6-11) (famine, drought, crop devastation, plagues, destruction).",
+          "refs": [
+            "AMO.7.1-9.10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Amos 7:1-6",
+          "body": "The first two visions set up a mood of hopeful expectancy. God calls for judgment but then revokes it at the prophet’s intercession.",
+          "refs": [
+            "AMO.7.1-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Amos 7:3-6",
+          "body": "*The* Lord* relented* twice in response to Amos’s intercession.",
+          "refs": [
+            "AMO.7.3-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Amos 7:7-9",
+          "body": "This vision begins like the previous two ([7:2-3](ref:AMO.7.2-3), [4-6](ref:AMO.7.4-6)), but this time the Lord allows no intercession. The abrupt shift in outcome contributed to the power of Amos’s message.",
+          "refs": [
+            "AMO.7.7-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Amos 7:10-17",
+          "body": "This section graphically depicts the corruption of the priesthood, reinforcing the point of the visions on either side of it, that judgment is inescapable.",
+          "refs": [
+            "AMO.7.10-17"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "AMO",
+  "chapter": 7
+}

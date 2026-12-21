@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "concept:inheriting-the-land",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOS.13.1-21.45",
+    "GEN.1.31",
+    "GEN.12.7",
+    "GEN.13.14-17",
+    "GEN.15.12-21",
+    "GEN.17.7-8",
+    "GEN.35.11-13",
+    "GEN.50.24",
+    "PSA.37.9-34",
+    "LUK.12.22-34",
+    "LUK.16.9-11"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:JOS.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.35"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.50"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Inheriting the Land"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Inheriting the Land",
+      "summary": "Is the material world evil? Are spirit, soul, and energy the pure good toward which we are striving on our earthly journey? Will we only be truly spiritual and truly happy when we are finally free from the prison of this earth-bound flesh?",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Is the material world evil? Are spirit, soul, and energy the pure good toward which we are striving on our earthly journey? Will we only be truly spiritual and truly happy when we are finally free from the prison of this earth-bound flesh?\n\nThe Bible answers these and similar questions with an emphatic “No!” The universe, including this earth and all its bodily creatures, came from the skilled and expert hand of the loving Creator and was considered “very good” ([Gen 1:31](ref:GEN.1.31)). As a result of our sin, this material world needs redeeming, and by God’s grace, it will have a share in God’s redemption at the end of time (see [Rom 8:19-21](ref:ROM.8.19-21)).\n\nOne of the ways Scripture affirms the goodness and relevance of this world is by a prominent theology of land. All land belongs to God. God evicted the Canaanite peoples from the Promised Land because of their wickedness. He brought Israel into that land because of his promises to the patriarchs and because he wants the earth to be under human stewards who are attuned to its Maker.\n\nIn ancient Israel, this stewardship was facilitated through the allotment of a livable portion of land to each household. Strictly speaking, the allotment of the land, rather than the land itself, was the stewardship trust. The allotment passed down from fathers to sons as the main part of most family inheritances. Following these principles and God’s specific instruction, Joshua divided the land among the tribes, and the tribes divided it among their clans, families, and individual households. God’s gift of stewardship over a specific portion of land was essentially the gift of life to each household.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.1.31"
+        },
+        {
+          "ref": "GEN.12.7"
+        },
+        {
+          "ref": "GEN.13.14-17"
+        },
+        {
+          "ref": "GEN.15.12-21"
+        },
+        {
+          "ref": "GEN.17.7-8"
+        },
+        {
+          "ref": "GEN.35.11-13"
+        },
+        {
+          "ref": "GEN.50.24"
+        },
+        {
+          "ref": "JOS.13.1-21.45"
+        },
+        {
+          "ref": "PSA.37.9-34"
+        },
+        {
+          "ref": "LUK.12.22-34"
+        },
+        {
+          "ref": "LUK.16.9-11"
+        }
+      ]
+    }
+  },
+  "order": 1050,
+  "book": "JOS"
+}

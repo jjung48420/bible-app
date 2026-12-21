@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "chapter:1CO.3",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1CO.3"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1CO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1PE.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HEB.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HEB.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CO.12"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Corinthians 3"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Corinthians 3",
+      "summary": "Having contrasted human and spiritual wisdom, Paul now returns to the divisiveness in the Corinthian church (see 1:10-12), particularly their misplaced devotion to himself and Apollos.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 3:1-9",
+          "body": "Having contrasted human and spiritual wisdom, Paul now returns to the divisiveness in the Corinthian church (see [1:10-12](ref:1CO.1.10-12)), particularly their misplaced devotion to himself and Apollos.",
+          "refs": [
+            "1CO.3.1-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 3:1-4",
+          "body": "Paul rebukes the Christians in Corinth for their spiritual immaturity.",
+          "refs": [
+            "1CO.3.1-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 3:5-9",
+          "body": "To identify oneself proudly as a follower of a human teacher is wrong because God does the real work of redemption, so he deserves the honor.\n*We are only God’s servants:* Cp. [2 Cor 4:5](ref:2CO.4.5).",
+          "refs": [
+            "1CO.3.5-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 3:10-17",
+          "body": "All people are accountable to God for the way they serve Christ.",
+          "refs": [
+            "1CO.3.10-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 3:12-15",
+          "body": "Some of the things that people build on the *foundation* of Christ will endure; other things will burn up in the fire of judgment (cp. [Mal 4:1](ref:MAL.4.1)). On *judgment day*, the work of *each builder* who instructs the church will be assessed (cp. [Jas 3:1](ref:JAS.3.1); see also [Rom 14:10-12](ref:ROM.14.10-12); [2 Cor 5:10](ref:2CO.5.10)). Those whose teachings are faithful and true *will receive a reward*; the others *will suffer great loss*, not of their salvation but of their reward. They themselves *will be saved*, but just barely, like someone pulled to safety *through a wall of flames* (cp. [Amos 4:11](ref:AMO.4.11); [Zech 3:2](ref:ZEC.3.2); [Jude 1:23](ref:JUD.1.23)).",
+          "refs": [
+            "1CO.3.12-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 3:16-17",
+          "body": "Christians must be very careful, both in what they teach and in how they relate to one another, because the body of believers is *the temple of God*, the home of *the Spirit of God* who *lives in* them (cp. [Eph 2:21-22](ref:EPH.2.21-22)), and *God’s temple is holy* (see [1 Cor 1:2](ref:1CO.1.2)). There are terrible consequences for *anyone who destroys* God’s temple by such things as jealousy, argumentativeness, and divisiveness (see [3:3-4](ref:1CO.3.3-4)).",
+          "refs": [
+            "1CO.3.16-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 3:18-20",
+          "body": "Here Paul returns to the contrast between human wisdom and divine wisdom (see [1:18-25](ref:1CO.1.18-25)). Using Old Testament quotations, Paul encourages the Corinthians to be willing to appear foolish in the eyes of the world so that they may be *truly wise* in God’s eyes.",
+          "refs": [
+            "1CO.3.18-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 3:21-23",
+          "body": "As the privileged children of God, they may now lay claim to *everything*—*the world*, and *life and death*, and *the present and the future* (see [Rom 8:38-39](ref:ROM.8.38-39)). So there is no point in claiming *a particular human leader* as their own.",
+          "refs": [
+            "1CO.3.21-23"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1CO",
+  "chapter": 3
+}

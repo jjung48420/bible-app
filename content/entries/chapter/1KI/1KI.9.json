@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:1KI.9",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1KI.9"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1KI"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.89"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Kings 9"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Kings 9",
+      "summary": "The Lord answered Solomon’s prayer by reviewing the conditions of the covenant. Obedience would bring prosperity and the Lord’s blessing; disobedience could mean utter disaster, including destruction of the city and Temple, and deportation of God’s people (see Deut 28:36-37, 63-68).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "1 Kings 9:3-9",
+          "body": "The Lord answered Solomon’s *prayer* by reviewing the conditions of the covenant. Obedience would bring prosperity and the Lord’s blessing; disobedience could mean utter disaster, including destruction of the city and Temple, and deportation of God’s people (see [Deut 28:36-37](ref:DEU.28.36-37), [63-68](ref:DEU.28.63-68)). Although God’s covenant was irrevocable, receiving its blessings depended upon faithfulness to its terms ([Ps 89:24-37](ref:PSA.89.24-37)).",
+          "refs": [
+            "1KI.9.3-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 9:10-14",
+          "body": "In Solomon’s business agreement with *King Hiram*, he exchanged wheat and olive oil for timber and *gold* ([5:10-11](ref:1KI.5.10-11)). When *Solomon* became indebted to Hiram, he gave him *twenty towns in... Galilee* as compensation. However, Hiram was dissatisfied with the towns, so he returned them to Solomon’s control (see [2 Chr 8:2](ref:2CH.8.2)). The two friends settled upon other means of compensation and remained active allies and trading partners ([1 Kgs 9:26-28](ref:1KI.9.26-28); [10:22](ref:1KI.10.22)).",
+          "refs": [
+            "1KI.9.10-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 9:15-24",
+          "body": "Solomon used *forced labor* to complete many building projects ([4:6](ref:1KI.4.6); [5:13-18](ref:1KI.5.13-18); [9:20-23](ref:1KI.9.20-23); [12:4](ref:1KI.12.4), [18-19](ref:1KI.12.18-19); cp. [1 Sam 8:10-18](ref:1SA.8.10-18)).",
+          "refs": [
+            "1KI.9.15-24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 9:17-18",
+          "body": "*Lower Beth-horon* was an important defensive site for western Judah. Several cities in Canaan were called *Baalath*; the one here was probably also known as Kiriath-jearim ([2 Sam 6:2](ref:2SA.6.2); see [Josh 15:9](ref:JOS.15.9); [1 Chr 13:5](ref:1CH.13.5), [6](ref:1CH.13.6)). *Tamar* was probably located in the southeastern quarter of the Holy Land (see [Ezek 47:19](ref:EZK.47.19); [48:28](ref:EZK.48.28)).",
+          "refs": [
+            "1KI.9.17-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 9:20-23",
+          "body": "Solomon’s conscripted *slaves* were made up of early Canaanite settlers; 550 chief supervisors, of whom 250 were Israelites, superintended the *forced laborers* ([2 Chr 8:9-10](ref:2CH.8.9-10); see [1 Kgs 5:15-16](ref:1KI.5.15-16) with [2 Chr 2:17-18](ref:2CH.2.17-18)).",
+          "refs": [
+            "1KI.9.20-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Kings 9:26-28",
+          "body": "The seaport of *Ezion-geber* was situated on the Gulf of Aqaba, which opens onto the *Red Sea.* The location of *Ophir* is uncertain but may have been located in southwestern Arabia, eastern Africa, or India; the mention of *gold* and other precious commodities (see [10:11-12](ref:1KI.10.11-12)) indicates its strategic importance for trade.",
+          "refs": [
+            "1KI.9.26-28"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1KI",
+  "chapter": 9
+}

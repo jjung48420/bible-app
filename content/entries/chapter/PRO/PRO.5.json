@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:PRO.5",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PRO.5"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PRO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:SNG.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Proverbs 5"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Proverbs 5",
+      "summary": "These instructions on embracing one’s wife and avoiding immoral women were originally addressed to young men just beginning their professional careers (see also 2:16-22; 7:1-27). This topic is also popular in ancient Egyptian wisdom writing.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Proverbs 5:1-23",
+          "body": "These instructions on embracing one’s wife and avoiding immoral women were originally addressed to young men just beginning their professional careers (see also [2:16-22](ref:PRO.2.16-22); [7:1-27](ref:PRO.7.1-27)). This topic is also popular in ancient Egyptian wisdom writing.",
+          "refs": [
+            "PRO.5.1-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 5:1-2",
+          "body": "Paying *attention* to instruction results in *discernment*—the ability to tell a right action from a wrong one. These instructions are vitally important when dealing with an immoral woman.",
+          "refs": [
+            "PRO.5.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 5:3-4",
+          "body": "The *lips* of the immoral woman seem sweet and enticing but are actually bitter and deadly. Sexual activity often begins with a kiss, and flattering words can entice.",
+          "refs": [
+            "PRO.5.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 5:5-6",
+          "body": "A relationship with an immoral woman leads *to death,* as does a relationship with the woman named Folly (see [9:13-18](ref:PRO.9.13-18)).",
+          "refs": [
+            "PRO.5.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 5:9-10",
+          "body": "An illicit relationship can be tempting, but it eventually brings shame. If the woman is a prostitute, the young man will have to pay her and thus lose income. If the woman is another man’s wife, he might have to pay her husband (see [Lev 20:10](ref:LEV.20.10)).",
+          "refs": [
+            "PRO.5.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 5:15-18",
+          "body": "To *drink* from one’s own *well* (see also [Song 4:12](ref:SNG.4.12), [15](ref:SNG.4.15)) is to enjoy sexual relations within marriage. Rather than expend sexual energy on immoral women, a man should cultivate a healthy sexual relationship with his wife. Sex is not to be shared with *strangers*. This honors marriage ([Gen 2:22-25](ref:GEN.2.22-25)) and keeps the seventh commandment ([Exod 20:14](ref:EXO.20.14) and [Deut 5:18](ref:DEU.5.18)).",
+          "refs": [
+            "PRO.5.15-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Proverbs 5:21-23",
+          "body": "Even if a man keeps an illicit relationship secret from his family and society, nothing is hidden from *the* Lord. Adultery is a sin against God ([Gen 39:8-9](ref:GEN.39.8-9)).",
+          "refs": [
+            "PRO.5.21-23"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PRO",
+  "chapter": 5
+}

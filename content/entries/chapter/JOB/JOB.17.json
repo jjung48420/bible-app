@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:JOB.17",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOB.17"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JOB"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.51"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.69"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.89"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Job 17"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Job 17",
+      "summary": "defend my innocence, O God (literally please keep my pledge with yourself): A pledge (Hebrew ‘erabon) can be a deposit guaranteeing payment (Gen 38:17-20; Exod 22:26-27; Deut 24:10-14; see Prov 20:16; 27:13), so this might suggest atonement.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Job 17:3-5",
+          "body": "*defend my innocence, O God* (literally please keep my pledge with yourself): A pledge (Hebrew *‘erabon*) can be a deposit guaranteeing payment ([Gen 38:17-20](ref:GEN.38.17-20); [Exod 22:26-27](ref:EXO.22.26-27); [Deut 24:10-14](ref:DEU.24.10-14); see [Prov 20:16](ref:PRO.20.16); [27:13](ref:PRO.27.13)), so this might suggest atonement. It might also be another reference to Job’s desire for an advocate to plead his case (see study note on Job 16:19-21).",
+          "refs": [
+            "JOB.17.3-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 17:8-9",
+          "body": "Some scholars view these verses as being out of place, but perhaps Job was ironically quoting his opponents’ words.",
+          "refs": [
+            "JOB.17.8-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 17:10-16",
+          "body": "Job gave up on his comforters ([6:15-21](ref:JOB.6.15-21); [13:4-5](ref:JOB.13.4-5); [16:2-3](ref:JOB.16.2-3); cp. [12:2](ref:JOB.12.2)) and believed he would die a hopeless death.",
+          "refs": [
+            "JOB.17.10-16"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JOB",
+  "chapter": 17
+}

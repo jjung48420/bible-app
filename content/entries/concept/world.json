@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "id": "concept:world",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JHN.17.5-26",
+    "GEN.6.11-12",
+    "PSA.2.1-6",
+    "PSA.9.8",
+    "ISA.61.11",
+    "ISA.66.16",
+    "MAT.5.14",
+    "MAT.13.38-40",
+    "JHN.1.9-10",
+    "JHN.3.16-19",
+    "JHN.7.7",
+    "JHN.8.12",
+    "JHN.14.17-19",
+    "JHN.15.18-19",
+    "JHN.16.7-9",
+    "JHN.16.33",
+    "ACT.17.31",
+    "1CO.1.20-28",
+    "1CO.3.3",
+    "1CO.6.2",
+    "2CO.5.19",
+    "EPH.2.2",
+    "COL.2.20",
+    "JAS.4.4",
+    "2PE.1.4",
+    "2PE.2.20",
+    "1JN.2.15-16",
+    "1JN.4.3-5"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:JHN.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.61"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.66"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The World"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The World",
+      "summary": "One of the most frequently used words in John is “world” (Greek kosmos). In Greek-speaking Jewish thought, kosmos refers to the heavens and the earth as created by God (Gen 1; see also John 1:3, 10; 17:5, 24).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "One of the most frequently used words in John is “world” (Greek *kosmos*). In Greek-speaking Jewish thought, *kosmos* refers to the heavens and the earth as created by God ([Gen 1](ref:GEN.1.1-31); see also [John 1:3](ref:JHN.1.3), [10](ref:JHN.1.10); [17:5](ref:JHN.17.5), [24](ref:JHN.17.24)). John extends the concept to include the world of humanity (e.g., [1:10](ref:JHN.1.10); [3:16](ref:JHN.3.16)).\n\nAlthough it was created as good, the human world is hostile to God ([1:10-11](ref:JHN.1.10-11); [3:19-20](ref:JHN.3.19-20); [12:37-41](ref:JHN.12.37-41)). It is controlled by a darkness that cannot comprehend the light and, in fact, resists the light ([3:19](ref:JHN.3.19)). The world is dead and needs life ([6:33](ref:JHN.6.33), [51](ref:JHN.6.51)), yet it hates the one who can save it ([7:7](ref:JHN.7.7)). The world is under the dominion of Satan ([12:31](ref:JHN.12.31)), who will one day be judged.\n\nGod loves the world of humanity, despite its hostility and rebellion against him. Jesus died to take away the sin of the world ([1:29](ref:JHN.1.29); [3:16-17](ref:JHN.3.16-17); [1 Jn 2:2](ref:1JN.2.2)). But God’s love for the world he created stands alongside his necessary judgment of the world ([John 3:18-21](ref:JHN.3.18-21), [36](ref:JHN.3.36); [5:27-30](ref:JHN.5.27-30); [12:47-48](ref:JHN.12.47-48)). Christ’s followers experience this same tension in their mission. We are called into the world to bring the message of God’s love, but we will experience conflict because the world will be hostile to our message (see [15:18-27](ref:JHN.15.18-27); [17:13-26](ref:JHN.17.13-26)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.6.11-12"
+        },
+        {
+          "ref": "PSA.2.1-6"
+        },
+        {
+          "ref": "PSA.9.8"
+        },
+        {
+          "ref": "ISA.61.11"
+        },
+        {
+          "ref": "ISA.66.16"
+        },
+        {
+          "ref": "MAT.5.14"
+        },
+        {
+          "ref": "MAT.13.38-40"
+        },
+        {
+          "ref": "JHN.1.9-10"
+        },
+        {
+          "ref": "JHN.3.16-19"
+        },
+        {
+          "ref": "JHN.7.7"
+        },
+        {
+          "ref": "JHN.8.12"
+        },
+        {
+          "ref": "JHN.14.17-19"
+        }
+      ]
+    }
+  },
+  "order": 1224,
+  "book": "JHN"
+}

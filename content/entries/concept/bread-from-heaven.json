@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "id": "concept:bread-from-heaven",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "NUM.11.1-15",
+    "EXO.16.1-36",
+    "DEU.8.3",
+    "DEU.8.16",
+    "JOS.5.10-12",
+    "NEH.9.20-21",
+    "PSA.78.24",
+    "PSA.105.40",
+    "JHN.6.1-15",
+    "JHN.6.22-64",
+    "1CO.10.3-5",
+    "REV.2.17"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:NUM.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NEH.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.78"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.105"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.6"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Bread from Heaven"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Bread from Heaven",
+      "summary": "As the Israelites left Egypt behind and entered the wilderness, God sent manna, a breadlike substance, to sustain them (Exod 16). The Lord gave them food adequate for their daily needs (see Neh 9:20-21).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "As the Israelites left Egypt behind and entered the wilderness, God sent manna, a breadlike substance, to sustain them ([Exod 16](ref:EXO.16.1-36)). The Lord gave them food adequate for their daily needs (see [Neh 9:20-21](ref:NEH.9.20-21)). This “bread from heaven” showed God’s people his love and illustrated his special provision for Israel in the wilderness (see [Deut 8:3](ref:DEU.8.3), [16](ref:DEU.8.16); [Pss 78:24](ref:PSA.78.24); [105:40](ref:PSA.105.40); cp. [Rev 2:17](ref:REV.2.17)).\n\nAlthough manna was actual food, some passages use the term in a spiritual sense to symbolize a spiritual relationship with the Lord and as a sign of God’s miraculous provision for his people (see [1 Cor 10:3-4](ref:1CO.10.3-4)). At the same time, manna was associated with Israel’s complaining against God and with their lack of trust in his provision ([Num 11:1-15](ref:NUM.11.1-15); see [1 Cor 10:5](ref:1CO.10.5)).\n\nShortly after Jesus had miraculously fed the 5,000 near the Sea of Galilee, he taught in the synagogue at Capernaum about the “bread of life” ([John 6:22-59](ref:JHN.6.22-59)). He identified himself as the “true bread of God” and “the bread of life” ([John 6:32-35](ref:JHN.6.32-35)); he even linked eternal life with the need to “eat [his] flesh” and “drink his blood” ([John 6:50-58](ref:JHN.6.50-58)). Just as the manna provided food in the wilderness, Jesus—the true bread from God—offers spiritual sustenance. Israel was humbled by their need for food in the wilderness ([Deut 8:3](ref:DEU.8.3)). Now followers of Jesus must humble themselves and receive the fullness of his life by faith ([John 6:35-40](ref:JHN.6.35-40), [47-51](ref:JHN.6.47-51), [63-64](ref:JHN.6.63-64)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "EXO.16.1-36"
+        },
+        {
+          "ref": "NUM.11.1-15"
+        },
+        {
+          "ref": "DEU.8.3"
+        },
+        {
+          "ref": "DEU.8.16"
+        },
+        {
+          "ref": "JOS.5.10-12"
+        },
+        {
+          "ref": "NEH.9.20-21"
+        },
+        {
+          "ref": "PSA.78.24"
+        },
+        {
+          "ref": "PSA.105.40"
+        },
+        {
+          "ref": "JHN.6.1-15"
+        },
+        {
+          "ref": "JHN.6.22-64"
+        },
+        {
+          "ref": "1CO.10.3-5"
+        },
+        {
+          "ref": "REV.2.17"
+        }
+      ]
+    }
+  },
+  "order": 1035,
+  "book": "NUM"
+}

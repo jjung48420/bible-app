@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:REV.16",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "REV.16"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:REV"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.22"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Revelation 16"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Revelation 16",
+      "summary": "These seven bowls filled with God’s wrath represent the final judgments on the world; with the seventh bowl, “It is finished!” is shouted from God’s throne (16:17; cp. John 19:30).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Revelation 16:1-21",
+          "body": "These *seven bowls* filled with God’s wrath represent the final judgments on the world; with the seventh bowl, *“It is finished!”* is shouted from God’s throne ([16:17](ref:REV.16.17); cp. [John 19:30](ref:JHN.19.30)).",
+          "refs": [
+            "REV.16.1-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 16:3-4",
+          "body": "The plagues of the *second* and *third* bowls are similar to the first plague of Egypt ([Exod 7:17-21](ref:EXO.7.17-21)). Perhaps John had in mind that much of Rome’s food and wealth came by sea. After Julius Caesar rid the sea of pirates, shipping became Rome’s lifeblood. Its end would mean economic death for the empire (see [Rev 18:17-19](ref:REV.18.17-19)).",
+          "refs": [
+            "REV.16.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 16:5-6",
+          "body": "*the angel who had authority over all water:* Angels and archangels are portrayed as having special roles in the hierarchy of heaven (see [Dan 8:16](ref:DAN.8.16); [9:21](ref:DAN.9.21); [10:13](ref:DAN.10.13), [21](ref:DAN.10.21); [12:1](ref:DAN.12.1); [Luke 1:19](ref:LUK.1.19), [26](ref:LUK.1.26); see also 1 Enoch 66:1-2). This angel confirms *these judgments* as coming from God, who is both *just* and *holy*.",
+          "refs": [
+            "REV.16.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 16:8-9",
+          "body": "The *fourth*...* bowl* is unlike any of the plagues of Egypt or the earlier seals or trumpets.\n*Everyone was burned:* Contrast [7:16](ref:REV.7.16). Yet the recipients of this judgment refused to *repent* or *give* God *glory* (see [9:20-21](ref:REV.9.20-21); [16:11](ref:REV.16.11); cp. [14:6-7](ref:REV.14.6-7)); they even *cursed the name of God*.",
+          "refs": [
+            "REV.16.8-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 16:10-11",
+          "body": "*the throne of the beast:* John might be alluding to Rome, the political power of his time. Built on seven hills ([17:9](ref:REV.17.9)), Rome’s empire spanned the sea ([13:1](ref:REV.13.1)) and ruled the world ([13:7](ref:REV.13.7)).\n*plunged into darkness:* Similar to the ninth plague of Egypt ([Exod 10:22](ref:EXO.10.22)) and to the fourth trumpet ([Rev 8:12](ref:REV.8.12)).\n*ground their teeth* [literally gnawed their tongues]... *cursed the God of heaven:* Both pain and hostility motivated these responses to punishment (cp. [Matt 8:12](ref:MAT.8.12); [13:42](ref:MAT.13.42), [50](ref:MAT.13.50); [22:13](ref:MAT.22.13); [24:51](ref:MAT.24.51); [25:30](ref:MAT.25.30); [Luke 13:28](ref:LUK.13.28)).",
+          "refs": [
+            "REV.16.10-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 16:13-14",
+          "body": "Three agents of deceit, *evil spirits* in the form of *frogs*, represent the *demonic* role of the evil trinity. Although the powers of evil *battle against the Lord*, it is *God the Almighty*, not any evil power, who is in control.",
+          "refs": [
+            "REV.16.13-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Revelation 16:18-20",
+          "body": "The catastrophic events of this judgment scene recapitulate the scenes portraying the destruction of the world ([6:12-14](ref:REV.6.12-14); [11:13](ref:REV.11.13)). They also foreshadow the final judgment ([20:11-15](ref:REV.20.11-15)) when the earth will be dismantled to make way for the new creation ([21:1](ref:REV.21.1); cp. [Isa 45:2](ref:ISA.45.2); [Rom 8:19-22](ref:ROM.8.19-22)).",
+          "refs": [
+            "REV.16.18-20"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "REV",
+  "chapter": 16
+}

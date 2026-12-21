@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "id": "person:abishai",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2SA.16.9-12",
+    "1SA.26.6-12",
+    "2SA.2.18",
+    "2SA.3.30",
+    "2SA.3.39",
+    "2SA.10.10-14",
+    "2SA.18.1-8",
+    "2SA.19.21-23",
+    "2SA.20.6-10",
+    "2SA.21.17",
+    "2SA.23.18-19",
+    "1CH.2.16",
+    "1CH.11.20-21",
+    "1CH.18.12-13",
+    "1CH.19.11-15"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:2SA.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.20"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Abishai"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Abishai",
+      "summary": "Abishai was a powerful and successful warrior and a leader in David’s army. He was David’s nephew, a son of David’s sister Zeruiah and the brother of Joab and Asahel (1 Chr 2:13-16).",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "Abishai was a powerful and successful warrior and a leader in David’s army. He was David’s nephew, a son of David’s sister Zeruiah and the brother of Joab and Asahel ([1 Chr 2:13-16](ref:1CH.2.13-16)).\n\nAbishai was completely devoted to David and quick to suggest violence against David’s enemies. When God allowed David and Abishai to penetrate Saul’s war camp while the troops were sleeping, Abishai wanted to assassinate Saul, but David restrained him. Later, when the revolt of Absalom required that David leave Jerusalem, the king was cursed by Shimei, a member of Saul’s family, and Abishai wanted to execute Shimei ([2 Sam 16:5-9](ref:2SA.16.5-9)). David twice rejected that proposal ([2 Sam 16:10-13](ref:2SA.16.10-13); [19:18-23](ref:2SA.19.18-23)). The vengeful spirit of Abishai and his brothers also came out in an earlier conflict: After Saul’s general, Abner, killed Abishai’s brother Asahel in self-defense, Joab and Abishai took revenge by killing Abner ([3:22-30](ref:2SA.3.22-30)).\n\nAbishai was brave and very capable. He once killed three hundred soldiers in a single battle. For this, he was made leader of the Thirty, a group of especially skillful warriors surpassed only by the Three ([1 Chr 11:20-21](ref:1CH.11.20-21)). Abishai also won a major victory over the Edomites ([1 Chr 18:12-13](ref:1CH.18.12-13)). In a battle with the Philistines, Abishai saved David’s life by killing the giant Ishbi-benob ([2 Sam 21:15-17](ref:2SA.21.15-17)). Abishai also led the army, and when it divided for strategic purposes, Abishai led one group while his brother Joab led the other ([10:1-19](ref:2SA.10.1-19); [18:1-18](ref:2SA.18.1-18)). Their military efforts were usually very successful.\n\nThough Joab’s actions eventually led to his death, we nowhere read about the same fate befalling Abishai, who, like Joab, was a violently impulsive military leader.",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "1SA.26.6-12"
+        },
+        {
+          "ref": "2SA.2.18"
+        },
+        {
+          "ref": "2SA.3.30"
+        },
+        {
+          "ref": "2SA.3.39"
+        },
+        {
+          "ref": "2SA.10.10-14"
+        },
+        {
+          "ref": "2SA.16.9-12"
+        },
+        {
+          "ref": "2SA.18.1-8"
+        },
+        {
+          "ref": "2SA.19.21-23"
+        },
+        {
+          "ref": "2SA.20.6-10"
+        },
+        {
+          "ref": "2SA.21.17"
+        },
+        {
+          "ref": "2SA.23.18-19"
+        },
+        {
+          "ref": "1CH.2.16"
+        }
+      ]
+    }
+  },
+  "order": 44,
+  "book": "2SA"
+}

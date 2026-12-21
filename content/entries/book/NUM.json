@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "id": "book:NUM",
+  "type": "book_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "NUM.1-36"
+  ],
+  "tags": [
+    "old-testament"
+  ],
+  "relations": [],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "BookIntroSummaries & BookIntros — Numbers"
+    },
+    {
+      "source": "tyndale-osn-ko",
+      "locator": "NUM"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed",
+      "needs_translation_review"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Numbers",
+      "summary": "The book of Numbers tells the story of Israel in the wilderness, journeying toward the Promised Land from Mount Sinai. As Moses led Israel from Egypt to Canaan, God tested his people in the crucible of the wilderness to see if they would be faithful to him as a unified nation.",
+      "facts": [
+        {
+          "key": "testament",
+          "label": "Testament",
+          "value": "Old Testament"
+        },
+        {
+          "key": "purpose",
+          "label": "Purpose",
+          "value": "To document the transition from the unfaithful generation who left Egypt to the generation who would enter the Promised Land"
+        },
+        {
+          "key": "author",
+          "label": "Author",
+          "value": "Moses, according to tradition",
+          "basis": "tradition"
+        },
+        {
+          "key": "period",
+          "label": "Period of events",
+          "value": "Records events that likely occurred around either 1445–1406 BC or 1269–1230 BC",
+          "disputed": true
+        },
+        {
+          "key": "setting",
+          "label": "Setting",
+          "value": "The book begins with the Israelites at Sinai, traces their journey through the wilderness, and closes with them in the plains of Moab at the doorstep of the Promised Land",
+          "basis": "historical"
+        }
+      ],
+      "sections": [
+        {
+          "kind": "overview",
+          "body": "The book of Numbers tells the story of Israel in the wilderness, journeying toward the Promised Land from Mount Sinai. As Moses led Israel from Egypt to Canaan, God tested his people in the crucible of the wilderness to see if they would be faithful to him as a unified nation. Numbers documents their successes and failures. Israel’s disobedience resulted in the Lord’s judgment, always counterbalanced by his patient persistence in raising a new generation to fulfill his plan. With its many stories and the detailed exposition of God’s laws, Numbers gives us a dramatic account of the Lord’s nature, his covenant, and his plan for his people."
+        },
+        {
+          "kind": "setting",
+          "heading": "Setting",
+          "body": "After leaving Egypt, the Israelites journeyed to Mount Sinai, where God gave them the law (see Exodus). They remained at Sinai for a year before traveling through the wilderness into Transjordan (the region east of the Jordan River) to camp on the plains of Moab. God tested Israel in the wilderness as the generation that made the exodus from Egypt passed away and a new generation prepared to enter the Promised Land. The book of Numbers instructed the new generation camped on the plains of Moab to obey the Lord.\n\nIsrael was shaped and purified during this wilderness sojourn. Through Moses’ literary efforts (and those of later scribes and editors), Numbers enabled successive generations to hear that story. It thus became a vital component of Hebrew memory. Numbers was written so that those who learned from history need not repeat mistakes from the past.",
+          "basis": "historical"
+        },
+        {
+          "kind": "summary",
+          "heading": "Summary",
+          "body": "The book of Numbers gets its structure from the three stages of Israel’s journey through the wilderness: (1) the nineteen days in which Israel prepared to depart from Mount Sinai ([1:1–10:10](ref:NUM.1.1-10.10)), (2) the thirty-nine-year journey from Sinai to the plains of Moab ([10:11–22:1](ref:NUM.10.11-22.1)), and (3) the final months of Israel’s encampment on the plains of Moab shortly before they entered Canaan ([21:1–36:13](ref:NUM.21.1-36.13)).\n\nThe two registrations of Israel’s men of military age (chs [1–4](ref:NUM.1.1-4.49), [26](ref:NUM.26.1-65)) also shape Numbers. These registrations primarily measured the strength of Israel’s fighting force and the number of Levites, with the totals at the beginning of the book and toward the end of the book representing two completely different generations. The first census tallied the rebellious generation that left Egypt, received the law at Sinai, and died in the wilderness. The second registration numbered the new generation of Israelites that entered the Promised Land. The two counts are very close, showing that the second generation completely replaced the first.\n\nAlong the way, the Hebrews that left Egypt repeatedly rebelled (chs [11](ref:NUM.11.1-35), [12](ref:NUM.12.1-16), [14](ref:NUM.14.1-45), [16–17](ref:NUM.16.1-17.13), [20](ref:NUM.20.1-29), [25](ref:NUM.25.1-18)). They all died in the wilderness except for Joshua and Caleb, whose faith was exemplary ([13:30](ref:NUM.13.30); [14:6-9](ref:NUM.14.6-9)).\n\nIsrael’s army was tested on several occasions before they entered Canaan (chs [14](ref:NUM.14.1-45), [21](ref:NUM.21.1-35), [31](ref:NUM.31.1-54)), and the story of Balaam is recounted (chs [22–24](ref:NUM.22.1-24.25)). Arrangements were made for settling Transjordan (ch [32](ref:NUM.32.1-42)), the wilderness journey was reviewed (ch [33](ref:NUM.33.1-56)), and Moses anticipated the occupation of Canaan (chs [34–36](ref:NUM.34.1-36.13)).\n\nNumbers is a case study in how Israel maintained—and failed to maintain—covenant regulations in their day-to-day experiences."
+        },
+        {
+          "kind": "authorship",
+          "heading": "Authorship",
+          "body": "As with the other books of the Pentateuch, Moses has traditionally been recognized as the author of Numbers. Until the advent of modern scholarship, both Jewish and Christian scholars held to Moses’ authorship; the Old Testament, the New Testament, and much ancient Jewish literature also made this assumption. References to Moses’ role as author occur throughout the Pentateuch (e.g., [Num 33:1-2](ref:NUM.33.1-2)). There is no need to exclude Moses out of hand as the primary author—on the basis of content or the level of literacy feasible at the time of the Exodus and conquest—except in passages such as the account of his death ([Deut 34](ref:DEU.34.1-12)). It is also possible that Moses supervised the compilation of books credited to him or, like the apostle Paul, dictated parts of his writings.\n\nMany scholars postulate various sources from which later editors created the books of the Pentateuch, but this “Documentary Hypothesis” remains speculative (see Genesis Book Introduction, “Authorship”). Even allowing for later modifications by scribes and editors, Numbers substantially represents itself as Moses’ work."
+        },
+        {
+          "kind": "authorship",
+          "heading": "Date and Geography",
+          "body": "The geographical, cultural, and linguistic data related to Numbers fit either an early date or a late date (1400s or 1200s BC) for the Exodus and conquest (see Exodus Book Introduction, “The Date of the Exodus”).\n\nThe archaeological evidence from Sinai, the Negev, and Transjordan (Edom, Moab, and Ammon) also contributes significantly to discussion about the historical background of the conquest. Scholars are unable to identify exact locations for many place-names mentioned in the wilderness itinerary, and there are problems with various other sites named in Numbers."
+        },
+        {
+          "kind": "structure",
+          "heading": "Literary Issues",
+          "body": "Title of the Book. The name “Numbers” derives from this book’s interest in statistics (see chs [1–4](ref:NUM.1.1-4.49), [26](ref:NUM.26.1-65)). This title is the English translation of the Latin title Numeri and the Greek Arithmoi, the names given to this book by the Latin Vulgate and Greek Septuagint translations of the Old Testament. The registration accounts show with mathematical precision that the Israelites who left Egypt were not the same people who crossed the Jordan into Canaan. In the Hebrew Bible, the book of Numbers is called *bemidbar* (“in the wilderness”), the fourth word of [Num 1:1](ref:NUM.1.1) in the Hebrew text. This title is certainly appropriate, since it reflects the book’s geographical setting and chronological framework.\n\nLiterary Genres. The book of Numbers includes a variety of common literary genres, such as narrative (e.g., [10:11–14:45](ref:NUM.10.11-14.45)), poetry (e.g., chs [23–24](ref:NUM.23.1-24.25)), and law (e.g., chs [4–6](ref:NUM.4.1-6.27)). It also contains detailed lists of facts and figures, such as registration tallies (e.g., chs [1–4](ref:NUM.1.1-4.49)), offerings (e.g., ch [7](ref:NUM.7.1-89)), and travel itineraries (e.g., ch [33](ref:NUM.33.1-56)). The NLT compiles various prose lists into concise tables of names and numbers (chs [1–2](ref:NUM.1.1-2.34); [13](ref:NUM.13.1-33), [34](ref:NUM.34.1-29)).\n\nLiterary Sources. The Hebrew Bible identifies ancient sources that Moses (and perhaps later editors) consulted, such as The Book of the Wars of the Lord ([21:14-15](ref:NUM.21.14-15)), the “Song of the Well” ([21:17-18](ref:NUM.21.17-18)), and the “Song of Heshbon” ([21:27-30](ref:NUM.21.27-30)). Chapters [23–24](ref:NUM.23.1-24.25) contain many poetic lines from the non-Israelite prophet Balaam; [31:32-47](ref:NUM.31.32-47) seems to be based on an actual record of war spoils; and chapter [33](ref:NUM.33.1-56) appears to derive from a written diary.\n\nText. The Hebrew text of Numbers is very well preserved, except for a few sections of poetry in chapters [21–24](ref:NUM.21.1-24.25) that are difficult to interpret. The generally good condition of the Hebrew text is evident when comparing the Hebrew Masoretic Text (AD 900s) with much earlier fragments of Numbers found in the Dead Sea Scrolls (150 BC—AD 125); there are only a few insignificant variations between the two. Greater differences exist between the Masoretic Text, equivalent sections in the Greek Old Testament (the Septuagint), and the Samaritan Pentateuch, but they represent deliberate differences of interpretation, not just variant readings of the manuscripts."
+        },
+        {
+          "kind": "message",
+          "heading": "Meaning and Message",
+          "body": "Numbers explains how God provided for his people’s needs, and it documents the Israelites’ repeated disobedience as they rebelled against the Lord’s commands. The Israelites did not wander in the wilderness for forty years because they were lost, but because of their faithlessness and rebellion.\n\nNumbers highlights Israel’s struggle with God. As often as God called the Israelites to adhere to the law, they disobeyed him. The Israelites could count on God’s provision for their physical necessities and for guidance and instruction through their chosen leaders. Yet God’s constant provision was often met with lack of faith. Numbers illustrates the swift judgment of a holy God, while teaching that the Lord is faithful and patient.\n\nAs in ancient Israel, all communities of believers need unwavering leadership, and Numbers continues to warn those who too easily forget God’s holy nature. Specific episodes from Numbers are used in the New Testament as powerful object lessons:\n\n– In [1 Corinthians 10:1-11](ref:1CO.10.1-11), the apostle Paul warns his readers to avoid idolatry, immorality, and grumbling so that they will not perish like the Israelites in the wilderness. God is not pleased with such behavior, and followers of Christ must not put God to the test ([1 Cor 10:9](ref:1CO.10.9)).\n\n– The author of Hebrews identifies repeated instances of Israel’s hardhearted and disobedient spirit and says that God responded to this waywardness with swift and certain wrath ([Heb 3:7–4:11](ref:HEB.3.7-4.11)). These verses, which draw heavily on the language of [Psalm 95](ref:PSA.95.1-11), are saturated with terms that reflect God’s judgment of Israel’s sin.\n\n– [Jude 1:5](ref:JUD.1.5) teaches Christians about faithfulness by summarizing Numbers.\n\nThe same God who liberated his people from Egypt destroyed that rebellious generation because they did not believe and obey. Like ancient Israel, Christians must learn from the mistakes of the past and live in faith and obedience to their Lord.",
+          "basis": "interpretation"
+        }
+      ]
+    },
+    "ko": {
+      "origin": "source_translation",
+      "translatedFrom": "en",
+      "title": "민수기",
+      "summary": "민수기는 시내 산을 떠나 약속의 땅으로 향하는 광야의 이스라엘 이야기다. 모세가 애굽에서 가나안으로 이스라엘을 이끄는 동안, 하나님은 그들이 한 백성으로서 자신에게 신실할지 보시려고 광야라는 도가니에서 시험하셨다. 민수기는 그 성공과 실패를 함께 적는다. 이스라엘의 불순종은 여호와의 심판을 불렀으나, 그 심판은 언제나 자신의 계획을 이룰 새 세대를 일으키시는 오래 참으심으로 균형을 이룬다. 수많은 이야기와 율법의 상세한 서술을 통해 민수기는 여호와의 성품과 언약과 계획을 생생하게 보여 준다.",
+      "facts": [
+        {
+          "key": "testament",
+          "label": "구분",
+          "value": "구약"
+        },
+        {
+          "key": "purpose",
+          "label": "목적",
+          "value": "애굽을 떠난 불순종한 세대에서 약속의 땅에 들어갈 세대로 넘어가는 과정을 기록하려는 것"
+        },
+        {
+          "key": "author",
+          "label": "저자",
+          "value": "전승에 따르면 모세",
+          "basis": "tradition"
+        },
+        {
+          "key": "period",
+          "label": "사건 시기",
+          "value": "주전 1445~1406년 또는 1269~1230년경에 일어난 것으로 보이는 사건들을 기록함",
+          "disputed": true
+        },
+        {
+          "key": "setting",
+          "label": "배경",
+          "value": "시내 산의 이스라엘에서 시작하여 광야 여정을 따라가고, 약속의 땅 문턱인 모압 평지에서 끝난다",
+          "basis": "historical"
+        }
+      ],
+      "sections": []
+    }
+  },
+  "book": "NUM"
+}

@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "id": "concept:altars",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GEN.22.9-14",
+    "GEN.8.20-21",
+    "GEN.12.7-8",
+    "GEN.33.20",
+    "EXO.20.24-26",
+    "JOS.22.10-34",
+    "1KI.18.20-40",
+    "HOS.8.11-13",
+    "MAT.5.23-24",
+    "HEB.13.10-14",
+    "REV.6.9",
+    "REV.8.3-5"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:GEN.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.33"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HOS.8"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Altars"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Altars",
+      "summary": "The first recorded altar in Scripture was built by Noah (Gen 8:20-21), though Cain and Abel gave God an offering (4:3-5). The patriarchs built numerous altars (see 12:7-8; 13:4, 18; 22:9; 26:25; 33:20; 35:1, 14-15). These altars designated sacred sites of divine revelation and personal land claims in the Promised Land, both north (in Shechem) and south (in Beersheba).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The first recorded altar in Scripture was built by Noah ([Gen 8:20-21](ref:GEN.8.20-21)), though Cain and Abel gave God an offering ([4:3-5](ref:GEN.4.3-5)). The patriarchs built numerous altars (see [12:7-8](ref:GEN.12.7-8); [13:4](ref:GEN.13.4), [18](ref:GEN.13.18); [22:9](ref:GEN.22.9); [26:25](ref:GEN.26.25); [33:20](ref:GEN.33.20); [35:1](ref:GEN.35.1), [14-15](ref:GEN.35.14-15)). These altars designated sacred sites of divine revelation and personal land claims in the Promised Land, both north (in Shechem) and south (in Beersheba). Altars were made of stone, earth, brick, or metal and wood. Their table-like form allowed smoke to rise unhindered. Intended as a memorial or a place for sacrifice, an altar was the most common image of worship in the Old Testament and in the wider ancient world. The typical altar was on a raised platform accessed by a ramp or stairway; this elevated the sacrificial worship toward heaven. The four horns on the corners of many altars (see [Exod 27:2](ref:EXO.27.2)) marked off the sacred space of meeting between divine and human realms. Through sacrifice and burning, the offering was transferred from the visible to the invisible world.\n\nJesus unites the various aspects of the altar imagery in himself as high priest, sacrificial lamb, and altar (see [Heb 4:14-15](ref:HEB.4.14-15); [7:24](ref:HEB.7.24), [27](ref:HEB.7.27); [9:14](ref:HEB.9.14), [26](ref:HEB.9.26); [10:10](ref:HEB.10.10); [13:10](ref:HEB.13.10), [12](ref:HEB.13.12)). Jesus anticipated his own sacrifice in his reference to the blood of martyrs (see [Matt 23:35](ref:MAT.23.35); [Luke 11:50-51](ref:LUK.11.50-51)), and the cross serves as the final altar. Thus, the enthroned Lamb in Revelation removes the need for temple and altar ([Rev 21:22](ref:REV.21.22)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.8.20-21"
+        },
+        {
+          "ref": "GEN.12.7-8"
+        },
+        {
+          "ref": "GEN.22.9-14"
+        },
+        {
+          "ref": "GEN.33.20"
+        },
+        {
+          "ref": "EXO.20.24-26"
+        },
+        {
+          "ref": "JOS.22.10-34"
+        },
+        {
+          "ref": "1KI.18.20-40"
+        },
+        {
+          "ref": "HOS.8.11-13"
+        },
+        {
+          "ref": "MAT.5.23-24"
+        },
+        {
+          "ref": "HEB.13.10-14"
+        },
+        {
+          "ref": "REV.6.9"
+        },
+        {
+          "ref": "REV.8.3-5"
+        }
+      ]
+    }
+  },
+  "order": 1010,
+  "book": "GEN"
+}

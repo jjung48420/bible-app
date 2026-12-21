@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "id": "chapter:EXO.16",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EXO.16"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EXO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Exodus 16"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Exodus 16",
+      "summary": "God demonstrated care for his people by providing manna and quail as food for them.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Exodus 15:22–17:7",
+          "body": "On the journey from the sea to Sinai, God continued his providential care for the people’s needs. In the events of rescue, he primarily revealed his power. Here he revealed that he cares about his people’s basic needs.",
+          "refs": [
+            "EXO.15.22-17.7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 16:1-36",
+          "body": "God demonstrated care for his people by providing manna and quail as food for them.",
+          "refs": [
+            "EXO.16.1-36"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 16:4-5",
+          "body": "These are the Lord’s instructions for gathering the *food* that he would provide in the wilderness. Enough was provided for each day, with a double amount provided on *the sixth day* so that the people would not have to gather any on the Sabbath (see [16:21-30](ref:EXO.16.21-30)). The Israelites thus observed the Sabbath even before it was codified in the Decalogue. We instinctively resist a style of life in which it is necessary to depend on God each day to supply our needs. We wish to have supplies in advance so that we can feel independent. God was training the people for a life of faith (cp. [Matt 6:11](ref:MAT.6.11)).",
+          "refs": [
+            "EXO.16.4-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 16:19-20",
+          "body": "Regarding these instructions, see study note on 16:4-5.",
+          "refs": [
+            "EXO.16.19-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 16:21-30",
+          "body": "Although *the Sabbath* was a *day set apart for the* Lord ([16:23](ref:EXO.16.23)), it was also *the *Lord*’s gift* to his people ([16:29](ref:EXO.16.29)). Rest and worship are not meant to be an obligation, but a privilege. However, given the human determination to meet our needs in our own way, rest and worship are given as *commands* ([16:28](ref:EXO.16.28)).",
+          "refs": [
+            "EXO.16.21-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Exodus 16:32-36",
+          "body": "The *container* of* manna* was to be preserved as a reminder of God’s providential care for his people. He is powerful and deeply caring. Not only can he supply our needs, he wants to do so.",
+          "refs": [
+            "EXO.16.32-36"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EXO",
+  "chapter": 16
+}

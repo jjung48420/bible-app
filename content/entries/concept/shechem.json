@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "concept:shechem",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOS.8.30-35",
+    "GEN.33.18-19",
+    "JOS.20.7",
+    "JOS.24.1-32",
+    "JDG.9.1-56",
+    "1KI.12.1",
+    "1KI.12.25",
+    "JHN.4.5"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:JOS.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.33"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.4"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Shechem"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Shechem",
+      "summary": "Shechem was strategically located at the entrance to the pass between Mount Ebal and Mount Gerizim, where it could control several key roads through the central hill country. Jacob bought land near Shechem (Gen 33:18-19).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Shechem was strategically located at the entrance to the pass between Mount Ebal and Mount Gerizim, where it could control several key roads through the central hill country. Jacob bought land near Shechem ([Gen 33:18-19](ref:GEN.33.18-19)). While there, Jacob’s daughter, Dinah, was raped by the prince of the area (whose name was Shechem); in response, two of Dinah’s brothers, Simeon and Levi, killed all the men of the land ([Gen 34](ref:GEN.34.1-31)). Later, the town of Shechem became part of Joseph’s inheritance ([Josh 24:32](ref:JOS.24.32)) and one of the cities of refuge (see [Deut 19:1-13](ref:DEU.19.1-13); [Josh 20:7](ref:JOS.20.7)).\n\nDuring the period of the judges, Gideon’s son Abimelech ruled from Shechem ([Judg 9](ref:JDG.9.1-57)). Solomon later fortified Shechem as a provincial capital, but it was sacked soon after, probably by Shishak of Egypt when he invaded Israel in 926 BC (see [1 Kgs 14:25](ref:1KI.14.25)). Jeroboam I then refortified the city and made it the capital of the kingdom of Israel ([1 Kgs 12:25](ref:1KI.12.25)). Shechem was again destroyed, this time by the Assyrian king Shalmaneser V, in 724 BC, shortly before the destruction of Samaria, and the ruins were virtually uninhabited for about four hundred years.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.33.18-19"
+        },
+        {
+          "ref": "JOS.8.30-35"
+        },
+        {
+          "ref": "JOS.20.7"
+        },
+        {
+          "ref": "JOS.24.1-32"
+        },
+        {
+          "ref": "JDG.9.1-56"
+        },
+        {
+          "ref": "1KI.12.1"
+        },
+        {
+          "ref": "1KI.12.25"
+        },
+        {
+          "ref": "JHN.4.5"
+        }
+      ]
+    }
+  },
+  "order": 1049,
+  "book": "JOS"
+}

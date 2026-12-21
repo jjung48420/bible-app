@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "id": "chapter:ACT.2",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ACT.2"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ACT"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOL.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EPH.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1PE.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.15"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Acts 2"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Acts 2",
+      "summary": "Jews observed three great annual pilgrimage festivals, when many would go to the Temple in Jerusalem—Unleavened Bread (which includes Passover), Pentecost (Harvest), and Shelters (see Lev 23:1-44).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Acts 2:1-4",
+          "body": "Jews observed three great annual pilgrimage festivals, when many would go to the Temple in Jerusalem—Unleavened Bread (which includes Passover), *Pentecost* (Harvest), and Shelters (see [Lev 23:1-44](ref:LEV.23.1-44)). On Pentecost, when the Jewish people were gathered in Jerusalem to celebrate the harvest of God’s blessings, and when the disciples were united and expectant as they gathered for prayer, the *Holy Spirit* came and *filled* the gathered believers.",
+          "refs": [
+            "ACT.2.1-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 2:5-11",
+          "body": "Because Pentecost was a pilgrimage festival (see study note on 2:1-4), Jews *from every nation* were present *in Jerusalem* at that time and were thus able to hear the Good News being proclaimed in *their own languages*. The Good News is for all people ([2:38-39](ref:ACT.2.38-39)).",
+          "refs": [
+            "ACT.2.5-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 2:9-11",
+          "body": "*Parthians* came from the region stretching from the Tigris River eastward to India. *Medes* (now called Kurds) were from Media, east of Mesopotamia and north of the Persian Gulf. *Elamites* were from Elam (now in Iran), north of the Persian Gulf and just east of the Tigris River. *Mesopotamia* lay between the Tigris and Euphrates rivers. *Judea* was well known as the Jewish homeland. *Cappadocia, Pontus,* and *Asia* were Roman provinces in Asia Minor (now in Turkey; see [1 Pet 1:1](ref:1PE.1.1)); Paul later taught and preached in some of these areas (see [Acts 16:6](ref:ACT.16.6); [19:10](ref:ACT.19.10), [26](ref:ACT.19.26)). *Phrygia* and *Pamphylia* were districts of Asia Minor later visited by Paul ([13:13](ref:ACT.13.13); [18:23](ref:ACT.18.23)). *Egypt* had a large Jewish population, particularly in the city of Alexandria (see [18:24](ref:ACT.18.24)). North Africa was also represented by *Libya* and *Cyrene*. *Rome* was the imperial capital and the home of thousands of Jews. The *Cretans* came from the island of Crete, located south-southeast of Greece, and the *Arabs* from the area south and east of Jerusalem.\nThe inclusion of all of these nations suggests how the Good News was going to go out to the ends of the earth ([1:8](ref:ACT.1.8)).",
+          "refs": [
+            "ACT.2.9-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 2:10-11",
+          "body": "*converts to Judaism:* See study note on 13:43.",
+          "refs": [
+            "ACT.2.10-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 2:14-36",
+          "body": "This is the first of about thirty speeches in Acts and one of the most important, standing as it does at the very inception of the church. It is a typical example of the preaching of the apostles, who proclaimed (1) that the Old Testament promises had been fulfilled in the life, death, and resurrection of Jesus Christ, who is the promised Messiah; (2) that the apostles themselves were eyewitnesses of Jesus’ entire public ministry and were his chosen representatives; (3) that people are called to repent of their sins and have faith in God through Christ; and (4) that salvation and the presence of the Holy Spirit are promised to those who respond affirmatively to this message of Good News. This basic message is echoed in the sermons of chs [3](ref:ACT.3.1-26), [4](ref:ACT.4.1-37), [5](ref:ACT.5.1-42), [8](ref:ACT.8.1-40), [10](ref:ACT.10.1-48), [and 13](ref:ACT.13.1-52). The same themes characterized Paul’s preaching (see [1 Cor 15:3-9](ref:1CO.15.3-9)). This message was repeatedly preached to both Jews and Gentiles throughout the Mediterranean world; all people are summoned to repent of their sins and turn to God through faith in Jesus Christ.",
+          "refs": [
+            "ACT.2.14-36"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 2:17-21",
+          "body": "This passage quotes [Joel 2:28-32](ref:JOL.2.28-32). The prophet Joel predicted a wider exercise of the gifts of prophecy, including *visions* and *dreams* by both *young* and *old*, both *men and women* in *the last days* ([Joel 2:28-29](ref:JOL.2.28-29)). In Acts, on the day of Pentecost, Peter declared that Joel’s prophecy was being fulfilled, signaling that “the last days” had arrived.",
+          "refs": [
+            "ACT.2.17-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 2:23-28",
+          "body": "While cruel men had crucified Jesus, this action had not defeated God’s *prearranged plan* for salvation. In fact, God *raised him back to life*, which David had foretold ([2:25-28](ref:ACT.2.25-28)).",
+          "refs": [
+            "ACT.2.23-28"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 2:32-36",
+          "body": "*God raised Jesus from the dead, and we are all witnesses of this:* The witness theme is often repeated in Acts (e.g., [3:15](ref:ACT.3.15); [4:33](ref:ACT.4.33); [5:32](ref:ACT.5.32); [10:39-43](ref:ACT.10.39-43)). The capstone of this message is that God the Father, *as he had promised*, was now pouring out his *Holy Spirit* on the church through the risen Jesus. All Israel was called upon to recognize that God had acted decisively to make the crucified Jesus *both Lord and Messiah!*",
+          "refs": [
+            "ACT.2.32-36"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 2:34-35",
+          "body": "This passage quotes [Ps 110:1](ref:PSA.110.1), which Jesus fulfilled when he *ascended into heaven* ([Acts 1:9](ref:ACT.1.9)).",
+          "refs": [
+            "ACT.2.34-35"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 2:37-38",
+          "body": "*Brothers, what should we do?* Peter answered by strongly exhorting his listeners to *repent of your sins and turn to God, and be baptized*. See “Baptism” Theme Note.",
+          "refs": [
+            "ACT.2.37-38"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 2:42-47",
+          "body": "Luke makes a clear connection between personal faith and membership in the Christian community. Life in this new community involved devotion to the apostolic *teaching* of God’s Word, fellowship, *sharing*, joy, and praise, and it resulted in the Lord’s continuing to add to their number *those who were being saved*.",
+          "refs": [
+            "ACT.2.42-47"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ACT",
+  "chapter": 2
+}

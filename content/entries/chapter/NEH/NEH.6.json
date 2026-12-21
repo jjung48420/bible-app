@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "chapter:NEH.6",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "NEH.6"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:NEH"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZR.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZR.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.9"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Nehemiah 6"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Nehemiah 6",
+      "summary": "With the financial crisis solved (ch 5), the narrative returns to how the enemies of rebuilding tried to intimidate or eliminate Nehemiah.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Nehemiah 6:1-19",
+          "body": "With the financial crisis solved (ch [5](ref:NEH.5.1-19)), the narrative returns to how the enemies of rebuilding tried to intimidate or eliminate Nehemiah.",
+          "refs": [
+            "NEH.6.1-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Nehemiah 6:6-7",
+          "body": "*planning to rebel... you plan to be their king:* Those who had opposed the restoration of the Temple had used similar tactics (see [Ezra 4](ref:EZR.4.1-24)).\nAt times in Israel’s history, *prophets* did play a role in establishing a new king (cp. [1 Sam 9:16](ref:1SA.9.16); [2 Kgs 9](ref:2KI.9.1-37)).",
+          "refs": [
+            "NEH.6.6-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Nehemiah 6:15-16",
+          "body": "*just fifty-two days:* Everyone realized that *the help of our God* was what made such success possible (see also [1:11](ref:NEH.1.11); [2:8](ref:NEH.2.8), [18](ref:NEH.2.18), [20](ref:NEH.2.20); [4:15](ref:NEH.4.15), [20](ref:NEH.4.20)).",
+          "refs": [
+            "NEH.6.15-16"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "NEH",
+  "chapter": 6
+}

@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:GEN.13",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GEN.13"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:GEN"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.95"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Genesis 13"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Genesis 13",
+      "summary": "This story is set in conflict amid God’s blessings. In the opening verses, Abram returns to a place where he had built an altar. Previous events are emphasized as Abram’s return to the land is described (13:3-4); Abram renewed his worship and again proclaimed the Lord’s name (cp.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Genesis 13:1-7",
+          "body": "This story is set in conflict amid God’s blessings. In the opening verses, Abram returns to a place where he had built an altar. Previous events are emphasized as Abram’s return to the land is described ([13:3-4](ref:GEN.13.3-4)); Abram renewed his worship and again proclaimed the Lord’s name (cp. [12:8](ref:GEN.12.8)).",
+          "refs": [
+            "GEN.13.1-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 13:5-7",
+          "body": "*Lot* was also *wealthy*, with *flocks and herds*. *Tents* figure prominently in Lot’s story ([13:12](ref:GEN.13.12)).\nThe *Canaanites and Perizzites* (see [34:30](ref:GEN.34.30); [Deut 7:1](ref:DEU.7.1); [Judg 1:4](ref:JDG.1.4); [3:5](ref:JDG.3.5)) held the well-watered land; the quarrel between Abram’s and Lot’s herdsmen left Abram more vulnerable to attack.",
+          "refs": [
+            "GEN.13.5-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 13:8-13",
+          "body": "Abram, to whom the land was promised, might have told Lot to find his own place. Abram’s generosity was an act of faith; he knew that even if he gave the whole land away, God would still give it to him and his descendants. Abram did not have to cling to things, whereas Lot’s choices were self-seeking.",
+          "refs": [
+            "GEN.13.8-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 13:11-18",
+          "body": "The narrator makes numerous contrasts between Lot and Abram.",
+          "refs": [
+            "GEN.13.11-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 13:14-17",
+          "body": "Abram could give Lot the choice land because he believed in God’s promise. Abram waited for God to give him the land; Lot just took what he wanted.",
+          "refs": [
+            "GEN.13.14-17"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "GEN",
+  "chapter": 13
+}

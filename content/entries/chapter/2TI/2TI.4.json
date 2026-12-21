@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:2TI.4",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2TI.4"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2TI"
+    },
+    {
+      "type": "related",
+      "target": "chapter:COL.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1TI.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1TI.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PHM.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.22"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Timothy 4"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Timothy 4",
+      "summary": "Timothy stood in the presence of God and was to work in view of Jesus’ coming to judge and set up his Kingdom (see 1 Tim 5:21; 6:13-14). Christ’s appearing will bring cleansing (2 Tim 2:19), accountability (3:8-9), salvation, vindication, and reward (4:8, 18).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "2 Timothy 3:1–4:8",
+          "body": "Timothy must stay on course through *difficult times* ahead.",
+          "refs": [
+            "2TI.3.1-4.8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Timothy 4:1-8",
+          "body": "Timothy stood in the *presence of God* and was to work in view of Jesus’ coming to *judge* and *set up his Kingdom* (see [1 Tim 5:21](ref:1TI.5.21); [6:13-14](ref:1TI.6.13-14)). Christ’s appearing will bring cleansing ([2 Tim 2:19](ref:2TI.2.19)), accountability ([3:8-9](ref:2TI.3.8-9)), salvation, vindication, and reward ([4:8](ref:2TI.4.8), [18](ref:2TI.4.18)). See also [1 Cor 3:10-15](ref:1CO.3.10-15); [4:4-5](ref:1CO.4.4-5); [2 Cor 5:10](ref:2CO.5.10).",
+          "refs": [
+            "2TI.4.1-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Timothy 4:5-8",
+          "body": "Paul effectively hands the mantle of leadership to Timothy (cp. [Deut 31:7-8](ref:DEU.31.7-8); [34:9](ref:DEU.34.9); [2 Kgs 2:1-18](ref:2KI.2.1-18)).",
+          "refs": [
+            "2TI.4.5-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Timothy 4:6-8",
+          "body": "Paul’s faithfulness, vindication, and reward are a model and a challenge to others—particularly Timothy—to follow Paul’s example after he is gone.",
+          "refs": [
+            "2TI.4.6-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Timothy 4:19-21",
+          "body": "As in several of Paul’s epistles, the letter closes with greetings and final instructions (e.g., [Rom 16:1-23](ref:ROM.16.1-23); [1 Cor 16:19-21](ref:1CO.16.19-21); [2 Cor 13:12](ref:2CO.13.12)).",
+          "refs": [
+            "2TI.4.19-21"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2TI",
+  "chapter": 4
+}

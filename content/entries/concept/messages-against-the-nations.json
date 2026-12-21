@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "id": "concept:messages-against-the-nations",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EZK.25.1-32.32",
+    "GEN.12.3",
+    "DEU.23.3-6",
+    "ISA.13.1-23.18",
+    "JER.25.29",
+    "JER.46.1-51.64",
+    "EZK.9.6",
+    "EZK.36.23",
+    "EZK.39.7",
+    "DAN.4.17",
+    "AMO.1.1-2.3",
+    "AMO.3.2",
+    "OBA.1.1-16",
+    "JHN.15.18-24",
+    "ACT.3.25-26",
+    "ROM.2.9-10",
+    "ROM.11.1-27",
+    "EPH.1.3-14",
+    "1PE.4.17",
+    "REV.18.1-24"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:EZK.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.46"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.36"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Messages against the Nations"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Messages against the Nations",
+      "summary": "Why would Israel’s prophets address discourses to nations who in all likelihood would never hear the messages uttered against them? Why were the prophets concerned about what these nations thought and did?",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Why would Israel’s prophets address discourses to nations who in all likelihood would never hear the messages uttered against them? Why were the prophets concerned about what these nations thought and did?\n\nIt was because the real audience was the people of God. These messages reminded God’s people that God does not operate on a double standard, judging the sins of his own people while the nations around them were free to act as they wished. Though judgment begins with God’s own household ([1 Pet 4:17](ref:1PE.4.17)), it certainly does not end there. God will judge all, both inside and outside Israel, who rebel against him and his reign. All must come to acknowledge the Lord as the one true and sovereign God.\n\nThe people of Judah were inclined to trust some of these nations (such as Egypt) to rescue them from foreign oppressors—not realizing that God was using other nations to bring judgment upon his people. The prophets reminded the people that no nation on earth can be trusted in place of God. In the end, all nations will bow before him.\n\nThe messages against the foreign nations also reminded the covenant community that in spite of God’s judgment on them because of their sin, they were still his precious people. The primary accusation against these foreign nations was that they had persecuted and insulted God’s chosen people and had thereby affronted God. The negative side of God’s covenant with Abraham was still in force: “I will... curse those who treat you with contempt” ([Gen 12:3](ref:GEN.12.3)).\n\nGod’s consistent purpose in history is to bring glory to himself. By exiling his sinful people and by judging their arrogant oppressors, God displayed his power and holiness. Yet, in spite of the Exile, there was still hope for the positive side of the covenant to be fulfilled: “All the families on earth will be blessed through you” ([Gen 12:3](ref:GEN.12.3); see also [Rom 11:1-27](ref:ROM.11.1-27)). God’s purposes for his people were not exhausted; he would ultimately bring glory to himself by bringing them back from the distant lands to which they had been scattered.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.12.3"
+        },
+        {
+          "ref": "DEU.23.3-6"
+        },
+        {
+          "ref": "ISA.13.1-23.18"
+        },
+        {
+          "ref": "JER.25.29"
+        },
+        {
+          "ref": "JER.46.1-51.64"
+        },
+        {
+          "ref": "EZK.9.6"
+        },
+        {
+          "ref": "EZK.25.1-32.32"
+        },
+        {
+          "ref": "EZK.36.23"
+        },
+        {
+          "ref": "EZK.39.7"
+        },
+        {
+          "ref": "DAN.4.17"
+        },
+        {
+          "ref": "AMO.1.1-2.3"
+        },
+        {
+          "ref": "AMO.3.2"
+        }
+      ]
+    }
+  },
+  "order": 1165,
+  "book": "EZK"
+}

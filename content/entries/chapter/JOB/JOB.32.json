@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:JOB.32",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOB.32"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JOB"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.69"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1TI.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1PE.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Job 32"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Job 32",
+      "summary": "Having completed three cycles of speeches between Job and his three friends, we now hear from a new voice. Elihu has not been previously introduced, but he is a young man who has listened to everything the others have said.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Job 32:1-22",
+          "body": "Having completed three cycles of speeches between Job and his three friends, we now hear from a new voice. Elihu has not been previously introduced, but he is a young man who has listened to everything the others have said.",
+          "refs": [
+            "JOB.32.1-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 32:4-7",
+          "body": "Elihu’s deference to elders followed a well-known principle (see also [12:12](ref:JOB.12.12); [15:10](ref:JOB.15.10); [Lev 19:32](ref:LEV.19.32); [1 Tim 5:1](ref:1TI.5.1); [1 Pet 5:5](ref:1PE.5.5)).",
+          "refs": [
+            "JOB.32.4-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 32:8-9",
+          "body": "The *spirit within people* might not be the prophetic Spirit that Elihu later appeals to ([33:14-15](ref:JOB.33.14-15)), as Eliphaz had done ([4:12-17](ref:JOB.4.12-17); cp. [32:18-20](ref:JOB.32.18-20)). This spirit might simply exist by virtue of creation ([33:4](ref:JOB.33.4); [Gen 2:7](ref:GEN.2.7); [Acts 17:25](ref:ACT.17.25)).",
+          "refs": [
+            "JOB.32.8-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 32:15-16",
+          "body": "As translated, the phrase *you sit there... you are silent* is addressed to Job’s friends. An alternate translation is they sit there... they are silent, in which case Elihu is speaking to Job about his friends.",
+          "refs": [
+            "JOB.32.15-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 32:18-20",
+          "body": "The length of Elihu’s speech ([32:1–37:24](ref:JOB.32.1-37.24)) demonstrates that he truly was *full of pent-up words*.\nElihu probably thought *the spirit* (Hebrew *ruakh*) *within* him was prophetic urgency ([32:8](ref:JOB.32.8), [19-20](ref:JOB.32.19-20); [Ps 39:3](ref:PSA.39.3)), but the reader might find him full of wind (Hebrew *ruakh;* see study note on Job 15:2-3).\nLike Zophar, Elihu *must speak to find relief* (cp. [20:2](ref:JOB.20.2)).",
+          "refs": [
+            "JOB.32.18-20"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JOB",
+  "chapter": 32
+}

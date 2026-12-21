@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "id": "concept:our-advocate",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JHN.14.15-31",
+    "1SA.2.25",
+    "1SA.24.15",
+    "2SA.15.12",
+    "1KI.12.6-14",
+    "1CH.27.32",
+    "JOB.16.18-22",
+    "ISA.1.26",
+    "ISA.9.6",
+    "JHN.14.1-16.15",
+    "GAL.3.19-20",
+    "GAL.6.13",
+    "1TI.2.5",
+    "HEB.8.6",
+    "HEB.9.15",
+    "HEB.12.24",
+    "1JN.2.1"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:JHN.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.27"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.9"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Our Advocate"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Our Advocate",
+      "summary": "On four occasions in the Gospel of John, the unusual Greek word paraklētos (“called alongside,” “advocate”) is used to describe the Holy Spirit (John 14:16, 26; 15:26; 16:7). This term occurs elsewhere in Greek literature, where it refers to a legal advocate—someone who speaks in a person’s defense and provides legal counsel.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "On four occasions in the Gospel of John, the unusual Greek word *paraklētos* (“called alongside,” “advocate”) is used to describe the Holy Spirit ([John 14:16](ref:JHN.14.16), [26](ref:JHN.14.26); [15:26](ref:JHN.15.26); [16:7](ref:JHN.16.7)). This term occurs elsewhere in Greek literature, where it refers to a legal advocate—someone who speaks in a person’s defense and provides legal counsel. “Counselor” is a popular translation of this term, but the therapeutic connotations of this word in contemporary English are misleading; the older legal meaning of a lawyer providing advice or counsel is closer to the mark. “Comforter” is another popular translation, but this can also be misleading; the older English meaning of someone who strengthens (an “encourager”) is more accurate to the New Testament concept of *paraklētos*.\n\nJesus described the Spirit as another Advocate ([14:16](ref:JHN.14.16)). Jesus, who is the first advocate (see [1 Jn 2:1](ref:1JN.2.1)), sent a second Advocate, the Holy Spirit. Every task of the Spirit described in [John 14–16](ref:JHN.14.1-16.33) is a task Jesus undertook elsewhere in the Gospel. Jesus promised that the Holy Spirit would come to encourage, instruct, and strengthen his followers. In fact, the Spirit would sustain Jesus’ own presence among his disciples. Five promises about the Spirit each indicate a different work that the Spirit does ([John 14:16-17](ref:JHN.14.16-17), [26](ref:JHN.14.26); [15:26](ref:JHN.15.26); [16:7-8](ref:JHN.16.7-8), [13-14](ref:JHN.16.13-14)).\n\nThe Spirit became available to Jesus’ disciples after his death (see [7:39](ref:JHN.7.39); [20:22](ref:JHN.20.22)). The Spirit now continues the work of Jesus and his presence in the life of believers ([14:16-26](ref:JHN.14.16-26)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "1SA.2.25"
+        },
+        {
+          "ref": "1SA.24.15"
+        },
+        {
+          "ref": "2SA.15.12"
+        },
+        {
+          "ref": "1KI.12.6-14"
+        },
+        {
+          "ref": "1CH.27.32"
+        },
+        {
+          "ref": "JOB.16.18-22"
+        },
+        {
+          "ref": "ISA.1.26"
+        },
+        {
+          "ref": "ISA.9.6"
+        },
+        {
+          "ref": "JHN.14.1-16.15"
+        },
+        {
+          "ref": "GAL.3.19-20"
+        },
+        {
+          "ref": "GAL.6.13"
+        },
+        {
+          "ref": "1TI.2.5"
+        }
+      ]
+    }
+  },
+  "order": 1221,
+  "book": "JHN"
+}

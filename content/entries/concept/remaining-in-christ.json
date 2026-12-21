@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "id": "concept:remaining-in-christ",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JHN.15.1-17",
+    "EXO.33.11",
+    "EXO.34.28",
+    "JOS.7.11-12",
+    "1SA.16.22",
+    "PSA.22.11",
+    "PSA.22.19",
+    "PSA.101.7",
+    "DAN.1.21",
+    "DAN.2.49",
+    "HAG.2.5",
+    "LUK.15.31",
+    "LUK.22.28",
+    "JHN.6.56",
+    "JHN.8.31",
+    "PHP.4.1",
+    "1JN.2.19",
+    "1JN.2.27-28",
+    "1JN.3.24",
+    "2JN.1.9",
+    "REV.2.10",
+    "REV.13.10"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:JHN.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.33"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.34"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.101"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DAN.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Remaining in Christ"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Remaining in Christ",
+      "summary": "The Greek term menō, often translated “remain,” “stay,” or “abide,” occurs frequently in relation to Jesus’ descriptions of profound, intimate, and enduring relationships. For example, Jesus said, “You are truly my disciples if you remain faithful to [menō en, ‘stay in’] my teachings” (John 8:31).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The Greek term *menō*, often translated “remain,” “stay,” or “abide,” occurs frequently in relation to Jesus’ descriptions of profound, intimate, and enduring relationships. For example, Jesus said, “You are truly my disciples if you remain faithful to [*menō en,* ‘stay in’] my teachings” ([John 8:31](ref:JHN.8.31)). The idea is that a disciple’s life is fully formed by Jesus’ word. Jesus also described how the Son is in the Father and the Father is in the Son ([John 14:10-11](ref:JHN.14.10-11)). Likewise, when we remain in Christ, the Son is in us and we are in the Father and the Son ([17:21-23](ref:JHN.17.21-23)). Both the Father and the Son come and make their home within disciples.\n\nThis mutual indwelling is precisely what it means that the disciple remains in Christ. We cannot gain the permanence of our relationship by our own effort; this relationship is only made permanent by the gracious initiative of God indwelling our lives through his Spirit. This means commitment on the part of both God and the disciple. The mutual indwelling between God and the believer is not a fleeting or temporary commitment, but an enduring, permanent, and eternal relationship (see [1 Jn 2:14](ref:1JN.2.14), [17](ref:1JN.2.17)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "EXO.33.11"
+        },
+        {
+          "ref": "EXO.34.28"
+        },
+        {
+          "ref": "JOS.7.11-12"
+        },
+        {
+          "ref": "1SA.16.22"
+        },
+        {
+          "ref": "PSA.22.11"
+        },
+        {
+          "ref": "PSA.22.19"
+        },
+        {
+          "ref": "PSA.101.7"
+        },
+        {
+          "ref": "DAN.1.21"
+        },
+        {
+          "ref": "DAN.2.49"
+        },
+        {
+          "ref": "HAG.2.5"
+        },
+        {
+          "ref": "LUK.15.31"
+        },
+        {
+          "ref": "LUK.22.28"
+        }
+      ]
+    }
+  },
+  "order": 1223,
+  "book": "JHN"
+}

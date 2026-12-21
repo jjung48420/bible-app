@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.51",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.51"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.14"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 51"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 51",
+      "summary": "These psalms of David share a common thread in their reflection on the experience of evil. In Ps 51, the psalmist confesses the evil he has done and asks God’s forgiveness. Psalms 52–64 lament specific evils that David experienced.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Psalms 51:1–65:13",
+          "body": "These psalms of David share a common thread in their reflection on the experience of evil. In [Ps 51](ref:PSA.51.1-19), the psalmist confesses the evil he has done and asks God’s forgiveness. [Psalms 52–64](ref:PSA.52.1-64.10) lament specific evils that David experienced. A song of praise ([Ps 65](ref:PSA.65.1-13)) brings David’s laments to an end.",
+          "refs": [
+            "PSA.51.1-65.13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 51:1-19",
+          "body": "This moving prayer for restoration asks for God’s favor, mercy, forgiveness, and cleansing. Out of a broken spirit, the psalmist confesses and accepts responsibility for his sin ([51:3-6](ref:PSA.51.3-6)), then petitions God to remove his guilt and renew him inwardly ([51:7-12](ref:PSA.51.7-12)). The psalmist then recommits himself to a lifestyle of wisdom and joy in the service of God and others ([51:13-17](ref:PSA.51.13-17)).",
+          "refs": [
+            "PSA.51.1-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 51:1-2",
+          "body": "The repentant offender has nothing to offer God. He needs God’s favor, mercy, forgiveness, and blessing before he can experience renewal and restoration.",
+          "refs": [
+            "PSA.51.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 51:3-6",
+          "body": "The psalmist accepts the consequences of his sin against God. He knows that there is nothing good in him unless God renews his life.",
+          "refs": [
+            "PSA.51.3-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 51:10-12",
+          "body": "God’s Spirit renews and recreates the human spirit.",
+          "refs": [
+            "PSA.51.10-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 51:18-19",
+          "body": "*rebuild the walls of Jerusalem:* These verses were probably added as a prayer for national restoration after the Exile (see [Pss 42–43](ref:PSA.42.1-43.5)); the entire community in exile identified with the spirit of the psalm.",
+          "refs": [
+            "PSA.51.18-19"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 51
+}

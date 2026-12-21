@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "id": "chapter:MRK.7",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MRK.7"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:MRK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.29"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.58"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.8"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Mark 7"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Mark 7",
+      "summary": "This account has no direct connection with what precedes it. It assumes only a context such as “Once in the ministry of Jesus.” After setting the scene (7:1-4), Mark introduces the Pharisees’ question (7:5), followed by Jesus’ response (7:6-23).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Mark 7:1-23",
+          "body": "This account has no direct connection with what precedes it. It assumes only a context such as “Once in the ministry of Jesus.” After setting the scene ([7:1-4](ref:MRK.7.1-4)), Mark introduces the Pharisees’ question ([7:5](ref:MRK.7.5)), followed by Jesus’ response ([7:6-23](ref:MRK.7.6-23)). The first part of Jesus’ response ([7:6-13](ref:MRK.7.6-13)) centers around two Old Testament passages and a twofold attack on the Pharisees’ traditions ([7:6-8](ref:MRK.7.6-8), [9-13](ref:MRK.7.9-13)). In the second part ([7:14-23](ref:MRK.7.14-23)), Jesus teaches about what does and does not truly defile.",
+          "refs": [
+            "MRK.7.1-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Mark 7:2-4",
+          "body": "Mark explains the Pharisaic practices of ritual cleansing for his non-Jewish (Gentile) readers. The *ancient traditions* (literally the traditions of the elders) were as yet unwritten accounts that the Pharisees believed had been given to Moses on Mount Sinai along with the written law. They were written down around AD 200 in the Mishnah, one of the key sources for understanding ancient Judaism.",
+          "refs": [
+            "MRK.7.2-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Mark 7:6-8",
+          "body": "Jesus first responds by quoting [Isa 29:13](ref:ISA.29.13) (Greek version), which deals with the *farce* of equating *man-made ideas* with God’s commands. It describes well the situation in which the Pharisees had substituted their human *tradition* for *God’s law*.",
+          "refs": [
+            "MRK.7.6-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Mark 7:9-13",
+          "body": "Next, Jesus provides an *instance* where the Pharisees’ traditions contradicted *God’s law* and allowed them to *sidestep* its requirements.",
+          "refs": [
+            "MRK.7.9-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Mark 7:11-12",
+          "body": "*But you say:* The contrast with God’s law is emphatic—their tradition repudiated God’s command for people to honor their parents by providing for their needs.\n*‘For I have vowed to give to God what I would have given to you’:* The tradition said that people could sidestep their obligation to support their parents by dedicating some of their resources to God, thus disregarding and dishonoring their *needy parents*.",
+          "refs": [
+            "MRK.7.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Mark 7:14-23",
+          "body": "Jesus’ second argument against the Pharisees was a proverb that Jesus told *the crowd.* Later, in the privacy of a home, Jesus explained it to his disciples ([7:17-23](ref:MRK.7.17-23)). It concerns moral distinctions about eating. Eating affects the digestive system, but moral issues involve the *heart*. The heart is a metaphor for the seat of moral decision making. How a person eats (with clean or unclean hands) or what a person eats (clean or unclean food) affects only the digestive tract, so it has no bearing on the moral issues of the soul. To help his later readers understand the implications of Jesus’ teaching, Mark adds the interpretive comment *By saying this, he declared that every kind of food is acceptable in God’s eyes*. In the apostolic church, Peter and Paul were instrumental in bringing this implication to light (see [Acts 10:1–11:18](ref:ACT.10.1-11.18); [Rom 14:14](ref:ROM.14.14); [1 Cor 8:8](ref:1CO.8.8); [Gal 2:11-21](ref:GAL.2.11-21)).",
+          "refs": [
+            "MRK.7.14-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Mark 7:20-22",
+          "body": "These verses summarize thirteen things that truly defile a person. These actions and vices all come from the heart.",
+          "refs": [
+            "MRK.7.20-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Mark 7:24-30",
+          "body": "The discussion of clean and unclean and of undefiled and defiled in [7:1-23](ref:MRK.7.1-23) has prepared readers for the story of the Gentile woman’s faith. For Jews, Gentiles were defiled by definition, because they did not keep the regulations of the Torah (see [Acts 10:1–11:18](ref:ACT.10.1-11.18), especially [10:14-15](ref:MRK.10.14-15); [11:2-3](ref:MRK.11.2-3), [8-9](ref:MRK.11.8-9)).",
+          "refs": [
+            "MRK.7.24-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Mark 7:25-26",
+          "body": "The woman was from *Syrian Phoenicia* and therefore a Gentile. The urgency and intensity of the woman’s petition is seen in her falling at Jesus’ feet and begging.",
+          "refs": [
+            "MRK.7.25-26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Mark 7:27-28",
+          "body": "Jesus’ reply to the woman seems like a harsh refusal, but their interaction indicates that he wanted to see her faith (cp. [Matt 15:28](ref:MAT.15.28)).\nJesus’ use of *first* did not exclude her as a Gentile from the grace of God but indicated that his mission was first to the *Jews* ([Acts 13:46](ref:ACT.13.46); [Rom 1:16](ref:ROM.1.16)). The woman responded to Jesus’ words with humility and faith. She acknowledged the priority of the Jewish people but argued that there was more than enough food for the *dogs* as well. (In Jewish literature, Gentiles were frequently referred to as dogs, which were seen as filthy scavengers rather than as adorable pets; see also study note on Rev 22:15.) The woman’s persistence and acknowledgment of Jesus as *Lord* were rewarded.",
+          "refs": [
+            "MRK.7.27-28"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Mark 7:29-30",
+          "body": "For similar healings from a distance, see [Matt 8:5-13](ref:MAT.8.5-13) // [Luke 7:1-10](ref:LUK.7.1-10) and [John 4:46-54](ref:JHN.4.46-54).",
+          "refs": [
+            "MRK.7.29-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Mark 7:31-37",
+          "body": "This miracle is very similar in order and vocabulary to the healing of the blind man in [8:22-26](ref:MRK.8.22-26). Healing miracles in the Gospels follow a similar pattern—the constant telling and retelling of similar stories probably standardized their form and wording.\nThis healing miracle includes a change of scene. Although some interpret the next miracle as occurring in the Gentile world (Sidon or Decapolis), it probably took place after Jesus returned to the Sea of Galilee. The next incident takes place there ([8:10](ref:MRK.8.10)) without a change of scene.",
+          "refs": [
+            "MRK.7.31-37"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Mark 7:36-37",
+          "body": "Despite his desire to avoid attention, Jesus’ greatness shone too brightly—his person, his teaching, and his ability to heal inspired awe, and he could not be hidden.",
+          "refs": [
+            "MRK.7.36-37"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "MRK",
+  "chapter": 7
+}

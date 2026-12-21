@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.15",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.15"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.33"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.6"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 15"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 15",
+      "summary": "The psalms in this section affirm integrity and purity (17:15; 18:20-26; 19:13-14). They refer to people as dwelling in God’s presence (16:9-11; 17:15) and as not being shaken (15:5; 16:8).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Psalms 15:1–19:14",
+          "body": "The psalms in this section affirm integrity and purity ([17:15](ref:PSA.17.15); [18:20-26](ref:PSA.18.20-26); [19:13-14](ref:PSA.19.13-14)). They refer to people as dwelling in God’s presence ([16:9-11](ref:PSA.16.9-11); [17:15](ref:PSA.17.15)) and as not being shaken ([15:5](ref:PSA.15.5); [16:8](ref:PSA.16.8)).",
+          "refs": [
+            "PSA.15.1-19.14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 15:1-5",
+          "body": "In this wisdom poem, the psalmist contrasts the lifestyle of the godly with the actions of fools ([Ps 14](ref:PSA.14.1-7)). The questions in this psalm invite readers to examine themselves and to look away from problems with the wicked. The question of who dwells in God’s presence leads into a description of godly character qualities (cp. [24:3-6](ref:PSA.24.3-6); [Isa 33:14-16](ref:ISA.33.14-16)).",
+          "refs": [
+            "PSA.15.1-5"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 15
+}

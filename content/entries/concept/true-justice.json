@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "id": "concept:true-justice",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "DEU.10.17-19",
+    "EXO.23.3",
+    "LEV.19.15",
+    "DEU.16.19",
+    "DEU.24.12-22",
+    "DEU.25.13-16",
+    "DEU.27.19",
+    "PSA.82.1-5",
+    "PRO.11.1",
+    "ISA.1.17",
+    "ISA.10.1-4",
+    "ISA.11.3-4",
+    "ISA.59.14-19",
+    "JER.22.13-17",
+    "EZK.22.23-29",
+    "EZK.45.9-10",
+    "AMO.2.6-8",
+    "AMO.8.5-6",
+    "HAB.1.4",
+    "MAT.23.23",
+    "LUK.18.6-8",
+    "JAS.2.1-7"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:DEU.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.27"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.82"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: True Justice"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "True Justice",
+      "summary": "The community of God’s people in Old Testament Israel was to be responsible for the well-being of widows, orphans, and foreigners (Deut 27:19). The Israelites were to represent the just God whom they served (see 10:17-19) and always remember that they had been an enslaved and defenseless people in Egypt (see 10:19; 24:18-22).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The community of God’s people in Old Testament Israel was to be responsible for the well-being of widows, orphans, and foreigners ([Deut 27:19](ref:DEU.27.19)). The Israelites were to represent the just God whom they served (see [10:17-19](ref:DEU.10.17-19)) and always remember that they had been an enslaved and defenseless people in Egypt (see [10:19](ref:DEU.10.19); [24:18-22](ref:DEU.24.18-22)). How could they, the beneficiaries of God’s unfailing love and faithfulness, ignore the rights and needs of the most vulnerable who lived among them?\n\nEvery society has social structures that separate the powerful from the weak and the privileged from the ill-favored. This was true of Old Testament Israel despite its unique constitution and commission as a “holy nation” ([Exod 19:6](ref:EXO.19.6)). Judges and other officials charged with upholding the law might tend to favor individuals with financial means, high social standing, or community influence, especially when these individuals offer bribes ([Deut 16:19](ref:DEU.16.19)). However, God cannot be bribed, nor does he show partiality ([10:17](ref:DEU.10.17)). The rich and the poor, the powerful and the weak, the exalted and the downtrodden are all alike to him.\n\nThe prophets of Israel understood the need for equity and justice and often called for the application of these principles to community and national life ([Isa 1:17](ref:ISA.1.17); [10:1-4](ref:ISA.10.1-4); [59:14-19](ref:ISA.59.14-19); [Ezek 22:23-29](ref:EZK.22.23-29); [Amos 2:6-8](ref:AMO.2.6-8); [Hab 1:4](ref:HAB.1.4)). The New Testament also appeals for proper treatment of the poor and disadvantaged and speaks of God’s displeasure when they are neglected ([Matt 23:23](ref:MAT.23.23); [2 Cor 9:6-10](ref:2CO.9.6-10); [Jas 2:1-7](ref:JAS.2.1-7)).\n\nJustice that falls short of God’s standard is not true justice, and those responsible for corrupting justice can expect full retribution from the Judge of all the earth (see [Deut 25:13-16](ref:DEU.25.13-16)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "EXO.23.3"
+        },
+        {
+          "ref": "LEV.19.15"
+        },
+        {
+          "ref": "DEU.10.17-19"
+        },
+        {
+          "ref": "DEU.16.19"
+        },
+        {
+          "ref": "DEU.24.12-22"
+        },
+        {
+          "ref": "DEU.25.13-16"
+        },
+        {
+          "ref": "DEU.27.19"
+        },
+        {
+          "ref": "PSA.82.1-5"
+        },
+        {
+          "ref": "PRO.11.1"
+        },
+        {
+          "ref": "ISA.1.17"
+        },
+        {
+          "ref": "ISA.10.1-4"
+        },
+        {
+          "ref": "ISA.11.3-4"
+        }
+      ]
+    }
+  },
+  "order": 1043,
+  "book": "DEU"
+}

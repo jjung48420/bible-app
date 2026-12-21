@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "chapter:ACT.18",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ACT.18"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ACT"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CO.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.34"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CO.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2TI.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.16"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Acts 18"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Acts 18",
+      "summary": "Paul spent eighteen fruitful months preaching and teaching in Corinth, first in the synagogue and then next door in the house of Titius Justus (18:1-11). Then, in court, Paul won a significant victory over his enemies (18:12-17).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Acts 18:1-17",
+          "body": "Paul spent eighteen fruitful months preaching and teaching in *Corinth*, first in the synagogue and then *next door* in the house of *Titius Justus* ([18:1-11](ref:ACT.18.1-11)). Then, in court, Paul won a significant victory over his enemies ([18:12-17](ref:ACT.18.12-17)).",
+          "refs": [
+            "ACT.18.1-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 18:2-3",
+          "body": "The edict of *Claudius Caesar* that had *deported all Jews from Rome* around AD 49 is mentioned by the Roman historian Suetonius (Life of Claudius 25).\n*Aquila* and *Priscilla* became an outstanding husband-and-wife team in the early church. They earned their living as *tentmakers,* as did Paul, who probably *lived and worked with them* during his year and a half in Corinth ([18:11](ref:ACT.18.11); see [Rom 16:3-4](ref:ROM.16.3-4); [1 Cor 16:19](ref:1CO.16.19)).\n*just as he was:* Paul would have been trained as a tentmaker as a young man. It was Jewish custom to provide sons with a manual trade, including young men who intended to become rabbis or other professionals.",
+          "refs": [
+            "ACT.18.2-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 18:4-6",
+          "body": "Once again Paul followed his custom of *preaching* to *the Jews* first, and then reaching out to *Gentiles* after he met with rejection and opposition ([13:42-49](ref:ACT.13.42-49); see [3:25-26](ref:ACT.3.25-26); [26:20](ref:ACT.26.20); [Rom 1:16](ref:ROM.1.16); [2:10](ref:ROM.2.10); [3:29](ref:ROM.3.29), [30](ref:ROM.3.30); [4:9-12](ref:ROM.4.9-12)).\nPaul probably wrote his letters to the Thessalonian Christians *after Silas and Timothy came down from Macedonia* with a report of how things were going there (see [1 Thes 3:6](ref:1TH.3.6); 2 Thessalonians Book Introduction, “Setting”).",
+          "refs": [
+            "ACT.18.4-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 18:9-10",
+          "body": "Paul had experienced real opposition in Corinth ([18:6](ref:ACT.18.6)) and apparently was afraid of being attacked again, so the divine message was a comfort to him (cp. [23:11](ref:ACT.23.11); [Ps 34:4](ref:PSA.34.4), [7](ref:PSA.34.7), [19](ref:PSA.34.19); [Matt 28:20](ref:MAT.28.20)), encouraging him to persist in his public ministry and promising God’s protection (cp. [Ps 91:11](ref:PSA.91.11); [2 Tim 4:17](ref:2TI.4.17)).",
+          "refs": [
+            "ACT.18.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 18:12-13",
+          "body": "The *governor of Achaia*, Junio *Gallio*, was the older brother of the Roman philosopher Seneca (Seneca was a tutor to Emperor Nero). An inscription indicating that he was governor around AD 51–52 helps to date Paul’s visit in Corinth to about that time.",
+          "refs": [
+            "ACT.18.12-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 18:14-17",
+          "body": "Gallio’s ruling indicated that the charges against Paul were unjustified. The Roman government had nothing to fear from acknowledging Christianity as a legal religion.",
+          "refs": [
+            "ACT.18.14-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 18:19-23",
+          "body": "Paul made a quick stop at *Ephesus*, the most important city in the Roman province of Asia. There he *left the others behind*, including Priscilla and Aquila ([18:26](ref:ACT.18.26)). He sailed to Judea, landing at *Caesarea*, the headquarters of the Roman forces of occupation. After a visit to *the church at Jerusalem*, Paul returned to *Antioch*, the church that had originally commissioned him. This marked the end of his second missionary journey. In Antioch, he spent a rewarding time of reporting what God had done through him and his colleagues, sharing the excitement and challenges of their work with the home church. Then *after*... *some time*, Paul began his third missionary journey. He went by land rather than by sea, traveling *through Galatia and Phrygia* and revisiting *believers* whom he had led to faith in Christ on his previous trips. It was important to him that these young converts not be left to founder and shipwreck their faith (see [Eph 6:10-20](ref:EPH.6.10-20); [1 Tim 1:18-20](ref:1TI.1.18-20); [2 Tim 1:15](ref:2TI.1.15); [4:10](ref:2TI.4.10)).",
+          "refs": [
+            "ACT.18.19-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 18:23–19:41",
+          "body": "This section describes Paul’s third missionary journey (about AD 53–57). Paul revisited Galatia and Phrygia, strengthening the disciples ([18:23](ref:ACT.18.23)). He then traveled to Ephesus ([19:1](ref:ACT.19.1)), where he remained for over two years ([19:8-10](ref:ACT.19.8-10)).",
+          "refs": [
+            "ACT.18.23-19.41"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 18:24-26",
+          "body": "*Alexandria*, the second-largest city in the Roman Empire, was famous for its rhetorical tradition and the philosophical work of Philo. Apollos was *an eloquent speaker* with an excellent knowledge of *the Scriptures* (the Old Testament). His knowledge about Jesus and the Holy Spirit was inadequate, though. He did not understand that believers could experience and enjoy the power of the Holy Spirit as a present energizing reality. Fortunately, *Priscilla and Aquila* took him aside and corrected his spiritual understanding.",
+          "refs": [
+            "ACT.18.24-26"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ACT",
+  "chapter": 18
+}

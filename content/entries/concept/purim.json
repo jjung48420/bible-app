@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "concept:purim",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EST.9.1-32",
+    "PSA.37.23",
+    "PSA.91.1-16",
+    "PRO.16.9",
+    "PRO.16.33",
+    "ROM.8.28",
+    "1PE.3.12"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:EST.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.37"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.91"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1PE.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Purim"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Purim",
+      "summary": "The Festival of Purim is the only Old Testament festival not established during the time of Moses. Its name is derived from a word that means lots or dice (Hebrew purim, derived from Akkadian puru).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The Festival of Purim is the only Old Testament festival not established during the time of Moses. Its name is derived from a word that means lots or dice (Hebrew *purim*, derived from Akkadian puru). It was a common practice in the ancient world to cast purim to determine whether God favored a particular course of action: A good number would indicate God’s approval, a bad number his disapproval. Near the king’s throne room at Susa in Persia, archaeologists found a small four-sided object with a number engraved on each side. A similar die inscribed with the word pur dates to the 800s BC. In the book of Esther, the Persian astrologers used purim to establish the best time to slaughter the Jews ([Esth 3:7](ref:EST.3.7)).\n\nOn the fateful day—March 7, 473 BC—God miraculously rescued his people from certain death, just as he had rescued the nation from Egypt at the Passover. Mordecai and Esther therefore formalized an annual celebration of God’s rescue so that all future generations would remember what God had accomplished ([9:28](ref:EST.9.28)). The festival was widely celebrated thereafter among Jews (see 2 Maccabees 15:36; Josephus, Antiquities 11.6.13; perhaps [John 5:1](ref:JHN.5.1)).\n\nWhen God rescued his chosen people, the day for Jewish execution turned into a day of holy vengeance and was followed by a day of celebration. Today, Jewish people fast and pray to commemorate Esther’s fasting. This fast is then followed by Purim, which is celebrated on the fourteenth day of the month of Adar (occurring in February or March). On this joyous holiday Jews read Esther (with loud boos for Haman and hoorays for Mordecai) and have a time of feasting and rejoicing, with gifts for friends and for the poor. It is a celebration of how God providentially worked to care for his people so that they were not exterminated ([9:1-17](ref:EST.9.1-17)) and of how God continues to care for, provide for, and save his people (see also [Gen 45:5](ref:GEN.45.5); [Ps 91](ref:PSA.91.1-16); [Prov 16:9](ref:PRO.16.9), [33](ref:PRO.16.33); [Dan 2:21](ref:DAN.2.21); [Acts 1:6-7](ref:ACT.1.6-7); [2:22-23](ref:ACT.2.22-23); [4:28-30](ref:ACT.4.28-30); [17:24-27](ref:ACT.17.24-27); [Rom 8:28](ref:ROM.8.28); [1 Pet 3:12](ref:1PE.3.12)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "EST.9.1-32"
+        },
+        {
+          "ref": "PSA.37.23"
+        },
+        {
+          "ref": "PSA.91.1-16"
+        },
+        {
+          "ref": "PRO.16.9"
+        },
+        {
+          "ref": "PRO.16.33"
+        },
+        {
+          "ref": "ROM.8.28"
+        },
+        {
+          "ref": "1PE.3.12"
+        }
+      ]
+    }
+  },
+  "order": 1099,
+  "book": "EST"
+}

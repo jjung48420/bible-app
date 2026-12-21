@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:ISA.36",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ISA.36"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ISA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.29"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.17"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Isaiah 36"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Isaiah 36",
+      "summary": "Jerusalem’s rescue from King Sennacherib of Assyria is a focal point of chs 1–39. The Lord promised to rescue his people by remaining present with Jerusalem (see 7:14) and by maintaining a remnant (see study note on 10:20).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Isaiah 36:1–37:38",
+          "body": "Jerusalem’s rescue from King Sennacherib of Assyria is a focal point of chs [1–39](ref:ISA.1.1-39.8). The Lord promised to rescue his people by remaining present with Jerusalem (see [7:14](ref:ISA.7.14)) and by maintaining a remnant (see study note on 10:20). Even though much of the country was desolate and the population decimated because of their foolish alliance with Assyria (chs [7–8](ref:ISA.7.1-8.22)), the Lord preserved his people from total conquest through Hezekiah, a godly king. Hezekiah faced the same test that Ahaz did, a test of trust (note the recurrence of words for trust in the Assyrian officer’s challenge in ch [36](ref:ISA.36.1-22)). But Hezekiah has learned the lessons taught in chs [13–35](ref:ISA.13.1-35.10) and, at least initially, he passed the test. This narrative is duplicated in [2 Kgs 18:13–20:19](ref:2KI.18.13-20.19).",
+          "refs": [
+            "ISA.36.1-37.38"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 36:4-22",
+          "body": "The Assyrian chief of staff attempted to use intimidation to negotiate a settlement without bloodshed. In his first speech ([36:4-10](ref:ISA.36.4-10)), he rightly argued against Egypt’s ability to rescue but wrongly charged Hezekiah with misplaced trust in the Lord. Strikingly, the Assyrian did not see the contest as being between the gods of Assyria and the Lord but rather between Sennacherib—*the great king*—and the Lord.",
+          "refs": [
+            "ISA.36.4-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 36:13-20",
+          "body": "In the Assyrian chief of staff’s second speech, he claimed that his nation’s gods were more powerful than the God of Judah (cp. [10:9-10](ref:ISA.10.9-10)). God’s ability to rescue his people was at stake. In the ensuing drama, the Lord shocked the Assyrian with his power ([37:36-37](ref:ISA.37.36-37)).",
+          "refs": [
+            "ISA.36.13-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 36:16-17",
+          "body": "The Assyrian was tempting the people of Jerusalem with provisions that the Lord had promised to provide his obedient people (see [1:19](ref:ISA.1.19); [37:30-35](ref:ISA.37.30-35); [Deut 8:7-9](ref:DEU.8.7-9)). It was a tempting offer, but a counterfeit. And it covered up the reality of exile that would have followed ([Isa 36:17](ref:ISA.36.17)).",
+          "refs": [
+            "ISA.36.16-17"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ISA",
+  "chapter": 36
+}

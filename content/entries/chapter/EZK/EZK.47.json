@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "id": "chapter:EZK.47",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EZK.47"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EZK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.46"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.34"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Ezekiel 47"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Ezekiel 47",
+      "summary": "Once the Temple was restored to its central place among God’s people, its beneficial influence, pictured here as a river, would spread outward, transforming death to life.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 47:1-12",
+          "body": "Once the Temple was restored to its central place among God’s people, its beneficial influence, pictured here as a river, would spread outward, transforming death to life.",
+          "refs": [
+            "EZK.47.1-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 47:3-5",
+          "body": "At first, the stream was a mere trickle coming out from the gate of the Temple, but as it flowed out it became deeper and deeper until it was *too deep to walk through*. The exiles needed to be reminded that God often works from small beginnings that miraculously blossom into full flower.",
+          "refs": [
+            "EZK.47.3-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 47:6-9",
+          "body": "The *river* grew as it went, bringing life to everything it touched, even the *salty waters of the Dead Sea*.",
+          "refs": [
+            "EZK.47.6-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 47:13–48:35",
+          "body": "The book of Ezekiel’s final section charts the boundaries and the distribution of the land. Theology is expressed here through geography; issues of space, access, and position relative to the Temple are of crucial significance.",
+          "refs": [
+            "EZK.47.13-48.35"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 47:15-20",
+          "body": "*The boundaries* of the new Promised Land were approximately those assigned in [Num 34:1-12](ref:NUM.34.1-12), from *Lebo-hamath* in the north to the *Brook of Egypt* in the south, and from the *Mediterranean* in the west to the *Jordan River* in the east. The people would now possess the entirety of this promised land, something they had never before done. Absent from this land was Transjordan, the area east of the Jordan River, which was the historic home of Reuben, Gad, and half of the tribe of Manasseh. It lay outside the boundaries promised to Moses and was therefore not part of the original promise, although historically many Israelites had lived there.",
+          "refs": [
+            "EZK.47.15-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 47:21-23",
+          "body": "*The land within these boundaries* was to be divided *among the tribes of Israel*. Instead of the divided preexilic kingdoms, the future would see a single kingdom formed from the diverse unity of the twelve tribes and incorporating even resident *foreigners* and their families, provided that they had *joined* Israel as converts. These people were to *receive an allotment*, just like the *native-born Israelites*, and they could pass this inheritance on to their children. In view of the significance of the land to Ezekiel, this was a high privilege.",
+          "refs": [
+            "EZK.47.21-23"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EZK",
+  "chapter": 47
+}

@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:NUM.34",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "NUM.34"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:NUM"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.47"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:AMO.6"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Numbers 34"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Numbers 34",
+      "summary": "Chapter 34 gives the borders of the land of Canaan, which Israel was to settle according to the guidelines in 26:52-56. Ever since the call of Abraham (Gen 12:1-7), the Promised Land of Canaan had stood at the heart of the Old Testament story.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Numbers 34:1-29",
+          "body": "[Chapter 34](ref:NUM.34.1-29) gives the borders of *the land of Canaan*, which Israel was to settle according to the guidelines in [26:52-56](ref:NUM.26.52-56). Ever since the call of Abraham ([Gen 12:1-7](ref:GEN.12.1-7)), the Promised Land of Canaan had stood at the heart of the Old Testament story. Though an entire generation of Hebrews died in the wilderness because they refused to believe the report of the faithful spies ([Num 13](ref:NUM.13.1-33)), God had reaffirmed his promise of land ([33:53](ref:NUM.33.53)). Here, God reviewed the plan and identified the boundaries of the Promised Land in an idealized form (cp. [Josh 13–19](ref:JOS.13.1-19.51); [Ezek 47–48](ref:EZK.47.1-48.35)). Old Testament Israel did not possess the exact extent of the territory described here (though it came close in the days of David and Solomon; e.g., [2 Sam 24:1-9](ref:2SA.24.1-9)), but these borders describe the region of Canaan as generally defined by Egyptian texts dating 1500–1200 BC (the period of the Hebrew invasion). The region actually occupied by Israel changed from time to time.",
+          "refs": [
+            "NUM.34.1-29"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 34:3-5",
+          "body": "Portions of the southern boundary of Canaan were familiar to Israel from earlier experiences in *the wilderness of Zin* on the northwestern *edge of Edom* (see chs [13–14](ref:NUM.13.1-14.45)). This southern frontier ran east to west in an arc from the southern end of the *Dead Sea* to *the Mediterranean Sea*.",
+          "refs": [
+            "NUM.34.3-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 34:6-9",
+          "body": "The natural *western boundary* of Canaan was the *Mediterranean* coast ([34:6](ref:NUM.34.6)). The *northern boundary* began at the Mediterranean and ran eastward to *Mount Hor* somewhere in the Lebanon range (not the place of Aaron’s death, [20:22-29](ref:NUM.20.22-29)).\n*Lebo-hamath:* Cp. [13:21](ref:NUM.13.21); [1 Kgs 8:65](ref:1KI.8.65); [Amos 6:14](ref:AMO.6.14).",
+          "refs": [
+            "NUM.34.6-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 34:13-15",
+          "body": "*you are to divide... by sacred lot:* Cp. [26:55-56](ref:NUM.26.55-56). Because of the settlement of two and a half tribes (*Reuben, Gad, and half the tribe of Manasseh*) in Transjordan (cp. [32:33](ref:NUM.32.33)), Canaan was to *be divided among the nine and a half remaining tribes*.",
+          "refs": [
+            "NUM.34.13-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 34:16-29",
+          "body": "Eleazar (the high priest) and Joshua (the political leader) were to divide the land among the remaining tribes. The ten tribal leaders who would help them are listed in [34:19-28](ref:NUM.34.19-28).",
+          "refs": [
+            "NUM.34.16-29"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 34:19-28",
+          "body": "*Caleb son of Jephunneh* is the only tribal leader who appears elsewhere in Numbers ([13:6](ref:NUM.13.6), [30](ref:NUM.13.30); [14:6-38](ref:NUM.14.6-38)). Nearly all of the older generation had already died during the wilderness period ([Num 26:63-65](ref:NUM.26.63-65)), but the two faithful spies were still leading their people.",
+          "refs": [
+            "NUM.34.19-28"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "NUM",
+  "chapter": 34
+}

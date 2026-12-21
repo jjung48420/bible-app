@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "id": "chapter:HOS.11",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "HOS.11"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:HOS"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.29"
+    },
+    {
+      "type": "related",
+      "target": "chapter:AMO.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:AMO.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Hosea 11"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Hosea 11",
+      "summary": "God agonized over Israel’s unfaithfulness. Despite all he had done, Israel had become a rebel. Justice required severe punishment, but the final sentence for Israel would be determined by God’s tender compassion for his people, not by an abstract principle.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Hosea 11:1-11",
+          "body": "God agonized over Israel’s unfaithfulness. Despite all he had done, Israel had become a rebel. Justice required severe punishment, but the final sentence for Israel would be determined by God’s tender compassion for his people, not by an abstract principle.",
+          "refs": [
+            "HOS.11.1-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hosea 11:3-4",
+          "body": "God’s nurture of the infant Israel was marked by *kindness and love*.",
+          "refs": [
+            "HOS.11.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hosea 11:5-7",
+          "body": "Because the Israelites had refused to return to the Lord, *they* would *return to Egypt and... serve Assyria*. Their past bondage in Egypt was a symbol for their coming exile in Assyria.",
+          "refs": [
+            "HOS.11.5-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hosea 11:10-11",
+          "body": "Israel’s sin would not have the final word; God, in his holy love, would *roar like a lion* (see [Amos 1:2](ref:AMO.1.2); [3:8](ref:AMO.3.8)) to call his people *home* from exile.",
+          "refs": [
+            "HOS.11.10-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hosea 11:12–12:14",
+          "body": "Israel had perpetrated *lies and deceit* since the time of Jacob.",
+          "refs": [
+            "HOS.11.12-12.14"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "HOS",
+  "chapter": 11
+}

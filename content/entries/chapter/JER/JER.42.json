@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "chapter:JER.42",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.42"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JER"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Jeremiah 42"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jeremiah 42",
+      "summary": "The party of Judean guerrillas and the people they had rescued (41:16) came to Jeremiah with what sounded like a sincere request for guidance.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 42:1-3",
+          "body": "The party of Judean guerrillas and the people they had rescued ([41:16](ref:JER.41.16)) came to Jeremiah with what sounded like a sincere request for guidance.",
+          "refs": [
+            "JER.42.1-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 42:5-6",
+          "body": "Perhaps these people sensed that Jeremiah doubted their sincerity. They responded by making a solemn oath: They committed to obey the Lord’s instructions and to submit to punishment if they failed to keep the oath. They were confident that the Lord’s answer would be what they wanted to hear.",
+          "refs": [
+            "JER.42.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 42:10-12",
+          "body": "The Lord replied that he wanted the people to stay in Judea and settle down, and he would plant them in the land (see [1:10](ref:JER.1.10)). Judea’s time of judgment was over.\n*For I am with you and will save you:* The Lord was calling the remnant of Judea to trust him for protection against *the king of Babylon*.",
+          "refs": [
+            "JER.42.10-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 42:13-22",
+          "body": "Jeremiah had already prophesied Egypt’s destiny; it would be destroyed by the Babylonians ([46:2-26](ref:JER.46.2-26)). This *remnant of Judah* would walk into the path of the Lord’s judgment if they continued on *to Egypt*.",
+          "refs": [
+            "JER.42.13-22"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JER",
+  "chapter": 42
+}

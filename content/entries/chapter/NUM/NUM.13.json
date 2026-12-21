@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:NUM.13",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "NUM.13"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:NUM"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.78"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Numbers 13"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Numbers 13",
+      "summary": "Twelve spies investigated the rich land of Canaan and found it defended by formidable foes. Israel’s disobedience in earlier chapters foreshadows more of the same.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Numbers 13:1–14:38",
+          "body": "Twelve spies investigated the rich land of Canaan and found it defended by formidable foes. Israel’s disobedience in earlier chapters foreshadows more of the same. The Israelites lacked the obedience, courage, and faith to take the land, so the Lord destined them to spend forty years in the Sinai wilderness; that generation failed to receive their inheritance in the Promised Land.",
+          "refs": [
+            "NUM.13.1-14.38"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 13:1-16",
+          "body": "Moses selected a leader from each tribe to explore the territory that God had promised to give the Hebrews. The tribes listed are those of ch [1](ref:NUM.1.1-54), though the order is different. Caleb and Joshua are later shown to be men of faith ([14:30](ref:NUM.14.30)).",
+          "refs": [
+            "NUM.13.1-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 13:17-20",
+          "body": "The military purpose of the scouting mission is evident; the spies were also to gather information about natural resources and food, which had been on the Israelites’ minds since they left Egypt (ch [11](ref:NUM.11.1-35); [Exod 16](ref:EXO.16.1-36)).",
+          "refs": [
+            "NUM.13.17-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 13:21-24",
+          "body": "The spies explored the land, which was unusually fertile in contrast with the Sinai wilderness.",
+          "refs": [
+            "NUM.13.21-24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 13:25-29",
+          "body": "The spies agreed that the land was good, but most doubted that Israel could conquer it. The strong, well-fed Canaanites had built fortified towns to protect themselves.",
+          "refs": [
+            "NUM.13.25-29"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "NUM",
+  "chapter": 13
+}

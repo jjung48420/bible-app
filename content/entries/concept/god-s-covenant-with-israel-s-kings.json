@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "id": "concept:god-s-covenant-with-israel-s-kings",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1KI.2.1-4",
+    "2SA.7.5-17",
+    "1KI.2.2-4",
+    "1KI.3.3-15",
+    "1KI.8.22-26",
+    "1KI.9.1-9",
+    "1KI.11.1-13",
+    "1KI.11.29-39",
+    "1KI.14.7-16",
+    "1KI.15.1-5",
+    "1KI.15.11",
+    "2KI.17.13-23",
+    "2KI.21.11-15",
+    "ACT.13.21-23"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:1KI.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.15"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: God’s Covenant with Israel’s Kings"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "God’s Covenant with Israel’s Kings",
+      "summary": "Solomon understood his role as David’s successor (1 Kgs 3:7). The aged King David had admonished his son Solomon to keep all of God’s requirements in the law of Moses in order to “be successful in all you do and wherever you go” (2:3).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Solomon understood his role as David’s successor ([1 Kgs 3:7](ref:1KI.3.7)). The aged King David had admonished his son Solomon to keep all of God’s requirements in the law of Moses in order to “be successful in all you do and wherever you go” ([2:3](ref:1KI.2.3)). Solomon’s faithfulness would allow the fulfillment of God’s promises to David ([1 Kgs 2:4](ref:1KI.2.4); see [2 Sam 7:5-16](ref:2SA.7.5-16)). Early in his reign, he consciously emulated his father’s love for and faithfulness to God ([1 Kgs 3:3](ref:1KI.3.3)), and he recognized that God had kept his promises to David ([8:23-26](ref:1KI.8.23-26)).\n\nSeveral times during Solomon’s reign, God himself communicated the inviolability of his covenant with David ([3:14](ref:1KI.3.14); [9:4-5](ref:1KI.9.4-5); [11:38](ref:1KI.11.38)). God ultimately judged Solomon and subsequent kings by their faithfulness to that covenant in comparison to David ([11:12-13](ref:1KI.11.12-13); [14:8](ref:1KI.14.8); [15:3-5](ref:1KI.15.3-5), [11](ref:1KI.15.11)). God’s commendation and blessing or disapproval and judgment were consistently based on whether people kept or violated his law (see [Deut 28](ref:DEU.28.1-68)). During the days of the kings, the people of Israel were condemned for willfully turning away from the clear precepts of the Lord contained in the law and spoken through God’s prophets ([2 Kgs 17:13-17](ref:2KI.17.13-17)). Their rejection of God resulted in judgment ([2 Kgs 17:18-23](ref:2KI.17.18-23); [21:11-15](ref:2KI.21.11-15)).\n\nGod’s dealings with the kings of Israel provide an example for those who are now in covenant with God through Christ. God’s people today are to love the Lord, keep his commandments ([John 14:21](ref:JHN.14.21)), and be faithful to him in all things ([Matt 25:21](ref:MAT.25.21); [Luke 16:10-12](ref:LUK.16.10-12); [2 Tim 3:14](ref:2TI.3.14); [4:7](ref:2TI.4.7)). Those who follow David’s example of faithfulness will similarly receive God’s praise (see [Acts 13:22](ref:ACT.13.22)). Those who confess the name of Jesus, David’s heir ([Acts 13:32-37](ref:ACT.13.32-37)), and who have a heart of devotion to God and his word will seek to live lives that are pure and pleasing to God (see [Heb 13:20-21](ref:HEB.13.20-21)). They look forward to an abundant, eternal inheritance ([2 Tim 4:8](ref:2TI.4.8); [Rev 2:10](ref:REV.2.10); cp. [Gal 5:19-21](ref:GAL.5.19-21)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "2SA.7.5-17"
+        },
+        {
+          "ref": "1KI.2.2-4"
+        },
+        {
+          "ref": "1KI.3.3-15"
+        },
+        {
+          "ref": "1KI.8.22-26"
+        },
+        {
+          "ref": "1KI.9.1-9"
+        },
+        {
+          "ref": "1KI.11.1-13"
+        },
+        {
+          "ref": "1KI.11.29-39"
+        },
+        {
+          "ref": "1KI.14.7-16"
+        },
+        {
+          "ref": "1KI.15.1-5"
+        },
+        {
+          "ref": "1KI.15.11"
+        },
+        {
+          "ref": "2KI.17.13-23"
+        },
+        {
+          "ref": "2KI.21.11-15"
+        }
+      ]
+    }
+  },
+  "order": 1069,
+  "book": "1KI"
+}

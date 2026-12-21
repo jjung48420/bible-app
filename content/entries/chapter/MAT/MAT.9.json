@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "chapter:MAT.9",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MAT.9"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:MAT"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.27"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.35"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.103"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Matthew 9"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Matthew 9",
+      "summary": "Controversy ensued among Jesus’ opponents, the teachers of religious law and Pharisees (9:1-13), and among the disciples of John the Baptist (9:14-17).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Matthew 8:1–9:34",
+          "body": "Here the Kingdom of God is manifested with supernatural power (see [4:23-25](ref:MAT.4.23-25); [11:2-6](ref:MAT.11.2-6)). It reaches people who had been excluded from the blessing of God: Gentiles, lepers, blind people, sick women, demoniacs, tax collectors, those with a chronic hemorrhage, and the dead. Jesus shows compassion, but the religious leaders are provoked to opposition. Jesus calls his followers to faith and discipleship.",
+          "refs": [
+            "MAT.8.1-9.34"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 9:1-17",
+          "body": "Controversy ensued among Jesus’ opponents, the teachers of religious law and Pharisees ([9:1-13](ref:MAT.9.1-13)), and among the disciples of John the Baptist ([9:14-17](ref:MAT.9.14-17)).",
+          "refs": [
+            "MAT.9.1-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 9:9-13",
+          "body": "Jesus, as Lord and Messiah, tore down the barriers that prevented righteous Jews from intermingling with those who were unclean or sinful.",
+          "refs": [
+            "MAT.9.9-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 9:16-17",
+          "body": "These riddle-like parables contrast the new covenant that Jesus has established ([26:26-29](ref:MAT.26.26-29)) with the old covenant, especially in relation to such rituals as fasting. Jesus consummates, but does not abolish, the law ([5:17-20](ref:MAT.5.17-20); see [Gal 2:21](ref:GAL.2.21); [5:4](ref:GAL.5.4)). Yet the new covenant requires new practices.",
+          "refs": [
+            "MAT.9.16-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 9:18-34",
+          "body": "Jesus is the Messiah whose power knows no boundaries. He calls people to have faith in him.",
+          "refs": [
+            "MAT.9.18-34"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 9:32-34",
+          "body": "The Messiah’s acts invoke faith, astonishment, and derisive rejection.",
+          "refs": [
+            "MAT.9.32-34"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 9:35–11:1",
+          "body": "Jesus here extends his ministry (shown in [4:23–9:34](ref:MAT.4.23-9.34)) to others within Israel through his disciples ([10:5-6](ref:MAT.10.5-6)). Jesus’ instructions to his disciples ([10:5-42](ref:MAT.10.5-42)) focus on missionary activity and its consequent opposition and hardship.",
+          "refs": [
+            "MAT.9.35-11.1"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Matthew 9:37-38",
+          "body": "*Harvest* refers to the multitudes (see also [13:24-30](ref:MAT.13.24-30), [36-43](ref:MAT.13.36-43); [Mark 4:26-29](ref:MRK.4.26-29); [John 4:35-38](ref:JHN.4.35-38); [Rev 14:15-20](ref:REV.14.15-20)).\n*the Lord who is in charge of the harvest:* All ministries are ultimately under God’s call (see [Matt 23:8-10](ref:MAT.23.8-10), [13](ref:MAT.23.13)), so Jesus urges his disciples to pray for God himself to call more *workers*.",
+          "refs": [
+            "MAT.9.37-38"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "MAT",
+  "chapter": 9
+}

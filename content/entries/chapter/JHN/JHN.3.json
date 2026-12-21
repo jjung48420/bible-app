@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:JHN.3",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JHN.3"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JHN"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1JN.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, John 3"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "John 3",
+      "summary": "Jesus was lifted up on the cross so that all people could understand the way of salvation, look to him in faith, and have eternal life.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "John 3:14-15",
+          "body": "Jesus was *lifted up* on the cross so that all people could understand the way of salvation, look to him in faith, and *have eternal life*.",
+          "refs": [
+            "JHN.3.14-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 3:16-21",
+          "body": "Because there are no quotation marks around Jesus’ speech in the Greek text, translators debate where Jesus’ speech ends and John’s commentary begins; [3:16-21](ref:JHN.3.16-21) might be John’s commentary.",
+          "refs": [
+            "JHN.3.16-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 3:19-20",
+          "body": "When *people* live in spiritual *darkness*, they do not desire to be enlightened by Jesus, “the light of the world” ([8:12](ref:JHN.8.12); [9:5](ref:JHN.9.5)). Evil and darkness do not ignore the light; they wage war against it, trying to bring it down. But the darkness cannot extinguish the light ([1:5](ref:JHN.1.5)). Those who refuse to believe live in darkness (cp. [13:30](ref:JHN.13.30)) and stumble because they cannot see ([11:10](ref:JHN.11.10)). In the end, however, *their sins will be exposed* ([5:28-30](ref:JHN.5.28-30); [Rev 20:11-15](ref:REV.20.11-15)).",
+          "refs": [
+            "JHN.3.19-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 3:22-36",
+          "body": "John the Baptist identifies Jesus as the one who is truly from above ([3:31](ref:JHN.3.31)); this requires John’s followers to shift their allegiance to Jesus.",
+          "refs": [
+            "JHN.3.22-36"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 3:27-35",
+          "body": "John the Baptist’s speech was inspired by two issues: (1) Some had questioned the legitimacy of his baptism (see [1:26](ref:JHN.1.26)), and (2) his disciples were concerned that people were beginning to follow Jesus instead of John ([3:26](ref:JHN.3.26)).",
+          "refs": [
+            "JHN.3.27-35"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "John 3:34-35",
+          "body": "The Father *gives* the Son *the Spirit without limit* as a sign of his profound love ([3:35](ref:JHN.3.35)). It also illustrates Jesus’ divinity. John presents the one God as three persons (cp. [1 Jn 5:5-12](ref:1JN.5.5-12)).",
+          "refs": [
+            "JHN.3.34-35"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JHN",
+  "chapter": 3
+}

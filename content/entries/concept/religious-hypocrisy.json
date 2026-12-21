@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "id": "concept:religious-hypocrisy",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ISA.1.11-17",
+    "PSA.50.16-23",
+    "PRO.15.8",
+    "PRO.26.23",
+    "ISA.1.11-15",
+    "ISA.29.13-15",
+    "ISA.58.2-7",
+    "JER.7.4-10",
+    "JER.12.2",
+    "EZK.33.30-31",
+    "HOS.8.13",
+    "AMO.5.21-24",
+    "MIC.3.11",
+    "ZEC.7.5-6",
+    "MAL.2.13-14",
+    "MAT.6.1-18",
+    "MAT.23.1-36",
+    "TIT.1.15-16",
+    "JAS.1.21-27",
+    "1PE.2.1",
+    "1JN.2.4",
+    "1JN.2.9",
+    "1JN.4.20"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:ISA.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.50"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.29"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.58"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.12"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Religious Hypocrisy"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Religious Hypocrisy",
+      "summary": "Religious hypocrisy can result from selective obedience, from lip service to God’s law without a change of heart and life to back it up. People who parade their piety for others to see often have little desire to truly obey God.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Religious hypocrisy can result from selective obedience, from lip service to God’s law without a change of heart and life to back it up. People who parade their piety for others to see often have little desire to truly obey God.\n\nIsaiah preached to what seemed to be a very religious people. They fasted, said prayers, celebrated holy days, and brought their sacrifices to Jerusalem. Yet God rejected these practices. Why? These acts had value—the Lord himself had prescribed them! But the people’s worship was not from the heart, and it was not accompanied by the personal holiness and social justice that God requires (see, e.g., [Lev 19:13-17](ref:LEV.19.13-17)). The people of Judah had fallen into the trap of religious hypocrisy.\n\nMany years after Isaiah, Jesus confronted this kind of hypocrisy in the Pharisees. He challenged them to be better doers of God’s whole revelation rather than just the parts that brought them acclaim ([Matt 23:1-36](ref:MAT.23.1-36), especially [Matt 23:23](ref:MAT.23.23)). The apostles Paul and James also distinguished between mere religiosity and true spirituality ([1 Cor 3:1-23](ref:1CO.3.1-23); [Jas 1:21–2:13](ref:JAS.1.21-2.13)). Jesus’ rebuke of the Pharisees also serves as a warning to us: We are not to be like them (see [Matt 6:1-18](ref:MAT.6.1-18); [1 Pet 2:1](ref:1PE.2.1)). Instead, Jesus calls us to be authentic before God and with others, to obey his entire word, and to go beyond mere formalities and appearances in our devotion to God.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "PSA.50.16-23"
+        },
+        {
+          "ref": "PRO.15.8"
+        },
+        {
+          "ref": "PRO.26.23"
+        },
+        {
+          "ref": "ISA.1.11-15"
+        },
+        {
+          "ref": "ISA.29.13-15"
+        },
+        {
+          "ref": "ISA.58.2-7"
+        },
+        {
+          "ref": "JER.7.4-10"
+        },
+        {
+          "ref": "JER.12.2"
+        },
+        {
+          "ref": "EZK.33.30-31"
+        },
+        {
+          "ref": "HOS.8.13"
+        },
+        {
+          "ref": "AMO.5.21-24"
+        },
+        {
+          "ref": "MIC.3.11"
+        }
+      ]
+    }
+  },
+  "order": 1139,
+  "book": "ISA"
+}

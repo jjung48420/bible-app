@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "id": "concept:jesus-and-satan",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MAT.13.19",
+    "JOB.1.6-12",
+    "JOB.2.1-7",
+    "ZEC.3.1-2",
+    "MAT.4.1-11",
+    "MAT.16.23",
+    "LUK.10.17-20",
+    "LUK.13.16",
+    "LUK.22.3",
+    "LUK.22.31-32",
+    "JHN.12.31",
+    "JHN.13.27",
+    "ACT.5.3",
+    "ACT.26.17-18",
+    "2CO.4.4",
+    "2CO.11.13-14",
+    "1TI.2.14",
+    "1TI.5.15",
+    "REV.12.9",
+    "REV.20.1-10"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:MAT.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ZEC.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.13"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Jesus and Satan"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jesus and Satan",
+      "summary": "Jesus was opposed by a personal agent of sin and evil (Matt 4:1-11). In Matthew, he is called “Satan” (meaning Adversary; 4:10), the “devil” (4:1-11; 13:39), the “tempter” (see footnote on 4:3), the “prince of demons” (9:34), “Beelzeboul” (see footnote on 12:24), the “evil one” (6:13; 13:19), and “the enemy” (13:39).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Jesus was opposed by a personal agent of sin and evil ([Matt 4:1-11](ref:MAT.4.1-11)). In Matthew, he is called “Satan” (meaning Adversary; [4:10](ref:MAT.4.10)), the “devil” ([4:1-11](ref:MAT.4.1-11); [13:39](ref:MAT.13.39)), the “tempter” (see footnote on [4:3](ref:MAT.4.3)), the “prince of demons” ([9:34](ref:MAT.9.34)), “Beelzeboul” (see footnote on [12:24](ref:MAT.12.24)), the “evil one” ([6:13](ref:MAT.6.13); [13:19](ref:MAT.13.19)), and “the enemy” ([13:39](ref:MAT.13.39)).\n\nJesus’ mission of announcing and bringing in the Kingdom of God inevitably led to conflict with Satan’s forces, including exorcisms (see [Matt 8:16-17](ref:MAT.8.16-17); [9:32-34](ref:MAT.9.32-34); [10:1](ref:MAT.10.1), [7-8](ref:MAT.10.7-8); [12:22-29](ref:MAT.12.22-29); [Mark 5:1-20](ref:MRK.5.1-20)). Matthew records that Satan has power over kingdoms ([4:8-9](ref:MAT.4.8-9); [12:26](ref:MAT.12.26)) and that he has angels at his command (see footnote on [25:41](ref:MAT.25.41)). Satan’s primary tool is temptation, and his goal is to generate disobedience to God ([Matt 4:1-11](ref:MAT.4.1-11); [6:13](ref:MAT.6.13); [16:23](ref:MAT.16.23)). Since Christ is the agent of God for the salvation of human beings, Satan fervently attacked Christ ([Matt 4:1-11](ref:MAT.4.1-11); [John 13:27](ref:JHN.13.27)). But Christ has defeated him and will eventually strip Satan of all his powers ([Matt 25:41](ref:MAT.25.41); [John 12:31](ref:JHN.12.31); [Rev 20:1-10](ref:REV.20.1-10)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "JOB.1.6-12"
+        },
+        {
+          "ref": "JOB.2.1-7"
+        },
+        {
+          "ref": "ZEC.3.1-2"
+        },
+        {
+          "ref": "MAT.4.1-11"
+        },
+        {
+          "ref": "MAT.13.19"
+        },
+        {
+          "ref": "MAT.16.23"
+        },
+        {
+          "ref": "LUK.10.17-20"
+        },
+        {
+          "ref": "LUK.13.16"
+        },
+        {
+          "ref": "LUK.22.3"
+        },
+        {
+          "ref": "LUK.22.31-32"
+        },
+        {
+          "ref": "JHN.12.31"
+        },
+        {
+          "ref": "JHN.13.27"
+        }
+      ]
+    }
+  },
+  "order": 1194,
+  "book": "MAT"
+}

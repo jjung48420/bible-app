@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:DEU.4",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "DEU.4"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:DEU"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.15"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Deuteronomy 4"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Deuteronomy 4",
+      "summary": "Moses’ lengthy exhortation to the Israelite community was based on the people’s recent failures and his anticipation of what lay ahead in Canaan.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Deuteronomy 4:1-40",
+          "body": "Moses’ lengthy exhortation to the Israelite community was based on the people’s recent failures and his anticipation of what lay ahead in Canaan.",
+          "refs": [
+            "DEU.4.1-40"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Deuteronomy 4:41-49",
+          "body": "Moses was ready to set forth the covenant in all its magisterial authority. This section bridges the review of the past ([1:6–4:40](ref:DEU.1.6-4.40)) and the presentation of the covenant text proper ([5:1–26:19](ref:DEU.5.1-26.19)).",
+          "refs": [
+            "DEU.4.41-49"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Deuteronomy 4:41-43",
+          "body": "When Israel settled in Canaan and adopted an urban lifestyle, crimes such as homicide would inevitably need judicial resolution. In order to protect alleged perpetrators from premature vengeance and to guarantee them a fair trial, they needed safe haven in accessible *cities of refuge*. These towns were first assigned east of the Jordan and later in Canaan (see [Num 35:9-28](ref:NUM.35.9-28)). The laws governing these matters occur again in [Deut 19:1-13](ref:DEU.19.1-13), but they appear here because of the just-mentioned promise of a long and safe life in the land ([4:40](ref:DEU.4.40)). Establishing places of refuge to protect the innocent from false accusations would help secure that promise.",
+          "refs": [
+            "DEU.4.41-43"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "DEU",
+  "chapter": 4
+}

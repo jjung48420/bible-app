@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "id": "concept:sovereignty-of-god",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2KI.13.3-5",
+    "EXO.8.22",
+    "EXO.9.29",
+    "DEU.4.39",
+    "DEU.32.8",
+    "DEU.32.39",
+    "JOS.2.11",
+    "1SA.2.6-8",
+    "2KI.13.4-5",
+    "2KI.17.1-6",
+    "2KI.17.18-20",
+    "2KI.18.5-7",
+    "2KI.19.5-7",
+    "2KI.20.4-6",
+    "PSA.24.1-2",
+    "PSA.84.11",
+    "PSA.135.5-12",
+    "ISA.40.15-17",
+    "ISA.45.7",
+    "ISA.46.10",
+    "JER.27.5-7",
+    "DAN.7.27-28",
+    "HAB.2.14",
+    "JHN.19.11",
+    "ACT.17.24-26",
+    "ROM.8.28",
+    "ROM.9.5-24",
+    "1CO.1.8-9",
+    "COL.1.15-20",
+    "2TH.1.11-12",
+    "JUD.1.24-25",
+    "REV.1.7-8"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:2KI.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.17"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Sovereignty of God"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Sovereignty of God",
+      "summary": "We human beings always want to think that we are in charge. We think that by our decisions and actions we can determine what will happen. , Deut 4:39; Ps 135:5-7; Isa 46:8-11; Jude 1:24-25). Although human decisions and actions are significant, the will of God is vastly more important (see Jas 4:13-16).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "We human beings always want to think that we are in charge. We think that by our decisions and actions we can determine what will happen. However, Scripture confronts us with quite a different scenario, pointing again and again to the ultimate sovereignty of God (see, e.g., [Deut 4:39](ref:DEU.4.39); [Ps 135:5-7](ref:PSA.135.5-7); [Isa 46:8-11](ref:ISA.46.8-11); [Jude 1:24-25](ref:JUD.1.24-25)). Although human decisions and actions are significant, the will of God is vastly more important (see [Jas 4:13-16](ref:JAS.4.13-16)).\n\nGod’s sovereign hand is in everything. God is in control of the lives of all people ([Ps 135:5-12](ref:PSA.135.5-12)), the universe, and the course of earth’s history ([Isa 40:15-17](ref:ISA.40.15-17); [Acts 17:24](ref:ACT.17.24); [Col 1:15-20](ref:COL.1.15-20)), directing it to his appointed ends ([Isa 46:10](ref:ISA.46.10); [Dan 7:27-28](ref:DAN.7.27-28); [Matt 24:14-31](ref:MAT.24.14-31); [Rev 1:7-8](ref:REV.1.7-8)).\n\nAs demonstrated throughout 2 Kings, God exercises sovereign power and control over the affairs of nations. He installed and deposed the kings of Israel and Judah according to his purposes and according to the degree of their obedience. He permitted successful attacks against his people as punishment for their sins ([2 Kgs 8:18-22](ref:2KI.8.18-22)). God was in control when the Assyrians attacked Samaria and brought down the northern kingdom ([17:1-6](ref:2KI.17.1-6), [18](ref:2KI.17.18), [20](ref:2KI.17.20)). Hezekiah’s successes in Judah were due to the Lord’s blessings ([18:5-7](ref:2KI.18.5-7)). God’s sovereign hand can be seen in all of the complex international events that happened, just as the Lord had promised, during the reigns of the final kings of Judah ([23:26-27](ref:2KI.23.26-27)).\n\nGod also displays his power in his answers to the prayers and petitions of his people. When Elisha prayed, God responded to his faithful prophet’s requests. Through Elisha he allowed the woman from Shunem to have a son and later brought that son back to life ([4:17](ref:2KI.4.17), [32-35](ref:2KI.4.32-35)). The Lord graciously answered the prayers of Jehoahaz and provided a rescuer for beleaguered Israel ([13:4-5](ref:2KI.13.4-5)). He honored Hezekiah’s prayers for Jerusalem ([19:1-7](ref:2KI.19.1-7)) and for his own life ([20:1-6](ref:2KI.20.1-6)).\n\nPaul shows that God determines the course of salvation. Paul constantly explains the unexpected development of salvation history by appealing to what God has said and done. Human decisions alone cannot explain the situation, and God has said that he will show mercy to anyone he chooses ([Rom 9:15](ref:ROM.9.15)). While theologians will continue to debate the role of God’s action and the role of human decision in salvation, God’s sovereignty stands out clearly.\n\nBecause God is sovereign, his people rightly seek to live in harmony with his will ([Rom 12:1-2](ref:ROM.12.1-2)), in the strength that he provides (see [1 Cor 1:8-9](ref:1CO.1.8-9)). We can follow the example of Christ in his prayer, “I want your will to be done, not mine” ([Matt 26:39](ref:MAT.26.39)). The contemporary world has set God to the side and ignores the divine influence on the course of human affairs. But God’s decisions really do direct the world as well as the personal histories of those who trust him. When we live for God’s glory ([Isa 42:8](ref:ISA.42.8); [Hab 2:14](ref:HAB.2.14); [Jude 1:24-25](ref:JUD.1.24-25)), whatever happens is also ultimately for our good ([Ps 84:11](ref:PSA.84.11); [Eph 3:16-19](ref:EPH.3.16-19); [Col 1:27](ref:COL.1.27); [2 Thes 1:11-12](ref:2TH.1.11-12)), and we can confidently affirm that “God causes everything to work together for the good of those who love God and are called according to his purpose for them” ([Rom 8:28](ref:ROM.8.28))..",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "EXO.8.22"
+        },
+        {
+          "ref": "EXO.9.29"
+        },
+        {
+          "ref": "DEU.4.39"
+        },
+        {
+          "ref": "DEU.32.8"
+        },
+        {
+          "ref": "DEU.32.39"
+        },
+        {
+          "ref": "JOS.2.11"
+        },
+        {
+          "ref": "1SA.2.6-8"
+        },
+        {
+          "ref": "2KI.13.4-5"
+        },
+        {
+          "ref": "2KI.17.1-6"
+        },
+        {
+          "ref": "2KI.17.18-20"
+        },
+        {
+          "ref": "2KI.18.5-7"
+        },
+        {
+          "ref": "2KI.19.5-7"
+        }
+      ]
+    }
+  },
+  "order": 1245,
+  "book": "2KI"
+}

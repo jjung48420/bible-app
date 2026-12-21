@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "concept:fall",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GEN.3.1-24",
+    "GEN.3.1-19",
+    "GEN.8.21",
+    "EXO.34.7",
+    "JOB.4.17-21",
+    "PSA.51.5",
+    "PRO.22.15",
+    "EZK.36.16-36",
+    "JHN.8.1-11",
+    "ROM.1.18-3.20",
+    "ROM.5.12-21",
+    "1CO.15.21-22",
+    "GAL.3.22",
+    "GAL.5.17-24",
+    "EPH.2.1-10",
+    "1JN.3.14"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:GEN.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.34"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.51"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.36"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.8"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Fall"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Fall",
+      "summary": "Genesis 3 describes how human moral innocence collapsed through rebellion. What God declared as “very good” (Gen 1:31) was no longer completely so. Man and woman ate the fruit that promised knowledge of good and evil, thus breaking God’s command (2:16-17) and attempting to become like God (see 3:5).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "[Genesis 3](ref:GEN.3.1-24) describes how human moral innocence collapsed through rebellion. What God declared as “very good” ([Gen 1:31](ref:GEN.1.31)) was no longer completely so. Man and woman ate the fruit that promised knowledge of good and evil, thus breaking God’s command ([2:16-17](ref:GEN.2.16-17)) and attempting to become like God (see [3:5](ref:GEN.3.5)). In doing so, they fell from their sinless state. Alienated from God, one another, and creation, they also became subject to death.\n\nConsequently, all humans are “fallen”—born in sin, predisposed to sin ([Gen 8:21](ref:GEN.8.21); [Job 4:17-21](ref:JOB.4.17-21); [Pss 51:5](ref:PSA.51.5); [103:10](ref:PSA.103.10); [143:2](ref:PSA.143.2); [Prov 20:9](ref:PRO.20.9)), and awaiting death. When the first man and woman ate the fruit in disobedience to God, they forfeited their own innocence and that of their children, the entire human race ([Rom 5:12-14](ref:ROM.5.12-14); [1 Cor 15:21-22](ref:1CO.15.21-22), [45-49](ref:1CO.15.45-49)). The expression “original sin” denotes sin’s complete, universal infiltration into individual lives and human society as a result of human rebellion. As people yield to their inherited predisposition to sin, they become responsible for their own wrongdoing ([Eccl 7:20](ref:ECC.7.20); [Rom 3:23](ref:ROM.3.23)).\n\nThe first man, Adam, introduced sin, but the “second Adam,” Jesus Christ, is sin’s antidote ([1 Cor 15:3](ref:1CO.15.3); [2 Cor 5:21](ref:2CO.5.21)). When Christ died as Redeemer, he made God’s salvation from sin available to all ([John 3:16](ref:JHN.3.16); [Rom 1:16](ref:ROM.1.16)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.3.1-19"
+        },
+        {
+          "ref": "GEN.8.21"
+        },
+        {
+          "ref": "EXO.34.7"
+        },
+        {
+          "ref": "JOB.4.17-21"
+        },
+        {
+          "ref": "PSA.51.5"
+        },
+        {
+          "ref": "PRO.22.15"
+        },
+        {
+          "ref": "EZK.36.16-36"
+        },
+        {
+          "ref": "JHN.8.1-11"
+        },
+        {
+          "ref": "ROM.1.18-3.20"
+        },
+        {
+          "ref": "ROM.5.12-21"
+        },
+        {
+          "ref": "1CO.15.21-22"
+        },
+        {
+          "ref": "GAL.3.22"
+        }
+      ]
+    }
+  },
+  "order": 1003,
+  "book": "GEN"
+}

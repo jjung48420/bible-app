@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "id": "concept:love-in-the-community-of-christ",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "HEB.13.1-6",
+    "LEV.19.18",
+    "MAT.22.39",
+    "JHN.13.34",
+    "ROM.12.10",
+    "ROM.13.8",
+    "1CO.13.1-13",
+    "1TH.4.9",
+    "HEB.6.10",
+    "HEB.10.24",
+    "1PE.1.22",
+    "2PE.1.7",
+    "1JN.2.10",
+    "1JN.3.10",
+    "1JN.4.7"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:HEB.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1TH.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HEB.6"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Love in the Community of Christ"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Love in the Community of Christ",
+      "summary": "Life in community is not always easy. The community of Christ—the church—has been prone to disunity and division throughout its history. Even in its earliest days, the church stuggled with issues of unity (see 1 Cor 1:11-17; Gal 2:11-16).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Life in community is not always easy. The community of Christ—the church—has been prone to disunity and division throughout its history. Even in its earliest days, the church stuggled with issues of unity (see [1 Cor 1:11-17](ref:1CO.1.11-17); [Gal 2:11-16](ref:GAL.2.11-16)).\n\nThe answer to relational discord in the community of Christ is to exercise love toward our brothers and sisters in Christ. This command is grounded in the teaching of Jesus ([Matt 22:37-40](ref:MAT.22.37-40); [John 13:34-35](ref:JHN.13.34-35); see [Lev 19:18](ref:LEV.19.18)), is expressed by Paul ([Rom 13:8-10](ref:ROM.13.8-10); [1 Cor 13:1-13](ref:1CO.13.1-13)), and is found elsewhere in the New Testament ([1 Pet 1:22](ref:1PE.1.22); [1 Jn 2:7-11](ref:1JN.2.7-11); [3:10](ref:1JN.3.10); [4:7](ref:1JN.4.7)). Loving others in the body of Christ is central to a Christian ethic ([Rom 12:9-10](ref:ROM.12.9-10); [1 Thes 4:9](ref:1TH.4.9); [2 Pet 1:5-8](ref:2PE.1.5-8)).\n\nThis kind of love refers not to an emotion but to a commitment to meet others’ needs which is acted upon in concrete expression. In other words, followers of Christ are to relate to one another in such a way that our communities of faith are characterized by acts of love. The author of Hebrews provides an example of how love can be expressed in tangible ways within Christian communities: by showing hospitality, caring for the needs of those who are persecuted or imprisoned, being faithful in one’s marriage, and rejecting a life motivated by money ([Heb 13:1-6](ref:HEB.13.1-6)).\n\nGreat confusion exists in the world about the nature of love and the character of the church. Therefore, there is a great need for the church to live out the Lord’s command to “keep on loving each other as brothers and sisters” ([Heb 13:1](ref:HEB.13.1)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "LEV.19.18"
+        },
+        {
+          "ref": "MAT.22.39"
+        },
+        {
+          "ref": "JHN.13.34"
+        },
+        {
+          "ref": "ROM.12.10"
+        },
+        {
+          "ref": "ROM.13.8"
+        },
+        {
+          "ref": "1CO.13.1-13"
+        },
+        {
+          "ref": "1TH.4.9"
+        },
+        {
+          "ref": "HEB.6.10"
+        },
+        {
+          "ref": "HEB.10.24"
+        },
+        {
+          "ref": "HEB.13.1-6"
+        },
+        {
+          "ref": "1PE.1.22"
+        },
+        {
+          "ref": "2PE.1.7"
+        }
+      ]
+    }
+  },
+  "order": 1285,
+  "book": "HEB"
+}

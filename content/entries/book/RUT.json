@@ -1,0 +1,577 @@
+{
+  "schema": 1,
+  "id": "book:RUT",
+  "type": "book_overview",
+  "version": 2,
+  "updated": "2026-12-21",
+  "book": "RUT",
+  "refs": [
+    "RUT.1-4"
+  ],
+  "tags": [
+    "old-testament",
+    "family-redeemer",
+    "loyalty",
+    "providence",
+    "moab",
+    "genealogy",
+    "david",
+    "hesed"
+  ],
+  "relations": [
+    {
+      "type": "background",
+      "target": "book:JDG",
+      "note": {
+        "ko": "룻기의 사건은 사사 시대에 일어난다. 사사기가 왕 없는 시대의 혼란을 그린다면, 룻기는 같은 시대의 평범하고 신실한 삶을 보여 준다.",
+        "en": "Ruth is set in the judges period; where Judges shows the chaos of a kingless age, Ruth shows ordinary faithfulness in the same era."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.21",
+      "note": {
+        "ko": "왕이 없어 저마다 제 소견대로 행했다는 사사기의 마지막 말과, 다윗으로 끝나는 룻기의 대조.",
+        "en": "Judges closes with no king in Israel; Ruth closes with David."
+      }
+    },
+    {
+      "type": "related",
+      "target": "book:1SA",
+      "note": {
+        "ko": "룻기 끝의 다윗이 사무엘서에서 왕으로 세워진다.",
+        "en": "The David named at the end of Ruth becomes king in Samuel."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.16",
+      "note": {
+        "ko": "베들레헴 이새의 아들 다윗이 기름부음 받는다.",
+        "en": "David, son of Jesse of Bethlehem, is anointed."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.22",
+      "note": {
+        "ko": "다윗은 도피 중에 부모를 모압 왕에게 맡긴다(22:3-4).",
+        "en": "While a fugitive, David entrusts his parents to the king of Moab (22:3-4)."
+      }
+    },
+    {
+      "type": "parallel",
+      "target": "chapter:1CH.2",
+      "note": {
+        "ko": "베레스에서 다윗까지의 같은 족보(2:4-15).",
+        "en": "The same genealogy from Perez to David (2:4-15)."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.1",
+      "note": {
+        "ko": "룻은 예수의 족보에 이름이 오른 네 여인 가운데 하나다(1:5).",
+        "en": "Ruth is one of four women named in Jesus' genealogy (1:5)."
+      }
+    },
+    {
+      "type": "background",
+      "target": "chapter:DEU.23",
+      "note": {
+        "ko": "모압 사람의 총회 출입을 금한 규정(23:3). 룻의 합류가 얼마나 놀라운 일인지 보여 주는 배경이다.",
+        "en": "The exclusion of Moabites from the assembly (23:3) shows how remarkable Ruth's inclusion is."
+      }
+    },
+    {
+      "type": "background",
+      "target": "chapter:LEV.25",
+      "note": {
+        "ko": "기업 무를 자와 땅 무르기 규정.",
+        "en": "The family redeemer and the redemption of land."
+      }
+    },
+    {
+      "type": "background",
+      "target": "chapter:DEU.25",
+      "note": {
+        "ko": "수혼법. 보아스가 기업 무를 자의 책임과 결합한 관습이다.",
+        "en": "Levirate marriage, which Boaz joins to the redeemer's duty."
+      }
+    },
+    {
+      "type": "mentions",
+      "target": "person:ruth"
+    },
+    {
+      "type": "mentions",
+      "target": "person:david"
+    },
+    {
+      "type": "mentions",
+      "target": "concept:family-redeemer"
+    },
+    {
+      "type": "mentions",
+      "target": "history:moab-and-ammon"
+    },
+    {
+      "type": "related",
+      "target": "concept:genealogy-of-jesus"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Book introduction summary — Ruth (Purpose, Author, Date, Setting)",
+      "supports": "purpose; author unknown; events around 1100 BC; setting"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Book introduction — Ruth: Setting",
+      "supports": "judges period; contrast with Judges; clan ties; farming and rainfall"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Book introduction — Ruth: Summary",
+      "supports": "outline of the story; ten-generation genealogy"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Book introduction — Ruth: Authorship and Date",
+      "supports": "author unknown; historicity debate and Tyndale's view"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Book introduction — Ruth: Meaning and Message",
+      "supports": "God in ordinary life; blessings; Naomi restored; faith and risk"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 1:1",
+      "supports": "dates of the judges period"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 1:6",
+      "supports": "inclusio between 1:6 and 4:13"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 2:2",
+      "supports": "gleaning laws"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 2:3",
+      "supports": "God working through ordinary choices"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 2:20",
+      "supports": "go'el defined"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 4:1",
+      "supports": "legal transactions at the town gate"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 4:5",
+      "supports": "levirate and go'el combined"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 4:7",
+      "supports": "book written well after the events"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 4:18-22",
+      "supports": "genealogy as major reason for the book's inclusion"
+    },
+    {
+      "source": "bible-text",
+      "locator": "RUT.1-4"
+    },
+    {
+      "source": "bible-text",
+      "locator": "JDG.21.25; DEU.23.3; 1SA.16; 1SA.22.3-4; 1CH.2.4-15; MAT.1.5"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "BookIntroSummaries & BookIntros — Ruth"
+    },
+    {
+      "source": "tyndale-osn-ko",
+      "locator": "RUT"
+    }
+  ],
+  "review": {
+    "status": "needs_review",
+    "flags": [
+      "ai_generated",
+      "needs_fact_check",
+      "disputed_topic"
+    ],
+    "notes": "Not in the brief, from general knowledge — please verify: Jewish tradition (Talmud, Bava Batra 14b) ascribes Ruth to Samuel; the range of scholarly composition dates (monarchy vs. post-exilic); Ruth's place in the Hebrew Bible's Writings among the five scrolls and its reading at Shavuot."
+  },
+  "text": {
+    "ko": {
+      "origin": "authored",
+      "title": "평범한 신실함이 준비한 왕가",
+      "summary": "사사 시대, 흉년 끝에 남편과 두 아들을 잃은 나오미가 모압 며느리 룻과 함께 베들레헴으로 돌아온다. 이삭줍기, 기업 무를 자, 성문의 법적 절차라는 일상의 제도 속에서 두 과부의 삶은 회복되고, 룻은 다윗의 증조모가 된다. 룻기는 하나님이 기적보다 사람들의 신실한 선택을 통해 일하시며, 이방 여인까지 그 계획의 중심에 세우신다는 것을 보여 준다.",
+      "facts": [
+        {
+          "key": "testament",
+          "label": "구분",
+          "value": "구약"
+        },
+        {
+          "key": "genre",
+          "label": "장르",
+          "value": "역사 내러티브(짧은 이야기)와 족보"
+        },
+        {
+          "key": "period",
+          "label": "사건 시기",
+          "value": "사사 시대, 주전 1100년경(추정)",
+          "basis": "historical",
+          "disputed": true
+        },
+        {
+          "key": "setting",
+          "label": "무대",
+          "value": "유다 베들레헴과 모압. 흉년이 든 때와 그 직후",
+          "basis": "historical"
+        },
+        {
+          "key": "author",
+          "label": "저자",
+          "value": "알 수 없음. 유대 전통은 사무엘을 저자로 봄",
+          "basis": "tradition",
+          "disputed": true
+        },
+        {
+          "key": "date",
+          "label": "기록 시기",
+          "value": "미상. 사건보다 훨씬 뒤, 적어도 다윗 시대 이후. 왕정 시대설과 포로기 이후설 등으로 견해가 갈림",
+          "basis": "scholarly",
+          "disputed": true
+        },
+        {
+          "key": "purpose",
+          "label": "목적",
+          "value": "룻의 이야기를 전하고 다윗 왕가의 배경을 밝힘"
+        }
+      ],
+      "sections": [
+        {
+          "kind": "overview",
+          "heading": "기근에서 왕가까지",
+          "body": "룻기는 네 장짜리 짧은 이야기다. 흉년을 피해 모압으로 간 엘리멜렉의 가정은 남자들을 모두 잃고, 홀로 남은 나오미는 모압 며느리 룻과 함께 베들레헴으로 돌아온다. 룻은 이삭을 주우러 나갔다가 친족 보아스의 밭에 이르고, 나오미의 계획에 따라 한밤 타작 마당에서 보아스에게 혼인을 청한다. 보아스는 성문에서 법적 절차를 밟아 룻과 결혼하고, 둘 사이에서 난 오벳은 다윗의 할아버지가 된다. 잃음과 신의, 귀향, 한밤의 만남, 공개적인 재산 양도, 혼인과 출산이 평범한 사람들의 삶 속에서 이어진다.",
+          "basis": "scripture",
+          "refs": [
+            "RUT.1.1-22",
+            "RUT.2.1-23",
+            "RUT.3.1-18",
+            "RUT.4.1-22"
+          ]
+        },
+        {
+          "kind": "setting",
+          "heading": "사사 시대의 또 다른 얼굴",
+          "body": "룻기의 사건은 사사들이 다스리던 때, 대략 주전 1100년경에 일어난 것으로 추정된다. 사사 시대 전체는 여호수아의 죽음(주전 1376년경 또는 1200년경)부터 사울의 즉위(주전 1050년경)까지로 보는데, 출발점에 대해서는 견해가 갈린다.\n\n이 시기 이스라엘에는 정치 조직이 거의 없었다. 사람들은 민족 의식보다 지파와 족속의 유대에 더 기대어 살았고, 대부분의 가정은 자기 밭의 곡식과 가축으로 생계를 꾸렸다. 이스라엘 산지는 비옥했지만 강우가 고르지 않아, 두어 해만 비가 적어도 흉년이 들 수 있었다. 사사기가 전쟁과 혼란 같은 굵직한 사건을 기록한다면, 룻기는 같은 시대의 평화롭고 평범한 일상을 보여 준다.",
+          "basis": "historical",
+          "refs": [
+            "RUT.1.1"
+          ]
+        },
+        {
+          "kind": "background",
+          "heading": "룻기를 읽는 열쇠: 네 가지 관습",
+          "body": "이삭줍기: 율법은 추수할 때 떨어진 이삭과 잊은 곡식 단을 가난한 자와 나그네와 과부를 위해 남겨 두게 했다(레 19:9-10; 신 24:19-22). 이방 과부 룻은 바로 이 법으로 생계를 잇는다.\n\n기업 무를 자(고엘): 친척이 경제적 곤경에 빠지면 가장 가까운 남자 친족이 돕고, 팔린 땅을 되사서 집안에 지키게 했다(레 25:25).\n\n수혼: 형제가 아들 없이 죽으면 남은 형제가 그 아내와 결혼해 대를 잇게 했다(신 25:5-10). 보아스는 이 법의 정신을 기업 무를 자의 책임과 엮어, 정확한 선례가 없는 방식으로 룻과 결혼한다.\n\n성문: 재산 양도 같은 대부분의 법적 거래는 장로들과 백성이 증인으로 앉은 성문에서 이루어졌다(4:1-11).",
+          "basis": "historical",
+          "refs": [
+            "LEV.19.9-10",
+            "DEU.24.19-22",
+            "LEV.25.25",
+            "DEU.25.5-10",
+            "RUT.4.1-11"
+          ]
+        },
+        {
+          "kind": "authorship",
+          "heading": "누가 썼는가",
+          "body": "룻기의 저자는 알려져 있지 않다. 본문 어디에도 저자의 이름은 나오지 않는다. 유대 전통(탈무드)은 사무엘이 이 책을 썼다고 전하지만, 이는 후대의 전승이며 본문으로 확인할 수 있는 내용은 아니다. 오늘날 많은 학자는 저자를 미상으로 둔다.",
+          "basis": "tradition"
+        },
+        {
+          "kind": "authorship",
+          "heading": "실제 역사인가: 학자들의 논의",
+          "body": "일부 성경학자는 룻기의 역사성을 의심하며 이 책을 허구의 이야기로 보기도 했다. 반면 복음주의 입장의 Tyndale 주석은 고대 근동의 역사와 글쓰기 관습, 일상생활에 대해 더 많이 알게 될수록 룻기가 그 시대와 장소를 정확히 반영한다는 점이 드러난다며 역사성을 지지한다. 동시에 룻이나 보아스, 나오미의 직접적인 고고학적 증거는 앞으로도 발견되지 않을 수 있다고 인정한다. 이 문제는 학자들 사이에서 견해가 갈린다.",
+          "basis": "scholarly"
+        },
+        {
+          "kind": "date",
+          "heading": "언제 기록되었는가",
+          "body": "사건이 일어난 때와 책이 기록된 때는 구별해야 한다. 본문 자체가 두 가지 단서를 준다. 첫째, 4:7은 신을 벗어 주는 관습을 옛적 이스라엘의 전례라고 따로 설명한다. 이 관습이 이미 잊힌 뒤에 기록되었다는 뜻이다. 둘째, 책은 다윗의 이름으로 끝나므로 적어도 다윗이 알려진 시대 이후에 완성되었다. 그 이상의 연대는 논쟁 중이다. 전통적인 견해는 왕정 시대에 기록되었다고 보고, 다른 학자들은 포로기 이후로 늦추어 본다.",
+          "basis": "scholarly",
+          "refs": [
+            "RUT.4.7",
+            "RUT.4.17-22"
+          ]
+        },
+        {
+          "kind": "purpose",
+          "heading": "왜 기록되었나",
+          "body": "룻기는 룻의 감동적인 이야기를 전하는 동시에 다윗 왕의 집안 배경을 밝힌다. 책은 유다의 아들 베레스에서 다윗까지 열 세대의 족보로 끝나는데, Tyndale 주석은 룻과 보아스가 이스라엘의 가장 위대한 왕의 조상이라는 사실을 이 작은 책이 구약에 들어간 주요 이유로 꼽는다. 다윗 왕가의 뿌리에 모압 여인의 신실함이 있었다는 사실을 숨기지 않고 오히려 드러낸다는 점이 눈에 띈다.",
+          "basis": "historical",
+          "refs": [
+            "RUT.4.17-22"
+          ]
+        },
+        {
+          "kind": "themes",
+          "heading": "헤세드, 숨은 섭리, 이루어지는 축복",
+          "body": "헤세드: 룻기의 중심에는 언약에 바탕을 둔 신실한 사랑, 히브리어로 헤세드가 있다. 룻은 의무 이상으로 시어머니와 죽은 남편의 집안을 돌보고(3:10), 보아스는 율법이 요구한 것 이상으로 베푼다.\n\n숨은 섭리: 룻기에는 기적이 없다. 룻은 우연히 보아스의 밭에 이르지만(2:3), 이야기는 하나님이 평범한 선택과 일상 속에서 일하신다는 것을 보여 준다. 여호와께서 양식을 주셨다(1:6)는 말과 잉태를 주셨다(4:13)는 말이 같은 동사로 이야기를 감싼다.\n\n축복: 등장인물들은 서로를 여호와의 이름으로 축복하고, 그 축복을 스스로 이루는 통로가 된다.\n\n빈자리에서 충만으로: 비어 돌아왔다던 나오미(1:21)의 품은 손자로 다시 채워진다(4:15).\n\n이방인의 자리: 모압 여인이 이스라엘의 하나님을 택하고 다윗의 조상이 된다. 신앙은 아무것도 보장되지 않은 가운데 위험을 감수하는 선택이기도 하다.",
+          "basis": "interpretation",
+          "refs": [
+            "RUT.1.6",
+            "RUT.1.21",
+            "RUT.2.3",
+            "RUT.3.10",
+            "RUT.4.13-15"
+          ]
+        },
+        {
+          "kind": "structure",
+          "heading": "네 장, 네 무대",
+          "body": "1장 모압에서 베들레헴으로 가는 길: 잃음과 귀향, 룻의 결단.\n2장 보아스의 밭: 이삭줍기와 첫 만남, 기업 무를 자의 등장.\n3장 한밤의 타작 마당: 룻의 청혼과 보아스의 약속.\n4장 성문: 공개적인 법적 절차, 오벳의 탄생, 베레스에서 다윗까지의 족보.\n\n이야기는 비어 돌아온 나오미(1:21)에서 시작해 손자를 품에 안은 나오미(4:16)로 끝나는 대칭 구조를 이룬다.",
+          "basis": "scripture",
+          "refs": [
+            "RUT.1.21",
+            "RUT.4.16"
+          ]
+        },
+        {
+          "kind": "importance",
+          "heading": "사사기와 사무엘서를 잇는 다리",
+          "body": "한국어 성경을 비롯한 기독교 성경에서 룻기는 사사기와 사무엘상 사이에 놓인다. 사사기는 이스라엘에 왕이 없어 저마다 제 소견대로 행했다는 말로 끝나고, 룻기는 같은 시대의 신실한 사람들을 보여 준 뒤 다윗의 이름으로 끝난다. 이어지는 사무엘서는 왕정의 시작과 다윗의 등장을 다룬다. 히브리어 성경에서는 룻기가 성문서에 속하며, 다섯 두루마리(메길롯) 가운데 하나로 추수 절기인 칠칠절에 읽혀 왔다. 보리 추수에서 밀 추수까지 이어지는 룻기의 배경이 이 절기와 잘 어울린다.",
+          "basis": "tradition",
+          "refs": [
+            "JDG.21.25",
+            "RUT.2.23",
+            "RUT.4.17"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "성경 전체 속의 룻기",
+          "body": "모세의 율법은 모압 사람의 총회 출입을 금했지만(신 23:3), 모압 여인 룻은 이스라엘의 하나님을 택하고 왕가의 조상이 된다. 성문의 축복이 언급하는 다말(창 38장) 역시 유다 가문을 이은 이방 여인이었다. 훗날 다윗은 사울을 피해 다닐 때 자기 부모를 모압 왕에게 맡긴다(삼상 22:3-4). 룻기의 족보는 역대상 2:4-15에서 되풀이되고, 마태복음 1:5는 보아스가 룻에게서 오벳을 낳았다고 기록하여 룻을 예수의 족보 안에 이름으로 올린다. 베들레헴의 평범한 일상에서 시작된 이 이야기는 다윗을 거쳐 다윗의 자손 예수 그리스도에게까지 이어진다.",
+          "basis": "scripture",
+          "refs": [
+            "DEU.23.3",
+            "GEN.38",
+            "1SA.22.3-4",
+            "1CH.2.4-15",
+            "MAT.1.5"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "RUT.1.16",
+          "note": "모압 여인 룻이 나오미의 백성과 하나님을 자기 것으로 택하는 결단. 룻기 전체의 출발점이다."
+        },
+        {
+          "ref": "RUT.2.12",
+          "note": "하나님의 날개 아래로 피한 이방 여인. 보아스의 축복은 3장에서 그 자신을 통해 이루어진다."
+        },
+        {
+          "ref": "RUT.4.17",
+          "note": "평범한 가정의 회복이 다윗 왕가로 이어진다."
+        }
+      ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "Ordinary Faithfulness, a Royal Line",
+      "summary": "In the days of the judges, Naomi loses her husband and sons in Moab and returns to Bethlehem with her Moabite daughter-in-law Ruth. Through everyday institutions such as gleaning, the family redeemer and the legal process at the town gate, the two widows are restored, and Ruth becomes David's great-grandmother. Ruth shows God working less through miracles than through people's faithful choices, placing even a foreign woman at the center of his plan.",
+      "facts": [
+        {
+          "key": "testament",
+          "label": "Testament",
+          "value": "Old Testament"
+        },
+        {
+          "key": "genre",
+          "label": "Genre",
+          "value": "Historical narrative (short story) with genealogy"
+        },
+        {
+          "key": "period",
+          "label": "Period of events",
+          "value": "Period of the judges, around 1100 BC (estimated)",
+          "basis": "historical",
+          "disputed": true
+        },
+        {
+          "key": "setting",
+          "label": "Setting",
+          "value": "Bethlehem in Judah and Moab, during and just after a famine",
+          "basis": "historical"
+        },
+        {
+          "key": "author",
+          "label": "Author",
+          "value": "Unknown; Jewish tradition names Samuel",
+          "basis": "tradition",
+          "disputed": true
+        },
+        {
+          "key": "date",
+          "label": "Date written",
+          "value": "Unknown; well after the events, at least after David's time. Views range from the monarchy to after the exile",
+          "basis": "scholarly",
+          "disputed": true
+        },
+        {
+          "key": "purpose",
+          "label": "Purpose",
+          "value": "To tell Ruth's story and trace the background of King David"
+        }
+      ],
+      "sections": [
+        {
+          "kind": "overview",
+          "heading": "From famine to a royal line",
+          "body": "Ruth is a four-chapter story. Elimelech's family flees famine to Moab and loses all its men; Naomi returns to Bethlehem with her Moabite daughter-in-law Ruth. Gleaning, Ruth comes to the field of Boaz, a relative, and at Naomi's direction asks him at night on the threshing floor to marry her. Boaz goes through the legal process at the town gate and marries Ruth, and their son Obed becomes David's grandfather. Loss and loyalty, a homecoming, a midnight meeting, a public property transfer, a marriage and a child unfold in the lives of ordinary people.",
+          "basis": "scripture",
+          "refs": [
+            "RUT.1.1-22",
+            "RUT.2.1-23",
+            "RUT.3.1-18",
+            "RUT.4.1-22"
+          ]
+        },
+        {
+          "kind": "setting",
+          "heading": "The other face of the judges era",
+          "body": "The events of Ruth are placed in the days when the judges ruled, around 1100 BC. The judges period as a whole is dated from Joshua's death (about 1376 or about 1200 BC, depending on the view) to the start of Saul's reign (about 1050 BC).\n\nIsrael then had few political structures. People relied more on tribal and clan ties than on national identity, and most families lived off their own crops and animals. The hill country was fertile, but rainfall was variable, and a couple of dry years could bring famine. Where Judges records violent, momentous events, Ruth shows the peaceful, ordinary side of the same era.",
+          "basis": "historical",
+          "refs": [
+            "RUT.1.1"
+          ]
+        },
+        {
+          "kind": "background",
+          "heading": "Four customs that unlock the book",
+          "body": "Gleaning: the law required harvesters to leave fallen grain and forgotten sheaves for the poor, the foreigner and the widow (Lev 19:9-10; Deut 24:19-22). Ruth, a foreign widow, survives by this law.\n\nThe family redeemer (go'el): the nearest male kinsman was to help a relative in economic trouble and buy back family land that had been sold (Lev 25:25).\n\nLevirate marriage: if a man died without a son, his brother married the widow to carry on his line (Deut 25:5-10). Boaz joins the spirit of this law to the redeemer's duty, a move without precise precedent, and marries Ruth.\n\nThe town gate: most legal transactions, such as property transfers, took place at the gate, with elders and townspeople as witnesses (4:1-11).",
+          "basis": "historical",
+          "refs": [
+            "LEV.19.9-10",
+            "DEU.24.19-22",
+            "LEV.25.25",
+            "DEU.25.5-10",
+            "RUT.4.1-11"
+          ]
+        },
+        {
+          "kind": "authorship",
+          "heading": "Who wrote it?",
+          "body": "The author of Ruth is unknown; the book names no author. Jewish tradition (the Talmud) credits Samuel, but this is a later tradition that the text itself does not confirm, and many scholars leave the author unidentified.",
+          "basis": "tradition"
+        },
+        {
+          "kind": "authorship",
+          "heading": "Is it history? The scholarly discussion",
+          "body": "Some scholars have questioned Ruth's historicity and proposed that it may be fiction. The Tyndale notes, written from an evangelical perspective, argue that growing knowledge of ancient Near Eastern history, writing conventions and daily life shows the account reflects its time and place, supporting its historicity, while granting that direct archaeological evidence of Ruth, Boaz and Naomi may never be found. Scholars remain divided on the question.",
+          "basis": "scholarly"
+        },
+        {
+          "kind": "date",
+          "heading": "When was it written?",
+          "body": "When the events happened and when the book was written are separate questions. The text offers two clues. First, 4:7 pauses to explain the sandal ceremony as a custom of former times, showing it was written after that custom had been forgotten. Second, the book ends with David's name, so it was completed no earlier than a time when David was known. Beyond that the date is debated: traditional views place it in the monarchy, while other scholars date it after the exile.",
+          "basis": "scholarly",
+          "refs": [
+            "RUT.4.7",
+            "RUT.4.17-22"
+          ]
+        },
+        {
+          "kind": "purpose",
+          "heading": "Why it was written",
+          "body": "Ruth tells an inspiring story and traces the family background of King David. It ends with a ten-generation genealogy from Perez, son of Judah, to David, and the Tyndale notes name the fact that Ruth and Boaz were ancestors of Israel's greatest king as a major reason the book is in the Old Testament. Notably, the book does not hide that a Moabite woman's faithfulness lies at the root of David's house; it puts it on display.",
+          "basis": "historical",
+          "refs": [
+            "RUT.4.17-22"
+          ]
+        },
+        {
+          "kind": "themes",
+          "heading": "Hesed, hidden providence, fulfilled blessing",
+          "body": "Hesed: at the heart of Ruth is loyal covenant love, in Hebrew hesed. Ruth cares for her mother-in-law and her late husband's family beyond duty (3:10), and Boaz gives more than the law requires.\n\nHidden providence: there are no miracles in Ruth. Ruth happens upon Boaz's field (2:3), yet the story shows God at work in ordinary choices. The LORD giving food (1:6) and giving conception (4:13) use the same verb and frame the story.\n\nBlessing: characters bless one another in the LORD's name and become the means of fulfilling those blessings.\n\nFrom empty to full: Naomi, who came home empty (1:21), is made full again through a grandson (4:15).\n\nA place for the outsider: a Moabite woman chooses Israel's God and becomes David's ancestor. Faith can mean taking a risk with nothing guaranteed.",
+          "basis": "interpretation",
+          "refs": [
+            "RUT.1.6",
+            "RUT.1.21",
+            "RUT.2.3",
+            "RUT.3.10",
+            "RUT.4.13-15"
+          ]
+        },
+        {
+          "kind": "structure",
+          "heading": "Four chapters, four scenes",
+          "body": "Chapter 1, the road from Moab to Bethlehem: loss, return and Ruth's commitment.\nChapter 2, Boaz's field: gleaning, a first meeting, the family redeemer introduced.\nChapter 3, the threshing floor at night: Ruth's proposal and Boaz's promise.\nChapter 4, the town gate: a public legal process, Obed's birth, and the genealogy from Perez to David.\n\nThe story is framed by Naomi returning empty (1:21) and Naomi holding her grandson (4:16).",
+          "basis": "scripture",
+          "refs": [
+            "RUT.1.21",
+            "RUT.4.16"
+          ]
+        },
+        {
+          "kind": "importance",
+          "heading": "A bridge from Judges to Samuel",
+          "body": "In Christian Bibles, including Korean ones, Ruth stands between Judges and 1 Samuel. Judges ends by saying there was no king in Israel and everyone did what was right in his own eyes; Ruth shows faithful people in that same era and ends with David's name; Samuel then tells of the rise of kingship and of David. In the Hebrew Bible, Ruth belongs to the Writings as one of the five scrolls (Megillot) and is traditionally read at Shavuot, the Feast of Weeks, a harvest festival that suits a story set between the barley and wheat harvests.",
+          "basis": "tradition",
+          "refs": [
+            "JDG.21.25",
+            "RUT.2.23",
+            "RUT.4.17"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "Ruth within the whole Bible",
+          "body": "The law of Moses barred Moabites from the assembly (Deut 23:3), yet Ruth the Moabite chooses Israel's God and becomes an ancestor of kings. Tamar (Gen 38), named in the blessing at the gate, was likewise a foreign woman through whom Judah's line continued. Later, while fleeing Saul, David entrusts his parents to the king of Moab (1 Sam 22:3-4). Ruth's genealogy is repeated in 1 Chronicles 2:4-15, and Matthew 1:5 names Ruth in Jesus' genealogy. A story that began in Bethlehem's everyday life runs through David to Jesus Christ, the son of David.",
+          "basis": "scripture",
+          "refs": [
+            "DEU.23.3",
+            "GEN.38",
+            "1SA.22.3-4",
+            "1CH.2.4-15",
+            "MAT.1.5"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "RUT.1.16",
+          "note": "Ruth the Moabite takes Naomi's people and God as her own: the starting point of the whole book."
+        },
+        {
+          "ref": "RUT.2.12",
+          "note": "A foreigner who has taken refuge under God's wings; Boaz's blessing is fulfilled through Boaz himself in chapter 3."
+        },
+        {
+          "ref": "RUT.4.17",
+          "note": "An ordinary family's restoration leads to David's royal house."
+        }
+      ],
+      "translatedFrom": "ko"
+    }
+  }
+}

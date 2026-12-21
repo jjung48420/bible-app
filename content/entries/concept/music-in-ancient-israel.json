@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "concept:music-in-ancient-israel",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.71.22-23",
+    "GEN.4.21",
+    "EXO.28.34-35",
+    "2SA.6.5",
+    "2CH.7.6"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:PSA.71"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.28"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.7"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Music in Ancient Israel"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Music in Ancient Israel",
+      "summary": "The earliest nomadic peoples made music. The first musician mentioned in the Bible is “Jubal, the first of all who play the harp and flute” (Gen 4:21). Music was significant from the beginning of Israel’s worship in the Tabernacle.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The earliest nomadic peoples made music. The first musician mentioned in the Bible is “Jubal, the first of all who play the harp and flute” ([Gen 4:21](ref:GEN.4.21)). Music was significant from the beginning of Israel’s worship in the Tabernacle. In [Exodus 28:34-35](ref:EXO.28.34-35), Aaron’s robe is described as having bells attached to the lower hem that sounded as he entered the Holy Place. Scripture records several songs created by the people of God (e.g., [Exod 15:1-21](ref:EXO.15.1-21); Deut 31:30–32:44; [Judg 5:1-31](ref:JDG.5.1-31)).\n\nThe first liturgical music mentioned in the Old Testament is in the narrative of the transfer of the Ark—David and the Israelites sang, played instruments, and danced to the glory of the Lord ([2 Sam 6:5](ref:2SA.6.5)). David is recognized as making the musical instruments used in the Temple ([2 Chr 7:6](ref:2CH.7.6)). In the postexilic era, the Levitical singers that are mentioned were the descendants of Asaph, the chief musician appointed by David ([Ezra 2:41](ref:EZR.2.41); [Neh 7:44](ref:NEH.7.44); [11:22-23](ref:NEH.11.22-23)). In short, Israel’s liturgical music and organization originated in the time of David.\n\nThe stately ceremony of the later services in Solomon’s Temple contrasts with the enthusiasm and spontaneity of David’s worship ([2 Chr 7:1-6](ref:2CH.7.1-6)). Singers and musicians for worship at the Temple were chosen from the tribe of Levi ([1 Chr 25:1](ref:1CH.25.1), [7](ref:1CH.25.7)). They rotated their participation in the weekday, Sabbath, and high holy day services.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.4.21"
+        },
+        {
+          "ref": "EXO.28.34-35"
+        },
+        {
+          "ref": "2SA.6.5"
+        },
+        {
+          "ref": "2CH.7.6"
+        },
+        {
+          "ref": "PSA.71.22-23"
+        }
+      ]
+    }
+  },
+  "order": 1117,
+  "book": "PSA"
+}

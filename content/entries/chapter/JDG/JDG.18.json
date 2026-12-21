@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:JDG.18",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JDG.18"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JDG"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.49"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.4"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Judges 18"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Judges 18",
+      "summary": "The migration of the Danites (cp. Josh 19:40-48) is the story of that tribe’s failure to obey God’s covenant, and it is indicative of Israel’s decline. What began as Micah’s private heresy (Judg 17:4-5) would become the apostasy of an entire tribe (18:30-31).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Judges 17:1–21:25",
+          "body": "These two epilogues (chs [17–18](ref:JDG.17.1-18.31) and chs [19–21](ref:JDG.19.1-21.25)) attest that inspired but unstructured leadership cannot endure. During the relentless march toward social disintegration and civil war, the refrain, “In those days Israel had no king,” occurs four times, and “all the people did whatever seemed right in their own eyes” is added twice ([17:6](ref:JDG.17.6); [18:1](ref:JDG.18.1); [19:1](ref:JDG.19.1); [21:25](ref:JDG.21.25)). The era of inspired leadership spiraled downward and culminated in chaos. Something was clearly missing.",
+          "refs": [
+            "JDG.17.1-21.25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Judges 18:1-31",
+          "body": "The migration of the Danites (cp. [Josh 19:40-48](ref:JOS.19.40-48)) is the story of that tribe’s failure to obey God’s covenant, and it is indicative of Israel’s decline. What began as Micah’s private heresy ([Judg 17:4-5](ref:JDG.17.4-5)) would become the apostasy of an entire tribe ([18:30-31](ref:JDG.18.30-31)). What began as covenant failure ([1:19-36](ref:JDG.1.19-36)) turned into social breakdown in the days of Jephthah and Samson (chs [11–16](ref:JDG.11.1-16.31)). In the end, law and order were replaced by banditry and pillaging ([18:27-28](ref:JDG.18.27-28)).",
+          "refs": [
+            "JDG.18.1-31"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Judges 18:3-4",
+          "body": "The Danites either *recognized the young Levite’s accent* (literally voice) as belonging to the region of Judah ([17:7](ref:JDG.17.7)) or recognized his voice because they had known him personally. Their line of questioning went beyond simply establishing his credentials to providing them with a bit of divine guidance ([18:5](ref:JDG.18.5)). His reply ([18:6](ref:JDG.18.6)) established his willingness to be a mercenary priest.",
+          "refs": [
+            "JDG.18.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Judges 18:5-6",
+          "body": "*The* Lord had already promised to give Dan an allotment in the southwest that they had failed to possess (see [1:34](ref:JDG.1.34); [Josh 19:40-48](ref:JOS.19.40-48)). Now they were asking God’s blessing from a hired priest whose “blessing,” like that of Micah’s mother ([Judg 17:2](ref:JDG.17.2)), sounded religious while having no basis in Israel’s covenant with the Lord.",
+          "refs": [
+            "JDG.18.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Judges 18:9-10",
+          "body": "The language resembles the report following the mission to spy out the land ([Num 14:7-8](ref:NUM.14.7-8); [Deut 1:25](ref:DEU.1.25)), but the context is sharply different. Joshua and Caleb overcame their fear and acted in faith by remembering the Lord’s promise (cp. [Josh 2:9](ref:JOS.2.9), [24](ref:JOS.2.24); [6:2](ref:JOS.6.2); [10:19](ref:JOS.10.19), [30](ref:JOS.10.30)). The Danite warriors invoked God’s blessing and recognized the value of the land, but their cocky self-assurance contrasts sharply with the godly faith of Joshua and Caleb.",
+          "refs": [
+            "JDG.18.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Judges 18:14-26",
+          "body": "The perfidy and insincerity of this exchange expose the ignoble values of all concerned.",
+          "refs": [
+            "JDG.18.14-26"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Judges 18:29-31",
+          "body": "The city of *Dan* became the northernmost landmark of Israel’s territory (e.g., [20:1](ref:JDG.20.1); [2 Sam 3:10](ref:2SA.3.10); [1 Kgs 4:25](ref:1KI.4.25); [2 Chr 30:5](ref:2CH.30.5)). Its identity as a center of idolatry continued throughout its history (see [1 Kgs 12:28-30](ref:1KI.12.28-30); [Amos 8:14](ref:AMO.8.14)).",
+          "refs": [
+            "JDG.18.29-31"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JDG",
+  "chapter": 18
+}

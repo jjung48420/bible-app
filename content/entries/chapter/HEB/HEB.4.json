@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:HEB.4",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "HEB.4"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:HEB"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.95"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.14"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Hebrews 4"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Hebrews 4",
+      "summary": "The author transitions to the promise that the faithful will enter God’s rest and exhorts his listeners to take this promise seriously. Hearing is not enough: It must be combined with faith.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Hebrews 4:1-2",
+          "body": "The author transitions to the *promise* that the faithful will enter God’s *rest* and exhorts his listeners to take this promise seriously. Hearing is not enough: It must be combined with *faith*.",
+          "refs": [
+            "HEB.4.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 4:12-13",
+          "body": "Echoing the call to hear God’s voice ([3:7](ref:HEB.3.7), [15](ref:HEB.3.15); [4:7](ref:HEB.4.7); quoted from [Ps 95:7](ref:PSA.95.7)), the author gives a beautiful epigram on the power and penetration of God’s *word*.\n*alive and powerful:* God’s word is an active, effective force. The word that created and governs the cosmos ([Heb 1:2-3](ref:HEB.1.2-3)) can deal powerfully with people.\n*the sharpest two-edged sword:* God’s word is able to penetrate the darkest recesses of people’s lives, exposing their *innermost thoughts and desires* (cp. [Eph 6:17](ref:EPH.6.17); [Rev 1:16](ref:REV.1.16); [2:12](ref:REV.2.12), [16](ref:REV.2.16); [19:15](ref:REV.19.15)).",
+          "refs": [
+            "HEB.4.12-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hebrews 4:14-16",
+          "body": "These key verses conclude the exhortation begun at [3:1](ref:HEB.3.1) and introduce the lengthy treatment of Jesus’ role as High Priest ([4:14–10:25](ref:HEB.4.14-10.25)).",
+          "refs": [
+            "HEB.4.14-16"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "HEB",
+  "chapter": 4
+}

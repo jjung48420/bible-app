@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "chapter:1SA.5",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1SA.5"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1SA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.44"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:AMO.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Samuel 5"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Samuel 5",
+      "summary": "Ebenezer: See study note on 4:1b. Ashdod, one of the five important Philistine cities (see 6:17), was located along the same major trade highway (the Great Trunk Road) as Aphek.",
+      "sections": []
+    }
+  },
+  "book": "1SA",
+  "chapter": 5
+}

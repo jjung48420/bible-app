@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "id": "concept:zion",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ISA.60.1-22",
+    "2SA.5.7",
+    "1KI.8.1",
+    "PSA.14.7",
+    "PSA.48.1-14",
+    "PSA.50.2",
+    "PSA.51.18",
+    "PSA.68.16",
+    "PSA.78.68",
+    "PSA.87.2",
+    "PSA.87.5",
+    "PSA.125.1",
+    "PSA.128.5",
+    "PSA.132.13",
+    "PSA.133.3",
+    "PSA.135.21",
+    "PSA.147.12",
+    "ISA.1.27",
+    "ISA.2.3",
+    "ISA.3.16-17",
+    "ISA.3.26",
+    "ISA.4.3-5",
+    "ISA.8.18",
+    "ISA.10.12",
+    "ISA.10.24",
+    "ISA.10.32",
+    "ISA.16.1",
+    "ISA.24.23",
+    "ISA.29.8",
+    "ISA.30.19",
+    "ISA.31.4",
+    "ISA.31.9",
+    "ISA.33.20",
+    "ISA.37.22",
+    "ISA.37.32",
+    "ISA.40.9",
+    "ISA.41.27",
+    "ISA.52.1-2",
+    "ISA.60.14",
+    "ISA.62.1",
+    "ISA.64.10",
+    "JER.26.18",
+    "JER.51.35",
+    "LAM.2.13",
+    "JOL.2.32",
+    "JOL.3.16-17",
+    "AMO.1.2",
+    "OBA.1.21",
+    "MIC.3.12",
+    "MIC.4.2",
+    "ZEP.3.14",
+    "ZEP.3.16",
+    "ZEC.1.14",
+    "ZEC.1.17",
+    "ZEC.2.7",
+    "ZEC.8.2-3",
+    "ZEC.9.9",
+    "HEB.12.22",
+    "REV.14.1"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:ISA.60"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.48"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.50"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.51"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.68"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.78"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Zion"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Zion",
+      "summary": "Zion is the Hebrew name for the mountain in Jerusalem where the Temple was located (2 Sam 5:7; see also 2 Chr 3:1). , Pss 69:35; 87:2; 97:8; 132:13). Thus Zion can refer to the actual, physical city of Jerusalem that was destroyed in 586 BC (see 102:13; 126:1; 137:1) and again in AD 70.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Zion is the Hebrew name for the mountain in Jerusalem where the Temple was located ([2 Sam 5:7](ref:2SA.5.7); see also [2 Chr 3:1](ref:2CH.3.1)). Zion is used as a synonym for Jerusalem, and the NLT often translates Zion as “Jerusalem” (e.g., [Pss 69:35](ref:PSA.69.35); [87:2](ref:PSA.87.2); [97:8](ref:PSA.97.8); [132:13](ref:PSA.132.13)). Thus Zion can refer to the actual, physical city of Jerusalem that was destroyed in 586 BC (see [102:13](ref:PSA.102.13); [126:1](ref:PSA.126.1); [137:1](ref:PSA.137.1)) and again in AD 70.\n\nZion also signifies the city of God that transcends geographical location. Zion is God’s universal kingdom, the city in which he dwells ([74:2](ref:PSA.74.2); [76:2](ref:PSA.76.2); [84:7](ref:PSA.84.7); [135:21](ref:PSA.135.21); see [Isa 26](ref:ISA.26.1-21)). This city embodies trust, justice, righteousness, and commitment, for the Lord does not tolerate impurity, uncleanness, idolatry, injustice, or unrighteousness ([Isa 1:21-28](ref:ISA.1.21-28)). The prophets and poets of Israel speak of the city of God as being more extensive than the physical city. The citizens of this city come from Judah, Israel, and the nations (see [Ps 87:5-6](ref:PSA.87.5-6); [Heb 12:22-24](ref:HEB.12.22-24)). Zion is on a high mountain ([Ps 48:2](ref:PSA.48.2)) at the center of God’s kingdom on earth ([99:2](ref:PSA.99.2); [132:13](ref:PSA.132.13)), and God’s throne is there ([9:11](ref:PSA.9.11)). Therefore, godly prayers and praise focus on Zion ([53:6](ref:PSA.53.6); [65:1](ref:PSA.65.1); [147:12](ref:PSA.147.12); [149:2](ref:PSA.149.2)), and redemption is sought there ([14:7](ref:PSA.14.7); [20:2](ref:PSA.20.2); [50:2](ref:PSA.50.2); [53:6](ref:PSA.53.6)). David’s descendants are the legitimate heirs who rule over Zion to establish God’s universal kingdom ([2:6](ref:PSA.2.6); [110:2](ref:PSA.110.2)).\n\nZion is symbolic of God’s protection and blessings ([Pss 46:4-11](ref:PSA.46.4-11); [48:1-14](ref:PSA.48.1-14); [51:18](ref:PSA.51.18); [128:5](ref:PSA.128.5); [134:3](ref:PSA.134.3)). Anyone who trusts in the Lord is as secure as Mount Zion ([125:1](ref:PSA.125.1)), but those who reject the Lord also reject the security of Zion and have no future ([129:5-8](ref:PSA.129.5-8)).\n\nThe New Testament speaks of Mount Zion as a heavenly Jerusalem, the spiritual home of those from all nations who have been reborn through faith in Jesus Christ ([Heb 12:22-24](ref:HEB.12.22-24); see also [Gal 4:24-26](ref:GAL.4.24-26); [Rev 3:12](ref:REV.3.12); [21:2-4](ref:REV.21.2-4)). Abraham looked forward in faith to “a city with eternal foundations” ([Heb 11:10](ref:HEB.11.10)), a city in which all men and women of faith are citizens ([Heb 12:22-24](ref:HEB.12.22-24)). Because the Lord knows no geographical limitations ([1 Kgs 8:27](ref:1KI.8.27)), the true Zion he inhabits is the hearts of all who worship him.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "2SA.5.7"
+        },
+        {
+          "ref": "1KI.8.1"
+        },
+        {
+          "ref": "PSA.14.7"
+        },
+        {
+          "ref": "PSA.48.1-14"
+        },
+        {
+          "ref": "PSA.50.2"
+        },
+        {
+          "ref": "PSA.51.18"
+        },
+        {
+          "ref": "PSA.68.16"
+        },
+        {
+          "ref": "PSA.78.68"
+        },
+        {
+          "ref": "PSA.87.2"
+        },
+        {
+          "ref": "PSA.87.5"
+        },
+        {
+          "ref": "PSA.125.1"
+        },
+        {
+          "ref": "PSA.128.5"
+        }
+      ]
+    }
+  },
+  "order": 1115,
+  "book": "ISA"
+}

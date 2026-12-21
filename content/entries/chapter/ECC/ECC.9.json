@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "chapter:ECC.9",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ECC.9"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ECC"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Ecclesiastes 9"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Ecclesiastes 9",
+      "summary": "The hope for enjoyment is only as alive as the one who is hoping. In this sense, it is better to be alive (cp. 6:3; 7:1).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Ecclesiastes 8:16–9:12",
+          "body": "Another generalization from lifelong observation is that death appears to be meaningless. Why do some die and others live longer? God’s sovereign decision in this matter is unpredictable ([7:13-14](ref:ECC.7.13-14)).",
+          "refs": [
+            "ECC.8.16-9.12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ecclesiastes 9:4-6",
+          "body": "The hope for enjoyment is only as alive as the one who is hoping. In this sense, it is better to be alive (cp. [6:3](ref:ECC.6.3); [7:1](ref:ECC.7.1)).",
+          "refs": [
+            "ECC.9.4-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ecclesiastes 9:7-10",
+          "body": "Though death is inevitable, enjoying life is beneficial.",
+          "refs": [
+            "ECC.9.7-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ecclesiastes 9:13-18",
+          "body": "This poor man’s particular wise action was effective. Wisdom is better than power, strength, or weapons (see [4:13](ref:ECC.4.13); [7:9](ref:ECC.7.9), [19](ref:ECC.7.19); [10:4](ref:ECC.10.4)), yet the worthy are not always honored, and even the wise are forgotten (see [2:16](ref:ECC.2.16); [4:16](ref:ECC.4.16)).",
+          "refs": [
+            "ECC.9.13-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ecclesiastes 9:18–10:1",
+          "body": "*one sinner can destroy... a little foolishness spoils:* Sin and foolishness can undo a lot of good in a very short time.",
+          "refs": [
+            "ECC.9.18-10.1"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ECC",
+  "chapter": 9
+}

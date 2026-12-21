@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:EZK.4",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EZK.4"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EZK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.23"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Ezekiel 4"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Ezekiel 4",
+      "summary": "In words and in mimed actions, the prophet Ezekiel declared the certainty of impending judgment on Jerusalem. God’s people, having broken the terms of the Lord’s covenant with them at Mount Sinai, now faced the curses of death and destruction that were attached to that covenant.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 4:1-3",
+          "body": "In words and in mimed actions, the prophet Ezekiel declared the certainty of impending judgment on Jerusalem. God’s people, having broken the terms of the Lord’s covenant with them at Mount Sinai, now faced the curses of death and destruction that were attached to that covenant. Only after these curses had taken effect could there be any hope for the future.",
+          "refs": [
+            "EZK.4.1-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 4:1–7:27",
+          "body": "These chapters focus on words and actions that proclaimed doom to the city of Jerusalem (chs [4–5](ref:EZK.4.1-5.17)) and to the surrounding land of Judah (chs [6–7](ref:EZK.6.1-7.27)).",
+          "refs": [
+            "EZK.4.1-7.27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 4:1-2",
+          "body": "The first of Ezekiel’s sign acts (see “Prophetic Sign Acts” Theme Note) was to create a detailed tableau depicting *Jerusalem... under siege*.",
+          "refs": [
+            "EZK.4.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 4:4-8",
+          "body": "The prophet’s second sign act was related to the first, but this time he was to act the roles of both God and victims of the *siege*. As a siege victim, he was tied up *with ropes* ([4:8](ref:EZK.4.8)) and confined to a single position. Possibly Ezekiel was not confined continually during this 14-month period, but performed this sign on a daily basis. As Ezekiel represented Israel, he was to *bear Israel’s sins* symbolically by lying on one side, without bringing atonement and forgiveness to Israel.",
+          "refs": [
+            "EZK.4.4-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 4:4-5",
+          "body": "*Israel* indicates the whole covenant community, not just the northern kingdom. The number *390* has been interpreted in various ways. A likely explanation is that 390 represents years, perhaps from early in Solomon’s reign (971–931 BC) to the destruction of Jerusalem (586 BC; see [2 Kgs 25:3-7](ref:2KI.25.3-7)).",
+          "refs": [
+            "EZK.4.4-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 4:9-17",
+          "body": "The near-starvation diet of *eight ounces of food* and *a jar of water for each day* represent siege rations and reflect a desperate situation in which there was not enough of any one kind of grain to make a whole loaf.",
+          "refs": [
+            "EZK.4.9-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 4:12-13",
+          "body": "Cooking over *human dung* would render the bread ceremonially unclean, thus defiling Ezekiel when he ate it. The Israelites had to eat *defiled bread* in exile, when it was extremely difficult to observe kosher dietary laws. They would be unclean and cut off from the cleansing presence of the Lord.",
+          "refs": [
+            "EZK.4.12-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 4:14-15",
+          "body": "The prophet protested that he had never eaten anything unclean. The Lord relented, allowing Ezekiel to cook his food over *cow dung* and to follow the law regarding disposal of human excrement (see [Deut 23:12-14](ref:DEU.23.12-14)).",
+          "refs": [
+            "EZK.4.14-15"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EZK",
+  "chapter": 4
+}

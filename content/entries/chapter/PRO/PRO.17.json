@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "chapter:PRO.17",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PRO.17"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PRO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.66"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAL.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.12"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Proverbs 17"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Proverbs 17",
+      "summary": "Wisdom is so much more important than privilege that if children act like fools, a wise servant will rise to prominence over the household.",
+      "sections": []
+    }
+  },
+  "book": "PRO",
+  "chapter": 17
+}

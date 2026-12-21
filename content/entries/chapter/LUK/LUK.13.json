@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:LUK.13",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "LUK.13"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:LUK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.118"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.34"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Luke 13"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Luke 13",
+      "summary": "Jesus was responding to a popular claim that bad things only happen to bad people. Sin has negative consequences, but not every bad thing is a result of sin.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Luke 13:1-4",
+          "body": "Jesus was responding to a popular claim that bad things only happen to bad people. Sin has negative consequences, but not every bad thing is a result of sin. Jesus then clarified that all people are sinners who need to repent ([13:3](ref:LUK.13.3), [5](ref:LUK.13.5); see [Job 4:7](ref:JOB.4.7); [8:4](ref:JOB.8.4), [20](ref:JOB.8.20); [22:5](ref:JOB.22.5); see also [Pss 34:21](ref:PSA.34.21); [75:10](ref:PSA.75.10); [Prov 3:33](ref:PRO.3.33); [10:3](ref:PRO.10.3), [6-7](ref:PRO.10.6-7), [16](ref:PRO.10.16), [24-25](ref:PRO.10.24-25); [John 9:2-3](ref:JHN.9.2-3)).",
+          "refs": [
+            "LUK.13.1-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 13:6-9",
+          "body": "The parable of the barren fig tree illustrated Jesus’ ministry to Israel. Unless the nation produced the fruit of repentance, it would face judgment. The parable is open-ended—Israel was being offered the chance to respond. Cp. [Matt 21:18-19](ref:MAT.21.18-19) // [Mark 11:12-14](ref:MRK.11.12-14).",
+          "refs": [
+            "LUK.13.6-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 13:15-16",
+          "body": "*You hypocrites!* The religious leaders would take care of their own animals on the Sabbath (to protect their investment) but then refuse to meet the needs of a fellow human being. In an ironic wordplay, the same word is translated *untie* ([13:15](ref:LUK.13.15)) and *released* ([13:16](ref:LUK.13.16)). The religious leaders would free their animals but not a *daughter of Abraham*—one of God’s chosen people and a recipient of his favor.\n*in bondage by Satan:* Jesus’ exorcisms and healings manifested the Kingdom of God and the defeat of Satan (see [11:20](ref:LUK.11.20)).",
+          "refs": [
+            "LUK.13.15-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 13:18-21",
+          "body": "The parables of the *mustard seed* and the *yeast* reveal the nature of the Kingdom of God. Like a mustard seed, it grows from a tiny size until it becomes large; like yeast leavening dough, it permeates the entire world.",
+          "refs": [
+            "LUK.13.18-21"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "LUK",
+  "chapter": 13
+}

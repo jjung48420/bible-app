@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:EZR.4",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EZR.4"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EZR"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NEH.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NEH.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Ezra 4"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Ezra 4",
+      "summary": "These verses are a parenthetical discussion of later opposition to Jewish rebuilding efforts. The account actually belongs with much later events in the reign of Xerxes (486–465 BC) and Artaxerxes I (465–424 BC), but it is included here because it fits with the theme of opposition.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Ezra 3:1–4:5",
+          "body": "After resettling in various towns in Judah, the community turned to restoring the worship of God at Jerusalem. They quickly rebuilt the altar and began regular sacrifices in time to celebrate the Jewish festivals ([3:4](ref:EZR.3.4)), and then they began the more difficult task of rebuilding the Temple itself ([3:8](ref:EZR.3.8)). Soon they faced opposition from local foreigners ([4:1-5](ref:EZR.4.1-5)).",
+          "refs": [
+            "EZR.3.1-4.5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezra 4:6-23",
+          "body": "These verses are a parenthetical discussion of later opposition to Jewish rebuilding efforts. The account actually belongs with much later events in the reign of Xerxes (486–465 BC) and Artaxerxes I (465–424 BC), but it is included here because it fits with the theme of opposition. Chronologically, [4:6](ref:EZR.4.6) fits between chs [6](ref:EZR.6.1-22) and [7](ref:EZR.7.1-28), while [4:7-23](ref:EZR.4.7-23) fits before [Neh 1](ref:NEH.1.1-11).",
+          "refs": [
+            "EZR.4.6-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezra 4:11-22",
+          "body": "Ezra includes a copy in Aramaic of the letter sent to Artaxerxes and his reply.",
+          "refs": [
+            "EZR.4.11-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezra 4:15-16",
+          "body": "The Persians had access to Babylonian *records*, which described Jerusalem’s revolts against Nebuchadnezzar (see [2 Kgs 24:1-7](ref:2KI.24.1-7)).\nThe claim that the Persians would lose the whole *province west of the Euphrates* was an exaggeration: The Jews actually comprised a small minority in that province.",
+          "refs": [
+            "EZR.4.15-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezra 4:19-20",
+          "body": "King Jehoiakim (609–598 BC) had rebelled against Babylon in about 601 BC, and King Zedekiah (597–586 BC) had rebelled in about 588 BC (see [2 Kgs 25:2](ref:2KI.25.2)).",
+          "refs": [
+            "EZR.4.19-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezra 4:24–5:5",
+          "body": "Ezra now returns to telling about the building of the Temple in 520–515 BC.",
+          "refs": [
+            "EZR.4.24-5.5"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EZR",
+  "chapter": 4
+}

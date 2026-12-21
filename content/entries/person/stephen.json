@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "person:stephen",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ACT.6.5-8.2",
+    "ACT.11.19",
+    "ACT.22.20"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:ACT.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.22"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Stephen"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Stephen",
+      "summary": "Stephen was an exemplary early Christian who, as a result of the boldness of his witness, was arrested and killed by the Jewish authorities. He is known as the first Christian martyr.",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "Stephen was an exemplary early Christian who, as a result of the boldness of his witness, was arrested and killed by the Jewish authorities. He is known as the first Christian martyr.\n\nStephen was one of seven men chosen to help administer the distribution of food to needy Christians in Jerusalem ([Acts 6:1-6](ref:ACT.6.1-6)). He was the most prominent of the seven and is singled out as a man “full of faith and the Holy Spirit” ([6:5](ref:ACT.6.5)). Manifesting the grace and power of God in an unusual measure, he did miraculous things ([6:8](ref:ACT.6.8)) and proved to be a bold and effective evangelist and defender of the faith ([6:9-10](ref:ACT.6.9-10)). His witness was so powerful, he was soon arrested by the authorities and brought before the high council for interrogation ([6:9-12](ref:ACT.6.9-12)).\n\nWhen witnesses accused Stephen of speaking against the sacred Temple and the law of Moses ([Acts 6:13-14](ref:ACT.6.13-14); cp. [Mark 13:2](ref:MRK.13.2); [John 2:19](ref:JHN.2.19); [4:21](ref:JHN.4.21)), he defended himself before the Jewish high council ([Acts 7:1-53](ref:ACT.7.1-53)). He spoke of Israel’s long history of resisting God and his servants—first Moses and now the Prophet whom Moses had predicted ([7:51-53](ref:ACT.7.51-53)). The Jewish authorities, infuriated by Stephen’s bold accusations, dragged him outside the city and stoned him to death ([7:54-60](ref:ACT.7.54-60)). As he died, Stephen prayed that they might be forgiven ([7:60](ref:ACT.7.60)).\n\nStephen’s bold witness gave rise to the first wave of persecution of the early Christians ([8:1-3](ref:ACT.8.1-3)). But this persecution resulted in the Good News spreading even wider as the believers fled Jerusalem and proclaimed the message of Jesus everywhere they went ([8:4](ref:ACT.8.4); [11:19-21](ref:ACT.11.19-21)). Stephen’s martyrdom thus marks the beginning of the spread of the Good News beyond the borders of Judea.\n\nStephen’s life reminds us of the determined opposition that a faithful Christian witness can provoke. A bold testimony for Christ may be costly (see [Rev 2:10](ref:REV.2.10), [13](ref:REV.2.13)), but there is no insuperable barrier to the growth of the church (see [Matt 16:18](ref:MAT.16.18); [Acts 8:1-4](ref:ACT.8.1-4)).",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "ACT.6.5-8.2"
+        },
+        {
+          "ref": "ACT.11.19"
+        },
+        {
+          "ref": "ACT.22.20"
+        }
+      ]
+    }
+  },
+  "order": 105,
+  "book": "ACT"
+}

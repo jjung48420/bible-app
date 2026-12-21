@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "chapter:GEN.36",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GEN.36"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:GEN"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:OBA.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Genesis 36"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Genesis 36",
+      "summary": "The book turns to the accounts of Isaac’s sons, concluding the unchosen line of Esau (ch 36) before proceeding with the chosen line of Jacob (ch 37).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Genesis 36:1-43",
+          "body": "The book turns to the accounts of Isaac’s sons, concluding the unchosen line of Esau (ch [36](ref:GEN.36.1-43)) before proceeding with the chosen line of Jacob (ch [37](ref:GEN.37.1-36)).",
+          "refs": [
+            "GEN.36.1-43"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 36:1-8",
+          "body": "The *account* of *Esau* stresses two points. First, Esau’s sons were *born... in the land of Canaan* ([36:5](ref:GEN.36.5)) before he moved to *Seir* ([36:8](ref:GEN.36.8)). Jacob’s children, by contrast, were almost all born outside the land but then moved into it. God was giving the land to Jacob and his descendants and so made room for them by providing for Esau in a different place. Second, Esau’s other name was *Edom*. Israel often struggled with the Edomites (see [1 Sam 21:7](ref:1SA.21.7); [22:9-22](ref:1SA.22.9-22); [Obad 1](ref:OBA.1.1-21)).",
+          "refs": [
+            "GEN.36.1-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 36:2-3",
+          "body": "Esau’s three wives—*Adah*, *Oholibamah*, and *Basemath*—are listed. Two of these wives’ names are different from those listed earlier ([26:34](ref:GEN.26.34); [28:9](ref:GEN.28.9)). Perhaps the others died, or Esau favored these three among a total of six, or these were just different names for the same three. There is not enough information to decide.",
+          "refs": [
+            "GEN.36.2-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 36:7-8",
+          "body": "*Esau*, like Lot, left for the eastern land (cp. [13:5-6](ref:GEN.13.5-6)).",
+          "refs": [
+            "GEN.36.7-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 36:9-43",
+          "body": "This passage begins a second *account of Esau’s descendants* ([36:1](ref:GEN.36.1)); it traces the family to subsequent generations and alliances.",
+          "refs": [
+            "GEN.36.9-43"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 36:9-14",
+          "body": "The *descendants* of Esau’s five sons are named.",
+          "refs": [
+            "GEN.36.9-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 36:15-19",
+          "body": "Thirteen of Esau’s descendants had positions as *leaders of various clans*. A picture begins to emerge of Esau as a grand overlord of tribes (cp. [36:40-43](ref:GEN.36.40-43)).",
+          "refs": [
+            "GEN.36.15-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 36:20-30",
+          "body": "*Seir the Horite* was an early inhabitant of the land; his descendants populated the region until Esau moved in and displaced them ([Deut 2:12](ref:DEU.2.12)).",
+          "refs": [
+            "GEN.36.20-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 36:31-39",
+          "body": "It is not clear how these *kings* of *Edom* were related to Esau. The clans in Edom followed the same pattern of organization as the later tribes of Israel. They eventually chose a king from one of their tribes and carried on a line of succession from him.",
+          "refs": [
+            "GEN.36.31-39"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Genesis 36:40-43",
+          "body": "These chiefs descended from Esau, who was a great and powerful overlord. As father of the Edomites, he ruled over clans and regions, with eleven chiefs descended from him. By separating from Jacob, Esau was beginning to shake Jacob’s yoke from his neck ([27:39-40](ref:GEN.27.39-40)).",
+          "refs": [
+            "GEN.36.40-43"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "GEN",
+  "chapter": 36
+}

@@ -1,0 +1,384 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.119",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.119"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2TI.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.17"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 119"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 119",
+      "summary": "This psalm combines elements of wisdom, lament, praise, thanksgiving, and confession. Eight Hebrew words are used frequently, translated as “instructions,” “laws,” “words,” “regulations,” “statutes,” “commands,” “decrees,” “commandments,” and “promises.” Together, these words encourage love for and obedience to God’s instructions, as found in the Scriptures (see 2 Tim 3:14-17).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:1-176",
+          "body": "This psalm combines elements of wisdom, lament, praise, thanksgiving, and confession. Eight Hebrew words are used frequently, translated as “instructions,” “laws,” “words,” “regulations,” “statutes,” “commands,” “decrees,” “commandments,” and “promises.” Together, these words encourage love for and obedience to God’s instructions, as found in the Scriptures (see [2 Tim 3:14-17](ref:2TI.3.14-17)). The expression of deep commitment to these instructions unifies the psalm.",
+          "refs": [
+            "PSA.119.1-176"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:1-8",
+          "body": "*Aleph* (*א*): God, the author of these *instructions*, commands that his followers live by them. The psalmist prays to be given the grace to live by that revelation.",
+          "refs": [
+            "PSA.119.1-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:1-4",
+          "body": "The wise are happy. They are *people of integrity* (see [84:11](ref:PSA.84.11)) who *follow* the path of divine instruction. They *obey* God’s revelation and *search* for it *with all their hearts* (see [27:7](ref:PSA.27.7); [119:10](ref:PSA.119.10), [45](ref:PSA.119.45), [94](ref:PSA.119.94), [155](ref:PSA.119.155)), and they reject all forms of evil. Cp. [1:1-2](ref:PSA.1.1-2).",
+          "refs": [
+            "PSA.119.1-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:9-16",
+          "body": "*Beth* (*ב*): The psalmist is determined to pursue purity and encourages the cultivation of wisdom through God’s principles ([119:9](ref:PSA.119.9)) and instructions ([119:10-16](ref:PSA.119.10-16)).",
+          "refs": [
+            "PSA.119.9-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:17-24",
+          "body": "*Gimel* (*ג*): Like a *foreigner* in hostile territory, God’s *servant* needs God’s guidance.",
+          "refs": [
+            "PSA.119.17-24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:17-18",
+          "body": "The psalmist seeks to please the Lord with a full and obedient life of praise ([118:17](ref:PSA.118.17); [119:25](ref:PSA.119.25), [77](ref:PSA.119.77), [116](ref:PSA.119.116), [144](ref:PSA.119.144), [175](ref:PSA.119.175)). Only the Lord can remove his adversaries and enable him to *see* the wonderful truths found in God’s instructions.",
+          "refs": [
+            "PSA.119.17-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:20-21",
+          "body": "The *arrogant* are probably those who mock the psalmist ([119:22-23](ref:PSA.119.22-23)).",
+          "refs": [
+            "PSA.119.20-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:23-24",
+          "body": "Those who *meditate* on God’s instructions receive *wise advice* from them.",
+          "refs": [
+            "PSA.119.23-24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:25-32",
+          "body": "*Daleth* (*ד*): Though the poet feels anguish and sorrow, he entreats the Lord to revive him because he wants to obey the Lord. Suffering and death may result from the Lord’s chastening ([118:17-18](ref:PSA.118.17-18); [119:67](ref:PSA.119.67), [71](ref:PSA.119.71), [75](ref:PSA.119.75)), but his instruction revives the weary soul (see [119:12](ref:PSA.119.12)).",
+          "refs": [
+            "PSA.119.25-32"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:33-40",
+          "body": "*He* (*ה*): As a student, the poet asks his teacher, God, to renew life and to transform disgrace into righteousness.",
+          "refs": [
+            "PSA.119.33-40"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:41-48",
+          "body": "*Waw* (*ו*): The psalmist prays that God’s word would continue to be the source of his *love* and *salvation*.",
+          "refs": [
+            "PSA.119.41-48"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:41-43",
+          "body": "The psalmist asks to be saved from enemies who speak harshly (see [42:10](ref:PSA.42.10); [44:16](ref:PSA.44.16); [89:50-51](ref:PSA.89.50-51); [102:8](ref:PSA.102.8)).",
+          "refs": [
+            "PSA.119.41-43"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:44-46",
+          "body": "The psalmist is determined to obey the Lord.",
+          "refs": [
+            "PSA.119.44-46"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:47-48",
+          "body": "The psalmist finds *delight* in God’s word in spite of pain ([119:92](ref:PSA.119.92), [143](ref:PSA.119.143)).",
+          "refs": [
+            "PSA.119.47-48"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:49-56",
+          "body": "*Zayin* (*ז*): The psalmist asks God to *remember* his word as the psalmist also remembers God’s word and his name. Remembrance expresses devotion.",
+          "refs": [
+            "PSA.119.49-56"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:57-64",
+          "body": "*Heth* (*ח*): The psalmist seeks God’s favor and *unfailing love*. Although surrounded by evildoers, he remains a loyal servant of the Lord.",
+          "refs": [
+            "PSA.119.57-64"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:65-72",
+          "body": "*Teth* (*ט*): The psalmist describes himself as a penitent sinner who gratefully accepts the Lord’s discipline.",
+          "refs": [
+            "PSA.119.65-72"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:65-68",
+          "body": "*Good judgment and knowledge* come from wisdom ([111:10](ref:PSA.111.10)).\nThe psalmist admits that he *used to wander off* like a stray sheep ([119:176](ref:PSA.119.176)).\n*you disciplined me:* See [119:25-29](ref:PSA.119.25-29).\n*You are good and do only good:* God’s character is perfect ([97:2](ref:PSA.97.2); [Jas 1:17](ref:JAS.1.17); [1 Jn 1:5](ref:1JN.1.5)).",
+          "refs": [
+            "PSA.119.65-68"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:73-80",
+          "body": "*Yodh* (*י*): In this prayer for comfort and compassion, the psalmist commits himself to his Creator, who has afflicted him. He wants God to pay back his enemies for the wrongs they have done. He also prays to receive the gift of life. He not only prays for himself but also considers the whole community of the godly, asking that God’s answers to prayer would encourage them.",
+          "refs": [
+            "PSA.119.73-80"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:73-76",
+          "body": "As God’s child, the psalmist asks for divine wisdom.",
+          "refs": [
+            "PSA.119.73-76"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:81-88",
+          "body": "*Kaph* (*כ*): The psalmist is *worn out* from *waiting* for the Lord, but his *hope* is in God’s future *rescue*.",
+          "refs": [
+            "PSA.119.81-88"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:85-88",
+          "body": "God’s word is *trustworthy*, in contrast to the deceptions of the enemies *who hunt* the psalmist *down without cause* (see [119:78](ref:PSA.119.78)).",
+          "refs": [
+            "PSA.119.85-88"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:89-96",
+          "body": "*Lamedh* (*ל*): The stability of God’s wisdom gives understanding. God’s word provides order and a framework for living, even when under pressure from adversaries.",
+          "refs": [
+            "PSA.119.89-96"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:97-104",
+          "body": "*Mem* (*מ*): The instruction and wisdom of God through his word are far superior to the best that human teachers can offer.",
+          "refs": [
+            "PSA.119.97-104"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:97-102",
+          "body": "*make me wiser:* God’s word provides wisdom and perspective. God is the true source of wisdom.",
+          "refs": [
+            "PSA.119.97-102"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:103-104",
+          "body": "Wisdom is preferable to even the finest food ([19:10](ref:PSA.19.10); [81:16](ref:PSA.81.16)).\nThe psalmist had already rejected the delusion offered by the way of folly (see [119:18](ref:PSA.119.18), [78](ref:PSA.119.78), [86](ref:PSA.119.86), [163](ref:PSA.119.163)).",
+          "refs": [
+            "PSA.119.103-104"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:105-112",
+          "body": "*Nun* (*נ*): The psalmist’s devotion to God’s word comes from within his being ([119:112](ref:PSA.119.112)) and guides his external life.",
+          "refs": [
+            "PSA.119.105-112"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:105-106",
+          "body": "The Lord’s *word is a lamp* that provides perspective, hope, and guidance in darkness ([18:25-29](ref:PSA.18.25-29); [119:130](ref:PSA.119.130)). Even more, this *light* gives life ([Prov 6:23](ref:PRO.6.23)).",
+          "refs": [
+            "PSA.119.105-106"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:108-112",
+          "body": "*offering of praise:* This Hebrew expression is unique in the Old Testament (cp. [50:23](ref:PSA.50.23)).\nThe psalmist is vulnerable to his opponents because of his commitment to a wise life.",
+          "refs": [
+            "PSA.119.108-112"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:113-120",
+          "body": "*Samekh* (*ס*): The psalmist declares his hatred of evil and his love for God and his ways.",
+          "refs": [
+            "PSA.119.113-120"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:121-128",
+          "body": "*Ayin* (*ע*): The servant of the Lord strains to endure the evil around him. He boldly petitions the Lord to rescue him immediately!",
+          "refs": [
+            "PSA.119.121-128"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:129-136",
+          "body": "*Pe* (*פ*): The psalmist prays earnestly for God to speak to him as he suffers from his adversities.",
+          "refs": [
+            "PSA.119.129-136"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:137-144",
+          "body": "*Tsadhe* (*צ*): God is righteous, and his word is right and just, especially in contrast to the deceptions of the wicked.",
+          "refs": [
+            "PSA.119.137-144"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:145-152",
+          "body": "*Qoph* (*ק*): The psalmist prays to the Lord at night. Although God appears to be distant, he is nearby.",
+          "refs": [
+            "PSA.119.145-152"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:145-148",
+          "body": "*I pray* and *I cry out* translate the same Hebrew verb.\n*I rise early* and *I stay awake* translate the same Hebrew verb.",
+          "refs": [
+            "PSA.119.145-148"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:150-151",
+          "body": "*Coming to attack me* (or are coming near to me) is a Hebrew wordplay on *but you are near*. The wicked remain far from God’s instructions, whereas the psalmist stays near, so he does not need to fear.",
+          "refs": [
+            "PSA.119.150-151"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:153-160",
+          "body": "*Resh* (*ר*): This petition for *life* can be found throughout [Ps 119](ref:PSA.119.1-176), but it is concentrated in this stanza.",
+          "refs": [
+            "PSA.119.153-160"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:161-168",
+          "body": "*Shin* (*ש*): The psalmist looks beyond his adversaries to the peace of God. This perspective allows him to praise God throughout the day.",
+          "refs": [
+            "PSA.119.161-168"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:161-164",
+          "body": "*my heart trembles... I rejoice:* Fear, trembling, and joy mark the psalmist’s devotion to God.\nGod’s word is a *treasure*.\nIn the Old Testament, *seven* signifies wholeness.",
+          "refs": [
+            "PSA.119.161-164"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 119:169-176",
+          "body": "*Taw* (*ת*): God’s servant petitions the Lord one final time; he still feels like a lost sheep.",
+          "refs": [
+            "PSA.119.169-176"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 119
+}

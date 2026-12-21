@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "id": "chapter:JER.48",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.48"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JER"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.13"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Jeremiah 48"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jeremiah 48",
+      "summary": "The Lord decreed the destruction and future restoration of Moab and Ammon, the two nations descended from Lot, Abraham’s nephew (Gen 19:36-38).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 48:1–49:6",
+          "body": "The Lord decreed the destruction and future restoration of Moab and Ammon, the two nations descended from Lot, Abraham’s nephew ([Gen 19:36-38](ref:GEN.19.36-38)).",
+          "refs": [
+            "JER.48.1-49.6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 48:1-47",
+          "body": "Moab, one of two nations descended from Abraham’s nephew Lot ([Gen 19:36-38](ref:GEN.19.36-38)), was the next nation brought to trial in the Lord’s courtroom (cp. [Isa 15–16](ref:ISA.15.1-16.14)). Moab’s territory lay between the Arnon River and the Zered Brook east of the Dead Sea. At the time, the Moabites felt self-assured because they were relatively free from the military reach of the Babylonians. However, the Lord found the Moabites to be greedy and cruel, and their worship was vicious and sensuous.",
+          "refs": [
+            "JER.48.1-47"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 48:3-4",
+          "body": "Little is known about the village of *Horonaim* (see [Isa 15:5](ref:ISA.15.5)); it was probably situated near the southeastern shore of the Dead Sea.",
+          "refs": [
+            "JER.48.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 48:5-6",
+          "body": "*Luhith* was another small village near Horonaim. The sorrows of oppression would reach into the smallest places.",
+          "refs": [
+            "JER.48.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 48:8-10",
+          "body": "The Lord sentenced all the *towns* of *Moab* to destruction, and he warned the agents of his judgment to faithfully carry out his decree.",
+          "refs": [
+            "JER.48.8-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 48:11-12",
+          "body": "*Moab* had a long history of relative *peace* and a culture that its people highly valued. Vineyards were plentiful in Moab. After the juice was squeezed from the grapes, the *wine* was stored in clay flasks until it became *fragrant and smooth*.",
+          "refs": [
+            "JER.48.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 48:18-19",
+          "body": "*Dibon* and nearby *Aroer* were key Moabite cities.",
+          "refs": [
+            "JER.48.18-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 48:21-25",
+          "body": "Eleven Moabite villages would soon hear that *the strength* of Moab’s *arm* was *broken*. This meant that the villages had no one to defend them against the advancing enemy.",
+          "refs": [
+            "JER.48.21-25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 48:26-27",
+          "body": "Moab’s hatred for Israel was ultimately *against the* Lord.",
+          "refs": [
+            "JER.48.26-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 48:34-39",
+          "body": "These verses describe the effects of the Lord’s judgment on the Moabite people.\nThe Moabite towns listed here were located along the small rivers that flow from the east into the Dead Sea.",
+          "refs": [
+            "JER.48.34-39"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 48:35-37",
+          "body": "The Moabites expressed their sorrow and grief with customary actions; they shaved their *heads and beards*, cut their *hands*, and used *burlap* for clothing ([41:5](ref:JER.41.5); [Job 1:20](ref:JOB.1.20)).",
+          "refs": [
+            "JER.48.35-37"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 48:43-45",
+          "body": "Between the *terror* (Hebrew *pakhad*), the *traps* (Hebrew *pakhath*), and a *snare* (Hebrew *pakh*), there would be no escape for the people of Moab.",
+          "refs": [
+            "JER.48.43-45"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JER",
+  "chapter": 48
+}

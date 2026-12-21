@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.74",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.74"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.41"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOB.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.27"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.14"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 74"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 74",
+      "summary": "The psalmist laments the destruction of the Temple in Jerusalem (586 BC) with vivid imagery, questions, fresh memories, and a direct appeal for the Lord to act (74:19-23).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Psalms 73:1–75:10",
+          "body": "The apparent prosperity of the wicked ([Ps 73](ref:PSA.73.1-28)) and God’s apparent rejection of his people ([Ps 74](ref:PSA.74.1-23)) raise questions about his justice. God is sovereign over the whole world, and he determines the time for judgment ([Ps 75](ref:PSA.75.1-10)).",
+          "refs": [
+            "PSA.73.1-75.10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 74:1-23",
+          "body": "The psalmist laments the destruction of the Temple in Jerusalem (586 BC) with vivid imagery, questions, fresh memories, and a direct appeal for the Lord to act ([74:19-23](ref:PSA.74.19-23)).",
+          "refs": [
+            "PSA.74.1-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 74:1-2",
+          "body": "In the aftermath of Jerusalem’s fall, it seemed that God had forgotten his special covenant relationship with his people.",
+          "refs": [
+            "PSA.74.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 74:3-8",
+          "body": "Like a guide, the psalmist points out to the Lord what took place during the destruction of Jerusalem in 586 BC.",
+          "refs": [
+            "PSA.74.3-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 74:19-23",
+          "body": "The poet urges God to act.",
+          "refs": [
+            "PSA.74.19-23"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 74
+}

@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "chapter:JDG.15",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JDG.15"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JDG"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.7"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Judges 15"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Judges 15",
+      "summary": "In revenge, Samson devastated the harvest of grain, wine (vineyards), and cooking oil (olive groves).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Judges 14:1–16:31",
+          "body": "*Samson*, who receives more attention in the book of Judges than any other judge, is even more of an enigma than Jephthah. Samson reflects a high level of inspiration as a leader. He also personifies the inexorable march toward chaos that highlights the need for a more centralized society under a godly ruler.",
+          "refs": [
+            "JDG.14.1-16.31"
+          ]
+        },
+        {
+          "kind": "context",
+          "heading": "Judges 14:1–15:17",
+          "body": "Samson’s choice to marry a Philistine woman was the Lord’s means ([14:4](ref:JDG.14.4)) of beginning to confront the Philistine challenge (see [13:5](ref:JDG.13.5)). One thing led to another, punctuated by three occasions when the Spirit *came powerfully upon him* ([14:6](ref:JDG.14.6), [19](ref:JDG.14.19); [15:14](ref:JDG.15.14)). Throughout these events, Samson was a powerful but flawed hero.",
+          "refs": [
+            "JDG.14.1-15.17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Judges 15:3-5",
+          "body": "In revenge, Samson devastated the harvest of *grain*, wine (*vineyards*), and cooking oil (*olive groves*).",
+          "refs": [
+            "JDG.15.3-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Judges 15:6-10",
+          "body": "The chain of revenge was complicated (cp. [9:7-21](ref:JDG.9.7-21)). First, *Samson* took revenge on the community of Philistines, not on his in-laws. Next, *the Philistines* accepted that Samson was a victim of injustice (see study note on 14:20) and took revenge on Samson’s in-laws, which then led Samson to avenge his in-laws by attacking the Philistines. It all triggered a potential war with Israel. God was beginning to rescue Israel through Samson ([13:5](ref:JDG.13.5); cp. [1 Sam 7:3](ref:1SA.7.3)).",
+          "refs": [
+            "JDG.15.6-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Judges 15:14-15",
+          "body": "Both Samson and the Judeans seem to have been satisfied with this relatively small victory and did not follow up by overthrowing Philistine oppression. This failure reflects Israel’s declining confidence in God’s promises.",
+          "refs": [
+            "JDG.15.14-15"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JDG",
+  "chapter": 15
+}

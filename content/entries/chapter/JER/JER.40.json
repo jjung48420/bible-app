@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:JER.40",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.40"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JER"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.25"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Jeremiah 40"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jeremiah 40",
+      "summary": "This passage provides some details about what happened to Jeremiah immediately after the fall of Jerusalem.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 40:1-6",
+          "body": "This passage provides some details about what happened to Jeremiah immediately after the fall of Jerusalem.",
+          "refs": [
+            "JER.40.1-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 40:2-3",
+          "body": "*The captain of the guard* quoted the prediction of *the* Lord through Jeremiah that had now been fulfilled.",
+          "refs": [
+            "JER.40.2-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 40:7-12",
+          "body": "The new government was organized under Gedaliah, who belonged to a family of high rank. His grandfather Shaphan had taken King Josiah the scroll of the law that sparked reformation ([2 Kgs 22:10](ref:2KI.22.10)). Gedaliah’s father, Ahikam, had held a high post in Jehoiakim’s close circle of officials, and he had saved Jeremiah’s life ([Jer 26:24](ref:JER.26.24)).",
+          "refs": [
+            "JER.40.7-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 40:7-8",
+          "body": "News spread swiftly among the *Judean guerrilla bands* and the *poor people who were left behind* about Gedaliah’s appointment as governor. A small group of guerrilla leaders arranged to meet with Gedaliah in order to gain a better understanding of the new governor’s plans.",
+          "refs": [
+            "JER.40.7-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 40:9-10",
+          "body": "Gedaliah did his best to assure the Judean guerrillas that peaceful settlement under the rule of the *Babylonians* would bring prosperity.",
+          "refs": [
+            "JER.40.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 40:11-12",
+          "body": "The new governor’s promises encouraged people of Judah who had *fled* to neighboring countries to move back to their land. The mention of a *great harvest* indicates that the Babylonians had not destroyed the crops when they laid siege to Jerusalem.",
+          "refs": [
+            "JER.40.11-12"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JER",
+  "chapter": 40
+}

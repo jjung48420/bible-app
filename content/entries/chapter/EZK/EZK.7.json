@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "chapter:EZK.7",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EZK.7"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EZK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOL.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:AMO.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:AMO.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.6"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Ezekiel 7"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Ezekiel 7",
+      "summary": "Ezekiel 7 contains three messages of doom (7:3-4, 5-9, 10-27). They reminded Judah that their forthcoming destruction was not a random twist of fate but an act of the Lord’s judgment.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Ezekiel 4:1–7:27",
+          "body": "These chapters focus on words and actions that proclaimed doom to the city of Jerusalem (chs [4–5](ref:EZK.4.1-5.17)) and to the surrounding land of Judah (chs [6–7](ref:EZK.6.1-7.27)).",
+          "refs": [
+            "EZK.4.1-7.27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 7:1-27",
+          "body": "[Ezekiel 7](ref:EZK.7.1-27) contains three messages of doom ([7:3-4](ref:EZK.7.3-4), [5-9](ref:EZK.7.5-9), [10-27](ref:EZK.7.10-27)). They reminded Judah that their forthcoming destruction was not a random twist of fate but an act of the Lord’s judgment.",
+          "refs": [
+            "EZK.7.1-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 7:1-2",
+          "body": "As the prophet unfolded his message, the scope of the threatened judgment kept increasing, like ripples spreading outward from a stone dropped into a pond. Now the judgment he announced was not just for *Israel*, as in ch [6](ref:EZK.6.1-14), but against the whole land, *east, west, north, or south*. This global judgment upon God’s people would be tantamount to the end of the world. Judgment was no longer imminent, as in the previous oracles; it had arrived.",
+          "refs": [
+            "EZK.7.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 7:3-4",
+          "body": "There was *no hope* that God would change his mind.\n*Then you will know that I am the* Lord*:* When they received exactly what they deserved, the people would recognize the Lord’s power and holiness.",
+          "refs": [
+            "EZK.7.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 7:5-9",
+          "body": "A second message reiterates the personal nature of the coming judgment. The people would not simply know that God is the Lord, as in [7:4](ref:EZK.7.4). The Lord, who once showed himself to his people as “the Lord who heals you” ([Exod 15:26](ref:EXO.15.26)), had now become “the Lord who strikes you.” The day of the Lord had come ([Joel 1:15](ref:JOL.1.15); [Amos 5:18-20](ref:AMO.5.18-20)).",
+          "refs": [
+            "EZK.7.5-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 7:12-27",
+          "body": "Comprehensive judgment is depicted in two parallel panels, [7:12-18](ref:EZK.7.12-18) and [7:19-27](ref:EZK.7.19-27). Each begins with the futility of material gain in view of this impending judgment and moves through the arrival of war and its associated horrors to a declaration of universal ineffectiveness, terror, and mourning.",
+          "refs": [
+            "EZK.7.12-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 7:12-13",
+          "body": "Commercial transactions would lose their meaning. There would be no such thing as a good deal or a bad deal; *buyers* and *sellers* alike would face God’s *terrible anger*.",
+          "refs": [
+            "EZK.7.12-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 7:20-22",
+          "body": "Their formerly precious objects were contaminated and contaminating because they were used *to make detestable idols and vile images*.\nGod would hand over his *treasured land*, the home of his sanctuary ([Deut 12:5](ref:DEU.12.5), [11](ref:DEU.12.11)), to brutal and ruthless pagans. Since Israel had repeatedly failed to distinguish between true and false places of worship, continued in pagan worship at the high places, and even brought idols into the Temple ([Ezek 8](ref:EZK.8.1-18)), God would destroy the pagan centers of worship in the land and even in the Temple in Jerusalem. In the past God had defended Jerusalem against overwhelming odds (see [2 Kgs 18:1–19:37](ref:2KI.18.1-19.37)), but now he would abandon her to her well-deserved fate.",
+          "refs": [
+            "EZK.7.20-22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 7:23-27",
+          "body": "Neither religious authorities (*prophets* and *priests*) nor civil *leaders* (*king* or *prince*) could bring the *peace* the people were looking for. High-born and low-born alike would be helpless in facing their judgment. In the complete absence of guidance and direction, no hope would be left for the people.",
+          "refs": [
+            "EZK.7.23-27"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EZK",
+  "chapter": 7
+}

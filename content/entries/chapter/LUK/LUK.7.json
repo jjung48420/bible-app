@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:LUK.7",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "LUK.7"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:LUK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.61"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.11"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Luke 7"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Luke 7",
+      "summary": "This episode shows God’s message of salvation is for Gentiles as well as Jews.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Luke 7:1-10",
+          "body": "This episode shows God’s message of salvation is for Gentiles as well as Jews.",
+          "refs": [
+            "LUK.7.1-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 7:11-17",
+          "body": "Jesus raised three people from the dead; the others were Jairus’s daughter ([8:40-56](ref:LUK.8.40-56)) and Lazarus ([John 11:38-44](ref:JHN.11.38-44)). Jesus has authority over life and death (cp. [1 Kgs 17:17-24](ref:1KI.17.17-24); [2 Kgs 4:18-37](ref:2KI.4.18-37)).",
+          "refs": [
+            "LUK.7.11-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 7:13-14",
+          "body": "The word translated *coffin* may refer to a casket or a funeral bier. A Jew was rendered unclean by touching a dead body or the coffin or bier ([Lev 21:1](ref:LEV.21.1), [11-12](ref:LEV.21.11-12)). As when he touched the man with leprosy ([Luke 5:13](ref:LUK.5.13)), however, Jesus was not defiled. He replaced disease and death with cleansing and life.",
+          "refs": [
+            "LUK.7.13-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 7:18-23",
+          "body": "*The disciples of John the Baptist:* See study note on 5:33. John was now in prison ([3:19-20](ref:LUK.3.19-20)), wondering whether Jesus was truly the Messiah, since he did not act like a powerful warrior–king who would overthrow the Romans. In response, Jesus defined his messianic role.",
+          "refs": [
+            "LUK.7.18-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 7:31-35",
+          "body": "*To what can I compare the people of this generation?* Jesus compares Israel to fickle children in the marketplace who play games of make-believe. They called John the Baptist to dance (a wedding game), but the solemn prophet refused, calling them instead to mourning and repentance for their sins. Then they called on Jesus to mourn (a funeral game), but he was the bridegroom who announced the joyful celebration banquet of the Kingdom of God, so it would not have been fitting for him to mourn (cp. [Mark 2:19-20](ref:MRK.2.19-20)).",
+          "refs": [
+            "LUK.7.31-35"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 7:36-50",
+          "body": "Jesus’ comment in [7:35](ref:LUK.7.35) is now illustrated by one of “wisdom’s children” (see study note on 7:35), a repentant sinner who shows gratitude for the forgiveness she has received.",
+          "refs": [
+            "LUK.7.36-50"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Luke 7:44-46",
+          "body": "Simon had neglected to show Jesus the common courtesies of hospitality. Since roads were dusty, a servant would *wash the dust from* a guest’s *feet*. Greeting a guest *with a kiss* on both cheeks is normal in the Middle East even today. Anointing the *head* with *olive oil* was a way to honor a respected guest.",
+          "refs": [
+            "LUK.7.44-46"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "LUK",
+  "chapter": 7
+}

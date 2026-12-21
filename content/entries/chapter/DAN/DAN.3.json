@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:DAN.3",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "DAN.3"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:DAN"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.14"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Daniel 3"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Daniel 3",
+      "summary": "Nebuchadnezzar’s megalomania, perhaps encouraged by the vision of ch 2, inspired him to construct a gilded statue and demand that everyone in his empire worship it. He had not learned the lesson that God cannot be captured in any created thing.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Daniel 2:1–6:28",
+          "body": "This section contains stories and dreams from the experiences of Daniel and his friends in Babylon. Daniel exercised his special gift of understanding the meaning of dreams and his mastery of literature and science ([1:17](ref:DAN.1.17)). Chapter 2 gives a broad schematic view of all history until the appearance of God’s kingdom ([2:44-49](ref:DAN.2.44-49)). Chapters [3–6](ref:DAN.3.1-6.28) portray the demise of Babylon and the rise of Persia. History moves toward its inexorable goal—the everlasting Kingdom of God ([2:44](ref:DAN.2.44); [4:2-3](ref:DAN.4.2-3), [34](ref:DAN.4.34); [6:26](ref:DAN.6.26)).",
+          "refs": [
+            "DAN.2.1-6.28"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Daniel 3:1-30",
+          "body": "Nebuchadnezzar’s megalomania, perhaps encouraged by the vision of ch [2](ref:DAN.2.1-49), inspired him to construct a gilded statue and demand that everyone in his empire worship it. He had not learned the lesson that God cannot be captured in any created thing. The three young Hebrews refused to worship it as a god. They were faithful to the Lord, and the Lord rescued them from the king’s wrath.",
+          "refs": [
+            "DAN.3.1-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Daniel 3:16-18",
+          "body": "The three men declared their faithfulness to God above all. They were entrusting themselves to the God who had rescued the entire nation of Israel *from* the *power* of Pharaoh ([Exod 18:10](ref:EXO.18.10)). God later revealed that those who remain faithful unto death will be delivered even after they have died ([Dan 12:1-3](ref:DAN.12.1-3)).",
+          "refs": [
+            "DAN.3.16-18"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "DAN",
+  "chapter": 3
+}

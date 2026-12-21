@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "id": "chapter:1CO.15",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1CO.15"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1CO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GAL.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:COL.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CO.4"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Corinthians 15"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Corinthians 15",
+      "summary": "Some people in the church had doubts about a future resurrection of the dead. Paul reassures them and, perhaps in response to their skeptical questions, discusses the nature of a resurrection body.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 15:1-58",
+          "body": "Some people in the church had doubts about a future *resurrection of the dead*. Paul reassures them and, perhaps in response to their skeptical questions, discusses the nature of a resurrection body.",
+          "refs": [
+            "1CO.15.1-58"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 15:1-11",
+          "body": "Paul summarizes the Good News that he preached.",
+          "refs": [
+            "1CO.15.1-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 15:8-9",
+          "body": "*as though I had been born at the wrong time* (or as though I were stillborn): This phrase can refer to a miscarriage or stillbirth. Here it might express the unusual manner of Paul’s conversion, or the derogatory view some opponents held of his apostleship, or his own sense of unworthiness to be an apostle. The overall emphasis is on the extraordinary grace of God to Paul as a former persecutor of Christ’s people (see [Gal 1:13](ref:GAL.1.13); [Phil 3:6](ref:PHP.3.6); cp. [Acts 8:3](ref:ACT.8.3); [9:1-2](ref:ACT.9.1-2)).\n*I also saw him:* Paul came face to face with the risen Christ at his conversion (see [1 Cor 9:1](ref:1CO.9.1); [Acts 9:3-6](ref:ACT.9.3-6); [Gal 1:15-16](ref:GAL.1.15-16)).",
+          "refs": [
+            "1CO.15.8-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 15:12-34",
+          "body": "Paul now makes the case for a future *resurrection*.",
+          "refs": [
+            "1CO.15.12-34"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 15:12-20",
+          "body": "Christ’s resurrection confirms the reality of the future resurrection.",
+          "refs": [
+            "1CO.15.12-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 15:14-18",
+          "body": "If Christ has not risen from the dead, then Christian *faith is useless*. But in reality, Jesus’ resurrection is proof that the sacrifice of Christ fully atoned for human sins (see [15:3](ref:1CO.15.3)). *If Christ has not been raised*, then human beings remain unforgiven, under the judgment of God—*still guilty of* their *sins* (see [Rom 3:19](ref:ROM.3.19); [Eph 2:1-3](ref:EPH.2.1-3)).",
+          "refs": [
+            "1CO.15.14-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 15:21-23",
+          "body": "Adam’s sin contrasts with Christ’s resurrection (cp. [15:45-49](ref:1CO.15.45-49)).",
+          "refs": [
+            "1CO.15.21-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 15:24-28",
+          "body": "Christ is the Lord of all things, even *death* itself. Nevertheless, he remains subordinate to *God* his *Father*.",
+          "refs": [
+            "1CO.15.24-28"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 15:30-32",
+          "body": "The apostles’ willingness to *risk* their *lives* was based on their conviction that there is life beyond death. If there is no resurrection, such suffering is pointless.",
+          "refs": [
+            "1CO.15.30-32"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 15:35-58",
+          "body": "Paul discusses the nature of resurrection *bodies*, perhaps responding to skeptical questions. In the Greco-Roman world, belief in the immortality of the soul was common, but not belief in the resurrection of the body.",
+          "refs": [
+            "1CO.15.35-58"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 15:37-39",
+          "body": "Just as the shape of a *plant* does not resemble the seed, yet the plant’s growth is determined by the kind of seed, so the resurrection body will be unlike the present body, yet identifiable as belonging to the same person.",
+          "refs": [
+            "1CO.15.37-39"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 15:40-41",
+          "body": "Everything that God has made has its own *glory*—its own unique beauty and magnificence. The resurrection body will be unlike anything else.",
+          "refs": [
+            "1CO.15.40-41"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 15:42-44",
+          "body": "Just as growing plants differ from the seeds out of which they sprout, so resurrection bodies will be vastly unlike our mortal bodies.",
+          "refs": [
+            "1CO.15.42-44"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 15:45-49",
+          "body": "*Adam* and *Christ* founded two distinct humanities: One is natural and earthly, enslaved to sin and death; the other is spiritual and heavenly, purified and destined for life. Adam represents *the natural* (physical) *body* and Christ *the spiritual* (resurrection) *body*. See also [15:21-22](ref:1CO.15.21-22); [Rom 5:12-21](ref:ROM.5.12-21).",
+          "refs": [
+            "1CO.15.45-49"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Corinthians 15:45-46",
+          "body": "Just as Christ’s *life-giving Spirit* supersedes the natural life, the spiritual body will supersede the physical body.",
+          "refs": [
+            "1CO.15.45-46"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1CO",
+  "chapter": 15
+}

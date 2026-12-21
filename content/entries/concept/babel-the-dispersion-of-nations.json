@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "concept:babel-the-dispersion-of-nations",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GEN.11.1-9"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:GEN.11"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Babel: The Dispersion of Nations"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Babel: The Dispersion of Nations",
+      "summary": "The story of the tower of Babel, whose peak was to reach to heaven, explains how nations and ethnic groups were separated by language barriers and scattered geographically. After the Flood, when God had judged an exceedingly wicked human race, humans again rebelled against their Creator by constructing a tower “that reaches into the sky” (Gen 11:4).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The story of the tower of Babel, whose peak was to reach to heaven, explains how nations and ethnic groups were separated by language barriers and scattered geographically. After the Flood, when God had judged an exceedingly wicked human race, humans again rebelled against their Creator by constructing a tower “that reaches into the sky” ([Gen 11:4](ref:GEN.11.4)). Instead of worshiping the Lord, their intention was to exalt themselves and unify themselves apart from the Lord. God saw the danger that this posed: Their independence and arrogance would set them right back into a whirlpool of wickedness and, ultimately, destruction. So God intervened to “confuse the people with different languages” ([11:7](ref:GEN.11.7)) and “[scatter] them all over the world” ([11:9](ref:GEN.11.9)). Babel thus begins the history of differences and misunderstandings between peoples and nations who cannot understand one another’s languages and cultures—a separation that only begins to be reversed with the coming of the Holy Spirit (see [Acts 2](ref:ACT.2.1-47)).\n\nAfter the dispersion of the nations at Babel, God renewed his relationship with humanity in Abraham and his descendants ([Gen 12:1-9](ref:GEN.12.1-9)). In contrast with the people at Babel, Abraham was righteous because he “believed the Lord” and lived by faith in God rather than pride in his accomplishments ([15:6](ref:GEN.15.6); [17:1](ref:GEN.17.1); [18:19](ref:GEN.18.19); [26:5](ref:GEN.26.5)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.11.1-9"
+        }
+      ]
+    }
+  },
+  "order": 1006,
+  "book": "GEN"
+}

@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:JOB.7",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOB.7"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JOB"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.80"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ECC.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ECC.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.39"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.3"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Job 7"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Job 7",
+      "summary": "Job cried out to God, complaining that life was too brief (7:6-10). This complaint contrasts ironically with his earlier desire that God end it all (6:9).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Job 6:1–7:21",
+          "body": "Job’s response attacks his counselors (ch [6](ref:JOB.6.1-30)) and challenges God (ch [7](ref:JOB.7.1-21)). He excuses his passionate words by referencing the depths of his misery ([6:2-3](ref:JOB.6.2-3); [7:11](ref:JOB.7.11)). Job says that Eliphaz has failed to offer comfort or sympathy as a friend, having chosen instead to haggle over stale theological precepts.",
+          "refs": [
+            "JOB.6.1-7.21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 7:6-21",
+          "body": "Job cried out to God, complaining that life was too brief ([7:6-10](ref:JOB.7.6-10)). This complaint contrasts ironically with his earlier desire that God end it all ([6:9](ref:JOB.6.9)).",
+          "refs": [
+            "JOB.7.6-21"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 7:13-14",
+          "body": "Job’s sickbed *dreams* and *visions* echoed those of Eliphaz ([4:12-16](ref:JOB.4.12-16)).",
+          "refs": [
+            "JOB.7.13-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 7:17-18",
+          "body": "*that you should make so much of us:* Cp. [Ps 8:4-5](ref:PSA.8.4-5), which treats the same thoughts positively.\n*examine* (Hebrew *paqad*): In [Ps 8:4](ref:PSA.8.4), the same term means “to honor or care for”; Job used the term ironically, meaning “to be pestered” (cp. “attacked,” [Isa 26:14](ref:ISA.26.14)).",
+          "refs": [
+            "JOB.7.17-18"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JOB",
+  "chapter": 7
+}

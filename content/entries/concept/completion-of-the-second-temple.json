@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "id": "concept:completion-of-the-second-temple",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EZR.3.1-6.22",
+    "EXO.40.1-38",
+    "1KI.7.51-9.9",
+    "EZR.6.14-22",
+    "HAG.1.8",
+    "HAG.2.7-8",
+    "ZEC.4.1-10",
+    "REV.21.1-27"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:EZR.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.40"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZR.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HAG.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HAG.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ZEC.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.21"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Completion of the Second Temple"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Completion of the Second Temple",
+      "summary": "The dedication of Israel’s second Temple on March 12, 515 BC, was the most significant event in the lives of those who returned from Babylonian exile. Now they could worship and praise God in the same way their ancestors had worshiped before the Exile, and God’s requirements for covenant relationship with him could be fulfilled.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The dedication of Israel’s second Temple on March 12, 515 BC, was the most significant event in the lives of those who returned from Babylonian exile. Now they could worship and praise God in the same way their ancestors had worshiped before the Exile, and God’s requirements for covenant relationship with him could be fulfilled. The high priest could go into God’s presence to sprinkle the blood once a year on the Day of Atonement for the nation’s sins. After seventy years of estrangement from God, the covenant community was now restored.\n\nThis joyous event did not come without difficulty. With God’s help, the returned exiles overcame sixteen years of opposition from the people who had inhabited their land and from Persian officials. Although their enemies made every attempt to discourage them, the Israelites completed the job of rebuilding the Temple and reestablishing worship through patience, persistence, and strong prophetic encouragement ([Ezra 5:1-5](ref:EZR.5.1-5); [6:14](ref:EZR.6.14)).\n\nThe dedication of the Temple demonstrates that God can accomplish his will through a small group of people who set their priorities on pleasing him and who trust him to provide the resources to fulfill his promises (see [Hag 2:6-9](ref:HAG.2.6-9)). Instead of focusing on what little they had, the people of God trusted in what he could provide. They were dedicated to glorifying God and maintaining their relationship with him. God proved that he was sovereignly in control of nations and could change the hearts of the leaders of those nations to accomplish his will ([Ezra 5:5](ref:EZR.5.5); [6:6-12](ref:EZR.6.6-12), [22](ref:EZR.6.22)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "EXO.40.1-38"
+        },
+        {
+          "ref": "1KI.7.51-9.9"
+        },
+        {
+          "ref": "EZR.6.14-22"
+        },
+        {
+          "ref": "HAG.1.8"
+        },
+        {
+          "ref": "HAG.2.7-8"
+        },
+        {
+          "ref": "ZEC.4.1-10"
+        },
+        {
+          "ref": "REV.21.1-27"
+        }
+      ]
+    }
+  },
+  "order": 1091,
+  "book": "EZR"
+}

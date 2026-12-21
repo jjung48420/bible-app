@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "person:nehemiah",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "NEH.1.1-8.12",
+    "NEH.1.1-7.73",
+    "NEH.8.9-10",
+    "NEH.10.1-13.31"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:NEH.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NEH.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NEH.10"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Nehemiah"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Nehemiah",
+      "summary": "Nehemiah was a powerful leader of God’s people living in Judea following the Exile. Nehemiah improved the morale and strength of God’s people in the midst of difficulty.",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "Nehemiah was a powerful leader of God’s people living in Judea following the Exile. Nehemiah improved the morale and strength of God’s people in the midst of difficulty.\n\nBefore Nehemiah returned to Judea, he was cup-bearer to Persian king Artaxerxes I (465–424 BC). The cup-bearer brought the king his wine (tasting it first to make sure it wasn’t poisoned) and was his trusted confidant and adviser. Nehemiah heard reports about Jerusalem’s sad state and, moved with compassion, he asked the king’s permission to return to Judea to help his people. The king responded favorably and made him governor of the province of Judea for twelve years to aid his fellow Jews and rebuild the walls of Jerusalem ([Neh 1:1–2:8](ref:NEH.1.1-2.8)).\n\nNehemiah had the support of the Persian king, but he faced opposition from the inhabitants of the land. These people of mixed heritage were the ancestors of the New Testament Samaritans. Nehemiah showed great courage and skill as he successfully helped the people of Judea rebuild the walls that protected Jerusalem.\n\nNehemiah had a strong personal faith, as seen by his prayers ([Neh 1:4-11](ref:NEH.1.4-11); [2:4](ref:NEH.2.4)) and his confidence in divine guidance and help ([2:8](ref:NEH.2.8), [18](ref:NEH.2.18), [20](ref:NEH.2.20)). He also advocated economic justice: He rebuked a few rich Judeans who were exploiting a food shortage by exacting high interest from their poorer relatives, and he provided an example of better conduct ([Neh 5](ref:NEH.5.1-19)).\n\nNehemiah was vitally concerned about the people’s faithfulness, and he individually confronted men who had married pagan women ([13:23-29](ref:NEH.13.23-29)). He had a strong interest in maintaining Temple worship, and he led the Jewish community to pledge support for Temple personnel and to provide offerings ([10:32-39](ref:NEH.10.32-39)). He also reformed Sabbath observance ([13:15-22](ref:NEH.13.15-22)).\n\nAlthough there were still problems at the end of his tenure in Jerusalem (see [Neh 13](ref:NEH.13.1-31)), Nehemiah was an effective leader who restored a national and religious identity to the Jewish settlers in a period of political and economic weakness.",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "NEH.1.1-7.73"
+        },
+        {
+          "ref": "NEH.8.9-10"
+        },
+        {
+          "ref": "NEH.10.1-13.31"
+        }
+      ]
+    }
+  },
+  "order": 68,
+  "book": "NEH"
+}

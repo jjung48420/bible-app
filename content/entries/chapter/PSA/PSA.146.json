@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.146",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.146"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 146"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 146",
+      "summary": "The Psalter ends with five hallelujah psalms, so named because each begins and ends with Praise the Lord! (Hebrew haleluyah).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Psalms 146:1–150:6",
+          "body": "The Psalter ends with five hallelujah psalms, so named because each begins and ends with *Praise the* Lord*!* (Hebrew *haleluyah*).",
+          "refs": [
+            "PSA.146.1-150.6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 146:1-10",
+          "body": "The call to praise ([146:1-2](ref:PSA.146.1-2)) leads into a warning against folly and false confidence ([146:3-4](ref:PSA.146.3-4)). The psalm concludes with a blessing for all who place their hope in the Lord ([146:5-7](ref:PSA.146.5-7)).",
+          "refs": [
+            "PSA.146.1-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 146:8-9",
+          "body": "The fourfold repetition of the name of *the* Lord emphasizes that only he heals, unburdens, loves, and protects.",
+          "refs": [
+            "PSA.146.8-9"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 146
+}

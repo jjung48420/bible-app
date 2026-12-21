@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "chapter:JOB.42",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JOB.42"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JOB"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.35"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.50"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.19"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Job 42"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Job 42",
+      "summary": "Job understood the message of God’s speeches: I know that you can do anything. Nothing is too hard for God (Gen 18:14; Jer 32:17; Matt 19:26) and nothing can stop his plan (Job 23:13; Isa 14:27; 46:10).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Job 42:1-6",
+          "body": "Job understood the message of God’s speeches: *I know that you can do anything*. Nothing is too hard for God ([Gen 18:14](ref:GEN.18.14); [Jer 32:17](ref:JER.32.17); [Matt 19:26](ref:MAT.19.26)) and nothing can stop his plan ([Job 23:13](ref:JOB.23.13); [Isa 14:27](ref:ISA.14.27); [46:10](ref:ISA.46.10)). Job realized how unlike God he was.",
+          "refs": [
+            "JOB.42.1-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Job 42:8-9",
+          "body": "The Lord made Job the mediator that Job had hoped to find for himself ([9:33](ref:JOB.9.33); [16:19-21](ref:JOB.16.19-21); [19:25](ref:JOB.19.25)) and that Elihu desired to be ([32:1–37:24](ref:JOB.32.1-37.24)).\n*go to my servant Job:* God wanted Job’s friends to be reconciled with Job before they presented their offerings ([Matt 5:23-24](ref:MAT.5.23-24)).\n*My servant Job will pray for you*; he had also prayed for his children ([1:5](ref:JOB.1.5); cp. [Jas 5:16](ref:JAS.5.16); [1 Jn 5:16](ref:1JN.5.16)).\nWhen *the* Lord* accepted Job’s prayer*, it ironically fulfilled Eliphaz’s promise ([Job 22:26-30](ref:JOB.22.26-30)).",
+          "refs": [
+            "JOB.42.8-9"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JOB",
+  "chapter": 42
+}

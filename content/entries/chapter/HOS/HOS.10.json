@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "chapter:HOS.10",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "HOS.10"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:HOS"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.35"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.23"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Hosea 10"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Hosea 10",
+      "summary": "Israel’s gold calf idol (see 8:5-6) would become a prize of war for the invading Assyrians.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Hosea 10:5-6",
+          "body": "Israel’s gold *calf idol* (see [8:5-6](ref:HOS.8.5-6)) would become a prize of war for the invading Assyrians.",
+          "refs": [
+            "HOS.10.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Hosea 10:9-10",
+          "body": "The horrible events at *Gibeah* ([Judg 19–21](ref:JDG.19.1-21.25)) set the pattern of sin for the people of the northern kingdom of Israel (see [Hos 9:9](ref:HOS.9.9)). God’s punishment was that they would be overwhelmingly defeated in war, just as in the time of the judges (see [Judg 2:10-15](ref:JDG.2.10-15)).",
+          "refs": [
+            "HOS.10.9-10"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "HOS",
+  "chapter": 10
+}

@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:2CH.32",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2CH.32"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2CH"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.36"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.20"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Chronicles 32"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Chronicles 32",
+      "summary": "The Chronicler summarizes in twenty-three verses the lengthy account of the siege against Jerusalem (cp. 2 Kgs 18:17–19:37; Isa 36–38). God’s response to the attack of King Sennacherib of Assyria was a blessing that resulted from Judah’s and Hezekiah’s faithfulness in seeking the Lord.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 32:1-23",
+          "body": "The Chronicler summarizes in twenty-three verses the lengthy account of the *siege* against Jerusalem (cp. [2 Kgs 18:17–19:37](ref:2KI.18.17-19.37); [Isa 36–38](ref:ISA.36.1-38.22)). God’s response to the attack of *King Sennacherib of Assyria* was a blessing that resulted from Judah’s and Hezekiah’s faithfulness in seeking the Lord.",
+          "refs": [
+            "2CH.32.1-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 32:3-5",
+          "body": "Sennacherib’s attack did not come as a surprise; Hezekiah provoked it by breaking a treaty ([2 Kgs 18:7](ref:2KI.18.7), [20](ref:2KI.18.20)). Because water was critical to both attacker and defender in siege warfare, Hezekiah made sure that Sennacherib’s army would not have access to the city’s water supply. In one of the most famous engineering feats of ancient times, Hezekiah’s tunnel connected the fresh waters of the Gihon Spring to the pool of Siloam, making water accessible from within the city walls. This famous tunnel is almost one-third of a mile long (approximately 580 yards [530 meters]) and about six feet [2 meters] high. The famous Hezekiah inscription, discovered in the tunnel in 1880, describes how the excavators met to join the two ends. Although much of the tunnel consisted of natural underground aqueducts, it was a tremendous strategy for protecting the citizens of the city.",
+          "refs": [
+            "2CH.32.3-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 32:10-19",
+          "body": "The Assyrian king’s threats clarified the critical issues for the people of Jerusalem. The real question was whether or not to trust in God. The enemy king suggested that Hezekiah could not be trusted ([32:11-12](ref:2CH.32.11-12)) because he had offended the Lord by tearing down God’s shrines and altars. However, just the opposite was true. This reform was Hezekiah’s greatest act of faithfulness to the Lord. The question came down to whether God could be trusted against the power of Assyria ([32:11-15](ref:2CH.32.11-15)).",
+          "refs": [
+            "2CH.32.10-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 32:22-23",
+          "body": "The Chronicler’s conclusion provides a fitting end to the story: The disaster for Assyria resulted in domestic peace for Judah, and both *the* Lord and *Hezekiah* received honor from other nations.",
+          "refs": [
+            "2CH.32.22-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Chronicles 32:27-30",
+          "body": "Hezekiah’s wealth marked him as a king like Solomon.",
+          "refs": [
+            "2CH.32.27-30"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2CH",
+  "chapter": 32
+}

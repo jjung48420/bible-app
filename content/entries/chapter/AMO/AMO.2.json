@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:AMO.2",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "AMO.2"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:AMO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.48"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HOS.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.25"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Amos 2"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Amos 2",
+      "summary": "Kerioth, a major town (Jer 48:20-24), is mentioned on the Moabite Stone as a shrine to Chemosh, Moab’s god. Perhaps the Moabites burned the remains of Edom’s king or offered him as a human sacrifice at this site.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Amos 1:3–2:16",
+          "body": "The eight judgments of this prophecy proceed from the most obvious enemy, Damascus, to the least obvious, Israel itself. The sequence would have engaged Israel’s attention as they heard God’s judgment against their enemies, but Amos eventually confronted the people with God’s judgment on them.",
+          "refs": [
+            "AMO.1.3-2.16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Amos 2:2-3",
+          "body": "*Kerioth*, a major town ([Jer 48:20-24](ref:JER.48.20-24)), is mentioned on the Moabite Stone as a shrine to Chemosh, Moab’s god. Perhaps the Moabites burned the remains of Edom’s king or offered him as a human sacrifice at this site. Because of the desecration of the Edomite king’s corpse, God would destroy the *king* of Moab and his officers. This fate probably came upon them through an invasion by Sargon II of Assyria (715/713 BC; cp. [Isa 15–16](ref:ISA.15.1-16.14)). Josephus (Antiquities 10.9.7) implies a further destruction in 582 BC (see also [Jer 48](ref:JER.48.1-47); [Ezek 25:8-11](ref:EZK.25.8-11); [Zeph 2:8-11](ref:ZEP.2.8-11)).",
+          "refs": [
+            "AMO.2.2-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Amos 2:4-5",
+          "body": "The southern kingdom of *Judah* was closest to the northern kingdom of Israel in blood ties and geography, but bitterness existed between the nations. The north regarded the descendants of David in the south as abusive kings who had caused the schism by their forced labor and heavy taxes.",
+          "refs": [
+            "AMO.2.4-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Amos 2:6-16",
+          "body": "*Israel:* After leading the people through a litany of sins committed by Israel’s neighbors, Amos arrived at his real point: The Israelites would suffer a similar fate (cp. Nathan’s use of prophetic rhetoric to induce self-indictment, [2 Sam 12:1-13](ref:2SA.12.1-13)).",
+          "refs": [
+            "AMO.2.6-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Amos 2:11-12",
+          "body": "In addition to priests, God provided *prophets* to speak his word and will ([Deut 18:15-19](ref:DEU.18.15-19)) and holy men called *Nazirites*, who were dedicated to the Lord by vows that included abstention from fermented drinks ([Num 6:1-21](ref:NUM.6.1-21)). Israel showed its disregard for God by telling both the Nazirites and the prophets to ignore and violate God’s calling (see [Amos 7:12-13](ref:AMO.7.12-13)).",
+          "refs": [
+            "AMO.2.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Amos 2:14-16",
+          "body": "The chapter concludes with a description of the battle in which Israel would be defeated and would flee (see [Ps 33:16-17](ref:PSA.33.16-17)).",
+          "refs": [
+            "AMO.2.14-16"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "AMO",
+  "chapter": 2
+}

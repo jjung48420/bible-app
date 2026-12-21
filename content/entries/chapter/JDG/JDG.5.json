@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:JDG.5",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JDG.5"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JDG"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HAB.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GAL.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOS.11"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Judges 5"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Judges 5",
+      "summary": "This song, a victory hymn usually credited to Deborah, presents a second, more poetic account of the entire battle with various details that supplement the prose account. It is one of the most ancient Hebrew poems.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Judges 4:1–5:31",
+          "body": "The account of *Deborah* and *Barak*, given in both prose (ch [4](ref:JDG.4.1-24)) and poetry (ch [5](ref:JDG.5.1-31)), is the only large-scale military operation recorded against a major Canaanite foe after the initial conquest. Another king named *Jabin*, who also ruled in the city of *Hazor*, was defeated in an earlier battle against Joshua along with a vast northern coalition, and Hazor was burned (see [Josh 11:1-15](ref:JOS.11.1-15)). Although [Joshua 11](ref:JOS.11.1-23) and [Judges 4–5](ref:JDG.4.1-5.31) have often been compared, there are too many differing details to consider them to be parallel records of the same battle. Instead, Jabin is probably a dynastic name; the name occurs in the Mari texts for an even earlier king of Hazor, around 1800 BC.",
+          "refs": [
+            "JDG.4.1-5.31"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Judges 5:1-31",
+          "body": "*This song*, a victory hymn usually credited to *Deborah*, presents a second, more poetic account of the entire battle with various details that supplement the prose account. It is one of the most ancient Hebrew poems. It blesses the Lord, those tribes who responded to the muster, and Jael. It curses those who remained at home, Sisera, and his mother’s entourage. It contrasts conditions before Barak’s victory, when the Lord’s curse was on the land, with the life of blessing in the wake of the warriors’ righteous acts. It ends with a prayer that the Lord’s enemies will perish like Sisera ([5:31](ref:JDG.5.31)).",
+          "refs": [
+            "JDG.5.1-31"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Judges 5:4-5",
+          "body": "In the poem, the Lord is on the march from his home in the mountains of Edom (cp. [Hab 3:3](ref:HAB.3.3)), or *Mount Sinai* (one tradition places Sinai east of the Jordan Valley, in the region of Edom; cp. [Gal 4:25](ref:GAL.4.25)). The fire and earthquake that had so terrified Israel at the giving of the law ([Exod 19:18](ref:EXO.19.18)) here symbolize God’s power and fury on the battlefield against his enemies.\nTorrential *rain* would have created a quagmire, making Sisera’s chariots a liability rather than an asset ([Judg 4:15-16](ref:JDG.4.15-16)).",
+          "refs": [
+            "JDG.5.4-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Judges 5:14-18",
+          "body": "These verses honor those who volunteered and shame those who did not.\n*Ephraim, Benjamin*, and Manasseh (represented by *Makir*) came from the south. *Issachar*, the territory where the battle actually took place, was joined by *Zebulun* and *Naphtali*, the two tribes closest to Barak’s home base.\nThe tribes that were too irresolute and fainthearted to join the fight included *Reuben*, Gad (represented by *Gilead*), *Dan*, and *Asher*.",
+          "refs": [
+            "JDG.5.14-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Judges 5:19-23",
+          "body": "The battle is described. The brave warriors who followed Deborah and Barak faded into the background as the Lord mustered *the stars* of *heaven* and *the Kishon River* to obliterate Sisera’s host.",
+          "refs": [
+            "JDG.5.19-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Judges 5:24-27",
+          "body": "Sisera’s end is described in a brief celebration of *Jael*.",
+          "refs": [
+            "JDG.5.24-27"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Judges 5:29-30",
+          "body": "The *wise women* betrayed Sisera’s evil intentions as they tried to encourage his mother.\nThe poet didn’t need to tell how the story concluded.",
+          "refs": [
+            "JDG.5.29-30"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JDG",
+  "chapter": 5
+}

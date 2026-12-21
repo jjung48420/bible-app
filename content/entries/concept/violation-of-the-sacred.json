@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "concept:violation-of-the-sacred",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2CH.26.16-21",
+    "GEN.2.15-17",
+    "GEN.3.1-6",
+    "EXO.19.12-13",
+    "EXO.31.14-15",
+    "LEV.10.1-20",
+    "LEV.24.16-17",
+    "NUM.1.51",
+    "NUM.15.32-36",
+    "1CO.6.19-20"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:2CH.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.31"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.10"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.15"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Violation of the Sacred"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Violation of the Sacred",
+      "summary": "Ever since Eden, humans have attempted to take God’s sacred space as their own (Gen 2:15-17; 3:1-6). Scripture shows us God’s anger and swift punishment when people treat his holy commands with contempt or casual disdain.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Ever since Eden, humans have attempted to take God’s sacred space as their own ([Gen 2:15-17](ref:GEN.2.15-17); [3:1-6](ref:GEN.3.1-6)). Scripture shows us God’s anger and swift punishment when people treat his holy commands with contempt or casual disdain. Nadab and Abihu were supposed to lead Israel in proper worship, so when they ignored God’s specific instructions about priestly duties, they lost their lives for their sin ([Lev 10:1-20](ref:LEV.10.1-20)). Jesus himself expressed the righteous anger of God when he entered the Temple with a whip and drove out the merchants and money changers who were defiling the holy space for their own profit (John 2:13-16).\n\nThere can be no violations with respect to God’s holy presence, and that certainly included the Temple in Jerusalem. The Temple represented God’s presence in creation, so all of its rituals needed to reflect its status as sacred and set apart for God alone. This meant that no one could enter it to make offerings except those anointed for the task.\n\nOne particularly egregious sin was when King Uzziah entered the Temple to burn incense ([2 Chr 26:16](ref:2CH.26.16)). The kings of Israel (unlike kings of other ancient Near Eastern cultures) were excluded from the sacred space because they were anointed only for the secular function of government. The king of Israel was not a priest. He was not God’s representative in sacred matters nor (as in other cultures) a god himself. He was a servant of God taken from among his brothers to administer the covenant in the community ([Deut 17:18-20](ref:DEU.17.18-20)). So when King Uzziah tried to claim a priestly function that was not rightfully his, he violated the sanctuary that God had set apart for his own presence. In terms of the function of the Temple, this violation was no trivial matter.\n\nDavid provides a counterpoint to Uzziah’s arrogance ([1 Sam 21:1-9](ref:1SA.21.1-9)). When his men were hungry, he knew they could find bread at the Tabernacle, but instead of claiming it for himself, he made his request to the priest, who gave them the holy bread with his blessing. By contrast, when Uzziah entered the Temple and violated this sacred space, his response was typical of arrogant human hearts ([26:16](ref:2CH.26.16)). He assumed that, as king, he had the right to enter God’s sacred Temple. But he did not have that right, and he was judged with affliction by a skin disease and separation from daily life. The punishment was appropriate to the arrogance of his sin.\n\nUzziah-like sacrilege remains an ever-present temptation. Any conduct that fails to glorify God is a violation of his sacred space. All of human history consists of the story of God restoring the entire heavens and earth to be the place of his dwelling. In the new covenant through Jesus Christ, God’s sacred space is not limited to a Temple in Jerusalem or any other building; he sets apart for himself the lives of people who trust in him ([1 Cor 6:19-20](ref:1CO.6.19-20)). In his grace, God has made the people of the new covenant to be his temple on earth ([1 Pet 2:4-5](ref:1PE.2.4-5)), to be the space where his holiness enters creation. History will be complete when all of heaven and earth becomes the temple of God ([Isa 65:17-18](ref:ISA.65.17-18); [Rev 21:1-2](ref:REV.21.1-2)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.2.15-17"
+        },
+        {
+          "ref": "GEN.3.1-6"
+        },
+        {
+          "ref": "EXO.19.12-13"
+        },
+        {
+          "ref": "EXO.31.14-15"
+        },
+        {
+          "ref": "LEV.10.1-20"
+        },
+        {
+          "ref": "LEV.24.16-17"
+        },
+        {
+          "ref": "NUM.1.51"
+        },
+        {
+          "ref": "NUM.15.32-36"
+        },
+        {
+          "ref": "2CH.26.16-21"
+        },
+        {
+          "ref": "1CO.6.19-20"
+        }
+      ]
+    }
+  },
+  "order": 1087,
+  "book": "2CH"
+}

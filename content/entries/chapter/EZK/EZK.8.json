@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "chapter:EZK.8",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EZK.8"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EZK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.121"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.22"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Ezekiel 8"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Ezekiel 8",
+      "summary": "This section depicts the defilement of the Jerusalem Temple (ch 8), which led to its being abandoned by the Lord and subsequently destroyed (9:1–11:13).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 8:1–11:25",
+          "body": "This section depicts the defilement of the Jerusalem Temple (ch [8](ref:EZK.8.1-18)), which led to its being abandoned by the Lord and subsequently destroyed ([9:1–11:13](ref:EZK.9.1-11.13)). This abandonment was actually good news for those already in exile, for the Lord was coming to dwell with them, identifying them as the ones who bore hope for the future of God’s people.",
+          "refs": [
+            "EZK.8.1-11.25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 8:1-18",
+          "body": "In visionary form, the prophet Ezekiel was shown four ways in which the people were engaged in practices that defiled their land. This vision explains why the presence of the Lord left his sanctuary.",
+          "refs": [
+            "EZK.8.1-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 8:2-3",
+          "body": "While the leaders were gathered, Ezekiel saw in a vision what *appeared to be a man.* The description is similar to the description in [1:26-27](ref:EZK.1.26-27). This time, however, Ezekiel was *lifted... up into the sky and transported... to Jerusalem*.\n*appeared to be... looked like... seemed to be:* What Ezekiel saw defied human description (see study note on 1:4-28).",
+          "refs": [
+            "EZK.8.2-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 8:3-16",
+          "body": "God showed Ezekiel four scenes of increasing abomination from the false worship that the people of Israel were performing in the Lord’s Temple. The comprehensiveness of Jerusalem’s defilement may be seen from the varied locations of their acts of idolatry, the kinds of people involved, the deities worshiped, and the varied cultures from which these deities had been imported. It was the ultimate eclectic worship service, with abomination piled upon abomination.",
+          "refs": [
+            "EZK.8.3-16"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 8:3-6",
+          "body": "In the first abomination, the *large idol* was probably an image of the Canaanite goddess Asherah that had been placed at this gate to guard the city from attack. Most of Jerusalem’s historic enemies came against her from the north, which would explain the idol’s location at the *north gate*. This idol had *made the* Lord* very jealous* because the Lord deserved all honor and worship as Israel’s protector ([Ps 121:1-4](ref:PSA.121.1-4)). The Lord was offended by this idol that purported to protect the Lord’s chosen city.",
+          "refs": [
+            "EZK.8.3-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 8:7-8",
+          "body": "The first abomination was very public, and the second was very private. In order to witness it in his vision, the prophet had to *dig into the wall* to access a *hidden doorway*.",
+          "refs": [
+            "EZK.8.7-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 8:12-13",
+          "body": "The Lord could *see* what *the leaders of Israel* were doing, and he revealed these things to his prophet (cp. [Luke 12:3](ref:LUK.12.3)).",
+          "refs": [
+            "EZK.8.12-13"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 8:14-15",
+          "body": "The third abomination was that *women were... weeping for the god Tammuz* at *the north gate of the* Lord*’s Temple*. This Babylonian ritual marked the death and descent into the underworld of the god Dumuzi (Tammuz). Every year, this deity was thought to lose his power and then regain it in a cycle that paralleled the annual rhythms of nature. Ritual mourning for Tammuz was intended to hasten the return of fertility to the natural order. Ritual lamentation for a false, dead god had thus been substituted for praise and worship of the true and living God.",
+          "refs": [
+            "EZK.8.14-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 8:17-18",
+          "body": "The abominations that the Israelites were committing in the Temple complex were tantamount to *thumbing* (literally putting the twig [or branch] to) *their noses* at the Lord. This gesture was at least defiant, and possibly vulgar.",
+          "refs": [
+            "EZK.8.17-18"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EZK",
+  "chapter": 8
+}

@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "id": "person:solomon",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1KI.1.10-11.43",
+    "2SA.12.24-25",
+    "1KI.1.1-11.43",
+    "2CH.1.1-9.31",
+    "PSA.72.1-20",
+    "PSA.127.1-5",
+    "PRO.1.1",
+    "MAT.6.28-30",
+    "MAT.12.42",
+    "LUK.11.31",
+    "LUK.12.27"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:1KI.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.72"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.127"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.12"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Solomon"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Solomon",
+      "summary": "Solomon was the third king of Israel, the second son of David and Bathsheba (2 Sam 12:13-25); he reigned forty years (971–931 BC). Solomon began his reign with promising confidence in God but ended his life as an idol-worshiper who destroyed his kingdom.",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "Solomon was the third king of Israel, the second son of David and Bathsheba ([2 Sam 12:13-25](ref:2SA.12.13-25)); he reigned forty years (971–931 BC). Solomon began his reign with promising confidence in God but ended his life as an idol-worshiper who destroyed his kingdom.\n\nAs King David neared death, his son Adonijah made an attempt on the throne, supported by the priest Abiathar and the general Joab ([1 Kgs 1:1-53](ref:1KI.1.1-53)). The kingdom had been promised to Solomon, however ([1 Kgs 1:17](ref:1KI.1.17); see [2 Sam 12:24-25](ref:2SA.12.24-25); [1 Chr 28:4-7](ref:1CH.28.4-7)), so Bathsheba and the prophet Nathan informed David of Adonijah’s intentions. David immediately arranged Solomon’s coronation. Then David advised Solomon to follow God faithfully ([1 Kgs 2:1-9](ref:1KI.2.1-9)).\n\nSolomon loved God and sought his help. God asked him to choose a gift, and since he chose wisdom rather than long life, riches, or fame, God gave him all of these. Solomon governed wisely ([1 Kgs 3:16-28](ref:1KI.3.16-28)), received worldwide respect ([1 Kgs 4:20-34](ref:1KI.4.20-34)), and wrote the Song of Songs, along with most of Proverbs and Ecclesiastes. Rabbis said that these books came from three stages of his life: “When a man is young he composes songs; when he grows older he makes sententious remarks; and when he becomes an old man he speaks of the vanity of things” (Midrash Rabbah). He also built the Temple in Jerusalem and his own palace, developed trade, and increased the wealth and security of Israel. His reputation for wisdom and wealth was very great, and the queen of Sheba traveled to Jerusalem to see him for herself ([1 Kgs 10:1-29](ref:1KI.10.1-29)).\n\nUnfortunately, Solomon made many foreign alliances and married many foreign women, beginning with the daughter of Egypt’s pharaoh ([1 Kgs 3:1](ref:1KI.3.1)). Solomon's foreign wives turned his heart away from God and toward idols. Later in life, the wise Solomon became extremely foolish under his wives’ influence; he worshiped false gods and oppressed his people. So God used Jeroboam to remove a large part of his kingdom.\n\nNonetheless, the New Testament remembers Solomon’s wisdom and glory as the standard against which others are measured. Jesus is the incarnation of God’s wisdom, which far surpassed that of Solomon ([Matt 12:42](ref:MAT.12.42); [Luke 11:31](ref:LUK.11.31)).",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "2SA.12.24-25"
+        },
+        {
+          "ref": "1KI.1.1-11.43"
+        },
+        {
+          "ref": "2CH.1.1-9.31"
+        },
+        {
+          "ref": "PSA.72.1-20"
+        },
+        {
+          "ref": "PSA.127.1-5"
+        },
+        {
+          "ref": "PRO.1.1"
+        },
+        {
+          "ref": "MAT.6.28-30"
+        },
+        {
+          "ref": "MAT.12.42"
+        },
+        {
+          "ref": "LUK.11.31"
+        },
+        {
+          "ref": "LUK.12.27"
+        }
+      ]
+    }
+  },
+  "order": 47,
+  "book": "1KI"
+}

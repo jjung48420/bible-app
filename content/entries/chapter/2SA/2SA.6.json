@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:2SA.6",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2SA.6"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2SA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.16"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Samuel 6"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Samuel 6",
+      "summary": "Except for the brief reference in 1 Sam 14:18 (see note), the Ark of the Covenant has not been mentioned since 1 Sam 7:1-2, when the Philistines returned the captured Ark to Beth-shemesh and then to Kiriath-jearim, where it was placed in Abinadab’s home.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 6:1-23",
+          "body": "Except for the brief reference in [1 Sam 14:18](ref:1SA.14.18) (see note), *the Ark* of the Covenant has not been mentioned since [1 Sam 7:1-2](ref:1SA.7.1-2), when the Philistines returned the captured Ark to Beth-shemesh and then to Kiriath-jearim, where it was placed in Abinadab’s home. The Ark’s virtual absence during Saul’s forty-year reign highlights that Saul, in his spiritual insensitivity, did not seek the Lord (see [1 Chr 10:13-14](ref:1CH.10.13-14); [13:3](ref:1CH.13.3)). David brought the Ark into Jerusalem, effectively acknowledging and enthroning (see [2 Sam 6:2](ref:2SA.6.2)) Yahweh as the true king over Israel in the new capital.",
+          "refs": [
+            "2SA.6.1-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 6:3-4",
+          "body": "According to God’s instructions ([Exod 25:14](ref:EXO.25.14); [37:5](ref:EXO.37.5); [Num 4:6](ref:NUM.4.6)), *the Ark* was to be carried by Levites of the clan of Kohath, holding two poles slipped through four rings at the corners of the Ark. God’s instructions were ignored in this instance.\n*Uzzah and Ahio:* In [1 Sam 7:1](ref:1SA.7.1), Eleazar, another son of Abinadab, was put in charge of the Ark.",
+          "refs": [
+            "2SA.6.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 6:6-7",
+          "body": "*steadied the Ark:* Although Uzzah meant well and acted instinctively, he violated the Ark by touching it (cp. [Exod 19:12-13](ref:EXO.19.12-13); [Num 4:15](ref:NUM.4.15)). He suffered the same penalty as the people from Beth-shemesh ([1 Sam 6:19](ref:1SA.6.19)). David later had the Levites carry the Ark into Jerusalem in accordance with God’s will (see [1 Chr 15:2](ref:1CH.15.2), [13-15](ref:1CH.15.13-15)).",
+          "refs": [
+            "2SA.6.6-7"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2SA",
+  "chapter": 6
+}

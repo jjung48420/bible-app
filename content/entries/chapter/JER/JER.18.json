@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "chapter:JER.18",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JER.18"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:JER"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.27"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.28"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Jeremiah 18"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Jeremiah 18",
+      "summary": "The Lord had Jeremiah take part in an object lesson. What Jeremiah observed at the potter’s shop became a picture of what the Lord was about to do with Judah.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 18:1-11",
+          "body": "The Lord had Jeremiah take part in an object lesson. What Jeremiah observed at *the potter’s shop* became a picture of what the Lord was about to do with Judah.",
+          "refs": [
+            "JER.18.1-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 18:1-4",
+          "body": "Jeremiah watched as the potter formed an earthen jar, then crushed it and started over.",
+          "refs": [
+            "JER.18.1-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 18:5-6",
+          "body": "The Lord likened himself to *this potter*. He could set standards of perfection and choose to destroy or reshape his work.",
+          "refs": [
+            "JER.18.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 18:7-10",
+          "body": "If a *nation or kingdom* rejected the one true God, then God could decree that it *be uprooted, torn down, and destroyed* (cp. [1:10](ref:JER.1.10)). If the nation changed *its evil ways*, the Lord’s anger would relent and he would *not destroy* it.",
+          "refs": [
+            "JER.18.7-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 18:13-17",
+          "body": "The Lord answered that he would scatter his people who had deserted him.",
+          "refs": [
+            "JER.18.13-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 18:14-15",
+          "body": "The answer to these two rhetorical questions was “No.” The snow and the streams of *the mountaintops of Lebanon* were perennially reliable. By contrast, the Lord’s people were *not so reliable*.\n*The ancient highways* represented a life of faithfulness to the covenant ([6:16](ref:JER.6.16)), while the *muddy paths* symbolized a life of self-serving paganism.",
+          "refs": [
+            "JER.18.14-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 18:16-17",
+          "body": "The Lord pronounced sentence on Judah and Jerusalem.\n*their land will become desolate... I will scatter my people:* In 605–586 BC, Judah and Jerusalem were progressively emptied of residents.\n*as the east wind scatters dust:* During the summer, a strong hot wind from the east can blow sand and dust from the desert into Judah.\n*I will turn my back on them:* The people would no longer experience a covenant relationship with the Lord.",
+          "refs": [
+            "JER.18.16-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 18:18-23",
+          "body": "Jeremiah made an impassioned plea for vengeance on those who were trying to subvert his ministry.",
+          "refs": [
+            "JER.18.18-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 18:19-20",
+          "body": "Jeremiah reminded the Lord of the injustice of his enemies’ opposition.",
+          "refs": [
+            "JER.18.19-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Jeremiah 18:21-23",
+          "body": "In his prayer for vengeance, Jeremiah asked God to fulfill his promised curses against those who violated his covenant (cp. [Deut 27:11-26](ref:DEU.27.11-26); [28:15-68](ref:DEU.28.15-68); see also “Prayers for Vengeance” Theme Note).",
+          "refs": [
+            "JER.18.21-23"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "JER",
+  "chapter": 18
+}

@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "chapter:DEU.9",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "DEU.9"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:DEU"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.34"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.33"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.13"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Deuteronomy 9"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Deuteronomy 9",
+      "summary": "walls that reach to the sky: This figurative language emphasizes the impossibility of breaching these walls by human effort alone (Num 13:28). If Israel were to enjoy success, God must lead the way and fight the battle (Deut 9:5).",
+      "sections": []
+    }
+  },
+  "book": "DEU",
+  "chapter": 9
+}

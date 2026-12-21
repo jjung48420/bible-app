@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:DEU.1",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "DEU.1"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:DEU"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Deuteronomy 1"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Deuteronomy 1",
+      "summary": "Ancient Near Eastern treaty texts usually began with a brief section introducing the partners in the covenant, their relationship to each other, and their immediate ancestry. This introduction provides information primarily about the social and geographic setting.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Deuteronomy 1:1-5",
+          "body": "Ancient Near Eastern treaty texts usually began with a brief section introducing the partners in the covenant, their relationship to each other, and their immediate ancestry. This introduction provides information primarily about the social and geographic setting.",
+          "refs": [
+            "DEU.1.1-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Deuteronomy 1:6–3:29",
+          "body": "Secular treaties typically included a section detailing the past relations between the treaty partners. The purpose here was to point out Israel’s successes and failures since the Exodus and to remind the people that God had been true to his word regardless of how they had acted toward him. In order to prepare the Israelites for life in Canaan, Moses reminded them of life in Egypt, of the forty years of wandering in the wilderness, and of their past blunders. He warned them to obey God’s covenant and assured them that God’s grace would follow them as they learned to trust and obey the Lord.",
+          "refs": [
+            "DEU.1.6-3.29"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Deuteronomy 1:9-18",
+          "body": "See [Exod 18:13-27](ref:EXO.18.13-27).",
+          "refs": [
+            "DEU.1.9-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Deuteronomy 1:16-17",
+          "body": "*Be... impartial* (literally Do not notice faces): People appearing before the court should be treated as though they were wearing a mask to conceal their identity. Judges were not to be influenced by rich and powerful persons in the community but were to judge on the basis of God’s own impartiality ([10:17](ref:DEU.10.17)) and treat all persons equally under the law.",
+          "refs": [
+            "DEU.1.16-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Deuteronomy 1:19-25",
+          "body": "See [Num 13](ref:NUM.13.1-33).",
+          "refs": [
+            "DEU.1.19-25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Deuteronomy 1:24-25",
+          "body": "*Eshcol* means “cluster”; the *fruit* grown there was grapes (see [Num 13:23-27](ref:NUM.13.23-27)).",
+          "refs": [
+            "DEU.1.24-25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Deuteronomy 1:26-46",
+          "body": "See [Num 14](ref:NUM.14.1-45).",
+          "refs": [
+            "DEU.1.26-46"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "DEU",
+  "chapter": 1
+}

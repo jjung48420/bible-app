@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "chapter:2SA.22",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2SA.22"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:2SA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.23"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.44"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.45"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.18"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 2 Samuel 22"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "2 Samuel 22",
+      "summary": "Although this prayer of thanksgiving (also recorded in Ps 18) is placed near the end of David’s story, David probably offered it to God much earlier in his life. This prayer and Hannah’s (1 Sam 2:1-10) together enclose the book of Samuel with an inclusio (literary bookends).",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "2 Samuel 21:1–24:25",
+          "body": "The final chapters of 2 Samuel are a coda, a concluding section that summarizes the important themes from the preceding material. These chapters are thematic, not chronological, and not all the events described here happened at the end of David’s reign (e.g., [22:1](ref:2SA.22.1)). The materials are arranged according to a common Hebrew literary device, a chiasm (mirror-image): A: Saul’s sin against the Gibeonites and its collective punishment ([21:1-14](ref:2SA.21.1-14)); B: David’s heroes and their exploits ([21:15-22](ref:2SA.21.15-22)); C: David’s Psalm ([22:1-51](ref:2SA.22.1-51)); C′: David’s Psalm ([23:1-7](ref:2SA.23.1-7)); B′: David’s heroes and their exploits ([23:8-39](ref:2SA.23.8-39)); A′: David’s sin against the census taboo and its collective punishment ([24:1-25](ref:2SA.24.1-25)). A chiasm highlights the central section—here David’s hymns, which focus not on David but on David’s God.",
+          "refs": [
+            "2SA.21.1-24.25"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 22:1-51",
+          "body": "Although this prayer of thanksgiving (also recorded in [Ps 18](ref:PSA.18.1-50)) is placed near the end of David’s story, David probably offered it to God much earlier in his life. This prayer and Hannah’s ([1 Sam 2:1-10](ref:1SA.2.1-10)) together enclose the book of Samuel with an inclusio (literary bookends). Hannah was saved from barrenness; David was saved from his enemies. The placement of this hymn also provides a parallel to Moses. The stories of both Moses and David end with a song or hymn giving lavish praise to God (see also [Deut 31:30–32:43](ref:DEU.31.30-32.43)). Both highlight God as a “Rock” ([Deut 32:4](ref:DEU.32.4), [15](ref:DEU.32.15), [18](ref:DEU.32.18), [30](ref:DEU.32.30), [31](ref:DEU.32.31); [2 Sam 22:2](ref:2SA.22.2), [3](ref:2SA.22.3), [32](ref:2SA.22.32), [47](ref:2SA.22.47)). Both are followed by second and shorter poetic pieces—Moses’ final blessing to the Israelite tribes ([Deut 33](ref:DEU.33.1-29)), and David’s last words ([2 Sam 23:1-7](ref:2SA.23.1-7)).",
+          "refs": [
+            "2SA.22.1-51"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 22:8-20",
+          "body": "David vividly expands on how God heard him ([22:7](ref:2SA.22.7)). David describes God’s rescue as a theophany (manifestation of God’s presence; see study notes on Exod 19:16-25; Deut 1:33) that recalls God’s manifestation at Sinai ([Exod 19:16-20](ref:EXO.19.16-20); cp. [Judg 5:4-5](ref:JDG.5.4-5)).",
+          "refs": [
+            "2SA.22.8-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 22:21-30",
+          "body": "David’s divine rescue and success were related to his own obedient walk with God. God honors those who order their lives in a way that pleases him (see also [Lev 26:1-13](ref:LEV.26.1-13); [Deut 28:1-14](ref:DEU.28.1-14); [Ps 1](ref:PSA.1.1-6)).",
+          "refs": [
+            "2SA.22.21-30"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 22:22-24",
+          "body": "David composed these words much earlier ([22:1](ref:2SA.22.1)), before his sin with Bathsheba. Still, his claim to being blameless should not be construed as a claim to perfection. David was simply noting that he had kept the covenant and followed its law.",
+          "refs": [
+            "2SA.22.22-24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 22:31-51",
+          "body": "David glorifies God for rescue in the past and for his *promises* to David’s house for coming generations (see [7:8-16](ref:2SA.7.8-16)).",
+          "refs": [
+            "2SA.22.31-51"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "2 Samuel 22:38-40",
+          "body": "David’s military accomplishments before he became king were impressive (see [1 Sam 17:12-58](ref:1SA.17.12-58); [18:17-30](ref:1SA.18.17-30); [23:1-5](ref:1SA.23.1-5); [30:1-31](ref:1SA.30.1-31)). Yet rather than exalting himself, David glorified God and gave him the credit.",
+          "refs": [
+            "2SA.22.38-40"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "2SA",
+  "chapter": 22
+}

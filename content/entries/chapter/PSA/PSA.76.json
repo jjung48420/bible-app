@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.76",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.76"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.37"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 76"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 76",
+      "summary": "This psalm appears to celebrate a victory. The victory might have been recent, such as over the Assyrians (see note on 76:title; see also Isa 37); or the psalm might be recalling God’s great acts of rescue in the past.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Psalms 76:1-12",
+          "body": "This psalm appears to celebrate a victory. The victory might have been recent, such as over the Assyrians (see note on [76:title](ref:PSA.76.1); see also [Isa 37](ref:ISA.37.1-38)); or the psalm might be recalling God’s great acts of rescue in the past.",
+          "refs": [
+            "PSA.76.1-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 76:1-3",
+          "body": "God’s victory over Zion’s enemies foreshadows his worldwide victory over all his enemies.",
+          "refs": [
+            "PSA.76.1-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 76:4-6",
+          "body": "The psalmist praises God for his achievement and for his *glorious* majesty.",
+          "refs": [
+            "PSA.76.4-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 76:7-9",
+          "body": "The needy await their victorious God, while the wicked stand in fear of him.",
+          "refs": [
+            "PSA.76.7-9"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 76
+}

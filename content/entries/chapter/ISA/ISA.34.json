@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "chapter:ISA.34",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ISA.34"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ISA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.27"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JOL.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2PE.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:REV.6"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Isaiah 34"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Isaiah 34",
+      "summary": "This prophecy of judgment was against the nations at the terrifying day of the Lord (see study note on 2:5-22; see also 63:1-6).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Isaiah 34:1-17",
+          "body": "This prophecy of judgment was against the nations at the terrifying day of the Lord (see study note on 2:5-22; see also [63:1-6](ref:ISA.63.1-6)).",
+          "refs": [
+            "ISA.34.1-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Isaiah 34:11-14",
+          "body": "Wild animals, night birds, and hostile plants with *thorns* and *nettles* created an eerie environment.",
+          "refs": [
+            "ISA.34.11-14"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ISA",
+  "chapter": 34
+}

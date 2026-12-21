@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:1SA.17",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1SA.17"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1SA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.35"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JDG.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.25"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Samuel 17"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Samuel 17",
+      "summary": "Although Goliath was a fully armored warrior of terrifying size, he did not have God—a far mightier warrior—on his side (17:45-47).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 17:5-7",
+          "body": "Although Goliath was a fully armored warrior of terrifying size, he did not have God—a far mightier warrior—on his side ([17:45-47](ref:1SA.17.45-47)).",
+          "refs": [
+            "1SA.17.5-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 17:45-47",
+          "body": "*the* Lord* of Heaven’s Armies:* See study note on 1:3. Despite the Philistines’ apparent military advantage, David knew that Israel had the supreme advantage in the one true God.",
+          "refs": [
+            "1SA.17.45-47"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Samuel 17:55-58",
+          "body": "In light of [16:14-23](ref:1SA.16.14-23), it is surprising that neither Saul nor Abner knew who David was. It is possible that the events of ch [17](ref:1SA.17.1-58) happened either before or long after David’s tenure of intermittent service mentioned in ch [16](ref:1SA.16.1-23) (Saul probably served as king for forty-two years, [13:1](ref:1SA.13.1)).",
+          "refs": [
+            "1SA.17.55-58"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1SA",
+  "chapter": 17
+}

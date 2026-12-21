@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "id": "concept:miraculous-signs-in-the-gospel-of-john",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "JHN.2.1-11",
+    "EXO.4.8-31",
+    "EXO.7.3",
+    "NUM.14.11",
+    "NUM.14.22",
+    "DEU.4.34",
+    "PSA.74.9",
+    "PSA.78.43",
+    "MAT.12.38-39",
+    "JHN.2.18",
+    "JHN.2.23",
+    "JHN.3.2",
+    "JHN.4.48",
+    "JHN.4.54",
+    "JHN.6.2",
+    "JHN.6.14",
+    "JHN.6.26",
+    "JHN.6.30",
+    "JHN.7.31",
+    "JHN.9.16",
+    "JHN.10.41",
+    "JHN.11.47",
+    "JHN.12.18",
+    "JHN.12.37",
+    "JHN.15.24",
+    "JHN.20.30",
+    "ACT.2.43",
+    "ACT.4.16",
+    "ACT.4.22",
+    "ACT.4.30",
+    "ACT.5.12",
+    "ACT.8.6",
+    "ACT.14.3",
+    "ACT.15.12",
+    "ROM.15.19"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:JHN.2"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:DEU.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.74"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.78"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.12"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Miraculous Signs in the Gospel of John"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Miraculous Signs in the Gospel of John",
+      "summary": "The Gospels use three words to describe Jesus’ miraculous works. In Matthew, Mark, and Luke, the Greek word dunamis (“power”) describes an act of raw force that amazes observers and leads to the inevitable conclusion that God must be at work in Jesus (see Mark 6:2).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The Gospels use three words to describe Jesus’ miraculous works. In Matthew, Mark, and Luke, the Greek word *dunamis* (“power”) describes an act of raw force that amazes observers and leads to the inevitable conclusion that God must be at work in Jesus (see [Mark 6:2](ref:MRK.6.2)).\n\nJohn, however, does not use the popular term *dunamis* in relation to Jesus’ miracles. Instead, he labels each of Jesus’ miracles as a “sign” (Greek *sēmeion*), an event that has a deeper meaning. John also describes Jesus’ miracles as “works” (Greek *erga*, see [John 10:38](ref:JHN.10.38); see also [7:3](ref:JHN.7.3), translated “miracles”; [9:3](ref:JHN.9.3), translated “power”). Christ’s miracles were part of the work that God gave him to do ([17:4](ref:JHN.17.4)), revealing the Father to the world.\n\nJohn selectively records seven miraculous signs that occurred during Jesus’ ministry: (1) changing water to wine ([2:1-11](ref:JHN.2.1-11)); (2) healing an official’s son ([4:46-54](ref:JHN.4.46-54)); (3) healing a paralyzed man ([5:1-17](ref:JHN.5.1-17)); (4) feeding five thousand ([6:1-15](ref:JHN.6.1-15)); (5) walking on water ([6:16-21](ref:JHN.6.16-21)); (6) healing a blind man ([9:1-41](ref:JHN.9.1-41)); and (7) raising Lazarus from the dead ([11:1-44](ref:JHN.11.1-44)). John also records a miraculous catch of fish after Jesus’ resurrection ([21:4-14](ref:JHN.21.4-14)). Most of the seven signs were met with belief ([2:11](ref:JHN.2.11); [4:53](ref:JHN.4.53); [11:45-48](ref:JHN.11.45-48)). However, Jesus’ purposes extended beyond the signs themselves. The miraculous signs are like physical roadsigns: They are messages that point to a greater reality. Thus, a miraculous sign is usually accompanied by a discourse from Jesus in which he explains the truth that the sign points to. For example, Jesus fed the five thousand not just to meet their needs but also so that people would see him as the bread of life ([6:35](ref:JHN.6.35)), given for them when he died on the cross ([6:51](ref:JHN.6.51)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "EXO.4.8-31"
+        },
+        {
+          "ref": "EXO.7.3"
+        },
+        {
+          "ref": "NUM.14.11"
+        },
+        {
+          "ref": "NUM.14.22"
+        },
+        {
+          "ref": "DEU.4.34"
+        },
+        {
+          "ref": "PSA.74.9"
+        },
+        {
+          "ref": "PSA.78.43"
+        },
+        {
+          "ref": "MAT.12.38-39"
+        },
+        {
+          "ref": "JHN.2.1-11"
+        },
+        {
+          "ref": "JHN.2.18"
+        },
+        {
+          "ref": "JHN.2.23"
+        },
+        {
+          "ref": "JHN.3.2"
+        }
+      ]
+    }
+  },
+  "order": 1216,
+  "book": "JHN"
+}

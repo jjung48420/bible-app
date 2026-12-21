@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "id": "chapter:RUT.3",
+  "type": "chapter_overview",
+  "version": 2,
+  "updated": "2026-12-21",
+  "book": "RUT",
+  "chapter": 3,
+  "refs": [
+    "RUT.3"
+  ],
+  "tags": [
+    "threshing-floor",
+    "family-redeemer",
+    "marriage",
+    "hesed",
+    "integrity"
+  ],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:RUT"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.16",
+      "note": {
+        "ko": "옷자락을 펴 덮는 것이 혼인의 표현으로 쓰인 또 다른 예(16:8).",
+        "en": "Another case where spreading a garment over someone expresses marriage (16:8)."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.31",
+      "note": {
+        "ko": "룻을 가리킨 현숙한 여자와 같은 표현이 잠언 31:10의 현숙한 여인에 쓰인다.",
+        "en": "The phrase used of Ruth, a woman of noble character, also introduces the woman of Proverbs 31:10."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:RUT.2",
+      "note": {
+        "ko": "보아스가 빈 날개 아래의 축복(2:12)이 룻의 요청(3:9)으로 이어진다.",
+        "en": "Boaz's blessing about refuge under God's wings (2:12) is echoed in Ruth's request (3:9)."
+      }
+    },
+    {
+      "type": "mentions",
+      "target": "concept:family-redeemer"
+    },
+    {
+      "type": "mentions",
+      "target": "person:ruth"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 3:1",
+      "supports": "resting place echoing 1:9"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 3:2",
+      "supports": "threshing floor and winnowing"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 3:3",
+      "supports": "bathing as a special occasion"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 3:4",
+      "supports": "uncovering feet to wake Boaz"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 3:7",
+      "supports": "owner sleeping at the threshing floor to deter theft"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 3:8",
+      "supports": "Boaz startled"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 3:9",
+      "supports": "spreading the covering as a marriage request (cp. Ezek 16:8); appeal to go'el status"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 3:10",
+      "supports": "Ruth not obligated to come, marry within the family or provide an heir"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 3:11",
+      "supports": "views on Boaz's promise; Boaz as forerunner of Jesus"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 3:12-13",
+      "supports": "nearer kinsman's right of first refusal"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Ruth 3:15",
+      "supports": "omer and seah measures; gift twice the first day's gleaning"
+    },
+    {
+      "source": "bible-text",
+      "locator": "RUT.3"
+    },
+    {
+      "source": "bible-text",
+      "locator": "RUT.2.1; RUT.2.12; EZK.16.8; PRO.31.10"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Ruth 3"
+    }
+  ],
+  "review": {
+    "status": "needs_review",
+    "flags": [
+      "ai_generated",
+      "needs_fact_check"
+    ],
+    "notes": "Check general-knowledge Hebrew points not in the brief: kanaph = wing / corner of a garment (2:12 and 3:9); hayil shared by 2:1, 3:11 and Prov 31:10; hesed behind 인애 in 3:10."
+  },
+  "text": {
+    "ko": {
+      "origin": "authored",
+      "title": "타작 마당의 한밤 청혼",
+      "summary": "나오미는 룻에게 안식할 곳을 찾아 주려고 대담한 계획을 세우고, 룻은 한밤 타작 마당에서 보아스에게 옷자락으로 자신을 덮어 달라고 청한다. 기업 무를 자인 그에게 혼인을 요청한 것이다. 보아스는 룻의 인애를 칭찬하면서도 더 가까운 친족의 권리를 먼저 존중한다. 대담함과 정결함이 함께 빛나는 밤이다.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "기도하던 시어머니가 움직이다",
+          "body": "1장에서 나오미는 며느리들이 각각 남편의 집에서 평안을 얻기를 빌었다. 3장에서 나오미는 그 말과 뿌리가 같은 단어로, 룻에게 안식할 곳을 구해 주겠다고 말한다. 추수 내내 보아스의 친절을 지켜본 나오미는 이제 빌기만 하지 않고, 그 축복이 이루어지도록 직접 길을 낸다. 탄식하던 시어머니가 계획하는 사람으로 바뀐 것이다.",
+          "basis": "scripture",
+          "refs": [
+            "RUT.1.9",
+            "RUT.3.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "한밤의 타작 마당",
+          "body": "나오미의 지시대로 룻은 몸을 씻고 기름을 바르고 옷을 갖추어 입은 뒤 타작 마당으로 내려간다. 보아스가 먹고 마시고 곡식 더미 곁에 눕자, 룻은 그 발치 이불을 들고 눕는다. 한밤중 놀라 깬 보아스에게 룻은 자신을 밝히고, 당신의 옷자락으로 시녀를 덮어 달라고 청한다. 보아스는 그녀를 축복하며 요청대로 하겠다고 약속하지만, 자기보다 가까운 기업 무를 자가 있음을 밝힌다. 새벽녘 보아스는 룻의 겉옷에 보리를 여섯 번 되어 담아 돌려보내고, 나오미는 그가 오늘 안에 일을 매듭지으리라 확신한다.",
+          "basis": "scripture",
+          "refs": [
+            "RUT.3.3-15",
+            "RUT.3.16-18"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "타작 마당과 키질",
+          "body": "타작 마당은 돌이나 다진 흙으로 된 평평한 곳이었다. 농부는 곡식 단을 펼쳐 놓고 두드려 낟알과 짚을 분리한 뒤, 나무 갈퀴나 삽으로 공중에 던져 올렸다. 바람이 가벼운 짚과 겨를 날려 보내면 무거운 낟알만 바닥에 떨어진다. 이것이 본문이 말하는 보리를 까부는 일이다. 추수철에는 좀도둑을 막으려고 주인이 타작 마당에서 잠을 잤다.\n\n룻이 몸을 씻은 것도 특별한 준비였다. 몸을 물에 담글 시설은 부유한 사람에게나 있었고, 대개는 물에 적신 천으로 몸을 닦았다. 목욕은 매일 하는 일이 아니었으니, 이날은 평범한 하루가 아니었다.",
+          "basis": "historical",
+          "refs": [
+            "RUT.3.2-3",
+            "RUT.3.7"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "옷자락으로 덮으소서: 혼인의 요청",
+          "body": "룻이 보아스의 발치를 들춘 것은 그가 잠에서 깨게 하려는 것이었다. 깨어난 보아스는 누군가 발치에 누운 것은 알았지만 그가 누구인지, 왜 왔는지는 몰랐다. 룻은 자신을 당신의 시녀라고 밝히고, 당신의 옷자락으로 덮어 달라고 청한다. 이는 혼인을 청하는 표현이었다(겔 16:8 참조). 룻은 보아스가 기업 무를 자라는 사실을 근거로 들었다.\n\n그러나 엘리멜렉에게는 보아스보다 더 가까운 친족이 있었고, 그 사람에게 기업 무를 자로 나설 우선권이 있었다. 대다수 해석자는 룻과 혼인할 우선권도 그에게 있었다고 본다. 보아스가 바로 승낙하지 못하고 절차를 언급한 까닭이다.",
+          "basis": "historical",
+          "refs": [
+            "RUT.3.4",
+            "RUT.3.8-9",
+            "EZK.16.8",
+            "RUT.3.12-13"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "날개 아래에서 옷자락 아래로",
+          "body": "2장에서 보아스는 룻이 이스라엘의 하나님의 날개 아래 보호를 받으러 왔다고 축복했다. 3장에서 룻이 덮어 달라고 청한 옷자락은 히브리어로 날개와 같은 단어(카나프)다. 룻은 보아스에게, 당신이 빈 그 축복의 통로가 되어 달라고 요청한 셈이다. 하나님의 보호는 하늘에서 곧장 떨어지지 않고, 기꺼이 책임을 지는 한 사람의 결단을 통해 구체적인 삶이 된다.",
+          "basis": "interpretation",
+          "refs": [
+            "RUT.2.12",
+            "RUT.3.9"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "처음보다 더 큰 인애, 현숙한 여자",
+          "body": "보아스는 룻이 베푼 인애가 처음보다 나중이 더하다고 말한다. 인애로 옮긴 말은 언약에 바탕을 둔 신실한 사랑을 뜻하는 히브리어 헤세드다. 룻은 나오미를 따라 베들레헴에 올 의무도, 엘리멜렉 집안 안에서 재혼해 그 땅의 상속자를 낳아 줄 의무도 없었다. 젊은 남자를 따를 수도 있었지만, 룻은 죽은 이의 가문을 살리는 길을 택했다.\n\n보아스는 그녀를 성읍 사람들이 다 아는 현숙한 여자라고 부른다. 이 표현은 잠언 31:10의 현숙한 여인과 같은 말이며, 2:1에서 보아스를 유력한 자로 소개할 때도 같은 계열의 단어가 쓰였다. 이방 과부와 베들레헴의 유력자는 성품에서 서로 어울리는 짝으로 그려진다.",
+          "basis": "interpretation",
+          "refs": [
+            "RUT.3.10-11",
+            "RUT.2.1",
+            "PRO.31.10"
+          ]
+        },
+        {
+          "kind": "notes",
+          "heading": "보아스의 약속은 무엇이었나",
+          "body": "보아스가 네 말대로 다 행하겠다고 한 약속을 두고 해석이 갈린다. 일부 해석자는 이를 룻과 결혼하겠다는 무조건적 동의로 본다. 그러나 대다수는 보아스가 먼저 더 가까운 친족에게 기업 무를 기회를 주고, 그가 거절하면 자신이 나서서 룻과 나오미를 돌보겠다는 뜻으로 이해한다(4:1-12). 4:5의 본문 문제도 이 논의와 얽혀 있다.",
+          "basis": "scholarly",
+          "refs": [
+            "RUT.3.11-13",
+            "RUT.4.1-12"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "여섯 번 되어 준 보리",
+          "body": "보아스가 룻의 겉옷에 담아 준 보리 여섯 번의 양은 됫박의 크기에 달려 있다. 작은 되(오멜)는 에바의 10분의 1, 큰 되(스아)는 에바의 3분의 1이었다. 큰 되였을 가능성이 높은데, 그렇다면 룻이 첫날 주운 양(2:17)의 두 배나 되는 넉넉한 선물이다. 보아스가 약속을 반드시 지키겠다는 분명한 신의의 표시였다.",
+          "basis": "historical",
+          "refs": [
+            "RUT.3.15",
+            "RUT.2.17"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "대담하되 정결하게",
+          "body": "한밤에 남자의 발치에 눕는 일은 오해받기 쉬운 행동이었다. 그러나 본문은 두 사람 모두 품위를 지켰음을 보여 준다. 보아스는 즉시 축복과 약속으로 응답하고, 여인이 타작 마당에 왔다는 것이 알려지지 않도록 사람을 알아보기 어려운 새벽에 룻을 돌려보낸다. 자신의 바람보다 더 가까운 친족의 권리를 먼저 존중한다. Tyndale 주석은 스스로 기업 무를 자의 책임을 떠맡은 보아스를 예수 그리스도를 미리 보여 주는 인물로 읽는다. 그 사람이 이 일을 이루기 전에는 쉬지 않으리라는 나오미의 말과 함께, 이야기는 성문으로 넘어간다.",
+          "basis": "interpretation",
+          "refs": [
+            "RUT.3.10-14",
+            "RUT.3.18"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "RUT.3.9",
+          "note": "룻의 청혼. 2:12의 날개 아래 축복이 구체적인 요청이 된다."
+        },
+        {
+          "ref": "RUT.3.11",
+          "note": "보아스의 약속과 룻의 평판. 이방 여인이 성읍 전체에게 현숙한 여자로 인정받는다."
+        },
+        {
+          "ref": "RUT.3.18",
+          "note": "이제 결말은 보아스의 행동에 달렸다. 4장 성문 장면으로 이어진다."
+        }
+      ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "A Proposal at the Threshing Floor",
+      "summary": "Naomi devises a daring plan to find Ruth a home, and at night on the threshing floor Ruth asks Boaz to spread his covering over her, a request for marriage to her family redeemer. Boaz praises her loyal love yet honors the prior right of a nearer kinsman. Boldness and integrity shine together on this night.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "The praying mother-in-law acts",
+          "body": "In chapter 1 Naomi prayed that her daughters-in-law would find rest in a husband's house. In chapter 3 she uses a related word, saying she will seek a resting place for Ruth. Having watched Boaz's kindness through the harvest, Naomi no longer only prays; she makes a way for the blessing to come true. The lamenting widow has become a planner.",
+          "basis": "scripture",
+          "refs": [
+            "RUT.1.9",
+            "RUT.3.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Night on the threshing floor",
+          "body": "Following Naomi's instructions, Ruth washes, anoints herself, dresses and goes down to the threshing floor. When Boaz has eaten, drunk and lain down beside the grain heap, she uncovers his feet and lies down. Startled awake at midnight, Boaz finds her; she names herself and asks him to spread his covering over his maidservant. Boaz blesses her and promises to do what she asks, but reveals that a nearer redeemer exists. At dawn he sends her home with six measures of barley in her shawl, and Naomi is sure he will settle the matter that day.",
+          "basis": "scripture",
+          "refs": [
+            "RUT.3.3-15",
+            "RUT.3.16-18"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "Threshing and winnowing",
+          "body": "A threshing floor was a flat surface of stone or hardened earth. The farmer spread sheaves over it and beat them to separate grain from straw, then tossed the mixture into the air with a wooden fork or shovel. The breeze carried the light straw and chaff away while the heavier grain fell to the floor; this is the winnowing of barley the text mentions. During harvest the owner slept at the threshing floor to deter petty theft.\n\nRuth's bath was also special preparation. Only the wealthy had facilities to immerse themselves; most people washed with a wet cloth. Bathing was not a daily routine, so this was no ordinary day.",
+          "basis": "historical",
+          "refs": [
+            "RUT.3.2-3",
+            "RUT.3.7"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "Spread your covering: a request for marriage",
+          "body": "Ruth uncovered Boaz's feet so that he would wake. Boaz knew a woman lay at his feet but not who she was or why she was there. Ruth called herself his servant and asked him to spread his covering over her, a way of asking for marriage (cp. Ezek 16:8). She based her appeal on his status as a family redeemer.\n\nBut Elimelech had a closer relative than Boaz, who held the first right to act as redeemer and, according to most interpreters, to marry Ruth. That is why Boaz could not simply say yes but pointed to the proper process.",
+          "basis": "historical",
+          "refs": [
+            "RUT.3.4",
+            "RUT.3.8-9",
+            "EZK.16.8",
+            "RUT.3.12-13"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "From under his wings to under a cloak",
+          "body": "In chapter 2 Boaz blessed Ruth for taking refuge under the wings of Israel's God. In chapter 3, the covering Ruth asks him to spread is the same Hebrew word as wing (kanaph). In effect she asks Boaz to become the means of the blessing he himself spoke. God's protection does not fall straight from heaven; it becomes concrete through a person willing to take responsibility.",
+          "basis": "interpretation",
+          "refs": [
+            "RUT.2.12",
+            "RUT.3.9"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "Greater loyalty, a woman of worth",
+          "body": "Boaz says Ruth's latest kindness is greater than her first. The word is the Hebrew hesed, loyal covenant love. Ruth was not obliged to come to Bethlehem with Naomi, nor to marry within Elimelech's family and provide an heir for its land. She could have sought a young man; instead she chose the path that would keep a dead man's family alive.\n\nBoaz calls her a woman of noble character, as the whole town knows. The same phrase introduces the woman of Proverbs 31:10, and a related word described Boaz himself as a man of standing in 2:1. The foreign widow and Bethlehem's notable man are portrayed as matched in character.",
+          "basis": "interpretation",
+          "refs": [
+            "RUT.3.10-11",
+            "RUT.2.1",
+            "PRO.31.10"
+          ]
+        },
+        {
+          "kind": "notes",
+          "heading": "What did Boaz promise?",
+          "body": "Interpreters differ on Boaz's promise to do all that Ruth asked. Some read it as an unconditional agreement to marry her. Most take it to mean that Boaz would first offer the nearer kinsman the chance to redeem, and act himself to provide for Ruth and Naomi if that man declined (4:1-12). The textual question in 4:5 is tied to this debate.",
+          "basis": "scholarly",
+          "refs": [
+            "RUT.3.11-13",
+            "RUT.4.1-12"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "Six measures of barley",
+          "body": "How much barley Boaz poured into Ruth's shawl depends on the measure. The smaller one (the omer) was a tenth of an ephah, about 2 quarts; the larger (the seah) was a third of an ephah, about 6 2/3 quarts. The larger is more likely, making this a very generous gift, twice what Ruth gleaned on her first day (2:17), and a clear token of good faith that Boaz would keep his word.",
+          "basis": "historical",
+          "refs": [
+            "RUT.3.15",
+            "RUT.2.17"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "Bold, yet pure",
+          "body": "Lying at a man's feet at night was an act easily misunderstood, yet the text shows both people acting honorably. Boaz responds at once with blessing and promise, sends Ruth away before dawn, when people could not recognize each other, so that no one would know a woman had come to the threshing floor, and honors the nearer kinsman's right before his own wish. The Tyndale notes read Boaz, who voluntarily takes up the redeemer's role, as a forerunner of Jesus Christ. With Naomi's assurance that he will not rest until the matter is settled, the story moves to the town gate.",
+          "basis": "interpretation",
+          "refs": [
+            "RUT.3.10-14",
+            "RUT.3.18"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "RUT.3.9",
+          "note": "Ruth's proposal: the blessing of refuge under God's wings (2:12) becomes a concrete request."
+        },
+        {
+          "ref": "RUT.3.11",
+          "note": "Boaz's promise and Ruth's reputation; the foreign widow is known by all as a woman of worth."
+        },
+        {
+          "ref": "RUT.3.18",
+          "note": "The outcome now rests on Boaz's action, leading to the town-gate scene of chapter 4."
+        }
+      ],
+      "translatedFrom": "ko"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "chapter:DEU.17",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "DEU.17"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:DEU"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HEB.12"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Deuteronomy 17"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Deuteronomy 17",
+      "summary": "The community of Israel, like any political entity, needed leaders of different kinds to provide cohesion and guidance. The Lord directed Moses to establish an appropriate leadership structure. He also laid out the criteria for selecting the leaders and the responsibilities of each office.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Deuteronomy 16:18–17:13",
+          "body": "The community of Israel, like any political entity, needed leaders of different kinds to provide cohesion and guidance. The Lord directed Moses to establish an appropriate leadership structure. He also laid out the criteria for selecting the leaders and the responsibilities of each office.",
+          "refs": [
+            "DEU.16.18-17.13"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "DEU",
+  "chapter": 17
+}

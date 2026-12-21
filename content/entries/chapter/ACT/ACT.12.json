@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:ACT.12",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "ACT.12"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:ACT"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JER.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.18"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Acts 12"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Acts 12",
+      "summary": "Jesus had clearly predicted persecution and hardship for his followers (Luke 11:49-51). For the first time since Jesus’ death, Roman authorities took direct violent action against the church.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Acts 12:1-5",
+          "body": "Jesus had clearly predicted persecution and hardship for his followers ([Luke 11:49-51](ref:LUK.11.49-51)). For the first time since Jesus’ death, Roman authorities took direct violent action against the church. *James*, the brother of John, was one of the first called to be a disciple ([Mark 1:16-20](ref:MRK.1.16-20); [Luke 5:1-11](ref:LUK.5.1-11)), and he was one of the first Christians to be martyred for his faith.\n*King Herod Agrippa* attacked *the church* (cp. [Acts 12:20-23](ref:ACT.12.20-23)), a move that he found to be politically helpful with *the Jewish people*. The letter of James, the brother of Jesus, was probably written after this persecution to the scattered Christians (see [8:1-4](ref:ACT.8.1-4); James Book Introduction, “Date of Writing”).",
+          "refs": [
+            "ACT.12.1-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 12:6-19",
+          "body": "God, through *an angel*, led Peter out, reunited him with his praying friends, and sent him out to carry on the work of spreading the Good News. The message advanced despite determined opposition.",
+          "refs": [
+            "ACT.12.6-19"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 12:7-11",
+          "body": "See “Angels” Theme Note.",
+          "refs": [
+            "ACT.12.7-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 12:13-17",
+          "body": "*Rhoda* was so surprised when Peter appeared that she left him standing at the closed *door*. Both she and the other believers were *amazed* by God’s answer to their prayers ([12:5](ref:ACT.12.5)).",
+          "refs": [
+            "ACT.12.13-17"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 12:18-23",
+          "body": "When Peter couldn’t be found after a careful *search*, Herod *interrogated the guards* and put them to *death* (cp. [16:27](ref:ACT.16.27)). However, Herod met his own painful end as a divine judgment on his conceit when he *accepted the people’s worship*. Josephus records the death of Herod Agrippa I in greater detail (Josephus, Antiquities 19.8.1-2).",
+          "refs": [
+            "ACT.12.18-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Acts 12:24-25",
+          "body": "Herod’s demise from a terrible illness ([12:23](ref:ACT.12.23)) contrasts with the growth of the Christian church and the unhindered message of Good News ([28:31](ref:ACT.28.31)).",
+          "refs": [
+            "ACT.12.24-25"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "ACT",
+  "chapter": 12
+}

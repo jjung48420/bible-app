@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "id": "concept:church-as-god-s-temple",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "2CO.6.14-7.1",
+    "2SA.7.12-16",
+    "1KI.8.12-53",
+    "2CH.6.20",
+    "PSA.11.4",
+    "PSA.27.4-6",
+    "ZEC.6.12-15",
+    "MAT.18.20",
+    "JHN.2.18-22",
+    "JHN.14.20",
+    "JHN.17.23",
+    "ROM.8.10",
+    "1CO.3.10-17",
+    "1CO.6.18-20",
+    "1CO.9.11-14",
+    "GAL.2.20",
+    "EPH.2.20-22",
+    "EPH.3.17-19",
+    "COL.1.27",
+    "HEB.3.6",
+    "HEB.12.18-24",
+    "1PE.2.4-9",
+    "REV.1.12-16",
+    "REV.3.12",
+    "REV.3.20",
+    "REV.21.22"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:2CO.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.27"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ZEC.6"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.2"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: The Church as God’s Temple"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "The Church as God’s Temple",
+      "summary": "The imagery of the church as the temple of God has its roots in the Old Testament. David and Solomon received a promise that the Temple in Jerusalem would be the place of God’s abiding presence with his people (see 2 Sam 7:12-16; 1 Kgs 9:1-9).",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The imagery of the church as the temple of God has its roots in the Old Testament. David and Solomon received a promise that the Temple in Jerusalem would be the place of God’s abiding presence with his people (see [2 Sam 7:12-16](ref:2SA.7.12-16); [1 Kgs 9:1-9](ref:1KI.9.1-9)). That Temple was completed in 960 BC but was destroyed in 586 BC. Yet the prophets of Israel looked forward to a new temple; they announced a message of hope that God would once again live among his people (see, e.g., [Isa 56:7](ref:ISA.56.7); [Ezek 40–43](ref:EZK.40.1-43.27)).\n\nWhile the Temple in Jerusalem was rebuilt after the Exile—and reached a pinnacle during the renovations of Herod the Great—the hopes of God’s people were ultimately fulfilled in the coming of Jesus (see [John 1:14](ref:JHN.1.14); [2:19-22](ref:JHN.2.19-22); [4:21-24](ref:JHN.4.21-24)). He himself is God’s temple, the place where God’s holiness resides, and he calls his people to join him. Thus, God’s people are to be a holy temple of God, a dwelling place for the Holy Spirit (see [1 Cor 3:16-17](ref:1CO.3.16-17); [6:19](ref:1CO.6.19); [2 Cor 6:16](ref:2CO.6.16); [Eph 2:21](ref:EPH.2.21); [1 Pet 2:5](ref:1PE.2.5); [Rev 3:12](ref:REV.3.12)).\n\nPaul called on believers to realize their identity as God’s “holy people” ([2 Cor 1:1](ref:2CO.1.1)) in two ways: They were to separate themselves from moral evil, and they were to be dedicated to God in holy living and service. Christians are therefore urged, “Let us cleanse ourselves from everything that can defile our body or spirit. And let us work toward complete holiness because we fear God” ([2 Cor 7:1](ref:2CO.7.1)).",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "2SA.7.12-16"
+        },
+        {
+          "ref": "1KI.8.12-53"
+        },
+        {
+          "ref": "2CH.6.20"
+        },
+        {
+          "ref": "PSA.11.4"
+        },
+        {
+          "ref": "PSA.27.4-6"
+        },
+        {
+          "ref": "ZEC.6.12-15"
+        },
+        {
+          "ref": "MAT.18.20"
+        },
+        {
+          "ref": "JHN.2.18-22"
+        },
+        {
+          "ref": "JHN.14.20"
+        },
+        {
+          "ref": "JHN.17.23"
+        },
+        {
+          "ref": "ROM.8.10"
+        },
+        {
+          "ref": "1CO.3.10-17"
+        }
+      ]
+    }
+  },
+  "order": 1257,
+  "book": "2CO"
+}

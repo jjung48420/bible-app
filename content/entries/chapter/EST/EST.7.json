@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "chapter:EST.7",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EST.7"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EST"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Esther 7"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Esther 7",
+      "summary": "my life and the lives of my people: The statement that someone wanted to kill the queen and her family must have surprised and shocked the king. my people and I have been sold: Esther carefully referred to the huge price Haman had paid the king to approve the decree (3:8-11).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Esther 7:3-4",
+          "body": "*my life and the lives of my people:* The statement that someone wanted to kill the queen and her family must have surprised and shocked the king.\n*my people and I have been sold:* Esther carefully referred to the huge price Haman had paid the king to approve the decree ([3:8-11](ref:EST.3.8-11)). She also used the exact terminology of Haman’s decree when she said that its purpose was to *kill, slaughter, and annihilate* (cp. [3:13](ref:EST.3.13)).\n*If we had merely been sold as slaves, I could remain quiet:* Esther humbly justifies her request as due to the severity of the attack on her and her people.",
+          "refs": [
+            "EST.7.3-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Esther 7:6-7",
+          "body": "*Esther* finally identified *this wicked Haman* as the *enemy*.\n*Haman grew pale with fright:* With this surprising and aggressive accusation by the queen and the evident *rage* of the king, Haman’s doom suddenly became apparent.",
+          "refs": [
+            "EST.7.6-7"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EST",
+  "chapter": 7
+}

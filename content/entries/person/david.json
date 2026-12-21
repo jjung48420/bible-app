@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "id": "person:david",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1SA.16.11-30.31",
+    "RUT.4.13-22",
+    "1SA.16.1-17.58",
+    "1SA.18.1-27.12",
+    "1SA.29.1-30.31",
+    "2SA.1.1-24.25",
+    "1KI.1.1-2.12",
+    "1CH.11.1-29.30",
+    "PSA.1.1-32.11",
+    "PSA.34.1-41.13",
+    "PSA.51.1-71.24",
+    "PSA.86.1-17",
+    "PSA.91.1-110.7",
+    "PSA.122.1-9",
+    "PSA.124.1-8",
+    "PSA.131.1-3",
+    "PSA.133.1-3",
+    "PSA.138.1-145.21",
+    "MAT.1.1",
+    "MAT.9.27",
+    "MAT.22.41-46",
+    "MRK.12.35-37",
+    "LUK.20.41-44",
+    "JHN.7.40-44",
+    "ACT.2.22-37",
+    "ACT.13.20-43",
+    "ROM.1.3",
+    "REV.22.16"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:1SA.16"
+    },
+    {
+      "type": "related",
+      "target": "chapter:RUT.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.29"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2SA.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1KI.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: David"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "David",
+      "summary": "David is one of the monumental figures of biblical history. His reign was a high point in God’s plan for Israel, and it had great and lasting significance.",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "David is one of the monumental figures of biblical history. His reign was a high point in God’s plan for Israel, and it had great and lasting significance.\n\nDavid was born in Bethlehem as Jesse’s youngest son; his lineage is traced back to Judah ([Ruth 4:18-22](ref:RUT.4.18-22); [1 Chr 2:3-15](ref:1CH.2.3-15); [Matt 1:3-6](ref:MAT.1.3-6); [Luke 3:31-33](ref:LUK.3.31-33)). At the time of his birth, Jerusalem was occupied by the Jebusites, and large parts of the Promised Land were still occupied by foreign people, most notably the Philistines. God would use David to complete the conquest of the land.\n\nAs a youth, David was a simple shepherd, watching his father’s sheep ([1 Sam 16:11](ref:1SA.16.11); [17:14-15](ref:1SA.17.14-15)). His life took an unexpected turn when the prophet Samuel came to Jesse and anointed David as the next king of Israel. However, David’s kingship was not initiated by a coup or an assassination. In fact, David became a faithful servant to King Saul. David first entered Saul’s service as a musician, playing songs that soothed Saul’s tormented soul ([16:14-23](ref:1SA.16.14-23)). This service anticipated David’s role as the composer of many of the psalms. The youthful David also helped Saul by famously defeating the Philistine champion Goliath in individual combat ([17:32-51](ref:1SA.17.32-51)). This victory anticipated David’s role as a victorious military leader.\n\nAlthough David was loyal, Saul grew deeply suspicious of him, and David had to flee. He was able to escape with help from Saul’s own children, Jonathan and Michal. David led a virtual kingdom in exile. He had a standing army of six hundred men. The prophet Gad and the priest Abiathar were also with him, providing direction and guidance from the Lord.\n\nGod’s long-suffering patience finally ran out with Saul, and Saul died on the battlefield. Yet it was still not easy for David to establish his rule over all Israel. The tribe of Judah immediately proclaimed him its king, but at first the northern tribes chose Ishbosheth, a son of Saul, to be their leader. Ishbosheth was not a powerful or good leader; he only stayed in power because of the protection of his father’s military leader, Abner. However, Ishbosheth foolishly insulted Abner, so the general helped turn the kingdom over to David.\n\nAs king over a united Israel, David proceeded to solidify the kingdom. He and his men captured Jerusalem from the Jebusites and made this central city his capital. He also expelled the remaining Philistines from the land. He then brought the Ark of the Covenant into Jerusalem. David wanted to build a permanent temple to God in Jerusalem to replace the Tabernacle. God denied this wish, but he showed his love for David by entering into a covenant with him that established his descendants as a dynasty ([2 Sam 7](ref:2SA.7.1-29)).\n\nDavid’s life soon took a turn for the worse, however (see [2 Sam 11–12](ref:2SA.11.1-12.31)). At a time when he probably should have been on the battlefield with his army, he was lounging around on the palace roof. He saw a beautiful woman named Bathsheba taking a bath. He wanted her, so, like a Near Eastern despot, he took her. She became pregnant, and his attempt to cover up his adultery failed. In a desperate attempt to keep things secret, he had her husband, Uriah, killed. But not even a great king like David can keep secrets from God, and God sent his prophet Nathan to confront David. David repented (see [Pss 32](ref:PSA.32.1-11), [51](ref:PSA.51.1-19)), but the consequences of his actions plagued his family and the rest of his reign.\n\nFrom that point on, David’s family fell apart. David’s son Amnon raped his half sister Tamar ([2 Sam 13:1-14](ref:2SA.13.1-14)). Her brother Absalom then murdered Amnon ([2 Sam 13:20-29](ref:2SA.13.20-29)). Absalom later created a civil war as he tried to steal the throne from his father ([2 Sam 15–18](ref:2SA.15.1-18.33)). Another son, Adonijah, tried to take the throne from David by having himself proclaimed king while his father was still alive ([1 Kgs 1:5-10](ref:1KI.1.5-10)). But David was able to muster enough strength to ensure that Solomon would succeed him ([1 Kgs 1:28-40](ref:1KI.1.28-40)). David died, Solomon was proclaimed king, and David’s long dynasty began (as promised in [2 Sam 7](ref:2SA.7.1-29)).\n\nDavid’s successors seldom measured up. Only rarely did his descendants lead the nation to worship God faithfully; the united monarchy did not even outlive Solomon. In the centuries that followed, the descendants of David ruled only Judah in the south. Eventually, the kingdom of Judah was destroyed. Never again did a descendant of David reign as king in Israel.\n\nWhat, then, of the promise to David that “your throne will be secure forever” ([2 Sam 7:16](ref:2SA.7.16))? The New Testament points to Jesus. He was the descendant of David, and God proclaimed him the Christ, or Messiah—the anointed king (see [Matt 1:1](ref:MAT.1.1); [9:27](ref:MAT.9.27); [12:23](ref:MAT.12.23); [Mark 10:47-48](ref:MRK.10.47-48); [11:10](ref:MRK.11.10); [12:35-37](ref:MRK.12.35-37); [Luke 18:38-39](ref:LUK.18.38-39); [20:41-44](ref:LUK.20.41-44); [John 7:42](ref:JHN.7.42); [Rev 5:5](ref:REV.5.5); [22:16](ref:REV.22.16)). The life and rule of David foreshadows the messianic reign of Jesus Christ, which will last forever (see [Luke 1:32-33](ref:LUK.1.32-33); [Rev 11:15](ref:REV.11.15)).",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "RUT.4.13-22"
+        },
+        {
+          "ref": "1SA.16.1-17.58"
+        },
+        {
+          "ref": "1SA.18.1-27.12"
+        },
+        {
+          "ref": "1SA.29.1-30.31"
+        },
+        {
+          "ref": "2SA.1.1-24.25"
+        },
+        {
+          "ref": "1KI.1.1-2.12"
+        },
+        {
+          "ref": "1CH.11.1-29.30"
+        },
+        {
+          "ref": "PSA.1.1-32.11"
+        },
+        {
+          "ref": "PSA.34.1-41.13"
+        },
+        {
+          "ref": "PSA.51.1-71.24"
+        },
+        {
+          "ref": "PSA.86.1-17"
+        },
+        {
+          "ref": "PSA.91.1-110.7"
+        }
+      ]
+    }
+  },
+  "order": 40,
+  "book": "1SA"
+}

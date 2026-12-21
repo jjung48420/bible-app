@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:AMO.6",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "AMO.6"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:AMO"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.22"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Amos 6"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Amos 6",
+      "summary": "These verses provide a picture of drunken revelry.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Amos 5:18–6:14",
+          "body": "The pronouncements of *sorrow* in this section develop two themes: (1) Israel’s apostasy would make the “day of the Lord” a day of judgment, not salvation; and (2) Judah’s spiritual complacency would also bring judgment.",
+          "refs": [
+            "AMO.5.18-6.14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Amos 6:5-6",
+          "body": "These verses provide a picture of drunken revelry.",
+          "refs": [
+            "AMO.6.5-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Amos 6:9-10",
+          "body": "These verses graphically picture the wholesale slaughter by military conquest promised in [6:8](ref:AMO.6.8).",
+          "refs": [
+            "AMO.6.9-10"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "AMO",
+  "chapter": 6
+}

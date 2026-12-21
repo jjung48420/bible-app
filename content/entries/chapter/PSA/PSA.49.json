@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.49",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.49"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PRO.1"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 49"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 49",
+      "summary": "In this wisdom psalm, a wise teacher warns against enemies, whom he portrays as living a rich lifestyle and caring only for themselves (49:5-9). They cannot keep anyone alive, least of all themselves, even in their memories (49:10-12).",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Psalms 49:1-20",
+          "body": "In this wisdom psalm, a wise teacher warns against enemies, whom he portrays as living a rich lifestyle and caring only for themselves ([49:5-9](ref:PSA.49.5-9)). They cannot keep anyone alive, least of all themselves, even in their memories ([49:10-12](ref:PSA.49.10-12)). Like fattened animals, they are led to slaughter ([49:14-20](ref:PSA.49.14-20)).",
+          "refs": [
+            "PSA.49.1-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 49:1-4",
+          "body": "The wisdom teacher invites everyone to the hall of wisdom; he promises to instruct with a proverb and a riddle.",
+          "refs": [
+            "PSA.49.1-4"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 49:1-2",
+          "body": "Anyone who will *listen* can gain wisdom ([Prov 1:5](ref:PRO.1.5), [8](ref:PRO.1.8), [33](ref:PRO.1.33)).",
+          "refs": [
+            "PSA.49.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 49:5-8",
+          "body": "If enemies who live for material rewards cannot sustain themselves, how can they give life to others?",
+          "refs": [
+            "PSA.49.5-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 49:11-12",
+          "body": "The teacher brings wisdom through irony. Everyone dies, and even those with *estates* named after them will be forgotten.",
+          "refs": [
+            "PSA.49.11-12"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 49:13-15",
+          "body": "The teachers of false wisdom cannot rescue themselves from death. Only God has that power.",
+          "refs": [
+            "PSA.49.13-15"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 49:16-20",
+          "body": "The *wicked* might have rich, luxurious lives, but they forget that they cannot avoid death.",
+          "refs": [
+            "PSA.49.16-20"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 49
+}

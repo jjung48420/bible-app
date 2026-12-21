@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "id": "person:noah",
+  "type": "character",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "GEN.5.28-32",
+    "GEN.5.28-10.1",
+    "1CH.1.4",
+    "ISA.54.9",
+    "EZK.14.12-20",
+    "MAT.24.37-38",
+    "LUK.3.36",
+    "LUK.17.26-27",
+    "HEB.11.7",
+    "1PE.3.20-21",
+    "2PE.2.5"
+  ],
+  "tags": [
+    "people"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:GEN.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CH.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.54"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.14"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.17"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HEB.11"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Profiles: Noah"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Noah",
+      "summary": "Noah was the son of Lamech, a descendant of Seth (Gen 5:3-29). Lamech might have hoped that Noah (whose name means “rest” or “relief”) would ease the curse of hardship in working the ground. Instead, God used Noah to help relieve the world of evil.",
+      "sections": [
+        {
+          "kind": "role",
+          "body": "Noah was the son of Lamech, a descendant of Seth ([Gen 5:3-29](ref:GEN.5.3-29)). Lamech might have hoped that Noah (whose name means “rest” or “relief”) would ease the curse of hardship in working the ground. Instead, God used Noah to help relieve the world of evil.\n\nGod intended to destroy creation because of pervasive human wickedness ([Gen 6:1-7](ref:GEN.6.1-7); see [Matt 24:37-39](ref:MAT.24.37-39); [Luke 17:26-27](ref:LUK.17.26-27)), but he decided to preserve Noah ([Gen 6:8](ref:GEN.6.8)). God gave Noah, a righteous and blameless man ([Gen 6:9](ref:GEN.6.9)), precise instructions for building the ark in which only the eight people of his family would be saved, along with every kind of creature ([Gen 6:14–8:19](ref:GEN.6.14-8.19)). When Noah and his family finally emerged from the ark after the flood, Noah pleased God by building an altar and sacrificing burnt offerings. God promised that he would never again flood the whole earth or disrupt the sequence of the seasons, despite human sin ([Gen 8:20–9:17](ref:GEN.8.20-9.17)).\n\nNoah’s sons were Shem, Ham, and Japheth. All the nations of the earth descended from them ([Gen 9:18-19](ref:GEN.9.18-19)). When Noah became drunk on wine from his vineyard, his sons and their descendants were cursed or blessed in accord with how they responded to him ([Gen 9:20-27](ref:GEN.9.20-27)). Noah lived for 950 years, including 350 years after the flood ([Gen 9:28-29](ref:GEN.9.28-29)). He is an example of righteousness, obedience, courage, and faith (see [Ezek 14:12-20](ref:EZK.14.12-20); [Heb 11:7](ref:HEB.11.7); [2 Pet 2:5](ref:2PE.2.5)).",
+          "basis": "historical"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.5.28-10.1"
+        },
+        {
+          "ref": "1CH.1.4"
+        },
+        {
+          "ref": "ISA.54.9"
+        },
+        {
+          "ref": "EZK.14.12-20"
+        },
+        {
+          "ref": "MAT.24.37-38"
+        },
+        {
+          "ref": "LUK.3.36"
+        },
+        {
+          "ref": "LUK.17.26-27"
+        },
+        {
+          "ref": "HEB.11.7"
+        },
+        {
+          "ref": "1PE.3.20-21"
+        },
+        {
+          "ref": "2PE.2.5"
+        }
+      ]
+    }
+  },
+  "order": 1,
+  "book": "GEN"
+}

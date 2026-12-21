@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "id": "concept:temple-legislation-as-theology",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EZK.43.18-46.24",
+    "ISA.56.7",
+    "EZK.8.1-11.25",
+    "EZK.40.1-43.27",
+    "EZK.44.1-46.18"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:EZK.43"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.56"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.40"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EZK.44"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Temple Legislation as Theology"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Temple Legislation as Theology",
+      "summary": "The rabbis of Judaism spent a great deal of time seeking to harmonize the laws of Ezekiel 44–48 with the laws of the Torah.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "The rabbis of Judaism spent a great deal of time seeking to harmonize the laws of [Ezekiel 44–48](ref:EZK.44.1-48.35) with the laws of the Torah. They were unsuccessful because the legislation in these chapters was no more intended to match that of Moses than the vision of the Temple building ([Ezek 40–43](ref:EZK.40.1-43.27)) was designed to match the design of the Tabernacle or the Temple of Solomon. The description of the Temple regulations conveys a theological message of change, as did the earlier description of the Temple’s architecture.\n\nThese regulations highlighted the need for proper separation between the Temple and the palace. The sacrificial rituals would become more numerous and more focused on purification. Holy offerings would once again be made by holy people to the holy God. These practices were completely devoted to the separation of the holy from the unholy and to the cleansing of God’s people. Since defilement of the Temple and idolatrous worship had driven the Lord out of his house ([Ezek 8–11](ref:EZK.8.1-11.25)), an entirely new situation was necessary if God was to dwell once more among his people. Thus, the function of this legislation was to convict the prophet’s hearers of their past abuses that had broken down the wall of separation between the holy and the unholy and to reassure them that God would restore his people’s worship to its proper state.\n\nThis legislation also puts the prince, the king descended from David, in a proper place of submission to the Lord. This element finds fulfillment with the coming of Christ. Jesus came as a servant King who delighted to do the Father’s will ([Matt 4:1-11](ref:MAT.4.1-11); [20:25-28](ref:MAT.20.25-28)). He offered the perfect purification offering, cleansed the heavenly sanctuary once for all time ([Heb 9:11-12](ref:HEB.9.11-12), [23](ref:HEB.9.23)), and ensured that God could dwell in the midst of his people forever. His blood cleanses us of all sin and enables sinners to boldly enter the heavenly Most Holy Place without fear of rejection or reprisal.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "ISA.56.7"
+        },
+        {
+          "ref": "EZK.8.1-11.25"
+        },
+        {
+          "ref": "EZK.40.1-43.27"
+        },
+        {
+          "ref": "EZK.44.1-46.18"
+        }
+      ]
+    }
+  },
+  "order": 1169,
+  "book": "EZK"
+}

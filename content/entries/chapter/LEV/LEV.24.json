@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "chapter:LEV.24",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "LEV.24"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:LEV"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.35"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1SA.21"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.12"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Leviticus 24"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Leviticus 24",
+      "summary": "A large body of non-Israelites, including other Semitic people as well as Egyptians, came out of Egypt with Israel (Exod 12:38). Among them was a man of mixed parentage, whose mother was an Israelite and whose father was an Egyptian.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Leviticus 24:10-23",
+          "body": "A large body of non-Israelites, including other Semitic people as well as Egyptians, came out of Egypt with Israel ([Exod 12:38](ref:EXO.12.38)). Among them was a man of mixed parentage, whose mother was an Israelite and whose father was an Egyptian. A quarrel broke out between the man and a full-blooded Israelite. In the altercation, the man who was half-Egyptian verbally cursed the Israelite, using the name of God in an irreverent manner.",
+          "refs": [
+            "LEV.24.10-23"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "LEV",
+  "chapter": 24
+}

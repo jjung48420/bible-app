@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "chapter:NUM.9",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "NUM.9"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:NUM"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:JHN.19"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.40"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LEV.7"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2CH.30"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PSA.34"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Numbers 9"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Numbers 9",
+      "summary": "A year after Israel’s exodus from Egypt, the time came for Israel to celebrate their second Passover in the wilderness of Sinai. Those unable to celebrate it on time were given permission to do so a month later.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Numbers 9:1-14",
+          "body": "*A year after Israel’s* exodus *from Egypt*, the time came for Israel to celebrate their second Passover *in the wilderness of Sinai*. Those unable to celebrate it on time were given permission to do so a month later.",
+          "refs": [
+            "NUM.9.1-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 9:2-3",
+          "body": "The Hebrews were told to celebrate *the Passover at the prescribed time* (see [Exod 12:6](ref:EXO.12.6)).\n*at twilight:* The Hebrew day begins at sundown.",
+          "refs": [
+            "NUM.9.2-3"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 9:4-7",
+          "body": "When it was time to celebrate the Passover, some men were prevented by the restrictions of [Lev 7:20-21](ref:LEV.7.20-21). Their objection arose from a desire to keep the regulation in a case where there seemed to be no good way for them to do so.",
+          "refs": [
+            "NUM.9.4-7"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 9:9-14",
+          "body": "God’s response to the quandary was to allow a makeup ceremony one month later for two special cases (see also [2 Chr 30](ref:2CH.30.1-27)), but with this provision he warned that the Israelites must not neglect the Passover and must celebrate it according to the regulations.",
+          "refs": [
+            "NUM.9.9-14"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 9:15-23",
+          "body": "This passage parallels [Exod 40:17](ref:EXO.40.17), [34-38](ref:EXO.40.34-38) and provides additional details about God’s use of the pillar of cloud and fire to lead his people (see also [Exod 13:21-22](ref:EXO.13.21-22)). The Lord faithfully and unmistakably guided his people in the wilderness.",
+          "refs": [
+            "NUM.9.15-23"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Numbers 9:19-23",
+          "body": "The fiery cloud, witnessed even by Israel’s enemies ([14:14](ref:NUM.14.14)), was a clear symbol of God’s glorious presence and the means by which he directed their movement.",
+          "refs": [
+            "NUM.9.19-23"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "NUM",
+  "chapter": 9
+}

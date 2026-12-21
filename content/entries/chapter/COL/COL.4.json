@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "chapter:COL.4",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "COL.4"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:COL"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2TI.4"
+    },
+    {
+      "type": "related",
+      "target": "chapter:PHM.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MRK.13"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.20"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.25"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Colossians 4"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Colossians 4",
+      "summary": "New Testament letters often end with an exhortation to pray, along with requests for prayer.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Colossians 3:18–4:1",
+          "body": "This series of exhortations is called a household code. Paul gives instructions to wives ([3:18](ref:COL.3.18)), husbands ([3:19](ref:COL.3.19)), children ([3:20](ref:COL.3.20)), fathers ([3:21](ref:COL.3.21)), slaves ([3:22-25](ref:COL.3.22-25)), and masters ([4:1](ref:COL.4.1)). Such codes appear in Greco-Roman writers and elsewhere in the New Testament (see [Eph 5:22–6:9](ref:EPH.5.22-6.9); [1 Pet 2:18–3:7](ref:1PE.2.18-3.7)).",
+          "refs": [
+            "COL.3.18-4.1"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Colossians 4:2-6",
+          "body": "New Testament letters often end with an exhortation to pray, along with requests for prayer.",
+          "refs": [
+            "COL.4.2-6"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Colossians 4:7-18",
+          "body": "Most New Testament letters end with a series of greetings and references to co-workers and travel plans, but this part of Colossians is longer than normal. Paul, being unable to travel, might have been seeking to ensure that the Colossians maintain connections with his co-workers. This would help them not to fall for the enticements of the false teachers.",
+          "refs": [
+            "COL.4.7-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Colossians 4:10-14",
+          "body": "Of the six people named, five are also mentioned in [Phlm 1:23-24](ref:PHM.1.23-24).",
+          "refs": [
+            "COL.4.10-14"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "COL",
+  "chapter": 4
+}

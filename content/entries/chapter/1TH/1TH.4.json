@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "chapter:1TH.4",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "1TH.4"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:1TH"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2TH.3"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1CO.15"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.12"
+    },
+    {
+      "type": "related",
+      "target": "chapter:1PE.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GAL.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, 1 Thessalonians 4"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "1 Thessalonians 4",
+      "summary": "The second part of the body of the letter concerns Timothy’s news about the church and the questions the believers had for Paul.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "1 Thessalonians 4:1–5:22",
+          "body": "The second part of the body of the letter concerns Timothy’s news about the church and the questions the believers had for Paul. Paul addresses the problem of sexual immorality ([4:3-8](ref:1TH.4.3-8)) before responding to the Thessalonians’ questions about love for other Christians ([4:9-12](ref:1TH.4.9-12)), the destiny of believers who have died ([4:13-18](ref:1TH.4.13-18)), and the timing of the day of the Lord ([5:1-11](ref:1TH.5.1-11)). Paul takes up a variety of exhortations on topics such as leadership and community relations ([5:12-15](ref:1TH.5.12-15)), relationship with the Lord ([5:16-18](ref:1TH.5.16-18)), and prophecy ([5:19-22](ref:1TH.5.19-22)).",
+          "refs": [
+            "1TH.4.1-5.22"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Thessalonians 4:1-2",
+          "body": "*we urge you:* Paul’s exhortation *in the name of the Lord Jesus* emphasizes the authority of his teaching.\n*you remember what we taught:* Ancient letters frequently included reminders of what the recipients already knew. Paul reminds the Thessalonians of matters that required their obedience ([4:11](ref:1TH.4.11); [2 Thes 3:4](ref:2TH.3.4), [6](ref:2TH.3.6), [10](ref:2TH.3.10), [12](ref:2TH.3.12)).",
+          "refs": [
+            "1TH.4.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "1 Thessalonians 4:9–5:11",
+          "body": "Paul responds to a series of questions from the Thessalonians (cp. [1 Cor 7:1](ref:1CO.7.1)) concerning love for one another ([1 Thes 4:9-12](ref:1TH.4.9-12)), the destiny of deceased believers ([4:13-18](ref:1TH.4.13-18)), and when the day of the Lord would come ([5:1-11](ref:1TH.5.1-11)).",
+          "refs": [
+            "1TH.4.9-5.11"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "1TH",
+  "chapter": 4
+}

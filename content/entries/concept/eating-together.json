@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "id": "concept:eating-together",
+  "type": "concept",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "MAT.9.10-13",
+    "GEN.18.1-8",
+    "EXO.24.9-11",
+    "2KI.25.27-30",
+    "MAT.8.11-12",
+    "MAT.11.19",
+    "MAT.26.26-29",
+    "LUK.7.36-50",
+    "LUK.15.1-2",
+    "LUK.19.1-10",
+    "LUK.22.14-21",
+    "ACT.2.46-47",
+    "1CO.11.20-34",
+    "GAL.2.11-16",
+    "EPH.2.14-18"
+  ],
+  "tags": [
+    "theme"
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "target": "chapter:MAT.9"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.18"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.24"
+    },
+    {
+      "type": "related",
+      "target": "chapter:2KI.25"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.8"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.11"
+    },
+    {
+      "type": "related",
+      "target": "chapter:MAT.26"
+    },
+    {
+      "type": "related",
+      "target": "chapter:LUK.7"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "ThemeNotes: Eating Together"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Eating Together",
+      "summary": "Eating meals together was a religious matter among the Pharisees and other observant Jews. Righteous Jews enacted many regulations to prevent themselves from being ceremonially defiled at meals. It was not done so much to exclude others as to show commitment to the law.",
+      "sections": [
+        {
+          "kind": "notes",
+          "body": "Eating meals together was a religious matter among the Pharisees and other observant Jews. Righteous Jews enacted many regulations to prevent themselves from being ceremonially defiled at meals. It was not done so much to exclude others as to show commitment to the law.\n\nMost Jews lived by the food laws most of the time. Jesus did so, too. But he regularly, purposefully, and offensively ate with those who were ritually unclean or whose commitment to the law was inferior. Sharing a meal with another indicated both covenantal and social equality (cp. [Matt 26:26-29](ref:MAT.26.26-29); [2 Kgs 25:27-30](ref:2KI.25.27-30)). The Pharisees, believing that separation from such sinners was a necessity for righteousness, were offended by Jesus’ sharing meals with such people ([Matt 9:10-11](ref:MAT.9.10-11); [11:19](ref:MAT.11.19); [21:28-32](ref:MAT.21.28-32); [Luke 7:36-50](ref:LUK.7.36-50); [15:1-2](ref:LUK.15.1-2); [19:1-10](ref:LUK.19.1-10)).\n\nJesus’ sharing meals with sinful people enacted God’s grace—he extended God’s love and forgiveness, welcoming open participation in a new society. This practice developed into the early Christian communion meals ([Acts 2:46](ref:ACT.2.46); [1 Cor 11:17-34](ref:1CO.11.17-34)). And as is clear from the Last Supper, the meals Jesus shared with his followers anticipated the feast in the Kingdom of Heaven ([Matt 26:29](ref:MAT.26.29); see [8:11-12](ref:MAT.8.11-12)). The apostle Paul extended Jesus’ practice to enable fellowship between Jews and Gentiles in the church (see [Gal 2:11-21](ref:GAL.2.11-21)). Jesus tore down the barriers separating us from one another and from God ([Eph 2:14-18](ref:EPH.2.14-18)) and calls us into fellowship with all his people.",
+          "basis": "interpretation"
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.18.1-8"
+        },
+        {
+          "ref": "EXO.24.9-11"
+        },
+        {
+          "ref": "2KI.25.27-30"
+        },
+        {
+          "ref": "MAT.8.11-12"
+        },
+        {
+          "ref": "MAT.9.10-13"
+        },
+        {
+          "ref": "MAT.11.19"
+        },
+        {
+          "ref": "MAT.26.26-29"
+        },
+        {
+          "ref": "LUK.7.36-50"
+        },
+        {
+          "ref": "LUK.15.1-2"
+        },
+        {
+          "ref": "LUK.19.1-10"
+        },
+        {
+          "ref": "LUK.22.14-21"
+        },
+        {
+          "ref": "ACT.2.46-47"
+        }
+      ]
+    }
+  },
+  "order": 1192,
+  "book": "MAT"
+}

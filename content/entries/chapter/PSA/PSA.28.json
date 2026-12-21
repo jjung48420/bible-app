@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "chapter:PSA.28",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "PSA.28"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:PSA"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Psalms 28"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Psalms 28",
+      "summary": "In this individual lament, the psalmist pleads for justice and mercy. He expresses confidence in the Lord’s strength and faithfulness, and he intercedes for the Lord’s people.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Psalms 23:1–28:9",
+          "body": "These psalms develop the importance of integrity ([25:4-7](ref:PSA.25.4-7), [12-14](ref:PSA.25.12-14), [21](ref:PSA.25.21); [26:6](ref:PSA.26.6), [11](ref:PSA.26.11); [27:7-12](ref:PSA.27.7-12)), God’s shepherding care ([23:1](ref:PSA.23.1); [28:9](ref:PSA.28.9)), God’s guidance ([23:2-3](ref:PSA.23.2-3); [25:5](ref:PSA.25.5); [27:11](ref:PSA.27.11)), God’s goodness ([23:6](ref:PSA.23.6); [25:7-8](ref:PSA.25.7-8); [27:13](ref:PSA.27.13)), and living in his house ([23:6](ref:PSA.23.6); [26:8](ref:PSA.26.8); [27:4](ref:PSA.27.4), [8](ref:PSA.27.8)).",
+          "refs": [
+            "PSA.23.1-28.9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 28:1-9",
+          "body": "In this individual lament, the psalmist pleads for justice and mercy. He expresses confidence in the Lord’s strength and faithfulness, and he intercedes for the Lord’s people.",
+          "refs": [
+            "PSA.28.1-9"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 28:1-2",
+          "body": "The psalmist urges the Lord to listen; his urgency flows out of the tension between his deep relationship with the Lord and the adversity he faces.",
+          "refs": [
+            "PSA.28.1-2"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 28:3-5",
+          "body": "The psalmist curses his enemies, asking God for retribution and vindication.",
+          "refs": [
+            "PSA.28.3-5"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Psalms 28:6-8",
+          "body": "The psalmist anticipates rescue because of his confidence in the Lord’s justice.",
+          "refs": [
+            "PSA.28.6-8"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "PSA",
+  "chapter": 28
+}

@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "id": "chapter:EZK.23",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "EZK.23"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:EZK"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ISA.54"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EPH.5"
+    },
+    {
+      "type": "related",
+      "target": "chapter:HOS.1"
+    },
+    {
+      "type": "related",
+      "target": "chapter:ROM.5"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Ezekiel 23"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Ezekiel 23",
+      "summary": "This chapter, like ch 16, gives the history of the northern and southern kingdoms of Israel and Judah in the form of an extended metaphor. It graphically depicts Samaria and Jerusalem, the capital cities, as two immoral women.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 23:1-49",
+          "body": "This chapter, like ch [16](ref:EZK.16.1-63), gives the history of the northern and southern kingdoms of Israel and Judah in the form of an extended metaphor. It graphically depicts *Samaria* and *Jerusalem*, the capital cities, as two immoral women. The metaphor emphasizes that their judgment was inevitable and well-deserved.",
+          "refs": [
+            "EZK.23.1-49"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 23:5-8",
+          "body": "*Oholah:* The northern kingdom, far from being converted by God’s covenant of grace, was fascinated with the power and prestige of *Assyria*. Alliances with Assyria were part of Israel’s political strategy from the 800s BC, but in the end, such alliances did not keep Israel safe.",
+          "refs": [
+            "EZK.23.5-8"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 23:9-10",
+          "body": "The northern kingdom was overrun by the *Assyrian* army in 722 BC, and its people were dispersed throughout the Assyrian Empire.",
+          "refs": [
+            "EZK.23.9-10"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 23:11-18",
+          "body": "Samaria’s reputation and punishment were known to everyone in Ezekiel’s time. Her sister, *Oholibah* (Jerusalem), followed the same pattern of life and was even worse than her sister. What a succession of Judah’s kings regarded as wise political maneuvering—seeking alliances with Babylon as well as with Assyria—the prophet presents as a pattern of consistent, ever-deepening spiritual adultery.",
+          "refs": [
+            "EZK.23.11-18"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 23:19-20",
+          "body": "When the people of Jerusalem thought of *Egypt*, they did not remember the Lord’s deliverance through the Exodus, but the forbidden pleasures they had enjoyed there.",
+          "refs": [
+            "EZK.23.19-20"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 23:22-24",
+          "body": "Jerusalem’s depravity made God’s judgment inevitable. The very nations that she courted as her lovers would abuse her. Babylon would bring its allies, *Pekod*, *Shoa*, and *Koa*. The names of these obscure tribes sound like Hebrew words meaning “Punishment,” “War cry,” and “Shriek.” Judah’s sins were greater than her sister’s, and her judgment would also be worse.",
+          "refs": [
+            "EZK.23.22-24"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 23:25-29",
+          "body": "Stripping an adulterous wife naked—to expose in public what she had done in private—was a punishment for adultery (see study note on 16:35-38). The Babylonians similarly stripped Jerusalem and Judah of everything valuable and exposed them to their own shame.",
+          "refs": [
+            "EZK.23.25-29"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 23:31-34",
+          "body": "*your sister’s cup of terror:* Jerusalem would have to drink from this bitter cup of judgment, as Samaria had. The pain of that judgment would cause her to *beat* (or tear at) her *breast in anguish.*",
+          "refs": [
+            "EZK.23.31-34"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 23:36-43",
+          "body": "The prophet again adopted the role of prosecuting attorney, whose task was to confront Jerusalem with her sins (described in detail in ch [22](ref:EZK.22.1-31)). Far from being holy cities, Jerusalem and Samaria had become *worn-out prostitutes* whose only attractiveness was in their availability.",
+          "refs": [
+            "EZK.23.36-43"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Ezekiel 23:44-49",
+          "body": "The sisters’ enemies would *stone them* like adulteresses and *kill them with swords* as an invading army would do. In the typical pattern of invasion, not only the prostitutes but also *their sons and daughters* would die, and the enemy would *burn their homes*. Those who rebelled against the Lord and pursued idolatry would *suffer the full penalty* of death.",
+          "refs": [
+            "EZK.23.44-49"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "EZK",
+  "chapter": 23
+}

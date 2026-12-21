@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "chapter:DEU.33",
+  "type": "chapter_overview",
+  "version": 1,
+  "updated": "2026-12-21",
+  "refs": [
+    "DEU.33"
+  ],
+  "tags": [],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "book:DEU"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.49"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.30"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.29"
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.35"
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.32"
+    },
+    {
+      "type": "related",
+      "target": "chapter:NUM.20"
+    }
+  ],
+  "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study notes, Deuteronomy 33"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "flags": [
+      "source_extract_unreviewed"
+    ]
+  },
+  "text": {
+    "en": {
+      "origin": "source_extract",
+      "title": "Deuteronomy 33",
+      "summary": "On the eve of his death, Jacob blessed his twelve sons (Gen 49:1-28). As the founding father of his nation, Moses blessed these same sons, now grown into mighty tribes.",
+      "sections": [
+        {
+          "kind": "summary",
+          "heading": "Deuteronomy 33:1-29",
+          "body": "On the eve of his death, Jacob blessed his twelve sons ([Gen 49:1-28](ref:GEN.49.1-28)). As the founding father of his nation, Moses blessed these same sons, now grown into mighty tribes.",
+          "refs": [
+            "DEU.33.1-29"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Deuteronomy 33:13-17",
+          "body": "*Joseph* was Jacob’s eleventh son ([Gen 30:23-24](ref:GEN.30.23-24)) and his favorite child ([Gen 37:3](ref:GEN.37.3)). Joseph and his two sons, Ephraim and Manasseh, received Jacob’s special blessing ([Gen 48](ref:GEN.48.1-22); [49:22-26](ref:GEN.49.22-26)). As a result, *the tribes of Joseph* prospered and multiplied, becoming two separate tribes.",
+          "refs": [
+            "DEU.33.13-17"
+          ]
+        }
+      ]
+    }
+  },
+  "book": "DEU",
+  "chapter": 33
+}
