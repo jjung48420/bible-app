@@ -7,7 +7,9 @@ import { Fragment, type ReactNode } from 'react';
 
 const INLINE = /\[([^\]]+)\]\(ref:([^)]+)\)|\*([^*\n]+)\*/g;
 
-function inline(text: string, onRef?: (ref: string) => void): ReactNode[] {
+type RefProps = { onRef?: (ref: string) => void; canOpen?: (ref: string) => boolean };
+
+function inline(text: string, { onRef, canOpen }: RefProps): ReactNode[] {
   const out: ReactNode[] = [];
   let last = 0;
   let m: RegExpExecArray | null;
@@ -18,7 +20,7 @@ function inline(text: string, onRef?: (ref: string) => void): ReactNode[] {
     if (m[1] !== undefined) {
       const ref = m[2];
       out.push(
-        onRef ? (
+        onRef && (canOpen?.(ref) ?? true) ? (
           <button key={k++} type="button" onClick={() => onRef(ref)} className="text-accent underline decoration-accent/30 underline-offset-2 hover:decoration-accent">
             {m[1]}
           </button>
@@ -33,19 +35,19 @@ function inline(text: string, onRef?: (ref: string) => void): ReactNode[] {
   return out;
 }
 
-export function Markup({ text, onRef, className = '' }: { text: string; onRef?: (ref: string) => void; className?: string }) {
+export function Markup({ text, onRef, canOpen, className = '' }: { text: string; className?: string } & RefProps) {
   const blocks = text.split(/\n{2,}/);
   return (
     <div className={`prose-body ${className}`}>
       {blocks.map((b, i) => {
-        if (b.startsWith('## ')) return <h4 key={i} className="mt-5 mb-1 font-semibold text-ink">{inline(b.slice(3), onRef)}</h4>;
+        if (b.startsWith('## ')) return <h4 key={i} className="mt-5 mb-1 font-semibold text-ink">{inline(b.slice(3), { onRef, canOpen })}</h4>;
         const lines = b.split('\n');
         return (
           <p key={i}>
             {lines.map((l, j) => (
               <Fragment key={j}>
                 {j > 0 && <br />}
-                {inline(l, onRef)}
+                {inline(l, { onRef, canOpen })}
               </Fragment>
             ))}
           </p>

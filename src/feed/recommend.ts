@@ -47,15 +47,18 @@ export function nextReviewAt(learnedAt: number, reviewCount: number) {
   return learnedAt + REVIEW_INTERVALS[Math.min(reviewCount, REVIEW_INTERVALS.length - 1)];
 }
 
+/** Does the item exist in the reader's language (or has the reader opted in to the other one)? */
+export const inLanguage = (it: IndexItem, lang: Lang, includeOtherLang: boolean) => it.langs.includes(lang) || (includeOtherLang && it.langs.length > 0);
+
 /** Is this item visible under the reader's language / content settings? */
 export function eligible(it: IndexItem, ctx: Pick<RankContext, 'lang' | 'includeOtherLang' | 'includeExtracts'>): boolean {
   const has = it.langs.includes(ctx.lang);
-  if (!has && !ctx.includeOtherLang) return false;
+  if (!inLanguage(it, ctx.lang, ctx.includeOtherLang)) return false;
   if (!ctx.includeExtracts) {
     const origin = it.origins[has ? ctx.lang : it.langs[0]];
     if (origin === 'source_extract') return false;
   }
-  return it.langs.length > 0;
+  return true;
 }
 
 export function rankFeed(ctx: RankContext, count: number): FeedPick[] {

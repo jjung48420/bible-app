@@ -8,6 +8,7 @@ import { STRINGS, type StringKey } from '../i18n/strings';
 import { loadCanon, loadIndex, loadManifest, loadPrivateTranslations } from '../data/api';
 import {
   DEFAULT_SETTINGS,
+  normalizeSettings,
   deleteBookmark,
   getAllBookmarks,
   getAllProgress,
@@ -19,7 +20,7 @@ import {
   type ProgressRecord,
   type Settings,
 } from '../storage/db';
-import { nextReviewAt } from '../feed/recommend';
+import { inLanguage, nextReviewAt } from '../feed/recommend';
 
 export type Canon = BookMeta & { verses: number[] };
 export type Translation = Manifest['translations'][number];
@@ -49,6 +50,10 @@ interface AppState {
   canon: Canon[];
   canonById: Map<string, Canon>;
   translations: Translation[];
+  /** Bible text in the chosen language; undefined when this build has none. */
+  translation?: Translation;
+  /** Does this content exist in the chosen language (or did the reader opt in to the other one)? */
+  available: (id: string) => boolean;
   settings: Settings;
   updateSettings: (p: Partial<Settings>) => void;
   progress: Map<string, ProgressRecord>;
@@ -95,7 +100,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
     const [p, b, s] = await Promise.all([getAllProgress(), getAllBookmarks(), kvGet<Settings>('settings')]);
     setProgress(new Map(p.map((r) => [r.id, r])));
     setBookmarks(new Map(b.map((r) => [r.id, r])));
-    if (s) setSettings({ ...DEFAULT_SETTINGS, ...s });
+    setSettings(normalizeSettings(s));
   }, []);
 
   useEffect(() => {
@@ -131,9 +136,9 @@ export function AppProvider({ children }: { children: ReactNode }) {
     const mq = matchMedia('(prefers-color-scheme: dark)');
     mq.addEventListener('change', apply);
     document.documentElement.style.setProperty('--text-scale', String(settings.textScale));
-    document.documentElement.lang = settings.uiLang;
+    document.documentElement.lang = settings.lang;
     return () => mq.removeEventListener('change', apply);
-  }, [settings.theme, settings.textScale, settings.uiLang]);
+  }, [settings.theme, settings.textScale, settings.lang]);
 
   useEffect(() => {
     const onHash = () => setRoute(parseHash(location.hash));
@@ -239,8 +244,19 @@ export function AppProvider({ children }: { children: ReactNode }) {
 
   const indexById = useMemo(() => new Map(index.map((i) => [i.id, i])), [index]);
   const canonById = useMemo(() => new Map(canon.map((b) => [b.id, b])), [canon]);
-  const lang = settings.contentLang;
-  const t = useCallback((k: StringKey) => STRINGS[settings.uiLang][k] ?? STRINGS.ko[k] ?? k, [settings.uiLang]);
+  const lang = settings.lang;
+  const translation = useMemo(() => {
+    const own = translations.filter((x) => x.lang === lang);
+    return own.find((x) => x.id === settings.translation) ?? own[0];
+  }, [translations, lang, settings.translation]);
+  const available = useCallback(
+    (id: string) => {
+      const it = indexById.get(id);
+      return !!it && inLanguage(it, lang, settings.includeOtherLang);
+    },
+    [indexById, lang, settings.includeOtherLang],
+  );
+  const t = useCallback((k: StringKey) => STRINGS[lang][k] ?? STRINGS.ko[k] ?? k, [lang]);
 
   const value = useMemo<AppState>(
     () => ({
@@ -252,6 +268,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
       canon,
       canonById,
       translations,
+      translation,
+      available,
       settings,
       updateSettings,
       progress,
@@ -270,17 +288,24 @@ export function AppProvider({ children }: { children: ReactNode }) {
       lang,
       online,
     }),
-    [ready, error, manifest, index, indexById, canon, canonById, translations, settings, updateSettings, progress, markSeen, toggleLearned, bookmarks, toggleBookmark, removeBookmark, reloadUserData, route, navigate, detail, openDetail, closeDetail, t, lang, online],
+    [ready, error, manifest, index, indexById, canon, canonById, translations, translation, available, settings, updateSettings, progress, markSeen, toggleLearned, bookmarks, toggleBookmark, removeBookmark, reloadUserData, route, navigate, detail, openDetail, closeDetail, t, lang, online],
   );
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }
 
+export interface JourneyPos {
+  /** Index in the full (all-language) sequence; written by older versions only. */
+  pos?: number;
+  /** Last card per language, since the sequence differs between languages. */
+  at?: Partial<Record<Lang, string>>;
+  updatedAt: number;
+}
 /** Journey positions per book (kv 'journeys'). */
-export async function getJourneys(): Promise<Record<string, { pos: number; updatedAt: number }>> {
+export async function getJourneys(): Promise<Record<string, JourneyPos>> {
   return (await kvGet('journeys')) ?? {};
 }
-export async function setJourneyPos(book: string, pos: number) {
+export async function setJourneyPos(book: string, id: string, lang: Lang) {
   const j = await getJourneys();
-  j[book] = { pos, updatedAt: Date.now() };
+  j[book] = { ...j[book], at: { ...j[book]?.at, [lang]: id }, updatedAt: Date.now() };
   await kvSet('journeys', j);
 }

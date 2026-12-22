@@ -1,7 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import type { Lang, SourceDef } from '../schema/content';
+import type { SourceDef } from '../schema/content';
 import { useApp } from '../state/app';
 import { PageHeader } from './Explore';
+import { LangSwitch } from '../components/LangSwitch';
+import { tagLabel } from '../i18n/tags';
 import { exportBackup, importBackup, type ThemePref } from '../storage/db';
 import { loadSources, offlineUrls } from '../data/api';
 import { cachedCount, downloadAll, requestPersistence, type DownloadProgress } from '../lib/offline';
@@ -34,7 +36,7 @@ function Segmented<T extends string | number>({ value, options, onChange }: { va
 function Toggle({ on, onChange, label }: { on: boolean; onChange: (v: boolean) => void; label: string }) {
   return (
     <button type="button" role="switch" aria-checked={on} aria-label={label} onClick={() => onChange(!on)} className={`relative h-7 w-12 rounded-full transition-colors ${on ? 'bg-accent' : 'bg-line'}`}>
-      <span className={`absolute top-0.5 h-6 w-6 rounded-full bg-paper shadow transition-transform ${on ? 'translate-x-5.5' : 'translate-x-0.5'}`} />
+      <span className={`absolute top-0.5 left-0 h-6 w-6 rounded-full bg-paper shadow transition-transform ${on ? 'translate-x-5.5' : 'translate-x-0.5'}`} />
     </button>
   );
 }
@@ -49,7 +51,7 @@ function Group({ title, children }: { title: string; children: React.ReactNode }
 }
 
 export function Settings() {
-  const { t, settings, updateSettings, navigate, translations, index, canon, manifest, reloadUserData } = useApp();
+  const { t, lang, settings, updateSettings, navigate, translations, translation, available, index, canon, manifest, reloadUserData } = useApp();
   const fileRef = useRef<HTMLInputElement>(null);
   const [msg, setMsg] = useState('');
   const [dl, setDl] = useState<DownloadProgress | null>(null);
@@ -64,9 +66,9 @@ export function Settings() {
 
   const tags = useMemo(() => {
     const c = new Map<string, number>();
-    for (const i of index) for (const tag of i.tags) c.set(tag, (c.get(tag) ?? 0) + 1);
+    for (const i of index) if (available(i.id)) for (const tag of i.tags) c.set(tag, (c.get(tag) ?? 0) + 1);
     return [...c.entries()].filter(([tag, n]) => n >= 2 && !['old-testament', 'new-testament'].includes(tag)).sort((a, b) => b[1] - a[1]).slice(0, 24).map(([tag]) => tag);
-  }, [index]);
+  }, [index, available]);
 
   const doExport = async () => {
     const data = await exportBackup();
@@ -93,10 +95,7 @@ export function Settings() {
     setCached(await cachedCount(urls));
   };
 
-  const langOpts = [
-    { v: 'ko' as Lang, label: '한국어' },
-    { v: 'en' as Lang, label: 'English' },
-  ];
+  const ownTranslations = translations.filter((x) => x.lang === lang);
   const complete = cached !== null && cached >= urls.length * 0.97;
 
   return (
@@ -104,20 +103,21 @@ export function Settings() {
       <PageHeader title={t('settings.title')} onBack={() => navigate('#/learning')} />
       <div className="mx-auto max-w-2xl px-5 pb-28">
         <Group title={t('settings.language')}>
-          <Row label={t('settings.contentLang')}>
-            <Segmented value={settings.contentLang} options={langOpts} onChange={(v) => updateSettings({ contentLang: v })} />
+          <Row label={t('settings.language')} hint={t('settings.languageHint')}>
+            <LangSwitch />
           </Row>
-          <Row label={t('settings.translation')}>
-            <select value={settings.translation} onChange={(e) => updateSettings({ translation: e.target.value })} className="rounded-full border border-line bg-paper px-3 py-1.5 text-sm">
-              {translations.map((x) => (
+          <Row label={t('settings.translation')} hint={translation ? undefined : t('settings.noTranslation')}>
+            {ownTranslations.length > 1 ? (
+            <select value={translation?.id} onChange={(e) => updateSettings({ translation: e.target.value })} className="rounded-full border border-line bg-paper px-3 py-1.5 text-sm">
+              {ownTranslations.map((x) => (
                 <option key={x.id} value={x.id}>
                   {x.name}
                 </option>
               ))}
             </select>
-          </Row>
-          <Row label={t('settings.uiLang')}>
-            <Segmented value={settings.uiLang} options={langOpts} onChange={(v) => updateSettings({ uiLang: v })} />
+            ) : (
+              <span className="text-sm text-muted">{translation?.name ?? '—'}</span>
+            )}
           </Row>
         </Group>
 
@@ -148,9 +148,12 @@ export function Settings() {
         </Group>
 
         <Group title={t('settings.content')}>
-          <Row label={t('settings.otherLang')} hint={t('settings.otherLangHint')}>
-            <Toggle label={t('settings.otherLang')} on={settings.includeOtherLang} onChange={(v) => updateSettings({ includeOtherLang: v })} />
-          </Row>
+          {/* everything exists in English, so this only matters in Korean */}
+          {lang !== 'en' && (
+            <Row label={t('settings.otherLang')} hint={t('settings.otherLangHint')}>
+              <Toggle label={t('settings.otherLang')} on={settings.includeOtherLang} onChange={(v) => updateSettings({ includeOtherLang: v })} />
+            </Row>
+          )}
           <Row label={t('settings.extracts')} hint={t('settings.extractsHint')}>
             <Toggle label={t('settings.extracts')} on={settings.includeExtracts} onChange={(v) => updateSettings({ includeExtracts: v })} />
           </Row>
@@ -169,7 +172,7 @@ export function Settings() {
                       onClick={() => updateSettings({ interests: on ? settings.interests.filter((x) => x !== tag) : [...settings.interests, tag] })}
                       className={`rounded-full border px-3 py-1 text-sm ${on ? 'border-accent bg-accent-soft text-accent' : 'border-line text-ink-2'}`}
                     >
-                      #{tag}
+                      #{tagLabel(tag, lang)}
                     </button>
                   );
                 })}

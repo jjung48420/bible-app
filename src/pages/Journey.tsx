@@ -10,22 +10,32 @@ import { IconBack } from '../components/Icons';
 import { useBookProgress } from './Explore';
 
 export function Journey({ book }: { book: string }) {
-  const { t, lang, index, canonById, navigate } = useApp();
+  const { t, lang, index, available, canonById, navigate } = useApp();
   const b = canonById.get(book);
-  const ids = useMemo(() => (b ? journeySequence(book, index, b.chapters) : []), [book, index, b]);
-  const [start, setStart] = useState<number | null>(null);
+  const all = useMemo(() => (b ? journeySequence(book, index, b.chapters) : []), [book, index, b]);
+  const ids = useMemo(() => all.filter(available), [all, available]);
+  // `ids` is kept with the start position so a language change never shows a stale one
+  const [start, setStart] = useState<{ ids: string[]; pos: number } | null>(null);
   const [pos, setPos] = useState(0);
   const { learned } = useBookProgress();
 
   useEffect(() => {
+    let live = true;
     getJourneys().then((j) => {
-      const p = Math.min(j[book]?.pos ?? 0, Math.max(0, ids.length - 1));
-      setStart(p);
+      if (!live) return;
+      const s = j[book];
+      const last = s?.at?.[lang] ?? (s?.at ? Object.values(s.at)[0] : all[s?.pos ?? 0]);
+      const p = Math.max(0, ids.indexOf(last ?? ''));
+      setStart({ ids, pos: p });
       setPos(p);
     });
-  }, [book, ids.length]);
+    return () => {
+      live = false;
+    };
+  }, [book, lang, all, ids]);
 
-  if (!b || start === null) return null;
+  if (!b || start?.ids !== ids) return null;
+  const complete = ids.filter((id) => id.startsWith('chapter:')).length >= b.chapters;
   const done = learned.get(book) ?? 0;
   const currentId = ids[pos];
   const chapter = currentId?.startsWith('chapter:') ? Number(currentId.split('.').pop()) : null;
@@ -54,17 +64,17 @@ export function Journey({ book }: { book: string }) {
       </div>
       <div className="h-full pt-[calc(env(safe-area-inset-top)+3.25rem)]">
         <Feed
-          key={book}
+          key={`${book}:${lang}:${ids.length}`}
           ids={ids}
-          startIndex={start}
+          startIndex={start.pos}
           onIndexChange={(i) => {
             setPos(i);
-            if (i < ids.length) void setJourneyPos(book, i);
+            if (i < ids.length) void setJourneyPos(book, ids[i], lang);
           }}
           end={
             <div className="grid h-full place-items-center px-8 text-center">
               <div>
-                <p className="serif text-2xl font-semibold">{t('feed.endJourney')}</p>
+                <p className="serif text-2xl font-semibold">{complete ? t('feed.endJourney') : t('journey.partial')}</p>
                 <p className="mt-2 text-muted">
                   {t('journey.progress')} {done} / {b.chapters}
                 </p>

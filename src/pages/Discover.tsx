@@ -8,8 +8,10 @@ const BATCH = 12;
 const KEEP_ON_RESTORE = 60;
 
 export function Discover({ visible }: { visible: boolean }) {
-  const { index, progress, bookmarks, settings, t } = useApp();
+  const { index, progress, bookmarks, settings, available, t } = useApp();
   const [state, setState] = useState<FeedState | null>(null);
+  /** The `available` filter the feed was built for; a language change rebuilds the feed. */
+  const [builtFor, setBuiltFor] = useState<unknown>(null);
   const stateRef = useRef(state);
   stateRef.current = state;
   const ctxRef = useRef({ index, progress, bookmarks, settings });
@@ -24,7 +26,7 @@ export function Discover({ visible }: { visible: boolean }) {
         history,
         bookmarks: new Set(bookmarks.keys()),
         interests: settings.interests,
-        lang: settings.contentLang,
+        lang: settings.lang,
         includeOtherLang: settings.includeOtherLang,
         includeExtracts: settings.includeExtracts,
         now: Date.now(),
@@ -35,22 +37,33 @@ export function Discover({ visible }: { visible: boolean }) {
 
   // restore the previous feed (position preserved across launches)
   useEffect(() => {
+    let live = true;
+    const show = (s: FeedState) => {
+      stateRef.current = s;
+      setState(s);
+      setBuiltFor(() => available);
+    };
     (async () => {
-      const saved = await kvGet<FeedState>('feed');
-      const known = new Set(index.map((i) => i.id));
+      const saved = stateRef.current ?? (await kvGet<FeedState>('feed'));
+      if (!live) return;
       if (saved && saved.ids.length) {
         const start = Math.max(0, saved.ids.length - KEEP_ON_RESTORE);
-        const ids = saved.ids.slice(start).filter((id) => known.has(id));
-        const pos = Math.min(Math.max(0, saved.pos - start), Math.max(0, ids.length - 1));
+        const kept = saved.ids.slice(start);
+        const ids = kept.filter(available);
+        // stay on the same card, or the nearest earlier one that exists in this language
+        const pos = Math.max(0, kept.slice(0, saved.pos - start + 1).filter(available).length - 1);
         if (ids.length) {
-          setState({ ...saved, ids, pos });
+          show({ ...saved, ids, pos });
           return;
         }
       }
       const picks = more([]);
-      setState({ ids: picks.map((p) => p.id), reasons: Object.fromEntries(picks.map((p) => [p.id, p.reason])), pos: 0, savedAt: Date.now() });
+      show({ ids: picks.map((p) => p.id), reasons: Object.fromEntries(picks.map((p) => [p.id, p.reason])), pos: 0, savedAt: Date.now() });
     })();
-  }, [index, more]);
+    return () => {
+      live = false;
+    };
+  }, [available, more]);
 
   const persist = useRef<ReturnType<typeof setTimeout>>(undefined);
   const save = (s: FeedState) => {
@@ -86,10 +99,11 @@ export function Discover({ visible }: { visible: boolean }) {
      
   }, [more]);
 
-  if (!state) return <div className="grid h-full place-items-center text-muted">{t('feed.loading')}</div>;
+  if (!state || builtFor !== available) return <div className="grid h-full place-items-center text-muted">{t('feed.loading')}</div>;
   if (!state.ids.length) return <div className="grid h-full place-items-center px-10 text-center text-muted">{t('feed.empty')}</div>;
   return (
     <Feed
+      key={`${settings.lang}:${settings.includeOtherLang}`}
       ids={state.ids}
       reasons={Object.fromEntries(Object.entries(state.reasons).map(([k, v]) => [k, v === 'seen' ? '' : v]))}
       startIndex={state.pos}

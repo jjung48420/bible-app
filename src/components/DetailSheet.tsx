@@ -43,7 +43,7 @@ export function DetailStack() {
 function DetailSheet({ target, depth }: { target: string; depth: number }) {
   const [id, anchor] = target.split('#');
   const app = useApp();
-  const { t, lang, indexById, canonById, closeDetail, openDetail, bookmarks, progress, toggleBookmark, toggleLearned, markSeen } = app;
+  const { t, lang, settings, available, indexById, canonById, closeDetail, openDetail, bookmarks, progress, toggleBookmark, toggleLearned, markSeen } = app;
   const [entry, setEntry] = useState<ContentEntry | null>(null);
   const [failed, setFailed] = useState(false);
   const scroller = useRef<HTMLDivElement>(null);
@@ -71,12 +71,19 @@ function DetailSheet({ target, depth }: { target: string; depth: number }) {
   const otherText = other ? entry?.text[other] : undefined;
   const sLang = shown ?? lang;
 
-  const onRef = (ref: string) => {
+  const showSource = settings.includeOtherLang;
+  const chapterId = (ref: string) => {
     const p = parseRef(ref);
-    if (!p) return;
-    const cid = `chapter:${p.book}.${p.chapter}`;
-    if (indexById.has(cid)) openDetail(cid);
+    const cid = p && `chapter:${p.book}.${p.chapter}`;
+    return cid && available(cid) ? cid : undefined;
   };
+  const canOpen = (ref: string) => !!chapterId(ref);
+  const onRef = (ref: string) => {
+    const cid = chapterId(ref);
+    if (cid) openDetail(cid);
+  };
+  // verse references are language-neutral, but notes on them are not
+  const keyVerses = text?.keyVerses?.length ? text.keyVerses : otherText?.keyVerses?.map((k) => ({ ref: k.ref }));
 
   const saved = bookmarks.has(id);
   const learned = !!progress.get(id)?.learnedAt;
@@ -126,20 +133,21 @@ function DetailSheet({ target, depth }: { target: string; depth: number }) {
               )}
 
               <Facts text={text} t={t} />
-              <Sections sections={text.sections} lang={sLang} onRef={onRef} />
-              {!text.sections.length && otherText && otherText.sections.length > 0 && (
+              <Sections sections={text.sections} lang={sLang} onRef={onRef} canOpen={canOpen} />
+              {showSource && !text.sections.length && otherText && otherText.sections.length > 0 && (
                 <details className="mt-10 rounded-2xl border border-line px-5 py-4" open={!text.facts?.length}>
                   <summary className="cursor-pointer text-sm font-medium text-ink-2">
                     {t('detail.sourceLang')} · {otherText.title}
                   </summary>
                   <div lang={other}>
                     <Facts text={otherText} t={t} />
-                    <Sections sections={otherText.sections} lang={other!} onRef={onRef} />
+                    <Sections sections={otherText.sections} lang={other!} onRef={onRef} canOpen={canOpen} />
                   </div>
                 </details>
               )}
-              <KeyVerses text={text.keyVerses?.length ? text : otherText} t={t} />
-              {entry.type === 'chapter_overview' && entry.book && entry.chapter && <StudyNotes book={entry.book} chapter={entry.chapter} onRef={onRef} />}
+              <KeyVerses verses={keyVerses} t={t} />
+              {/* the study notes exist only in English */}
+              {(sLang === 'en' || showSource) && entry.type === 'chapter_overview' && entry.book && entry.chapter && <StudyNotes book={entry.book} chapter={entry.chapter} onRef={onRef} canOpen={canOpen} />}
               <section ref={relatedRef} className="scroll-mt-4">
                 <Related entry={entry} />
               </section>
@@ -184,7 +192,7 @@ function Facts({ text, t }: { text: LocalizedText; t: (k: StringKey) => string }
   );
 }
 
-function Sections({ sections, lang, onRef }: { sections: Section[]; lang: Lang; onRef: (r: string) => void }) {
+function Sections({ sections, lang, onRef, canOpen }: { sections: Section[]; lang: Lang; onRef: (r: string) => void; canOpen: (r: string) => boolean }) {
   return (
     <>
       {sections.map((s, i) => (
@@ -193,20 +201,20 @@ function Sections({ sections, lang, onRef }: { sections: Section[]; lang: Lang; 
             {s.heading ?? KIND_LABEL[lang][s.kind] ?? s.kind}
             <BasisChip basis={s.basis} />
           </h2>
-          <Markup text={s.body} onRef={onRef} className="text-[1.02rem] leading-[1.85] text-ink-2" />
+          <Markup text={s.body} onRef={onRef} canOpen={canOpen} className="text-[1.02rem] leading-[1.85] text-ink-2" />
         </section>
       ))}
     </>
   );
 }
 
-function KeyVerses({ text, t }: { text?: LocalizedText; t: (k: StringKey) => string }) {
-  if (!text?.keyVerses?.length) return null;
+function KeyVerses({ verses, t }: { verses?: { ref: string; note?: string }[]; t: (k: StringKey) => string }) {
+  if (!verses?.length) return null;
   return (
     <>
       <SectionTitle>{t('detail.keyVerses')}</SectionTitle>
       <div className="space-y-7">
-        {text.keyVerses.slice(0, 8).map((k) => (
+        {verses.slice(0, 8).map((k) => (
           <div key={k.ref}>
             <VerseQuote refStr={k.ref} max={4} />
             {k.note && <p className="mt-2 pl-4 text-sm leading-6 text-muted">{k.note}</p>}
@@ -218,11 +226,10 @@ function KeyVerses({ text, t }: { text?: LocalizedText; t: (k: StringKey) => str
 }
 
 function ChapterNav({ book, chapter }: { book: string; chapter: number }) {
-  const { t, canonById, openDetail, indexById, settings, translations } = useApp();
+  const { t, canonById, openDetail, available, translation: tr } = useApp();
   const b = canonById.get(book);
   const [open, setOpen] = useState(false);
-  const tr = translations.find((x) => x.id === settings.translation) ?? translations[0];
-  const bible = useBible(tr?.id ?? 'krv', open ? book : undefined);
+  const bible = useBible(tr?.id ?? '', open && tr ? book : undefined);
   if (!b) return null;
   const prev = chapter > 1 ? `chapter:${book}.${chapter - 1}` : null;
   const next = chapter < b.chapters ? `chapter:${book}.${chapter + 1}` : null;
@@ -230,25 +237,27 @@ function ChapterNav({ book, chapter }: { book: string; chapter: number }) {
   return (
     <div className="mt-6">
       <div className="flex flex-wrap gap-2">
-        <button type="button" className={btn} onClick={() => setOpen((o) => !o)}>
-          {open ? t('detail.hideChapter') : t('detail.readChapter')}
-        </button>
-        {indexById.has(`book:${book}`) && (
+        {tr && (
+          <button type="button" className={btn} onClick={() => setOpen((o) => !o)}>
+            {open ? t('detail.hideChapter') : t('detail.readChapter')}
+          </button>
+        )}
+        {available(`book:${book}`) && (
           <button type="button" className={btn} onClick={() => openDetail(`book:${book}`)}>
             {t('detail.bookOverview')}
           </button>
         )}
-        <button type="button" className={btn} disabled={!prev} onClick={() => prev && openDetail(prev)}>
+        <button type="button" className={btn} disabled={!prev || !available(prev)} onClick={() => prev && openDetail(prev)}>
           ← {t('detail.prevChapter')}
         </button>
-        <button type="button" className={btn} disabled={!next} onClick={() => next && openDetail(next)}>
+        <button type="button" className={btn} disabled={!next || !available(next)} onClick={() => next && openDetail(next)}>
           {t('detail.nextChapter')} →
         </button>
       </div>
-      {open && (
-        <div className="mt-6 rounded-2xl bg-paper-2 p-5" lang={tr?.lang}>
+      {open && tr && (
+        <div className="mt-6 rounded-2xl bg-paper-2 p-5" lang={tr.lang}>
           <p className="mb-3 text-xs text-muted">
-            {formatRef(`${book}.${chapter}`, tr?.lang ?? 'ko', b)} · {tr?.name}
+            {formatRef(`${book}.${chapter}`, tr.lang, b)} · {tr.name}
           </p>
           <div className="serif text-[1.02rem] leading-8 text-ink-2">
             {bible?.chapters[chapter - 1]?.verses.map((v) => (
@@ -264,7 +273,7 @@ function ChapterNav({ book, chapter }: { book: string; chapter: number }) {
   );
 }
 
-function StudyNotes({ book, chapter, onRef }: { book: string; chapter: number; onRef: (r: string) => void }) {
+function StudyNotes({ book, chapter, onRef, canOpen }: { book: string; chapter: number; onRef: (r: string) => void; canOpen: (r: string) => boolean }) {
   const { t, canonById } = useApp();
   const [notes, setNotes] = useState<{ ref: string; text: string }[] | null>(null);
   const [open, setOpen] = useState(false);
@@ -287,7 +296,7 @@ function StudyNotes({ book, chapter, onRef }: { book: string; chapter: number; o
           {notes?.map((n, i) => (
             <div key={i} className="border-b border-line py-4 last:border-b-0">
               <p className="mb-1.5 text-xs font-semibold text-accent">{b ? formatRef(n.ref, 'en', b, true) : n.ref}</p>
-              <Markup text={n.text} onRef={onRef} className="text-[0.95rem] leading-7 text-ink-2" />
+              <Markup text={n.text} onRef={onRef} canOpen={canOpen} className="text-[0.95rem] leading-7 text-ink-2" />
             </div>
           ))}
         </div>
@@ -297,15 +306,15 @@ function StudyNotes({ book, chapter, onRef }: { book: string; chapter: number; o
 }
 
 function Related({ entry }: { entry: ContentEntry }) {
-  const { t, indexById, openDetail } = useApp();
+  const { t, indexById, available, openDetail } = useApp();
   const ids = useMemo(() => {
     const out: string[] = [];
-    const add = (id: string) => indexById.has(id) && id !== entry.id && !out.includes(id) && out.push(id);
+    const add = (id: string) => available(id) && id !== entry.id && !out.includes(id) && out.push(id);
     if (entry.type === 'chapter_overview' && entry.book) add(`book:${entry.book}`);
     for (const r of entry.relations) if (r.type !== 'part_of') add(r.target);
     for (const r of indexById.get(entry.id)?.related ?? []) add(r);
     return out.slice(0, 14);
-  }, [entry, indexById]);
+  }, [entry, indexById, available]);
   const items = ids.map((id) => indexById.get(id));
   const cards = useCardTexts(items);
   const notes = new Map(entry.relations.map((r) => [r.target, r.note]));
@@ -330,7 +339,7 @@ function Related({ entry }: { entry: ContentEntry }) {
 }
 
 function Sources({ entry }: { entry: ContentEntry }) {
-  const { t } = useApp();
+  const { t, lang } = useApp();
   const [defs, setDefs] = useState<SourceDef[]>([]);
   useEffect(() => {
     loadSources().then(setDefs, () => setDefs([]));
@@ -348,7 +357,8 @@ function Sources({ entry }: { entry: ContentEntry }) {
               <li key={i}>
                 <span className="font-medium text-ink">{d?.title ?? s.source}</span>
                 {s.locator && <span className="text-muted"> — {s.locator}</span>}
-                {s.supports && <span className="block text-xs text-muted">{s.supports}</span>}
+                {/* citation annotations are written in English */}
+                {lang === 'en' && s.supports && <span className="block text-xs text-muted">{s.supports}</span>}
                 {d?.license && <span className="block text-xs text-muted">{d.license}</span>}
               </li>
             );

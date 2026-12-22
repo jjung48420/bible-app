@@ -3,17 +3,21 @@ import type { ContentType, IndexItem } from '../schema/content';
 import { DIVISIONS } from '../lib/canon';
 import { useApp, type Canon } from '../state/app';
 import { eligible } from '../feed/recommend';
+import { LangSwitch } from '../components/LangSwitch';
+import { pickLang } from '../lib/display';
+import { tagLabel } from '../i18n/tags';
 import { ListItem, useCardTexts } from '../components/ListItem';
 import { IconBack, IconRoute } from '../components/Icons';
 import { Journey } from './Journey';
 import type { StringKey } from '../i18n/strings';
 
 export function PageHeader({ title, onBack, right }: { title: string; onBack?: () => void; right?: React.ReactNode }) {
+  const { t } = useApp();
   return (
     <header className="safe-top sticky top-0 z-10 border-b border-line bg-paper/95 backdrop-blur">
       <div className="mx-auto flex max-w-2xl items-center gap-2 px-4 pb-3">
         {onBack && (
-          <button type="button" onClick={onBack} className="-ml-2 flex h-10 w-10 items-center justify-center rounded-full active:bg-paper-2" aria-label="back">
+          <button type="button" onClick={onBack} className="-ml-2 flex h-10 w-10 items-center justify-center rounded-full active:bg-paper-2" aria-label={t('action.back')}>
             <IconBack />
           </button>
         )}
@@ -52,7 +56,7 @@ function ExploreHome() {
   const { t, canon, index, settings, navigate, lang } = useApp();
   const [testament, setTestament] = useState<'OT' | 'NT'>('OT');
   const { learned } = useBookProgress();
-  const visible = index.filter((i) => eligible(i, { lang: settings.contentLang, includeOtherLang: settings.includeOtherLang, includeExtracts: settings.includeExtracts }));
+  const visible = index.filter((i) => eligible(i, { lang: settings.lang, includeOtherLang: settings.includeOtherLang, includeExtracts: settings.includeExtracts }));
   const authoredChapters = new Set(visible.filter((i) => i.type === 'chapter_overview' && Object.values(i.origins).some((o) => o === 'authored' || o === 'translated')).map((i) => i.book));
   const typeCounts = new Map<ContentType, number>();
   for (const i of visible) if (i.type !== 'book_overview' && i.type !== 'chapter_overview') typeCounts.set(i.type, (typeCounts.get(i.type) ?? 0) + 1);
@@ -62,7 +66,7 @@ function ExploreHome() {
 
   return (
     <div className="h-full overflow-y-auto">
-      <PageHeader title={t('explore.title')} />
+      <PageHeader title={t('explore.title')} right={<LangSwitch />} />
       <div className="mx-auto max-w-2xl px-4 pb-28">
         <div className="mt-4 inline-flex rounded-full bg-paper-2 p-1" role="tablist">
           {(['OT', 'NT'] as const).map((x) => (
@@ -112,7 +116,7 @@ function ExploreHome() {
             <div className="flex flex-wrap gap-2">
               {tags.map(([tag, n]) => (
                 <button key={tag} type="button" onClick={() => navigate(`#/explore/tag/${tag}`)} className="rounded-full border border-line px-3 py-1.5 text-sm text-ink-2 active:bg-paper-2">
-                  #{tag} <span className="text-muted">{n}</span>
+                  #{tagLabel(tag, lang)} <span className="text-muted">{n}</span>
                 </button>
               ))}
             </div>
@@ -140,14 +144,14 @@ function BookTile({ book, learned, hasCommentary, onClick }: { book: Canon; lear
 }
 
 function BookPage({ book }: { book: string }) {
-  const { t, lang, canonById, indexById, navigate, openDetail, progress } = useApp();
+  const { t, lang, canonById, indexById, available, navigate, openDetail, progress } = useApp();
   const b = canonById.get(book);
   const overview = indexById.get(`book:${book}`);
   const cards = useCardTexts([overview]);
   const { learned } = useBookProgress();
   if (!b) return null;
-  const ov = overview && cards.get(overview.id)?.text;
-  const ovText = ov?.[lang] ?? ov?.en;
+  const ovText = overview && available(overview.id) ? pickLang(cards.get(overview.id)?.text, lang).value : undefined;
+  const partial = Array.from({ length: b.chapters }, (_, i) => `chapter:${book}.${i + 1}`).some((id) => !available(id));
   return (
     <div className="h-full overflow-y-auto">
       <PageHeader title={b.name[lang]} onBack={() => navigate('#/explore')} />
@@ -168,6 +172,7 @@ function BookPage({ book }: { book: string }) {
         </p>
 
         <h2 className="mt-8 mb-3 text-[0.72rem] font-semibold uppercase tracking-[0.16em] text-muted">{t('journey.chapterList')}</h2>
+        {partial && <p className="mb-3 text-xs leading-5 text-muted">{t('explore.partial')}</p>}
         <div className="grid grid-cols-6 gap-2 sm:grid-cols-8">
           {Array.from({ length: b.chapters }, (_, i) => i + 1).map((c) => {
             const id = `chapter:${book}.${c}`;
@@ -178,7 +183,7 @@ function BookPage({ book }: { book: string }) {
               <button
                 key={c}
                 type="button"
-                disabled={!it}
+                disabled={!available(id)}
                 onClick={() => openDetail(id)}
                 className={`relative aspect-square rounded-xl text-sm font-medium transition active:scale-95 disabled:opacity-30 ${isLearned ? 'bg-sage text-paper' : 'bg-paper-2 text-ink'}`}
                 aria-label={`${c}${isLearned ? ' ✓' : ''}`}
@@ -218,7 +223,7 @@ function FilteredList({ title, items, back }: { title: string; items: IndexItem[
 
 function useVisible() {
   const { index, settings } = useApp();
-  return index.filter((i) => eligible(i, { lang: settings.contentLang, includeOtherLang: settings.includeOtherLang, includeExtracts: settings.includeExtracts }));
+  return index.filter((i) => eligible(i, { lang: settings.lang, includeOtherLang: settings.includeOtherLang, includeExtracts: settings.includeExtracts }));
 }
 
 function TypeList({ type }: { type: ContentType }) {
@@ -230,6 +235,7 @@ function TypeList({ type }: { type: ContentType }) {
 }
 
 function TagList({ tag }: { tag: string }) {
+  const { lang } = useApp();
   const items = useVisible().filter((i) => i.tags.includes(tag));
-  return <FilteredList title={`#${tag}`} items={items} back="#/explore" />;
+  return <FilteredList title={`#${tagLabel(tag, lang)}`} items={items} back="#/explore" />;
 }

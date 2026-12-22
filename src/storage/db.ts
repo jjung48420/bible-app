@@ -37,9 +37,10 @@ export interface BookmarkRecord {
 export type ThemePref = 'system' | 'light' | 'dark';
 export interface Settings {
   theme: ThemePref;
-  uiLang: Lang;
-  contentLang: Lang;
-  translation: string; // 'krv' | 'nkjv' | …
+  /** Interface, commentary and Bible text all follow this one choice. */
+  lang: Lang;
+  translation: string; // preferred translation; used only when it matches `lang`
+  /** Opt-in: also show content that does not exist in `lang` yet (marked EN). */
   includeOtherLang: boolean;
   includeExtracts: boolean;
   textScale: number; // 0.9 / 1 / 1.12 / 1.25
@@ -48,26 +49,31 @@ export interface Settings {
 
 export const DEFAULT_SETTINGS: Settings = {
   theme: 'system',
-  uiLang: 'ko',
-  contentLang: 'ko',
+  lang: 'ko',
   translation: 'krv',
-  includeOtherLang: true,
+  includeOtherLang: false,
   includeExtracts: true,
   textScale: 1,
   interests: [],
 };
+
+/**
+ * Fill in defaults and upgrade settings saved before there was a single
+ * language choice (they mixed languages by default, so that is switched off).
+ */
+export function normalizeSettings(saved?: Partial<Settings> & { uiLang?: Lang; contentLang?: Lang }): Settings {
+  if (!saved) return DEFAULT_SETTINGS;
+  const { contentLang, ...rest } = saved;
+  delete rest.uiLang;
+  if (rest.lang) return { ...DEFAULT_SETTINGS, ...rest };
+  return { ...DEFAULT_SETTINGS, ...rest, lang: contentLang ?? 'ko', includeOtherLang: false };
+}
 
 export interface FeedState {
   ids: string[];
   reasons: Record<string, string>;
   pos: number;
   savedAt: number;
-}
-
-export interface JourneyState {
-  /** index in the journey sequence the user was looking at */
-  pos: number;
-  updatedAt: number;
 }
 
 interface Schema extends DBSchema {

@@ -45,7 +45,7 @@ function Shell() {
     return (
       <div className="grid h-full place-items-center px-8 text-center">
         <div>
-          <p className="serif text-xl font-semibold">{online ? 'Something went wrong' : t('common.offline')}</p>
+          <p className="serif text-xl font-semibold">{online ? t('common.error') : t('common.offline')}</p>
           <p className="mt-2 text-sm text-muted">{error}</p>
           <button type="button" onClick={() => location.reload()} className="mt-5 rounded-full border border-line px-5 py-2 text-sm">
             ↻

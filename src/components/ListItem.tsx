@@ -36,6 +36,7 @@ export function ListItem({ item, card, onClick, showSummary = true, right }: { i
           <span className="block text-[0.7rem] uppercase tracking-[0.1em] text-muted">
             {t(`type.${item.type}` as StringKey)}
             {place && item.type !== 'book_overview' ? ` · ${place}` : ''}
+            {shown && shown !== lang && <span className="ml-1.5 rounded border border-line px-1 font-semibold">{shown.toUpperCase()}</span>}
           </span>
           <span className="serif mt-0.5 block text-[1.05rem] leading-snug font-semibold text-ink">{value?.title ?? '…'}</span>
           {showSummary && value?.summary && <span className="mt-1 line-clamp-2 block text-sm leading-6 text-ink-2">{value.summary}</span>}

@@ -67,7 +67,7 @@ const ko = {
   'detail.updated': '업데이트',
   'detail.commentaryNote': '해설은 성경 본문이 아닙니다. 인용된 성경 구절은 원 역본 그대로 표시합니다.',
 
-  'feed.empty': '이 언어로 볼 수 있는 카드가 없습니다. 설정에서 영어 콘텐츠를 켜 보세요.',
+  'feed.empty': '지금 설정으로 볼 수 있는 카드가 없습니다. 설정의 콘텐츠 항목을 확인해 주세요.',
   'feed.loading': '불러오는 중…',
   'feed.endJourney': '이 책의 여정을 마쳤습니다.',
 
@@ -79,10 +79,12 @@ const ko = {
   'explore.chapters': '장',
   'explore.items': '개',
   'explore.authored': '해설 있음',
+  'explore.partial': '흐린 장은 아직 한국어 해설이 없습니다.',
 
   'journey.title': '여정',
   'journey.progress': '학습한 장',
   'journey.chapterList': '장 목록',
+  'journey.partial': '한국어로 준비된 내용은 여기까지입니다.',
 
   'learning.title': '내 학습',
   'learning.learned': '학습한 카드',
@@ -110,12 +112,12 @@ const ko = {
   'settings.theme.dark': '어둡게',
   'settings.textSize': '글자 크기',
   'settings.language': '언어',
-  'settings.uiLang': '앱 언어',
-  'settings.contentLang': '해설 언어',
+  'settings.languageHint': '메뉴, 해설, 성경 본문에 모두 적용됩니다.',
+  'settings.noTranslation': '이 언어의 성경 본문은 여기에 포함되어 있지 않아 장절만 표시합니다.',
   'settings.translation': '성경 역본',
   'settings.content': '콘텐츠',
-  'settings.otherLang': '다른 언어로만 있는 카드도 보기',
-  'settings.otherLangHint': '한국어 해설이 아직 없는 카드는 영문 원문으로 보여 줍니다.',
+  'settings.otherLang': '영어로만 있는 내용도 보기',
+  'settings.otherLangHint': '한국어가 아직 없는 카드와 연구 노트를 영어 그대로 보여 줍니다.',
   'settings.extracts': '출처 발췌 초안 포함',
   'settings.extractsHint': 'Tyndale 연구 노트에서 자동으로 뽑은, 검토 전 카드입니다.',
   'settings.interests': '관심 주제',
@@ -141,6 +143,7 @@ const ko = {
   'common.chapterSuffix': '장',
   'common.of': '/',
   'common.offline': '오프라인 상태입니다',
+  'common.error': '문제가 발생했습니다',
 } as const;
 
 export type StringKey = keyof typeof ko;
@@ -213,7 +216,7 @@ const en: Record<StringKey, string> = {
   'detail.updated': 'Updated',
   'detail.commentaryNote': 'Commentary is not Scripture. Bible verses are shown exactly as in the translation.',
 
-  'feed.empty': 'No cards in this language yet. Turn on other-language content in Settings.',
+  'feed.empty': 'No cards match your current settings. Check Content in Settings.',
   'feed.loading': 'Loading…',
   'feed.endJourney': 'You have reached the end of this book.',
 
@@ -225,10 +228,12 @@ const en: Record<StringKey, string> = {
   'explore.chapters': 'chapters',
   'explore.items': 'items',
   'explore.authored': 'has commentary',
+  'explore.partial': 'Dimmed chapters have no English commentary yet.',
 
   'journey.title': 'Journey',
   'journey.progress': 'Chapters learned',
   'journey.chapterList': 'Chapters',
+  'journey.partial': 'That is everything available in English so far.',
 
   'learning.title': 'My Learning',
   'learning.learned': 'Cards learned',
@@ -256,8 +261,8 @@ const en: Record<StringKey, string> = {
   'settings.theme.dark': 'Dark',
   'settings.textSize': 'Text size',
   'settings.language': 'Language',
-  'settings.uiLang': 'App language',
-  'settings.contentLang': 'Commentary language',
+  'settings.languageHint': 'Applies to menus, commentary and Bible text.',
+  'settings.noTranslation': 'No English Bible text is included here, so only verse references are shown.',
   'settings.translation': 'Bible translation',
   'settings.content': 'Content',
   'settings.otherLang': 'Include cards only available in another language',
@@ -287,6 +292,7 @@ const en: Record<StringKey, string> = {
   'common.chapterSuffix': '',
   'common.of': 'of',
   'common.offline': 'You are offline',
+  'common.error': 'Something went wrong',
 };
 
 export const STRINGS = { ko, en } as const;

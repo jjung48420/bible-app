@@ -127,3 +127,12 @@ Viewing ≠ learning: a card counts as *seen* after 1.5 s on screen; *learned* o
   423 people/history/place/concept extracts — all `draft`.
 * 17 authored ko+en entries (`needs_review`): Ruth (book + 1–4), Jonah (book + 1–4), Genesis 1–3,
   Daniel 1, Mark 1–2, and the Babylonian exile. Each lists its fact-check points in `review.notes`.
+
+## Language
+
+`settings.lang` (ko or en) is the only language choice. The interface, commentary and Bible text all
+follow it. `available(id)` in `src/state/app.tsx` decides whether content exists in that language;
+feeds, journeys, lists, chapter grids and links skip anything that does not. Saved cards are the one
+exception: they always stay visible, marked `EN` if they exist only in English. In Korean, readers can
+opt in to English-only content (`includeOtherLang`, off by default). If a build has no Bible text for
+the language (NKJV is never published), only the verse reference is shown.

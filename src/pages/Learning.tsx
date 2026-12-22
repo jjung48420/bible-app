@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
-import { useApp, getJourneys } from '../state/app';
+import { useApp, getJourneys, type JourneyPos } from '../state/app';
 import { PageHeader, useBookProgress } from './Explore';
+import { LangSwitch } from '../components/LangSwitch';
 import { ListItem, useCardTexts } from '../components/ListItem';
 import { IconSettings } from '../components/Icons';
 import { Settings } from './Settings';
@@ -24,9 +25,9 @@ function Stat({ label, value, sub }: { label: string; value: number | string; su
 }
 
 function LearningHome() {
-  const { t, lang, progress, canon, canonById, indexById, navigate, openDetail } = useApp();
+  const { t, lang, progress, canon, canonById, indexById, available, navigate, openDetail } = useApp();
   const { learned, total } = useBookProgress();
-  const [journeys, setJourneys] = useState<Record<string, { pos: number; updatedAt: number }>>({});
+  const [journeys, setJourneys] = useState<Record<string, JourneyPos>>({});
   useEffect(() => {
     getJourneys().then(setJourneys);
   }, []);
@@ -45,8 +46,8 @@ function LearningHome() {
   }, [progress]);
 
   const recent = useMemo(
-    () => [...progress.values()].sort((a, b) => b.lastSeen - a.lastSeen).slice(0, 12).map((p) => indexById.get(p.id)).filter((x) => !!x),
-    [progress, indexById],
+    () => [...progress.values()].filter((p) => available(p.id)).sort((a, b) => b.lastSeen - a.lastSeen).slice(0, 12).map((p) => indexById.get(p.id)).filter((x) => !!x),
+    [progress, indexById, available],
   );
   const cards = useCardTexts(recent);
   const activeJourneys = Object.entries(journeys).sort((a, b) => b[1].updatedAt - a[1].updatedAt).filter(([b]) => canonById.has(b));
@@ -57,9 +58,12 @@ function LearningHome() {
       <PageHeader
         title={t('learning.title')}
         right={
+          <>
+          <LangSwitch />
           <button type="button" onClick={() => navigate('#/settings')} className="flex h-10 w-10 items-center justify-center rounded-full text-muted active:bg-paper-2" aria-label={t('settings.title')}>
             <IconSettings />
           </button>
+          </>
         }
       />
       <div className="mx-auto max-w-2xl px-5 pb-28">

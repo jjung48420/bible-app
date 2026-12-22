@@ -38,14 +38,15 @@ export function versesFor(text: BibleBookText | null, ref: string, max = 99) {
 }
 
 export function VerseQuote({ refStr, max = 3, compact = false, lang, clampLines }: { refStr: string; max?: number; compact?: boolean; lang?: Lang; clampLines?: number }) {
-  const { settings, translations, canonById } = useApp();
-  const tr = translations.find((t) => t.id === settings.translation) ?? translations[0];
+  const { translation: tr, lang: appLang, canonById } = useApp();
   const p = parseRef(refStr);
-  const data = useBible(tr?.id ?? 'krv', p?.book);
+  const data = useBible(tr?.id ?? '', tr && p?.book);
   const verses = versesFor(data, refStr, max + 1);
-  if (!p || !tr) return null;
-  const labelLang = lang ?? tr.lang;
+  if (!p) return null;
+  const labelLang = lang ?? tr?.lang ?? appLang;
   const label = formatRef(refStr, labelLang, canonById.get(p.book));
+  // no Bible text in this language (e.g. NKJV is never published): show the reference, not another language
+  if (!tr) return <p className={`text-sm text-muted ${compact ? '' : 'border-l-2 border-accent/50 pl-4'}`}>{label}</p>;
   const more = verses.length > max;
   return (
     <figure className={compact ? '' : 'border-l-2 border-accent/50 pl-4'} lang={tr.lang}>
