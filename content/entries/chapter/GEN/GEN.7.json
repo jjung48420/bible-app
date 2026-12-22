@@ -2,12 +2,20 @@
   "schema": 1,
   "id": "chapter:GEN.7",
   "type": "chapter_overview",
-  "version": 1,
-  "updated": "2026-12-21",
+  "version": 2,
+  "updated": "2026-12-22",
+  "book": "GEN",
+  "chapter": 7,
   "refs": [
     "GEN.7"
   ],
-  "tags": [],
+  "tags": [
+    "judgment",
+    "salvation",
+    "creation",
+    "flood",
+    "faithfulness"
+  ],
   "relations": [
     {
       "type": "part_of",
@@ -15,58 +23,264 @@
     },
     {
       "type": "related",
-      "target": "chapter:LEV.11"
+      "target": "chapter:GEN.1",
+      "note": {
+        "ko": "창조 때 나뉘었던 위아래의 물이 다시 합쳐지며 창조가 거꾸로 되돌려진다.",
+        "en": "The waters separated at creation come together again, as if creation were run backward."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:DEU.14"
+      "target": "chapter:LEV.11",
+      "note": {
+        "ko": "정결한 짐승과 부정한 짐승의 구분이 이스라엘의 율법으로 자세히 정해진다.",
+        "en": "The distinction between clean and unclean animals is set out in detail in Israel's law."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:EXO.16"
+      "target": "chapter:1PE.3",
+      "note": {
+        "ko": "베드로는 여덟 사람이 물을 지나 구원받은 일을 세례와 연결한다.",
+        "en": "Peter connects the rescue of eight people through water with baptism."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:JDG.13"
-    },
-    {
-      "type": "related",
-      "target": "chapter:1KI.19"
-    },
-    {
-      "type": "related",
-      "target": "chapter:EZK.4"
+      "target": "chapter:2PE.3",
+      "note": {
+        "ko": "홍수의 심판을 마지막 심판을 내다보는 선례로 삼는다.",
+        "en": "The flood serves as a precedent for the final judgment."
+      }
     }
   ],
   "sources": [
+    {
+      "source": "bible-text",
+      "locator": "GEN.7"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 7:2",
+      "supports": "extra clean animals for food and sacrifice; relation to the later food laws"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 7:4",
+      "supports": "forty associated with trial or punishment"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 7:11-12",
+      "supports": "the flood undoes the boundaries of the second and third days of creation; precise dating"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 7:16",
+      "supports": "God's closing of the door as judgment and protection"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 7:17",
+      "supports": "the multiplying waters echo the creation blessing; repeated mention of the ground"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 6:17",
+      "supports": "regional and worldwide views of the flood, with Tyndale's argument for a worldwide flood (cross-referenced from the notes on 7:6 and 7:22)"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Book introduction (Genesis) — Authorship",
+      "supports": "the hypothesis that the Pentateuch combines several sources, and the traditional attribution to Moses"
+    },
     {
       "source": "tyndale-osn",
       "locator": "Study notes, Genesis 7"
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "needs_review",
     "flags": [
-      "source_extract_unreviewed"
-    ]
+      "ai_generated",
+      "needs_fact_check",
+      "disputed_topic"
+    ],
+    "notes": "Disputed: the extent of the flood and the composition of the flood narrative; views are set out without choosing one. General knowledge beyond the supplied notes, to check: (1) the Hebrew word for earth can also mean land or region, and all the earth can be used of a limited area (Gen 41:57); (2) mainstream geology does not recognize evidence for a single flood covering the whole planet; (3) some scholars assign the pair and seven-pair instructions to different sources; (4) the Hebrew of 7:2 can be read as seven or as seven pairs. The study note on 6:17 is cited although it is printed under chapter 6, because the notes on 7:6 and 7:22 refer the reader to it."
   },
   "text": {
-    "en": {
-      "origin": "source_extract",
-      "title": "Genesis 7",
-      "summary": "on the seventeenth day of the second month: Such information gives the flood account a certain solemnity; it reminds readers that this was a true historical event. underground waters: See 2:6. rain fell: The flood undid the boundaries established on the second and third days of creation (1:6-13).",
+    "ko": {
+      "origin": "authored",
+      "title": "창조가 되돌려지고 문이 닫히다",
+      "summary": "노아의 가족과 짐승들이 방주에 들어가자 하늘과 땅속의 물이 한꺼번에 터진다. 7장은 홍수를 창조가 거꾸로 되감기는 일로 그린다. 나뉘었던 물이 합쳐지고, 드러났던 땅이 잠기고, 숨 쉬던 것들이 스러진다. 이 장은 무거운 심판의 이야기다. 그 한가운데서 하나님이 손수 닫으신 문 하나가 새 시작의 씨앗을 지킨다.",
       "sections": [
         {
-          "kind": "summary",
-          "heading": "Genesis 7:11-12",
-          "body": "*on the seventeenth day of the second month:* Such information gives the flood account a certain solemnity; it reminds readers that this was a true historical event.\n*underground waters:* See [2:6](ref:GEN.2.6).\n*rain fell:* The flood undid the boundaries established on the second and third days of creation ([1:6-13](ref:GEN.1.6-13)). Elsewhere, the Bible describes God’s judgment as an undoing of creation (see [Jer 4:23-26](ref:JER.4.23-26); [Amos 7:4](ref:AMO.7.4)).\n*forty days and forty nights:* See study note on 7:4.",
+          "kind": "context",
+          "heading": "칠 일의 기다림",
+          "body": "6장이 방주를 지으라는 명령이었다면 7장은 들어가라는 명령으로 시작한다. 비가 오기까지는 아직 칠 일이 남아 있었다. 노아는 눈에 보이는 징조 없이 말씀만 듣고 움직였다. 이 장에서도 노아의 말은 한마디도 기록되지 않는다. 저자는 그가 명령대로 했다는 사실만 거듭 전한다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.7.11-12"
+            "GEN.7.1-10",
+            "GEN.7.16"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "거꾸로 감기는 창조",
+          "body": "1장에서 하나님은 궁창 위의 물과 아래의 물을 나누시고, 물을 모아 마른 땅을 드러내셨다. 7장에서는 땅속 깊은 물이 솟고 하늘의 물이 쏟아져 그 경계가 무너진다. 창조 때 생물에게 주신 번성의 복과 같은 낱말이 여기서는 불어나는 물에 쓰인다. 생명이 가득해야 할 세상을 물이 채운 것이다. Tyndale 해설은 예언서에도 심판을 창조의 해체로 그리는 곳이 있다고 짚는다(렘 4:23-26). 폭력으로 질서를 허문 세상이 질서 없는 물로 돌아간 셈이다.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.7.11-12",
+            "GEN.7.17-20",
+            "GEN.1.6-10",
+            "GEN.1.22",
+            "JER.4.23-26"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "문을 닫으신 분",
+          "body": "16절은 짧지만 무겁다. 방주의 문을 닫은 이는 노아가 아니라 여호와시다. 안에 있는 이들에게 닫힌 문은 보호였고, 밖의 세상에는 끝을 뜻했다. 누구를 태우고 누구를 막을지가 노아의 손에 있지 않았다는 뜻이기도 하다. 본문은 죽은 이들을 조롱하지 않으며, 살아남은 이들이 기뻐했다고도 하지 않는다. 사람과 짐승이 함께 스러진 일을 되풀이해 적고, 노아와 함께 있던 이들만 남았다고 조용히 맺는다.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.7.16",
+            "GEN.7.21-23"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "둘씩인가, 일곱씩인가",
+          "body": "6장은 짐승을 한 쌍씩 태우라고 하고, 7장은 정결한 짐승과 새는 일곱씩 태우라고 한다. 전통적인 읽기는 뒤의 명령이 앞의 것을 자세히 풀었다고 본다. 넉넉히 태운 정결한 짐승은 홍수 뒤의 제사에 쓰였고, 먹을거리도 되었으리라고 Tyndale 해설은 설명한다. 한편 오경이 여러 자료를 엮은 것이라고 보는 학자들은 이런 차이를 두 전승이 합쳐진 흔적으로 읽는다. 정결과 부정의 자세한 규정은 훨씬 뒤 모세의 율법에 나온다(레 11장).",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.6.19-20",
+            "GEN.7.2-3",
+            "GEN.8.20",
+            "LEV.11"
+          ]
+        },
+        {
+          "kind": "notes",
+          "heading": "홍수는 어디까지 덮었을까",
+          "body": "본문의 말은 매우 포괄적이다. 하늘 아래 높은 산이 다 덮이고, 땅에서 숨 쉬던 것이 모두 죽었다고 한다. Tyndale 해설은 이런 표현과 창조를 되돌리는 규모를 근거로 온 지구를 덮은 홍수로 본다.\n\n다른 독자들은 노아나 모세가 알던 고대 근동 세계를 덮은 큰 홍수로 이해한다. 땅으로 옮긴 히브리어는 한 지역을 뜻하기도 하고, 온 땅이라는 말이 제한된 범위에 쓰인 예도 있기 때문이다(창 41:57). 고대의 홍수 기억을 신학적으로 다시 들려준 이야기로 읽는 학자들도 있다. 오늘날 주류 지질학은 지구 전체를 한꺼번에 덮은 홍수의 증거를 인정하지 않는다.\n\n범위에 대한 판단은 갈려도 본문이 전하려는 바는 뚜렷하다. 폭력으로 가득한 세상을 하나님이 심판하셨고, 그 가운데 생명을 남기셨다.",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.7.19-23",
+            "GEN.6.17",
+            "GEN.41.57"
+          ]
+        },
+        {
+          "kind": "background",
+          "heading": "날짜와 숫자가 말하는 것",
+          "body": "저자는 홍수가 시작된 날을 노아가 육백 세 되던 해 이월 십칠일로 적는다. 아득한 옛날이야기의 말투가 아니라 기록의 말투다. 비는 사십 일 동안 내렸고, 물은 백오십 일 동안 땅을 뒤덮었다. 사십은 성경에서 시련이나 징계와 자주 연결되는 수다. 이스라엘의 광야 사십 년과 예수의 사십 일 금식도 그렇다.",
+          "basis": "historical",
+          "refs": [
+            "GEN.7.4",
+            "GEN.7.11-12",
+            "GEN.7.24",
+            "EXO.16.35",
+            "MAT.4.2"
           ]
         }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.7.11",
+          "note": "위아래의 물이 함께 터진다. 창조 때 세워진 경계가 무너지는 순간이다."
+        },
+        {
+          "ref": "GEN.7.16",
+          "note": "문을 닫으신 이는 하나님이시다. 구원은 노아의 솜씨에만 달려 있지 않았다."
+        }
       ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "Creation Undone, a Door Closed",
+      "summary": "Once Noah's family and the animals are aboard, water bursts out from above and below. Genesis 7 portrays the flood as creation running in reverse: the divided waters merge, the dry land disappears, and breathing creatures perish. It is a heavy account of judgment. At its center, a single door closed by God himself protects the seed of a new beginning.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Seven days of waiting",
+          "body": "Chapter 6 gave the command to build; chapter 7 opens with the command to go in. Seven days remained before the rain. Noah acted on God's word alone, with no visible sign. Here again not one word of his is recorded. The author simply repeats that he did as he was told.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.7.1-10",
+            "GEN.7.16"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "Creation in reverse",
+          "body": "In chapter 1 God separated the waters above from the waters below and gathered the seas so that dry land appeared. In chapter 7 water rises from the depths and pours from the sky, and those boundaries give way. The word used at creation for living things multiplying is now used of the rising water. What should have been filled with life is filled with flood. Tyndale notes that the prophets, too, can picture judgment as the undoing of creation (Jer 4:23-26). A world that had torn down order through violence goes back to waters without order.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.7.11-12",
+            "GEN.7.17-20",
+            "GEN.1.6-10",
+            "GEN.1.22",
+            "JER.4.23-26"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "The one who closed the door",
+          "body": "Verse 16 is brief but weighty. It is the Lord, not Noah, who closes the ark. For those inside, the closed door meant protection; for the world outside, it meant the end. It also means that deciding who was in and who was out did not rest with Noah. The text does not mock the dead, nor does it say the survivors rejoiced. It records again and again that people and animals perished together, and ends quietly with the few who were left.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.7.16",
+            "GEN.7.21-23"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "By twos or by sevens?",
+          "body": "Chapter 6 says to bring the animals in pairs; chapter 7 asks for sevens of the clean animals and the birds. The traditional reading is that the second command fills out the first. The additional clean animals supplied the sacrifice after the flood, and Tyndale adds that they were also for food. Scholars who think the Pentateuch was woven from several sources see such differences as traces of two traditions brought together. Detailed rules on clean and unclean come much later, in the law of Moses (Lev 11).",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.6.19-20",
+            "GEN.7.2-3",
+            "GEN.8.20",
+            "LEV.11"
+          ]
+        },
+        {
+          "kind": "notes",
+          "heading": "How far did the flood reach?",
+          "body": "The language is sweeping: every high mountain under the sky is covered, and everything that breathed on land dies. From such wording, and from the way the flood reverses creation, Tyndale concludes that it covered the entire planet.\n\nOther readers understand a great flood that covered the ancient Near Eastern world known to Noah or Moses. The Hebrew word for earth can also mean a region, and the expression all the earth is sometimes used of a limited area (Gen 41:57). Some scholars read the account as a theological retelling of an ancient memory of flooding. Mainstream geology today does not recognize evidence of a single flood over the whole globe.\n\nHowever the extent is judged, what the text wants to say is plain. God judged a world full of violence, and in the midst of it he preserved life.",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.7.19-23",
+            "GEN.6.17",
+            "GEN.41.57"
+          ]
+        },
+        {
+          "kind": "background",
+          "heading": "What the dates and numbers convey",
+          "body": "The author dates the start of the flood to the seventeenth day of the second month in Noah's six hundredth year. This is the tone of a record, not of a once-upon-a-time tale. Rain fell for forty days, and the water dominated the earth for 150. In the Bible forty is often linked with testing or discipline, as in Israel's forty years in the wilderness and Jesus' forty-day fast.",
+          "basis": "historical",
+          "refs": [
+            "GEN.7.4",
+            "GEN.7.11-12",
+            "GEN.7.24",
+            "EXO.16.35",
+            "MAT.4.2"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.7.11",
+          "note": "Water breaks out above and below: the moment the boundaries set at creation collapse."
+        },
+        {
+          "ref": "GEN.7.16",
+          "note": "God is the one who closes the door. Rescue did not depend on Noah's skill alone."
+        }
+      ],
+      "translatedFrom": "ko"
     }
-  },
-  "book": "GEN",
-  "chapter": 7
+  }
 }

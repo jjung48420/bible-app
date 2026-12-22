@@ -2,103 +2,274 @@
   "schema": 1,
   "id": "chapter:GEN.42",
   "type": "chapter_overview",
-  "version": 1,
-  "updated": "2026-12-21",
+  "version": 2,
+  "updated": "2026-12-22",
+  "book": "GEN",
+  "chapter": 42,
   "refs": [
     "GEN.42"
   ],
-  "tags": [],
+  "tags": [
+    "joseph",
+    "famine",
+    "repentance",
+    "conscience",
+    "family-conflict",
+    "providence"
+  ],
   "relations": [
     {
       "type": "part_of",
       "target": "book:GEN"
+    },
+    {
+      "type": "background",
+      "target": "chapter:GEN.37",
+      "note": {
+        "ko": "꿈, 구덩이, 은, 돌아오지 않은 동생까지 42장의 거의 모든 장면이 37장을 되비춘다.",
+        "en": "Dreams, a pit, silver, a brother who does not come home: almost every scene here reflects chapter 37."
+      }
+    },
+    {
+      "type": "background",
+      "target": "chapter:GEN.15",
+      "note": {
+        "ko": "아브라함의 자손이 다른 나라에서 나그네로 살게 되리라는 말씀이 기근을 통해 이루어지기 시작한다.",
+        "en": "The word that Abraham's descendants would live as strangers in another country begins to come true through famine."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.44",
+      "note": {
+        "ko": "베냐민을 두고 형제들이 받는 마지막 시험에서 그들이 달라졌는지가 드러난다.",
+        "en": "The final test, over Benjamin, shows whether the brothers have changed."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.45",
+      "note": {
+        "ko": "요셉이 마침내 정체를 밝히고, 숨어서 흘리던 눈물을 형제들 앞에서 쏟는다.",
+        "en": "Joseph finally reveals himself, and the tears he has hidden are shed in front of his brothers."
+      }
     }
   ],
   "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 42:1-2",
+      "supports": "the famine brings Israel to Egypt in line with 15:13 and 37:7-11"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 42:1–44:34",
+      "supports": "Joseph's actions as tests of whether his brothers had changed"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 42:4",
+      "supports": "Jacob may not have trusted the brothers with Benjamin"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 42:6-7",
+      "supports": "partial fulfillment of the first dream"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 42:8",
+      "supports": "why the brothers did not recognize Joseph"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 42:15-17",
+      "supports": "three days in custody compared with the cistern"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 42:21-23",
+      "supports": "awakening of remorse and sense of divine retribution"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 42:24",
+      "supports": "possible reasons for Joseph's tears"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 42:25",
+      "supports": "going home with silver instead of a brother"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 42:29-34",
+      "supports": "what the brothers left out of their report"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 42:36",
+      "supports": "Jacob's words touch the brothers' guilt"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 42:38",
+      "supports": "continuing favoritism toward Rachel's son"
+    },
+    {
+      "source": "bible-text",
+      "locator": "GEN.42"
+    },
     {
       "source": "tyndale-osn",
       "locator": "Study notes, Genesis 42"
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "needs_review",
     "flags": [
-      "source_extract_unreviewed"
-    ]
+      "ai_generated",
+      "disputed_topic"
+    ],
+    "notes": "Joseph's motive is not stated in the text. Tyndale reads his actions as a test and says he had already forgiven his brothers; the entry attributes the first and does not adopt the second. The observation that the brothers do not tell Jacob about the three days in custody or the money found on the road was checked against KRV 42:29-35. The title's twenty years is an approximation from 37:2 (age 17), 41:46 (age 30), 41:53-54 and 45:6."
   },
   "text": {
-    "en": {
-      "origin": "source_extract",
-      "title": "Genesis 42",
-      "summary": "God used the famine to bring Israel to Egypt under Joseph’s rule, thus fulfilling two prophecies (15:13; 37:7-11).",
+    "ko": {
+      "origin": "authored",
+      "title": "스무 해 묵은 죄가 깨어나다",
+      "summary": "기근에 떠밀려 애굽에 온 열 형제가 총리 앞에 엎드린다. 그가 자기들이 판 동생인 줄은 꿈에도 모른다. 요셉은 그들을 정탐꾼으로 몰아 가두고, 베냐민을 데려오라고 요구한다. 갇힌 형들은 오래전 외면했던 동생의 애원을 떠올린다. 용서와 화해에 앞서, 묻어 둔 죄가 먼저 이름을 얻는다.",
       "sections": [
         {
-          "kind": "summary",
-          "heading": "Genesis 42:1-2",
-          "body": "God used the famine to bring Israel to Egypt under Joseph’s rule, thus fulfilling two prophecies ([15:13](ref:GEN.15.13); [37:7-11](ref:GEN.37.7-11)).",
+          "kind": "context",
+          "heading": "곡식을 찾아 꿈속으로",
+          "body": "가나안까지 번진 기근에 야곱은 아들들을 애굽으로 보낸다. 그러나 베냐민은 남겨 둔다. Tyndale 해설은 야곱이 베냐민을 형들 곁에 두는 것을 안전하지 않다고 여겼을 가능성을 든다. 요셉이 사라진 뒤 이 집안의 신뢰는 회복되지 않은 듯하다.\n\n형들은 총리 앞에서 땅에 엎드린다. 막으려 했던 곡식단의 꿈이 곡식을 사는 자리에서 모습을 드러낸다. 요셉은 이제 수염을 깎고 애굽 옷을 입은 어른이며 통역을 두고 말한다. 형들이 알아보지 못할 만했다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.42.1-2"
+            "GEN.42.1-9",
+            "GEN.42.23",
+            "GEN.37.7"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 42:1–44:34",
-          "body": "Joseph did several unusual things to his brothers when they came looking for grain. The last time Joseph had been with them, they were filled with jealousy, hatred, and anger; they attempted to destroy their brother, and they deceived their father. Joseph put them through various tests, similar to the trying situations they had put him through, to see if they had changed.",
+          "kind": "notes",
+          "heading": "요셉은 왜 이렇게 했을까",
+          "body": "요셉은 모르는 체하며 거칠게 말하고, 정탐이라고 몰아붙이고, 사흘을 가둔다. 본문은 그가 꿈을 기억했다고만 하고 속셈은 밝히지 않는다. Tyndale 해설은 이를 형들이 달라졌는지 알아보는 시험으로 읽는다. 예전에 자신이 겪은 일과 비슷한 처지에 그들을 두고 어떻게 하는지 본다는 것이다.\n\n그렇다고 요셉의 행동이 모두 차분한 계획이었다고 단정할 필요는 없다. 그는 형들의 말을 듣고 자리를 떠나 운다. 자신을 해친 사람을 다시 만난 이가 곧장 믿지 못하는 것은 자연스럽다. 진실을 확인하려는 마음과 옛 상처가 함께 있었을 수 있다.",
+          "basis": "scholarly",
           "refs": [
-            "GEN.42.1-44.34"
+            "GEN.42.7-17",
+            "GEN.42.24"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 42:6-7",
-          "body": "Joseph’s first dream ([37:5-11](ref:GEN.37.5-11)) was partially fulfilled when his brothers *bowed* down to him without recognizing him (see also [43:26](ref:GEN.43.26); [44:14](ref:GEN.44.14)). It was totally fulfilled in [50:18](ref:GEN.50.18). Joseph recognized his brothers immediately, but he could not reveal himself because he did not yet trust them to be the honest men they claimed to be ([42:10](ref:GEN.42.10)).",
+          "kind": "message",
+          "heading": "그제야 들리는 애원",
+          "body": "사흘 뒤 요셉은 하나님을 경외한다고 말하며 조건을 누그러뜨린다. 한 사람만 남고 나머지는 굶주린 가족에게 곡식을 가져가라는 것이다. 이때 형들이 서로 털어놓는다. 동생이 괴로워하며 애걸하는 것을 보고도 듣지 않았다는 고백이다.\n\n37장은 요셉이 구덩이에서 무슨 말을 했는지 적지 않았다. 독자는 여기서 처음으로 그가 울부짖었음을 안다. 형들의 침묵이 이야기에도 구멍을 남겨 두었던 셈이다. 그들은 통역 뒤의 총리가 다 알아듣는 줄 모른다. 처음으로 변명 없이 나온 말을 피해자 본인이 듣고 있다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.42.6-7"
+            "GEN.42.18-24",
+            "GEN.37.23-28"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 42:15-17",
-          "body": "Joseph put the brothers in jail for three days to see if they had a conscience functioning about what they had done ([42:21-23](ref:GEN.42.21-23)). The brothers had similarly thrown Joseph into a cistern-prison while they decided what to do with him ([37:24](ref:GEN.37.24)).",
+          "kind": "message",
+          "heading": "또다시 은을 들고 동생 없이",
+          "body": "요셉은 시므온을 결박해 남기고, 곡식값을 자루에 몰래 돌려준다. 길에서 한 사람이 돈을 발견하자 모두 떨며 하나님이 하신 일이 무엇인지 묻는다. 형들이 하나님을 입에 올리는 드문 순간이다.\n\n예전에 그들은 은 이십 개를 얻고 동생 없이 집에 돌아왔다. 이제도 은은 있는데 형제 하나가 없다. 돌려받은 돈은 호의이면서 양심을 찌르는 물건이 된다. 그러나 아버지에게 보고할 때 그들은 갇혔던 일도, 길에서 찾은 돈도, 서로 나눈 고백도 말하지 않는다. 뉘우침은 시작되었지만 아직 진실을 말하는 데까지 가지 못했다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.42.15-17"
+            "GEN.42.24-35",
+            "GEN.37.28"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 42:18-20",
-          "body": "Rather than keep all but one, Joseph would release all but one to take *grain* home to their *starving families.*",
+          "kind": "people_places",
+          "heading": "야곱의 슬픔과 르우벤의 제안",
+          "body": "야곱은 아들들 때문에 자식을 잃는다고 탄식한다. 사정을 다 모르고 한 말이지만 요셉에 대해서는 사실을 찌른 셈이다. 그의 편애도 그대로다. 다른 아들들 앞에서 라헬의 아들 가운데 베냐민만 남았다고 말하고, 갇힌 시므온을 두고도 베냐민은 보내지 않겠다고 한다.\n\n르우벤은 베냐민을 데려오지 못하면 자기 두 아들을 죽이라고 말한다. 절박함은 전해지지만 손자를 더 잃게 하는 제안이 할아버지를 안심시킬 리 없다. 맏이의 말은 다시 힘을 얻지 못하고, 이야기는 막힌 채 다음 장의 유다를 기다린다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.42.18-20"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 42:21-23",
-          "body": "*Clearly we are being punished:* The brothers sensed that having to bring Benjamin back to Egypt against their father’s wishes was God’s punishment for their having sold Joseph to the traders. The sense of divine retribution began to awaken feelings of remorse that Joseph’s cries for mercy and their father’s tears ([37:34-35](ref:GEN.37.34-35)) had failed to arouse.",
-          "refs": [
-            "GEN.42.21-23"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 42:25-28",
-          "body": "Joseph cared for his brothers’ needs; he had forgiven them (see study note on 42:24) and was fulfilling his role to provide for them. God used Joseph’s care to convict the brothers even more fully of their sin.",
-          "refs": [
-            "GEN.42.25-28"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 42:29-34",
-          "body": "The brothers’ account focused on the accusation that they were spies and on the need to take Benjamin back to Egypt with them. They omitted their growing realization of divine retribution for their crime against Joseph.",
-          "refs": [
-            "GEN.42.29-34"
+            "GEN.42.36-38",
+            "GEN.43.8-10"
           ]
         }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.42.21",
+          "note": "형들이 처음으로 죄를 죄라고 부른다. 37장이 말하지 않은 요셉의 애원도 여기서 드러난다."
+        },
+        {
+          "ref": "GEN.42.24",
+          "note": "엄한 총리의 얼굴 뒤에 우는 동생이 있다. 이어질 눈물 가운데 첫 번째다."
+        }
       ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "An Old Crime Comes to Light",
+      "summary": "Driven to Egypt by famine, ten brothers bow before the governor with no idea that he is the brother they sold. Joseph accuses them of spying, locks them up, and demands that they bring Benjamin. In custody they remember how they ignored their brother's pleas years ago. Before there can be forgiveness and reconciliation, the buried wrong has to be named.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Looking for grain, walking into a dream",
+          "body": "With the famine now in Canaan, Jacob sends his sons to Egypt but keeps Benjamin at home. Tyndale suggests he may have thought Benjamin was not safe with his brothers. Trust in this family seems never to have recovered after Joseph disappeared.\n\nThe brothers bow to the ground before the governor. The dream of the sheaves, which they had tried to prevent, takes shape as they come to buy grain. Joseph is now a grown man, clean-shaven, dressed as an Egyptian and speaking through an interpreter. It is no surprise that they do not recognize him.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.42.1-9",
+            "GEN.42.23",
+            "GEN.37.7"
+          ]
+        },
+        {
+          "kind": "notes",
+          "heading": "Why did Joseph act this way?",
+          "body": "Joseph pretends not to know them, speaks harshly, accuses them of spying, and holds them for three days. The text says only that he remembered his dreams; it does not reveal his intentions. Tyndale reads his actions as a test of whether the brothers had changed, placing them in situations like the ones he had suffered to see what they would do.\n\nThat does not mean every move was part of a calm plan. After hearing them talk, he leaves the room and weeps. It is natural for someone who meets again the people who harmed him not to trust them at once. A wish to learn the truth and an old wound may both have been at work.",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.42.7-17",
+            "GEN.42.24"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "Hearing the cries at last",
+          "body": "After three days Joseph says that he fears God and eases his terms: one brother will stay and the rest may take grain to their hungry families. Then the brothers admit to one another that they saw their brother's anguish as he begged them, and would not listen.\n\nChapter 37 never recorded what Joseph said in the pit. Only here do readers learn that he cried out. It is as if the brothers' silence had left a gap in the story itself. They do not know that the governor behind the interpreter understands every word. The first time they speak without excuses, the one they wronged is listening.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.42.18-24",
+            "GEN.37.23-28"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "Silver again, and a brother missing",
+          "body": "Joseph has Simeon bound and kept behind, and secretly returns the payment in their sacks. When one of them finds his money on the road, they all tremble and ask what God has done. It is one of the rare moments when the brothers speak of God.\n\nOnce before they had gained twenty pieces of silver and come home without a brother. Now they have silver again, and again a brother is missing. The returned money is a kindness that also pricks the conscience. Yet in their report to their father they leave out their time in custody, the money found on the way, and what they had confessed to each other. Remorse has begun, but they are not yet telling the truth.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.42.24-35",
+            "GEN.37.28"
+          ]
+        },
+        {
+          "kind": "people_places",
+          "heading": "Jacob's grief and Reuben's offer",
+          "body": "Jacob laments that his sons are costing him his children. He does not know the whole story, but about Joseph he has hit on the truth. His favoritism has not changed either. In front of his other sons he speaks of Benjamin as the only one left of Rachel's two, and he refuses to send him even with Simeon in prison.\n\nReuben says his father may kill his own two sons if he fails to bring Benjamin back. The desperation is real, but losing grandsons as well could hardly reassure a grandfather. Once again the eldest son's words carry no weight, and the story stalls until Judah speaks in the next chapter.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.42.36-38",
+            "GEN.43.8-10"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.42.21",
+          "note": "For the first time the brothers call their wrong a wrong. It also reveals the pleading that chapter 37 left out."
+        },
+        {
+          "ref": "GEN.42.24",
+          "note": "Behind the stern governor is a brother in tears, the first of several times he will weep."
+        }
+      ],
+      "translatedFrom": "ko"
     }
-  },
-  "book": "GEN",
-  "chapter": 42
+  }
 }

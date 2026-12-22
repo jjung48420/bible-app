@@ -2,167 +2,322 @@
   "schema": 1,
   "id": "chapter:MRK.4",
   "type": "chapter_overview",
-  "version": 1,
-  "updated": "2026-12-21",
+  "version": 2,
+  "updated": "2026-12-22",
+  "book": "MRK",
+  "chapter": 4,
   "refs": [
     "MRK.4"
   ],
-  "tags": [],
+  "tags": [
+    "parables",
+    "kingdom-of-god",
+    "word-of-god",
+    "harvest",
+    "storm",
+    "faith"
+  ],
   "relations": [
     {
       "type": "part_of",
       "target": "book:MRK"
     },
     {
-      "type": "related",
-      "target": "chapter:LUK.15"
+      "type": "follows",
+      "target": "chapter:MRK.3",
+      "note": {
+        "ko": "3장에서 갈라진 안과 밖의 사람들이 4장에서 비유를 듣는 두 부류로 이어진다.",
+        "en": "The insiders and outsiders who emerge in chapter 3 become two kinds of hearers in chapter 4."
+      }
+    },
+    {
+      "type": "precedes",
+      "target": "chapter:MRK.5",
+      "note": {
+        "ko": "풍랑을 건넌 배는 거라사인의 지방에 닿고, 예수가 누구신지 묻는 이야기가 계속된다.",
+        "en": "The boat that survives the storm lands in Gerasene country, and the question of who Jesus is continues."
+      }
+    },
+    {
+      "type": "quotes",
+      "target": "chapter:ISA.6",
+      "note": {
+        "ko": "비유를 말씀하시는 까닭을 이사야가 받은 사명의 말로 설명하신다.",
+        "en": "Jesus explains his use of parables with words from Isaiah’s commission."
+      }
+    },
+    {
+      "type": "parallel",
+      "target": "chapter:MAT.13",
+      "note": {
+        "ko": "씨 뿌리는 자와 겨자씨 비유가 더 큰 비유 모음 안에 실려 있다.",
+        "en": "The sower and the mustard seed appear within a larger collection of parables."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:LUK.5"
-    },
-    {
-      "type": "related",
-      "target": "chapter:LUK.18"
-    },
-    {
-      "type": "related",
-      "target": "chapter:LUK.4"
-    },
-    {
-      "type": "related",
-      "target": "chapter:MAT.5"
-    },
-    {
-      "type": "related",
-      "target": "chapter:MAT.10"
+      "target": "chapter:PSA.107",
+      "note": {
+        "ko": "광풍을 잠재우고 물결을 잔잔하게 하시는 분은 여호와시라고 노래한다.",
+        "en": "The psalm praises the Lord as the one who stills the storm and its waves."
+      }
     }
   ],
   "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 4:2",
+      "supports": "range of forms covered by the word parable"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 4:3-9",
+      "supports": "soils as conditions of the human heart"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 4:11-12",
+      "supports": "secret of the Kingdom; Isa 6:9-10 (Greek) as intentional judgment; political sensitivity of kingdom language"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 4:13",
+      "supports": "insiders also needed explanation"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 4:14-20",
+      "supports": "allegorical interpretation of the four soils"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 4:21-25",
+      "supports": "sayings tied to hearing and to insiders and outsiders"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 4:26-34",
+      "supports": "common theme of hidden kingdom, certain growth and glorious result"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 4:30-32",
+      "supports": "mustard seed proverbially small"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 4:33-34",
+      "supports": "4:3-32 as a collection rather than a record of one day's teaching"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 4:35-41",
+      "supports": "authority over nature; eastern side as Gerasene region"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 4:38",
+      "supports": "1986 boat find and its dimensions; ballast sandbag as probable pillow"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 4:41",
+      "supports": "the disciples' fear and the question of Jesus' identity"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Book introduction (Mark) — Date",
+      "supports": "4:17 and faithfulness under persecution"
+    },
+    {
+      "source": "bible-text",
+      "locator": "MRK.4"
+    },
     {
       "source": "tyndale-osn",
       "locator": "Study notes, Mark 4"
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "needs_review",
     "flags": [
-      "source_extract_unreviewed"
-    ]
+      "ai_generated",
+      "needs_fact_check",
+      "disputed_topic"
+    ],
+    "notes": "General knowledge to check: (1) KRV 말 in 4:21 is a grain-measuring vessel; (2) the same Greek verb for silencing in 4:39 and 1:25; (3) that some interpreters read 4:12 as describing the result rather than the purpose of parables; (4) comparison with Jonah asleep in the storm (Jon 1) and Ps 107:29 is a common reading, not from the supplied notes. Metric boat dimensions converted from Tyndale's feet (26.5 x 7.5 x 4.5 ft)."
   },
   "text": {
-    "en": {
-      "origin": "source_extract",
-      "title": "Mark 4",
-      "summary": "In this section Mark collects a number of Jesus’ teaching parables.",
+    "ko": {
+      "origin": "authored",
+      "title": "숨은 씨앗과 잔잔해진 바다",
+      "summary": "예수는 배에 앉아 씨앗 이야기로 하나님 나라를 가르치신다. 그 나라는 땅속의 씨처럼 감추어져 있지만 자라기를 멈추지 않는다. 같은 말을 듣고도 누구는 깨닫고 누구는 지나친다. 그날 저녁, 설명까지 따로 들은 제자들이 풍랑 앞에서 무너진다. 듣는 것과 믿는 것 사이의 거리가 드러나는 장이다.",
       "sections": [
         {
-          "kind": "summary",
-          "heading": "Mark 4:1-34",
-          "body": "In this section Mark collects a number of Jesus’ teaching parables.",
+          "kind": "context",
+          "heading": "배 위의 교실",
+          "body": "3장에서 예수는 무리에 떠밀리지 않도록 작은 배를 준비하게 하셨다. 4장에서 그 배가 강단이 된다. 예수는 물 위에 앉고, 무리는 뭍에서 듣는다. 이 장은 비유 모음(1-34절)과 바다를 건너는 이야기(35-41절)로 나뉜다. Tyndale 해설은 비유 부분을 하루치 강의의 기록이 아니라 주제에 따라 모은 것으로 본다.\n\n성경에서 비유라는 말은 이야기만 뜻하지 않는다. 속담, 직유, 수수께끼, 비교까지 폭넓게 가리킨다. 그래서 비유는 이해를 돕기도 하고, 듣는 사람을 멈춰 세워 생각하게도 한다.",
+          "basis": "historical",
           "refs": [
-            "MRK.4.1-34"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Mark 4:3-9",
-          "body": "The collection begins with the longest parable and its interpretation ([4:13-20](ref:MRK.4.13-20)), focusing on various types of soil as an analogy for various conditions of the human heart.",
-          "refs": [
-            "MRK.4.3-9"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Mark 4:11-12",
-          "body": "Jesus’ real followers were *permitted to understand the secret of the Kingdom of God*—namely, that the Kingdom of God had come ([1:14-15](ref:MRK.1.14-15)) and that Christ, the Son of God, was in their midst ([1:1](ref:MRK.1.1)). For outsiders, it all seemed like riddles.\nJesus’ reply to the disciples’ question suggests that the parables were intended to prevent outsiders from understanding them, so that they would be unable to repent and be forgiven. The quotation from [Isa 6:9-10](ref:ISA.6.9-10) (Greek version) suggests that it was an intentional judgment on the hearers. Jesus’ teaching in parables, and the resultant unbelief of outsiders, fulfilled what *the Scriptures* had predicted. The sensitive nature of Jesus’ teaching about the Kingdom of God (a theme that would have made Roman authorities very uneasy) made teaching in parables useful in defusing this issue.",
-          "refs": [
-            "MRK.4.11-12"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Mark 4:14-20",
-          "body": "The interpretation of the parable of the four soils is allegorical. The *farmer* represents a preacher of *God’s word* ([4:14](ref:MRK.4.14)). The four types of soil that receive *the seed* represent different responses to the preaching of the word. The point of this parable and its interpretation is that hearers should be good soil and heed God’s word ([4:9](ref:MRK.4.9)). Only those who produce fruit and endure to the end will be saved ([13:13](ref:MRK.13.13); [8:35](ref:MRK.8.35); [Rev 2:10-11](ref:REV.2.10-11)).",
-          "refs": [
-            "MRK.4.14-20"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Mark 4:21-25",
-          "body": "These sayings are connected with the exhortation *to hear* ([4:9](ref:MRK.4.9), [23-24](ref:MRK.4.23-24)) and with the distinction between insiders and outsiders ([4:11-12](ref:MRK.4.11-12), [24-25](ref:MRK.4.24-25)). They illustrate what citizens of the Kingdom will do.",
-          "refs": [
-            "MRK.4.21-25"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Mark 4:22-23",
-          "body": "One day the lamp (i.e., Jesus; cp. [John 8:12](ref:JHN.8.12)) will shine his *light* on *everything that is hidden*, on every thought and secret action ([Mark 13:26](ref:MRK.13.26); [14:62](ref:MRK.14.62); see [Phil 2:10-11](ref:PHP.2.10-11)). The time to *listen* is before this occurs ([Mark 4:9](ref:MRK.4.9)).",
-          "refs": [
-            "MRK.4.22-23"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Mark 4:26-34",
-          "body": "Mark now gives additional seed parables (cp. [4:3-20](ref:MRK.4.3-20)). Their common theme is the secret of the Kingdom of God ([4:11](ref:MRK.4.11)). The parables of the seed growing secretly ([4:26-29](ref:MRK.4.26-29)) and of the mustard seed ([4:30-32](ref:MRK.4.30-32)) describe different stages of the seed-growth process. The Kingdom of God is hidden ([4:21](ref:MRK.4.21)), but growth is certain ([4:26-29](ref:MRK.4.26-29)) and the result will be glorious ([4:32](ref:MRK.4.32)).",
-          "refs": [
-            "MRK.4.26-34"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Mark 4:26-29",
-          "body": "This parable focuses on the seed and its inevitable growth.\nJust as *the earth produces the crops on its own*, the consummation of God’s Kingdom does not depend on human action.\nThe *leaf blade*, the *heads of wheat*, and the ripened *grain* describe normal stages in a seed’s growth.",
-          "refs": [
-            "MRK.4.26-29"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Mark 4:30-32",
-          "body": "Jesus contrasts a very small beginning with a large result. The *mustard seed* is proverbially small (see [Matt 17:20](ref:MAT.17.20)).",
-          "refs": [
-            "MRK.4.30-32"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Mark 4:33-34",
-          "body": "Mark’s summary of this section indicates that [4:3-32](ref:MRK.4.3-32) is a collection of parables, not a chronological description of Jesus’ teaching on a specific day.\nJesus’ private explanation of the parables to the disciples shows that they were not outsiders, even though they sometimes lacked understanding (cp. [4:13](ref:MRK.4.13)).",
-          "refs": [
+            "MRK.3.9",
+            "MRK.4.1-2",
             "MRK.4.33-34"
           ]
         },
         {
           "kind": "summary",
-          "heading": "Mark 4:35–5:43",
-          "body": "The three miracle stories in this section are connected by a shared location (the Sea of Galilee), the presence of the disciples, the use of a boat, and a common theme, *Who is this man?* ([4:41](ref:MRK.4.41)).",
+          "heading": "같은 씨, 다른 땅",
+          "body": "농부는 길가에도 돌밭에도 가시떨기에도 씨를 뿌린다. 씨는 같고, 달라지는 것은 땅이다. 예수의 풀이에서 씨는 말씀이고, 땅은 듣는 사람들의 반응이다. 어떤 이는 듣자마자 빼앗기고, 어떤 이는 기뻐하다가 박해가 오면 넘어지며, 어떤 이는 염려와 재물에 숨이 막힌다. 실패의 이유가 셋이지만, 좋은 땅의 결실도 세 단계로 넘친다. 마가의 첫 독자들이 박해를 겪던 교회였다면 돌밭 이야기는 남의 일이 아니었을 것이다.",
+          "basis": "interpretation",
           "refs": [
-            "MRK.4.35-5.43"
+            "MRK.4.3-9",
+            "MRK.4.14-20"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Mark 4:35-41",
-          "body": "This passage focuses on the greatness of Jesus Christ, the Son of God. Jesus’ authority over natural forces demonstrated his divinity.\n*the other side:* The eastern side of the Sea of Galilee was the region of the Gerasenes ([5:1](ref:MRK.5.1)).\nThe fact that *other boats followed* shows Jesus’ fame.",
+          "kind": "notes",
+          "heading": "알아듣지 못하게 하려고?",
+          "body": "11-12절은 마가복음에서 어려운 말씀으로 꼽힌다. 밖에 있는 사람들이 깨닫고 돌아오지 못하게 하려고 비유를 쓰신다는 말처럼 들리기 때문이다. 이 말은 이사야가 선지자로 부름받을 때 받은 말씀(사 6:9-10)을 가져온 것이다. Tyndale 해설은 이를 듣기를 거부한 이들에 대한 의도된 심판으로 읽는다. 비유의 목적보다는 결과를 말한다고 보는 해석도 있다.\n\n문맥도 함께 보아야 한다. 안에 있는 제자들 역시 설명을 듣기 전에는 알지 못했고, 22절은 감추인 것이 결국 드러나기 위한 것이라고 말한다. 또 하나님 나라라는 말은 로마 당국을 긴장시킬 수 있었기에, 비유는 그 민감함을 누그러뜨리는 역할도 했다.",
+          "basis": "scholarly",
           "refs": [
-            "MRK.4.35-41"
+            "MRK.4.10-13",
+            "MRK.4.22",
+            "ISA.6.9-10"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Mark 4:39-40",
-          "body": "The disciples still lacked *faith* in Jesus ([4:41](ref:MRK.4.41)), despite their numerous opportunities to experience his power and authority ([1:21-34](ref:MRK.1.21-34), [40-45](ref:MRK.1.40-45); [2:1-12](ref:MRK.2.1-12); [3:1-5](ref:MRK.3.1-5)).",
+          "kind": "message",
+          "heading": "농부가 자는 동안에도",
+          "body": "26-29절의 자라나는 씨 비유는 네 복음서 가운데 마가복음에만 있다. 농부는 씨를 뿌리고 자고 일어날 뿐, 어떻게 자라는지 모른다. 땅은 스스로 싹과 이삭과 알곡을 낸다. 하나님 나라의 완성은 사람의 솜씨에 달려 있지 않다는 뜻이다. 겨자씨 비유는 시작과 끝의 차이를 강조한다. 작기로 이름난 씨가 새들이 깃들일 만큼 큰 풀이 된다.\n\n등불의 말씀도 같은 방향을 가리킨다. 21절의 말은 짐승이 아니라 곡식을 되는 그릇이다. 등불을 그릇으로 덮어 두려고 켜는 사람은 없다. 지금 감추어진 나라는 드러날 때가 온다. 그러니 지금 어떻게 듣느냐가 중요하다.",
+          "basis": "interpretation",
           "refs": [
-            "MRK.4.39-40"
+            "MRK.4.21-32"
+          ]
+        },
+        {
+          "kind": "background",
+          "heading": "갈릴리의 배 한 척",
+          "body": "1986년 갈릴리 바다 북서쪽 기슭의 진흙에서 예수 시대의 배가 발견되었다. 길이 약 8미터, 너비 약 2.3미터, 깊이 약 1.4미터이고 고물, 곧 배의 뒷부분이 높다. 열다섯 명쯤 탈 수 있는 크기다. 예수와 제자들이 탄 배도 이와 비슷했다면, 물이 가득 차 오르는 상황이 얼마나 급박했을지 짐작할 수 있다. 예수가 베신 베개는 배의 균형을 잡는 모래주머니였을 것이라고 Tyndale 해설은 추정한다.",
+          "basis": "historical",
+          "refs": [
+            "MRK.4.36-38"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "이 사람은 누구인가",
+          "body": "폭풍 속에서 잠든 사람과 그를 깨우는 뱃사람들이라는 장면은 요나 1장과 닮았다. 그러나 요나는 하나님께 기도하라는 말을 듣고, 예수는 직접 바다에 명령하신다. 바다를 잠잠하게 하는 이는 구약에서 여호와시다(시 107:29). 39절의 꾸짖음은 1장에서 귀신을 잠잠하게 하신 말과도 통한다.\n\n제자들은 폭풍보다 잔잔해진 뒤에 더 깊은 두려움에 빠진다. 그들의 마지막 질문에 마가의 독자는 1장 1절에서 이미 답을 들었다. 정작 곁에 있는 제자들이 아직 모른다. 이 질문은 8장에서 베드로가 입을 열 때까지 이야기를 끌고 간다.",
+          "basis": "interpretation",
+          "refs": [
+            "MRK.4.35-41",
+            "JON.1.4-6",
+            "PSA.107.29",
+            "MRK.1.1",
+            "MRK.1.25",
+            "MRK.8.29"
           ]
         }
+      ],
+      "keyVerses": [
+        {
+          "ref": "MRK.4.20",
+          "note": "좋은 땅은 듣고, 받아들이고, 열매를 맺는다. 들음은 결실까지 가야 끝난다."
+        },
+        {
+          "ref": "MRK.4.27",
+          "note": "하나님 나라의 성장은 농부가 다 이해하지 못해도 계속된다."
+        },
+        {
+          "ref": "MRK.4.41",
+          "note": "마가복음 전반부를 이끄는 질문이다. 답은 8장의 고백에서 나온다."
+        }
       ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "Hidden Seeds and a Silenced Sea",
+      "summary": "Seated in a boat, Jesus teaches about God’s kingdom through stories of seeds. Like seed underground, the kingdom is hidden, yet it never stops growing. The same words reach everyone, but some understand and others pass by. That evening the disciples, who have had everything explained to them, panic in a storm. The chapter exposes the distance between hearing and trusting.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "A classroom on the water",
+          "body": "In chapter 3 Jesus had a small boat kept ready so the crowd would not crush him. In chapter 4 the boat becomes his teaching platform: he sits on the water while the people listen from the shore. The chapter falls into a collection of parables (verses 1-34) and a lake crossing (verses 35-41). Tyndale regards the parables as gathered by theme, not as a transcript of one day’s teaching.\n\nIn the Bible, parable does not only mean a story. The word also covers proverbs, similes, riddles and comparisons. A parable can make something clear, and it can also stop listeners short and make them think.",
+          "basis": "historical",
+          "refs": [
+            "MRK.3.9",
+            "MRK.4.1-2",
+            "MRK.4.33-34"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "One seed, different soils",
+          "body": "The farmer scatters seed on the path, on rock and among thorns as well as on good ground. The seed stays the same; the soil varies. In Jesus’ explanation the seed is the word and the soils are the ways people respond. Some lose it at once, some are delighted until persecution comes, and some are choked by worry and wealth. There are three ways to fail, but the good soil’s harvest also comes in three abundant measures. If Mark’s first readers were a church facing persecution, the rocky ground would have felt close to home.",
+          "basis": "interpretation",
+          "refs": [
+            "MRK.4.3-9",
+            "MRK.4.14-20"
+          ]
+        },
+        {
+          "kind": "notes",
+          "heading": "Told so they would not understand?",
+          "body": "Verses 11-12 are among the hard sayings in Mark, because Jesus seems to say that he uses parables to keep outsiders from understanding and turning back. The words come from Isaiah’s commission as a prophet (Isaiah 6:9-10). Tyndale reads them as a deliberate judgment on people who refused to listen. Others think they describe the result of the parables more than their purpose.\n\nThe context matters too. Even the disciples on the inside do not understand until things are explained, and verse 22 says that what is hidden is meant to come to light in the end. Talk of God’s kingdom could also alarm the Roman authorities, and parables helped to defuse that.",
+          "basis": "scholarly",
+          "refs": [
+            "MRK.4.10-13",
+            "MRK.4.22",
+            "ISA.6.9-10"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "Even while the farmer sleeps",
+          "body": "The parable of the growing seed in verses 26-29 is found only in Mark. The farmer sows, sleeps and gets up, without knowing how growth happens. The soil by itself brings out shoot, ear and ripe grain. The point is that the completion of God’s kingdom does not depend on human skill. The mustard seed stresses the contrast between beginning and end: a proverbially tiny seed becomes a plant large enough to shelter birds.\n\nThe saying about the lamp points the same way. Nobody lights a lamp in order to cover it with a grain measure. The kingdom that is hidden now will one day be seen, so how people listen now matters.",
+          "basis": "interpretation",
+          "refs": [
+            "MRK.4.21-32"
+          ]
+        },
+        {
+          "kind": "background",
+          "heading": "A boat from Galilee",
+          "body": "In 1986 a boat from Jesus’ time was found in the mud near the northwest shore of the Sea of Galilee. It is about 8 meters long, 2.3 meters wide and 1.4 meters deep, with a raised stern, and could carry about fifteen people. If Jesus and his disciples were in something similar, it is easy to imagine how desperate things became as it filled with water. Tyndale suggests that the cushion under Jesus’ head was probably a sandbag used as ballast.",
+          "basis": "historical",
+          "refs": [
+            "MRK.4.36-38"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "Who is this man?",
+          "body": "A man asleep in a storm and sailors who wake him: the scene resembles Jonah 1. But Jonah is told to pray to his God, while Jesus commands the sea himself. In the Old Testament it is the Lord who quiets the sea (Psalm 107:29). The rebuke in verse 39 also echoes the way Jesus silenced a demon in chapter 1.\n\nThe disciples are more deeply afraid after the calm than during the storm. Mark’s readers were given the answer to their closing question in 1:1; it is the disciples beside Jesus who do not yet know. That question carries the story forward until Peter speaks up in chapter 8.",
+          "basis": "interpretation",
+          "refs": [
+            "MRK.4.35-41",
+            "JON.1.4-6",
+            "PSA.107.29",
+            "MRK.1.1",
+            "MRK.1.25",
+            "MRK.8.29"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "MRK.4.20",
+          "note": "Good soil hears, welcomes and bears fruit. Listening is not finished until it yields something."
+        },
+        {
+          "ref": "MRK.4.27",
+          "note": "The kingdom keeps growing even when the farmer cannot explain how."
+        },
+        {
+          "ref": "MRK.4.41",
+          "note": "The question that drives the first half of Mark; the answer comes in the confession of chapter 8."
+        }
+      ],
+      "translatedFrom": "ko"
     }
-  },
-  "book": "MRK",
-  "chapter": 4
+  }
 }

@@ -2,12 +2,21 @@
   "schema": 1,
   "id": "chapter:GEN.22",
   "type": "chapter_overview",
-  "version": 1,
-  "updated": "2026-12-21",
+  "version": 2,
+  "updated": "2026-12-22",
+  "book": "GEN",
+  "chapter": 22,
   "refs": [
     "GEN.22"
   ],
-  "tags": [],
+  "tags": [
+    "testing",
+    "sacrifice",
+    "covenant",
+    "providence",
+    "faith",
+    "blessing"
+  ],
   "relations": [
     {
       "type": "part_of",
@@ -15,98 +24,285 @@
     },
     {
       "type": "related",
-      "target": "chapter:ISA.53"
+      "target": "chapter:GEN.12",
+      "note": {
+        "ko": "목적지를 다 알려 주지 않고 가라 하시는 명령이 첫 부르심을 떠올리게 한다.",
+        "en": "The command to go to a place not yet named recalls Abraham's first call."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:EXO.13"
+      "target": "chapter:2CH.3",
+      "note": {
+        "ko": "역대기는 솔로몬의 성전이 선 곳을 모리아 산이라 부른다.",
+        "en": "Chronicles calls the site of Solomon's temple Mount Moriah."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:2CH.3"
+      "target": "chapter:HEB.11",
+      "note": {
+        "ko": "히브리서는 아브라함이 하나님께서 죽은 자도 살리실 수 있다고 여겼다고 풀이한다.",
+        "en": "Hebrews explains that Abraham reckoned God able even to raise the dead."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:HEB.11"
+      "target": "chapter:ROM.8",
+      "note": {
+        "ko": "바울이 아들을 아끼지 않으신 하나님을 말할 때 쓴 동사가 이 장의 헬라어 번역에도 쓰였다.",
+        "en": "Paul's verb for God not sparing his Son also appears in the Greek translation of this chapter."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:LEV.18"
-    },
-    {
-      "type": "related",
-      "target": "chapter:LEV.20"
+      "target": "chapter:JAS.2",
+      "note": {
+        "ko": "야고보는 이 사건을 믿음이 행함으로 온전해진 예로 든다.",
+        "en": "James cites this event as faith brought to completion by action."
+      }
     }
   ],
   "sources": [
+    {
+      "source": "bible-text",
+      "locator": "GEN.22"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 22:1",
+      "supports": "the test seemed to work against the covenant itself"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 22:2",
+      "supports": "Moriah linked with the Temple Mount (2 Chr 3:1); echo of the call in Genesis 12"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 22:5",
+      "supports": "Abraham's statement that they would return; Heb 11:17-19"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 22:7-8",
+      "supports": "God will provide as the central theme"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 22:9-19",
+      "supports": "God never intended Isaac to be sacrificed; later laws condemn child sacrifice"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 22:12",
+      "supports": "Rom 8:32 uses the same verb as the Greek Old Testament"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 22:13",
+      "supports": "substitution and its later echoes in Israel's sacrifices and the New Testament"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 22:14",
+      "supports": "meaning of Yahweh-Yireh and its link with worship in Jerusalem"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 22:15-19",
+      "supports": "renewed covenant promise"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 22:20-24",
+      "supports": "the family list introduces characters in the following narrative"
+    },
     {
       "source": "tyndale-osn",
       "locator": "Study notes, Genesis 22"
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "needs_review",
     "flags": [
-      "source_extract_unreviewed"
-    ]
+      "ai_generated",
+      "needs_fact_check",
+      "disputed_topic"
+    ],
+    "notes": "General knowledge to check: (1) Jewish tradition calls the story the Aqedah, the binding; (2) child sacrifice is attested or alleged among some of Israel's neighbors (cf. 2 Kgs 3:27); (3) the Hebrew verb in the name Yireh also means see; (4) Isaac's age is not stated and interpreters vary; (5) some scholars doubt that the Moriah of Genesis originally meant the Jerusalem hill; (6) Jas 2:21-22 and Heb 11:17-19 refer to this event. Tyndale's statement that God never intended the sacrifice is attributed as an interpretation, supported by 22:1 and 22:12."
   },
   "text": {
-    "en": {
-      "origin": "source_extract",
-      "title": "Genesis 22",
-      "summary": "The greatest test in Abraham’s life came after he had received the promised child following a long wait. He had grown to love Isaac and had enjoyed his presence for a number of years.",
+    "ko": {
+      "origin": "authored",
+      "title": "모리아 산, 멈춰진 칼",
+      "summary": "하나님은 오래 기다려 얻은 아들 이삭을 번제로 바치라고 하신다. 약속을 주신 분이 약속을 거두시는 듯한 명령이다. 본문은 첫 절에서 이것이 시험임을 밝히고, 마지막 순간 칼을 멈추게 하며 숫양을 대신 내어 준다. 이 이야기는 아이의 희생을 원하시는 하나님이 아니라 친히 준비하시는 하나님을 증언한다.",
       "sections": [
         {
-          "kind": "summary",
-          "heading": "Genesis 22:1-2",
-          "body": "The greatest test in Abraham’s life came after he had received the promised child following a long wait. He had grown to love Isaac and had enjoyed his presence for a number of years.",
+          "kind": "context",
+          "heading": "독자는 알고 아브라함은 모른다",
+          "body": "본문은 첫 문장에서 하나님이 아브라함을 시험하셨다고 알려 준다. 독자는 처음부터 알지만 아브라함은 모른다. 이 차이를 놓치면 이야기를 잘못 읽게 된다. 바로 앞 장에서 그는 이스마엘을 떠나보냈고, 약속의 계보는 이삭에게서 이어진다는 말씀을 들었다. 그런데 이제 그 이삭을 바치라 하신다. 아들을 잃는 일이면서, 하나님이 하신 약속과 하나님이 하신 명령이 서로 부딪치는 일이었다. 아직 말해 주지 않은 곳으로 가라는 형식은 12장의 첫 부르심과 닮았다. 그때는 과거를, 이번에는 미래를 내려놓으라는 요구다.",
+          "basis": "interpretation",
           "refs": [
+            "GEN.12.1",
+            "GEN.21.12",
             "GEN.22.1-2"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 22:7-8",
-          "body": "In response to Isaac’s question, *Abraham* again showed his faith in the Lord, saying *God will provide*, although he was not sure how. This theme is central to the entire narrative.",
+          "kind": "message",
+          "heading": "말이 적은 사흘",
+          "body": "이야기는 아브라함의 심정을 한마디도 설명하지 않는다. 나귀에 안장을 지우고, 나무를 쪼개고, 사흘 길을 간다. 부자가 함께 걸었다는 말만 두 번 나온다. 이삭은 불과 나무는 있는데 양은 어디 있느냐고 묻고, 아브라함은 하나님이 준비하시리라고 답한다. 그는 종들에게도 둘이 함께 돌아오겠다고 말해 두었다. 확신이었는지, 아들을 안심시키려는 말이었는지 본문은 밝히지 않는다. 히브리서는 아브라함이 하나님께서 죽은 자도 살리실 수 있다고 믿었다고 풀이한다(히 11:17-19).",
+          "basis": "interpretation",
           "refs": [
-            "GEN.22.7-8"
+            "GEN.22.3-8",
+            "HEB.11.17-19"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 22:9-19",
-          "body": "God’s intervention was dramatic and instructive, confirming that he never intended for Isaac to be sacrificed. God later made it clear that child sacrifice was an abomination to him (see [Lev 18:21](ref:LEV.18.21); [20:1-5](ref:LEV.20.1-5); [Deut 18:10](ref:DEU.18.10); [2 Kgs 16:2-3](ref:2KI.16.2-3); [Isa 57:5](ref:ISA.57.5); [Jer 32:35](ref:JER.32.35)). God wanted Abraham to sacrifice his own will and surrender it to God, and when he did, God intervened. This passage sets a pattern for all sacrificial worshipers. Like Abraham, true worshipers of God know that everything belongs to God—it all came from God and must therefore be acknowledged as God’s possession. A true worshiper holds nothing back but obediently gives God what he asks, trusting that God will provide for all needs, and then discovering through experience that God always does so.",
+          "kind": "notes",
+          "heading": "하나님이 어떻게 이런 명령을",
+          "body": "이 본문이 불편한 것은 당연하다. 고대 이스라엘 주변에는 자녀를 제물로 바치는 관습이 있었고, 율법과 선지자는 이를 하나님이 미워하시는 일로 거듭 정죄한다(레 18:21; 신 18:10; 렘 32:35). Tyndale 해설은 하나님이 처음부터 이삭의 죽음을 뜻하지 않으셨으며, 원하신 것은 아브라함이 자기 뜻을 내려놓는 것이었다고 본다. 그럼에도 아버지와 아들이 겪은 두려움은 남고, 유대교와 기독교의 독자들은 오랫동안 이 명령을 두고 씨름해 왔다.\n\n분명히 해 둘 것이 있다. 이 장은 누군가를 해치라는 음성을 따르라고 가르치지 않는다. 이야기에서 마지막에 내려진 하나님의 명령은 아이에게 손대지 말라는 것이다.",
+          "basis": "scholarly",
           "refs": [
-            "GEN.22.9-19"
+            "GEN.22.10-12",
+            "LEV.18.21",
+            "DEU.18.10",
+            "JER.32.35"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 22:15-19",
-          "body": "After the event, God again confirmed his covenant with Abraham (cp. [15:5](ref:GEN.15.5), [18-21](ref:GEN.15.18-21); [17:3-8](ref:GEN.17.3-8)). His descendants would be numerous *like the stars in the sky* (cp. [26:4](ref:GEN.26.4)), like *the sand on the seashore* (cp. [32:12](ref:GEN.32.12)), and like the dust of the earth (cp. [13:16](ref:GEN.13.16); [28:14](ref:GEN.28.14)).",
+          "kind": "significance",
+          "heading": "아들 대신 숫양",
+          "body": "아브라함은 수풀에 뿔이 걸린 숫양을 보고 아들 대신 바친다. 그가 붙인 이름 여호와이레는 여호와께서 준비하신다는 뜻이며, 여기에 쓰인 히브리어 동사는 본다는 뜻도 지닌다. 필요를 보시는 분이 마련하신다는 울림이 있다. 기념된 것이 아브라함의 순종이 아니라 하나님의 준비라는 점도 눈여겨볼 만하다. 훗날 이스라엘이 짐승을 제물로 드릴 때에도 하나님이 대신할 것을 마련해 주셨다는 이해가 바탕에 있었다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.22.15-19"
+            "GEN.22.8",
+            "GEN.22.13-14"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 22:20-24",
-          "body": "A report came from the east that Abraham’s brother Nahor (see [11:27-29](ref:GEN.11.27-29)) was flourishing. The actors in the following narrative are introduced here.",
+          "kind": "people_places",
+          "heading": "모리아는 어디인가",
+          "body": "창세기는 모리아 땅의 한 산이라고만 말한다. 성경에서 이 이름이 다시 나오는 곳은 역대하 3장 1절로, 솔로몬이 성전을 지은 예루살렘의 산을 모리아라 부른다. 전통적으로 두 곳은 같은 장소로 여겨져 왔고 Tyndale 해설도 이를 따른다. 다만 창세기의 모리아가 본래 예루살렘을 가리켰는지 의문을 두는 학자들도 있다. 두 본문을 잇는 읽기에서 성전은 하나님이 준비하신 그 산 위에 선 셈이 된다.",
+          "basis": "tradition",
           "refs": [
-            "GEN.22.20-24"
+            "GEN.22.2",
+            "GEN.22.14",
+            "2CH.3.1"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 22:22-23",
-          "body": "*Bethuel* was the youngest of Nahor’s eight sons by Milcah; he was *the father of Rebekah*, Isaac’s future wife (see [24:15](ref:GEN.24.15), [67](ref:GEN.24.67)). Rebekah would follow Sarah as matriarch of the clan ([23:1-2](ref:GEN.23.1-2)).",
+          "kind": "connections",
+          "heading": "이어지는 약속과 뒤따르는 해석",
+          "body": "하나님은 자신을 두고 맹세하시며 후손과 복의 약속을 다시 확인하신다. 시험은 약속을 무너뜨리지 않고 더 굳게 했다. 유대 전통은 이 사건을 결박이라는 뜻의 아케다라 부르며 깊이 묵상해 왔다. 기독교는 하나님이 자기 아들을 아끼지 않으셨다는 로마서 8장 32절에서 이 장의 울림을 듣는다. 거기에 쓰인 동사가 이 장의 헬라어 번역에도 나온다. 다만 이삭은 살아 돌아왔다.\n\n끝에 붙은 나홀의 족보는 엉뚱해 보이지만, 그 안에 리브가의 이름이 있다. 살아남은 아들의 아내가 될 사람이 조용히 소개된 것이다.",
+          "basis": "tradition",
           "refs": [
-            "GEN.22.22-23"
+            "GEN.22.15-24",
+            "ROM.8.32"
           ]
         }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.22.8",
+          "note": "아직 답을 보지 못한 채 한 말이 이야기 전체의 중심이 된다."
+        },
+        {
+          "ref": "GEN.22.12",
+          "note": "하나님의 마지막 명령은 아이를 해치지 말라는 것이다. 시험의 목적이 희생이 아니었음이 드러난다."
+        },
+        {
+          "ref": "GEN.22.14",
+          "note": "산의 이름은 아브라함의 결단이 아니라 하나님의 준비를 기억하게 한다."
+        }
       ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "Mount Moriah and the Stopped Knife",
+      "summary": "God tells Abraham to offer up Isaac, the son he waited so long for. The giver of the promise seems to be taking it back. The first verse tells us that this is a test, and at the last moment the knife is stopped and a ram is given instead. The story bears witness not to a God who wants children sacrificed, but to a God who himself provides.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "We know what Abraham does not",
+          "body": "The opening sentence says that God was testing Abraham. The reader knows this from the start; Abraham does not, and missing that difference leads to misreading the story. In the previous chapter he sent Ishmael away and was told that the promised line would run through Isaac. Now he is told to offer up Isaac. He stands to lose his son, and God's promise and God's command seem to collide. The call to go to a place not yet disclosed resembles his first call in chapter 12. Then he was asked to let go of his past; now, of his future.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.12.1",
+            "GEN.21.12",
+            "GEN.22.1-2"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "Three days, few words",
+          "body": "The narrator never tells us how Abraham felt. He saddles the donkey, splits the wood and travels until the third day. Twice we read simply that father and son walked on together. Isaac asks where the lamb is, since they have fire and wood, and Abraham answers that God will provide. He had also told the servants that the two of them would come back. Was that confidence, or a way to calm his son? The text does not say. Hebrews explains that Abraham believed God could even raise the dead (Heb 11:17-19).",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.22.3-8",
+            "HEB.11.17-19"
+          ]
+        },
+        {
+          "kind": "notes",
+          "heading": "How could God command this?",
+          "body": "It is right to find this passage disturbing. Child sacrifice was practiced around ancient Israel, and the law and the prophets repeatedly condemn it as something God detests (Lev 18:21; Deut 18:10; Jer 32:35). Tyndale holds that God never intended Isaac to die; what he wanted was for Abraham to surrender his own will. Still, the terror that father and son went through remains, and Jewish and Christian readers have long wrestled with this command.\n\nOne thing should be plain. This chapter does not teach anyone to obey a voice that tells them to harm another person. God's final command in the story is not to touch the boy.",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.22.10-12",
+            "LEV.18.21",
+            "DEU.18.10",
+            "JER.32.35"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "A ram in place of a son",
+          "body": "Abraham sees a ram caught by its horns and offers it in place of his son. The name he gives the place means the Lord will provide, and the Hebrew verb in it can also mean see: the one who sees the need supplies it. It is worth noticing that the name commemorates God's provision, not Abraham's obedience. When Israel later brought animals for sacrifice, the same understanding lay underneath: God himself had provided a substitute.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.22.8",
+            "GEN.22.13-14"
+          ]
+        },
+        {
+          "kind": "people_places",
+          "heading": "Where was Moriah?",
+          "body": "Genesis speaks only of a mountain in the land of Moriah. The name appears again in the Bible at 2 Chronicles 3:1, for the hill in Jerusalem where Solomon built the temple. Traditionally the two have been taken as the same place, and Tyndale follows this view, though some scholars question whether the Moriah of Genesis originally meant Jerusalem. Read together, the two texts place the temple on the very mountain where God provided.",
+          "basis": "tradition",
+          "refs": [
+            "GEN.22.2",
+            "GEN.22.14",
+            "2CH.3.1"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "The promise renewed, the story reread",
+          "body": "God swears by himself and confirms again the promise of descendants and blessing. The test did not undo the promise; it made it firmer. Jewish tradition calls this event the Aqedah, the binding, and has reflected on it deeply. Christians hear an echo of it in Romans 8:32, which says that God did not spare his own Son; its verb also appears in the Greek translation of this chapter. Isaac, however, came home alive.\n\nThe family list of Nahor at the end may look out of place, but it contains the name Rebekah. The future wife of the son who lived has been quietly introduced.",
+          "basis": "tradition",
+          "refs": [
+            "GEN.22.15-24",
+            "ROM.8.32"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.22.8",
+          "note": "Spoken before he could see any answer, these words become the center of the whole story."
+        },
+        {
+          "ref": "GEN.22.12",
+          "note": "God's last command is not to harm the boy. The purpose of the test was never the sacrifice."
+        },
+        {
+          "ref": "GEN.22.14",
+          "note": "The mountain's name recalls God's provision rather than Abraham's resolve."
+        }
+      ],
+      "translatedFrom": "ko"
     }
-  },
-  "book": "GEN",
-  "chapter": 22
+  }
 }

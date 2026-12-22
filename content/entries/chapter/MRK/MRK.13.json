@@ -2,175 +2,316 @@
   "schema": 1,
   "id": "chapter:MRK.13",
   "type": "chapter_overview",
-  "version": 1,
-  "updated": "2026-12-21",
+  "version": 2,
+  "updated": "2026-12-22",
+  "book": "MRK",
+  "chapter": 13,
   "refs": [
     "MRK.13"
   ],
-  "tags": [],
+  "tags": [
+    "temple",
+    "judgment",
+    "son-of-man",
+    "end-times",
+    "persecution",
+    "watchfulness"
+  ],
   "relations": [
     {
       "type": "part_of",
       "target": "book:MRK"
     },
     {
-      "type": "related",
-      "target": "chapter:REV.2"
+      "type": "background",
+      "target": "chapter:DAN.7",
+      "note": {
+        "ko": "구름을 타고 오는 인자의 모습은 다니엘의 환상에서 왔다.",
+        "en": "The Son of Man coming with clouds is drawn from Daniel's vision."
+      }
     },
     {
-      "type": "related",
-      "target": "chapter:REV.3"
+      "type": "background",
+      "target": "chapter:DAN.11",
+      "note": {
+        "ko": "멸망의 가증한 것이라는 표현의 배경이 되는 장이다.",
+        "en": "Background to the phrase about the abomination that causes desolation."
+      }
     },
     {
-      "type": "related",
-      "target": "chapter:LUK.1"
+      "type": "background",
+      "target": "chapter:ISA.13",
+      "note": {
+        "ko": "이사야는 바벨론의 몰락을 해와 달과 별이 어두워지는 그림으로 전한다.",
+        "en": "Isaiah pictures the fall of Babylon with darkened sun, moon and stars."
+      }
     },
     {
-      "type": "related",
-      "target": "chapter:MAT.25"
+      "type": "parallel",
+      "target": "chapter:MAT.24",
+      "note": {
+        "ko": "마태가 전하는 같은 감람 산 강화다.",
+        "en": "Matthew's account of the same discourse on the Mount of Olives."
+      }
     },
     {
-      "type": "related",
-      "target": "chapter:MAT.10"
-    },
-    {
-      "type": "related",
-      "target": "chapter:MAT.5"
+      "type": "precedes",
+      "target": "chapter:MRK.14",
+      "note": {
+        "ko": "깨어 있으라는 당부는 바로 다음 장 겟세마네에서 제자들이 잠들며 시험대에 오른다.",
+        "en": "The call to stay awake is tested at once in Gethsemane, where the disciples fall asleep."
+      }
     }
   ],
   "sources": [
+    {
+      "source": "bible-text",
+      "locator": "MRK.13"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 13:1",
+      "supports": "the splendour of the temple and Josephus's description"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 13:3-4",
+      "supports": "whether the disciples' two questions concern only the temple"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 13:5-23",
+      "supports": "Tyndale's case that these verses concern AD 70, and the alternative"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 13:9",
+      "supports": "councils, synagogues, governors and kings"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 13:14",
+      "supports": "Antiochus IV background and the list of proposed identifications"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 13:18",
+      "supports": "why flight in winter was hard"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 13:24-27",
+      "supports": "metaphorical versus end-of-history readings"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 13:24-25",
+      "supports": "cosmic language used of historical events in the prophets"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 13:29",
+      "supports": "the Greek leaves the subject unstated"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 13:30",
+      "supports": "readings of 'this generation'"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 13:32",
+      "supports": "the Son's not knowing as a discouragement to speculation"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 13:34-35",
+      "supports": "the four night watches"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Book introduction (Mark) — Date",
+      "supports": "Mark written in the late 60s, near the destruction of Jerusalem"
+    },
     {
       "source": "tyndale-osn",
       "locator": "Study notes, Mark 13"
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "needs_review",
     "flags": [
-      "source_extract_unreviewed"
-    ]
+      "ai_generated",
+      "needs_fact_check",
+      "disputed_topic"
+    ],
+    "notes": "General knowledge beyond the brief: (1) a common futurist reading takes much of 13:14-27 as an end-time tribulation still to come; (2) some interpreters see a double reference, with AD 70 foreshadowing the end; (3) some scholars date Mark shortly after AD 70; (4) the first followers of Jesus were themselves mostly Jews, so 13:9 describes a conflict within Jewish communities. Disputed throughout: the referent of 13:5-23, 13:14, 13:24-27 and 13:30."
   },
   "text": {
-    "en": {
-      "origin": "source_extract",
-      "title": "Mark 13",
-      "summary": "This passage brings to a conclusion the section begun at 11:1. Israel’s failure to produce fruit (11:12-26; 12:38-40) and its leaders’ hostility toward God’s anointed, the Messiah (11:1-11, 27-33; 12:13-17, 18-27), would result in judgment and the destruction of Jerusalem and the Temple.",
+    "ko": {
+      "origin": "authored",
+      "title": "날짜 대신 깨어 있음을",
+      "summary": "웅장한 성전에 감탄하는 제자에게 예수는 그 돌이 다 무너질 것이라고 말한다. 때와 징조를 묻는 네 제자에게 준 긴 대답은 마가복음에서 해석이 가장 많이 갈리는 말씀 가운데 하나다. 그러나 예수가 거듭 힘주어 말한 것은 분명하다. 속지 말고, 두려워 말고, 날짜를 셈하지 말고, 깨어 있으라는 것이다.",
       "sections": [
         {
-          "kind": "summary",
-          "heading": "Mark 13:1-37",
-          "body": "This passage brings to a conclusion the section begun at [11:1](ref:MRK.11.1). Israel’s failure to produce fruit ([11:12-26](ref:MRK.11.12-26); [12:38-40](ref:MRK.12.38-40)) and its leaders’ hostility toward God’s anointed, the Messiah ([11:1-11](ref:MRK.11.1-11), [27-33](ref:MRK.11.27-33); [12:13-17](ref:MRK.12.13-17), [18-27](ref:MRK.12.18-27)), would result in judgment and the destruction of Jerusalem and the Temple.",
+          "kind": "background",
+          "heading": "눈부신 성전 앞에서",
+          "body": "헤롯이 크게 넓힌 예루살렘 성전은 당대 최대 규모의 성전 단지였다. 요세푸스는 흰 돌과 금으로 덮인 그 모습이 눈 덮인 산 같았다고 전한다. 성전은 하나님이 함께하신다는 든든한 표였기에, 다 무너진다는 말은 제자들에게 세상이 끝난다는 말처럼 들렸을 수 있다. 성전은 주후 70년 로마군에게 파괴되었다.\n\nTyndale 해설은 마가복음이 그 직전인 60년대 후반에 기록되었다고 본다. 70년 직후로 보는 학자들도 있다. 어느 쪽이든 첫 독자들에게 이 말씀은 먼 미래가 아니라 눈앞의 현실과 맞닿아 있었다.",
+          "basis": "historical",
           "refs": [
-            "MRK.13.1-37"
+            "MRK.13.1-4"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Mark 13:3-4",
-          "body": "*Andrew* appeared here with the trio, *Peter*, *James*, and *John* ([5:37](ref:MRK.5.37); [9:2](ref:MRK.9.2); [14:33](ref:MRK.14.33)), completing the two sets of brothers ([1:16-20](ref:MRK.1.16-20); [3:16-18](ref:MRK.3.16-18)).\nJesus’ prediction elicited two questions from the disciples. Although some scholars argue that the second question goes beyond the first in looking to the coming of the Son of Man at the end of the age, it is best to interpret these two questions as focusing on the time and the sign associated with the destruction of Jerusalem and the Temple (cp. [13:29-30](ref:MRK.13.29-30); [Luke 21:7](ref:LUK.21.7)). These questions follow naturally from Jesus’ prediction in [Mark 13:2](ref:MRK.13.2). The desire to know the *sign* reflected the disciples’ desire to be forewarned and prepared for *all*... *these things*.",
+          "kind": "message",
+          "heading": "징조가 아닌 것들",
+          "body": "제자들은 징조를 물었는데 예수는 먼저 징조로 착각하기 쉬운 것들을 꼽는다. 거짓 메시아, 전쟁, 지진, 기근은 끝이 아니라 재난의 시작일 뿐이다. 큰 사건이 터질 때마다 종말이 왔다고 외치는 태도를 오히려 경계한 셈이다.\n\n제자들이 겪을 박해도 예고된다. 회당의 매질은 유대 공동체 안에서 벌어진 갈등이었고, 예수를 따르던 이들도 대부분 유대인이었다. 이방 총독과 왕들 앞에도 서게 될 것이다. 예수는 그 자리가 복음을 증언하는 자리가 되고 성령이 할 말을 주실 것이라고 약속한다.",
+          "basis": "interpretation",
           "refs": [
-            "MRK.13.3-4"
+            "MRK.13.5-13"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Mark 13:5-23",
-          "body": "This section is often divided into two parts, [13:5-13](ref:MRK.13.5-13) and [13:14-23](ref:MRK.13.14-23). The first part is often interpreted as describing the destruction of Jerusalem, which occurred in AD 70, while the second part is taken to describe the coming of the Son of Man in the future. It is best, however, to interpret all of [13:5-23](ref:MRK.13.5-23) as describing events surrounding the destruction of Jerusalem in AD 70 because: (1) [13:5-23](ref:MRK.13.5-23) is Jesus’ answer to the two questions ([13:4](ref:MRK.13.4)) that deal with the destruction of Jerusalem ([13:2](ref:MRK.13.2)); (2) The commands to flee Judea ([13:14-16](ref:MRK.13.14-16)), the woe announced upon pregnant and nursing women ([13:17](ref:MRK.13.17)), and the prayer that it not take place in winter ([13:18](ref:MRK.13.18)) make sense if they refer to the events of AD 70 but not if they refer to the future return of Christ; (3) Three warnings in this passage ([13:5](ref:MRK.13.5), [9](ref:MRK.13.9), [23](ref:MRK.13.23)) tie this passage together and indicate that [13:5-23](ref:MRK.13.5-23) should be understood as a unit.\nThe subdivisions of this section are arranged as a chiasm (X-pattern): A: Deceivers claim to be the Messiah ([13:5-6](ref:MRK.13.5-6)). B: There are reports of fighting and natural disasters ([13:7-8](ref:MRK.13.7-8)). C: There is persecution of believers ([13:9-13](ref:MRK.13.9-13)). B': The fighting in Judea and resulting tribulation begin ([13:14-20](ref:MRK.13.14-20)). A': Deceivers claim to be the Messiah ([13:21-23](ref:MRK.13.21-23)).",
+          "kind": "background",
+          "heading": "멸망의 가증한 것",
+          "body": "이 표현은 다니엘서에서 왔다. 많은 유대인은 주전 2세기에 안티오쿠스 4세가 성전 제단을 더럽힌 일에서 그 성취를 보았다. 예수는 비슷한 모독이 다시 일어나면 유대에 있는 사람들은 짐도 챙기지 말고 산으로 달아나라고 한다. 겨울에는 골짜기에 물이 불어 피난이 더 힘들었다.\n\n무엇을 가리키는지는 의견이 많다. Tyndale 해설은 예루살렘이 포위되기 전 열심당이 성전을 더럽힌 일이 가장 잘 맞는다고 본다. 로마 장군 디도나 그의 군기, 또는 장차 나타날 적그리스도로 보는 이들도 있다.",
+          "basis": "scholarly",
           "refs": [
-            "MRK.13.5-23"
+            "MRK.13.14-20",
+            "DAN.9.27",
+            "DAN.11.31"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Mark 13:5-6",
-          "body": "Jesus warned his followers not to be misled by the many false messiahs who would come *claiming, ‘I am the Messiah’* and would *deceive many* into following them. These false claimants would profess to be the long-awaited Jewish Messiah (not Jesus per se) or to speak on the Messiah’s behalf. Such claimants included Theudas the Galilean ([Acts 5:36](ref:ACT.5.36)), Simon the son of Gioras, and John of Gischala, who deceived many in the AD 60s.",
+          "kind": "notes",
+          "heading": "어디까지가 이미 일어난 일인가",
+          "body": "해석은 크게 셋으로 나뉜다. 첫째, 27절까지 대부분을 주후 70년의 일로 보는 견해다. 해와 달이 어두워진다는 말은 이사야가 바벨론의 몰락을 그릴 때도 쓴 상징이라는 것이다. 둘째, 23절까지는 예루살렘의 멸망, 24절부터는 역사의 끝에 오실 인자를 말한다는 견해다. Tyndale 해설이 이 입장이다. 셋째, 많은 부분을 아직 오지 않은 마지막 환난으로 읽는 견해다. 예루살렘의 멸망이 마지막 날을 미리 비춘다고 겹쳐 읽는 이들도 있다.\n\n이 세대가 지나기 전에 이루어진다는 30절도 그래서 어렵다. 당시 사람들로 보면 70년의 일에 맞지만, 재림까지 포함한다고 보면 세대를 유대 민족이나 마지막 때의 사람들로 달리 풀어야 한다. 29절에서도 개역한글은 가까이 온 이를 인자로 옮겼으나, 헬라어에는 주어가 드러나 있지 않다.",
+          "basis": "scholarly",
           "refs": [
-            "MRK.13.5-6"
+            "MRK.13.24-31",
+            "ISA.13.9-11"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Mark 13:12-13",
-          "body": "There would be no single group, not even their own families, to whom persecuted Christians could automatically flee or turn for help (see [Matt 10:35-36](ref:MAT.10.35-36); [Luke 12:53](ref:LUK.12.53)). They would be universally hated because of their allegiance to Jesus (*because you are my followers*). Those who remain faithful to death (*to the end*) will be saved from eternal punishment (see also [Mark 8:35](ref:MRK.8.35); [Rev 2:7](ref:REV.2.7), [10](ref:REV.2.10), [17](ref:REV.2.17), [26-28](ref:REV.2.26-28); [3:5](ref:REV.3.5), [12](ref:REV.3.12), [21](ref:REV.3.21)).",
+          "kind": "message",
+          "heading": "아들도 모르는 날",
+          "body": "그날을 아는 이는 아버지뿐이며 천사도 아들도 모른다고 예수는 말한다. 기독교 전통은 이를 하나님의 아들이 참으로 사람이 되어 한계를 짊어진 모습으로 이해해 왔다. 여기서 나오는 결론은 실제적이다. 아들도 모른다고 한 날짜를 계산해 냈다고 주장하는 사람을 믿을 이유가 없다.",
+          "basis": "interpretation",
           "refs": [
-            "MRK.13.12-13"
+            "MRK.13.32"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Mark 13:14-20",
-          "body": "Jesus now gave the sign requested in [13:4](ref:MRK.13.4) and instructed his followers how to respond when they saw it. In [13:5-13](ref:MRK.13.5-13), they were told not to be alarmed. Here they are told that *those in Judea must flee to the hills*.",
+          "kind": "connections",
+          "heading": "그날 밤, 잠든 제자들",
+          "body": "마지막 비유에서 종들은 저마다 일을 맡는다. 깨어 있음은 하늘만 쳐다보는 것이 아니라 맡은 일을 하며 기다리는 것이다. 주인이 올 수 있는 때로 꼽힌 저물 때, 밤중, 닭 울 때, 새벽은 로마식으로 밤을 넷으로 나눈 것이다.\n\n이 시간들은 곧 닥칠 밤을 떠올리게 한다. 다음 두 장에서 예수는 저물 때 제자의 배반을 예고하고, 제자들은 겟세마네에서 잠들며, 베드로는 닭 울 때 예수를 부인하고, 예수는 새벽에 빌라도에게 넘겨진다. 마가가 의도한 연결인지는 단정할 수 없지만, 깨어 있기가 얼마나 어려운지를 선명하게 보여 준다.",
+          "basis": "interpretation",
           "refs": [
-            "MRK.13.14-20"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Mark 13:15-16",
-          "body": "A person relaxing on the *roof* of their Judean home should not even pack after seeing this sign, but come down and flee. Likewise, a *person out in the field* should not return home to retrieve his *coat*. Believers were to flee from the approaching Roman army as soon as they saw the sign of [13:14](ref:MRK.13.14). The Roman army did not practice a swift “blitzkrieg” kind of warfare. Their movement tended to be cautious, methodical, and relentless. But Jesus warned against playing a waiting game to see how things would develop.",
-          "refs": [
-            "MRK.13.15-16"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Mark 13:21-23",
-          "body": "The larger section ([13:5-23](ref:MRK.13.5-23)) concludes with another warning about messianic pretenders. Here the pretenders are associated with the events of AD 70, whereas in [13:5-6](ref:MRK.13.5-6) they were associated with the normal course of events. Along with false messiahs, prophets would appear and perform miraculous signs and wonders ([13:22](ref:MRK.13.22)), hoping to deceive not only the Jews of Judea and Jerusalem but even the Christians (*God’s chosen ones*). Jesus *warned* his followers not to believe such reports. When the Messiah comes from heaven ([13:26](ref:MRK.13.26)), everyone will see and know it (see [Rev 1:7](ref:REV.1.7)).\n*Watch out!* This warning unifies the section ([Mark 13:5-23](ref:MRK.13.5-23)) and brings it to a close. Jesus’ teaching in this section was to warn his followers in Judea and Jerusalem not to be misled by false messianic hopes and claims. Many Jews succumbed to such claims in the late AD 60s, and Josephus (Antiquities 17.10.8) describes the great harm done by these pretenders, who encouraged the Jewish people to resist the Romans. Nothing should distract Christians from fleeing Judea and Jerusalem when they see the sacrilegious object that causes desecration taking place.\nFor Mark’s readers in Rome, Jesus’ message had a different application. Mark wanted his readers to watch out for those who promised timetables for prophecy to be fulfilled. They could not know the time ([13:32](ref:MRK.13.32)), and a frenzy about the second coming of Christ was forbidden, but they were to be alert ([13:33-37](ref:MRK.13.33-37)) and prepare themselves for persecution ([13:9-13](ref:MRK.13.9-13); see [8:34-38](ref:MRK.8.34-38)) according to Jesus’ words of encouragement ([13:11](ref:MRK.13.11), [13](ref:MRK.13.13)).",
-          "refs": [
-            "MRK.13.21-23"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Mark 13:24-27",
-          "body": "*At that time, after the anguish of those days:* Many scholars argue that the cosmic signs of [13:24-25](ref:MRK.13.24-25), the coming of the Son of Man in [13:26](ref:MRK.13.26), and the gathering of the chosen ones from throughout the world in [13:27](ref:MRK.13.27) are metaphorical ways of referring to the destruction of Jerusalem in AD 70 and to the vindication of the Son of Man by that event. The traditional interpretation, though, is that, whereas the former material refers to the destruction of Jerusalem, this passage refers to the coming of the Son of Man (the parousia) that will occur at the end of history. This interpretation fits better for several reasons: (1) *After* the anguish of those days means after the destruction of Jerusalem, not during it, and *at that time* (literally in those days) could occur at any time after the events of [13:5-23](ref:MRK.13.5-23); (2) several words used in [13:26](ref:MRK.13.26) are used elsewhere to describe the coming of the Son of Man: *glory* ([8:38](ref:MRK.8.38)), *power* and *clouds* ([14:62](ref:MRK.14.62)); and (3) in light of the early church’s longing and praying for the return of the Lord Jesus ([1 Cor 16:22](ref:1CO.16.22); [Rev 22:20](ref:REV.22.20)), Mark’s readers would have interpreted [Mark 13:26](ref:MRK.13.26) as the second coming of Jesus, which will bring history as we know it to a close. The prophets, Jesus, and the Gospel writers described this event as though seen through a telescope, and the distance between events is unclear; no one knows the time for this event except God himself ([13:32](ref:MRK.13.32)). The events of [13:5-23](ref:MRK.13.5-23) and [13:24-27](ref:MRK.13.24-27) are part of the same great, divine act that includes the coming of the Son of Man, his ministry, death, and resurrection, the judgment of Jerusalem in AD 70, and the Son of Man’s final coming in glory.",
-          "refs": [
-            "MRK.13.24-27"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Mark 13:24-25",
-          "body": "Some of the language used in the New Testament to describe Jesus’ second coming, such as the “trumpet call of God” ([1 Thes 4:16](ref:1TH.4.16)), appears to be metaphorical, and in the Old Testament, cosmic language is frequently used to describe historical events metaphorically (see [Isa 11:1-9](ref:ISA.11.1-9); [13:9-11](ref:ISA.13.9-11); [Jer 4:23-28](ref:JER.4.23-28); [Ezek 32:1-16](ref:EZK.32.1-16)). So it is possible that this imagery could refer to a past event, such as the destruction of Jerusalem, if that is the meaning of [Mark 13:24-27](ref:MRK.13.24-27). However, the New Testament writers clearly understood the coming of the Son of Man to be the visible and personal return of Jesus in the future (see [Acts 1:9-11](ref:ACT.1.9-11)).",
-          "refs": [
-            "MRK.13.24-25"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Mark 13:28-31",
-          "body": "This passage contains the *lesson* (literally parable) of *the fig tree* ([13:28-30](ref:MRK.13.28-30)) and two sayings ([13:30-31](ref:MRK.13.30-31)). It is closely tied to [13:4-23](ref:MRK.13.4-23) by the words *all these things* ([13:4](ref:MRK.13.4)) and the expression *when you see* ([13:29](ref:MRK.13.29); cp. [13:14](ref:MRK.13.14)).",
-          "refs": [
-            "MRK.13.28-31"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Mark 13:32-37",
-          "body": "Just as [13:28-31](ref:MRK.13.28-31) seems to pick up the theme of [13:5-23](ref:MRK.13.5-23) in speaking of the destruction of Jerusalem, [13:32-37](ref:MRK.13.32-37) apparently picks up the theme of [13:24-27](ref:MRK.13.24-27) and speaks of the coming of the Son of Man. An introductory warning against speculations concerning the end time ([13:32](ref:MRK.13.32)) is followed by a warning to be on guard because one cannot know the time of the end ([13:33](ref:MRK.13.33)). A story illustrates the need to be ready for the Lord’s return ([13:34](ref:MRK.13.34)), and its application repeats the need to watch lest they be found unprepared ([13:35-36](ref:MRK.13.35-36)); the concluding warning is also for watchfulness ([13:37](ref:MRK.13.37)).",
-          "refs": [
-            "MRK.13.32-37"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Mark 13:33-37",
-          "body": "These verses contain several variations of the same basic warning: *Be on guard! Stay alert!* and *watch*. The repetition emphasizes the need to be vigilant.",
-          "refs": [
-            "MRK.13.33-37"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Mark 13:34-35",
-          "body": "The point of the story is not that the return of the Lord is uncertain or unexpected (see [Matt 24:45-51](ref:MAT.24.45-51); [25:1-30](ref:MAT.25.1-30); [Luke 12:36-38](ref:LUK.12.36-38); [19:12-27](ref:LUK.19.12-27)), but that there will be no sign or warning of his coming. The parable is allegorical in at least two respects, with the *master* (Greek *kurios*) understood as the Lord [*kurios*] Jesus Christ and the *slaves* or household servants as the Christian community. But to allegorize *the gatekeeper* as the apostles or Peter was a post–New Testament development.\n*in the evening, at midnight, before dawn* (literally the cock’s crowing), *or at daybreak:* The four periods of the night correspond to the Roman division of the night into four watches of three hours each and simply mean that the master can return at any time during the night.",
-          "refs": [
-            "MRK.13.34-35"
+            "MRK.13.33-37",
+            "MRK.14.17",
+            "MRK.14.37",
+            "MRK.14.72",
+            "MRK.15.1"
           ]
         }
+      ],
+      "keyVerses": [
+        {
+          "ref": "MRK.13.7",
+          "note": "전쟁 소식은 종말의 달력이 아니다. 예수는 두려움부터 거둔다."
+        },
+        {
+          "ref": "MRK.13.31",
+          "note": "영원해 보이던 성전은 무너져도 예수의 말씀은 남는다."
+        },
+        {
+          "ref": "MRK.13.32",
+          "note": "종말의 날짜를 셈하려는 모든 시도 앞에 놓인 말씀이다."
+        }
       ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "Stay Awake, Don't Set Dates",
+      "summary": "When a disciple admires the magnificent temple, Jesus says that every stone of it will come down. His long answer to four disciples who ask when, and what the sign will be, is among the most debated passages in Mark. What he stresses again and again, though, is plain: do not be fooled, do not panic, do not calculate dates, and stay awake.",
+      "sections": [
+        {
+          "kind": "background",
+          "heading": "Before a dazzling temple",
+          "body": "The Jerusalem temple, greatly enlarged by Herod, was the largest temple complex of its day. Josephus says that its white stone and gold made it look like a snow-covered mountain. Because it stood as a reassuring sign of God's presence, news of its ruin may have sounded to the disciples like the end of the world. Roman troops destroyed it in AD 70.\n\nTyndale's notes date Mark to the late 60s, just before that happened; some scholars place it shortly afterward. Either way, for its first readers this was close to home, not a distant future.",
+          "basis": "historical",
+          "refs": [
+            "MRK.13.1-4"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "What is not the sign",
+          "body": "Asked for a sign, Jesus begins with things that are easily mistaken for one. False messiahs, wars, earthquakes and famines are only the start of the troubles, not the end. He is warning against the habit of announcing the end of the world at every crisis.\n\nHe also warns of persecution. Beatings in synagogues belonged to a conflict inside Jewish communities, and most of Jesus' followers were Jews themselves. They would also stand before Gentile governors and kings. Jesus promises that such moments will become a chance to bear witness, and that the Holy Spirit will give them words.",
+          "basis": "interpretation",
+          "refs": [
+            "MRK.13.5-13"
+          ]
+        },
+        {
+          "kind": "background",
+          "heading": "The abomination of desolation",
+          "body": "The phrase comes from Daniel. Many Jews saw it fulfilled in the second century BC, when Antiochus IV defiled the temple altar. If something like that happens again, Jesus says, people in Judea should run for the hills without stopping to pack. Winter would make it harder, since the valleys flooded.\n\nThere are many proposals for what he meant. Tyndale's notes favor the Zealots' defilement of the temple shortly before Jerusalem was besieged. Others think of the Roman general Titus or his army's standards, or of an antichrist still to come.",
+          "basis": "scholarly",
+          "refs": [
+            "MRK.13.14-20",
+            "DAN.9.27",
+            "DAN.11.31"
+          ]
+        },
+        {
+          "kind": "notes",
+          "heading": "How much has already happened?",
+          "body": "There are three main approaches. The first takes nearly everything up to verse 27 as referring to AD 70, pointing out that Isaiah also used a darkened sun and moon to picture the fall of Babylon. The second sees the fall of Jerusalem up to verse 23 and, from verse 24, the coming of the Son of Man at the end of history; this is the view of Tyndale's notes. The third reads much of the chapter as a final tribulation still in the future. Some combine these, seeing in Jerusalem's fall a preview of the last day.\n\nThis is why verse 30, about this generation, is difficult. If it means people then alive, it fits the events of AD 70. If the second coming is included, the word generation has to be explained in another way, perhaps as the Jewish people or as those living in the last days. In verse 29 the Korean Revised Version says that the Son of Man is near, but the Greek does not state the subject.",
+          "basis": "scholarly",
+          "refs": [
+            "MRK.13.24-31",
+            "ISA.13.9-11"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "A day even the Son does not know",
+          "body": "Jesus says that only the Father knows the day; the angels do not, and neither does the Son. Christian tradition has understood this as part of what it meant for the Son of God to become truly human and accept human limits. The practical conclusion is simple. There is no reason to believe anyone who claims to have worked out a date that Jesus said he did not know.",
+          "basis": "interpretation",
+          "refs": [
+            "MRK.13.32"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "That night, the disciples slept",
+          "body": "In the closing parable each servant is given work to do. Staying awake means getting on with that work while waiting, not staring at the sky. The times when the master might return (evening, midnight, cockcrow, dawn) are the four watches of the Roman night.\n\nThey also bring to mind the night that is about to come. In the next two chapters Jesus speaks of his betrayal in the evening, the disciples sleep in Gethsemane, Peter denies him as the rooster crows, and he is handed to Pilate at dawn. We cannot be sure that Mark intended the link, but it shows vividly how hard staying awake can be.",
+          "basis": "interpretation",
+          "refs": [
+            "MRK.13.33-37",
+            "MRK.14.17",
+            "MRK.14.37",
+            "MRK.14.72",
+            "MRK.15.1"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "MRK.13.7",
+          "note": "News of war is not a calendar of the end. Jesus deals with fear first."
+        },
+        {
+          "ref": "MRK.13.31",
+          "note": "The temple that seemed permanent will fall, but Jesus' words will last."
+        },
+        {
+          "ref": "MRK.13.32",
+          "note": "This saying stands in the way of every attempt to calculate the end."
+        }
+      ],
+      "translatedFrom": "ko"
     }
-  },
-  "book": "MRK",
-  "chapter": 13
+  }
 }

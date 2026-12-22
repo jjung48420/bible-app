@@ -2,119 +2,307 @@
   "schema": 1,
   "id": "chapter:GEN.29",
   "type": "chapter_overview",
-  "version": 1,
-  "updated": "2026-12-21",
+  "version": 2,
+  "updated": "2026-12-22",
+  "book": "GEN",
+  "chapter": 29,
   "refs": [
     "GEN.29"
   ],
-  "tags": [],
+  "tags": [
+    "marriage",
+    "deception",
+    "compassion",
+    "jacob",
+    "leah-and-rachel",
+    "irony"
+  ],
   "relations": [
     {
       "type": "part_of",
       "target": "book:GEN"
     },
     {
-      "type": "related",
-      "target": "chapter:SNG.8"
+      "type": "background",
+      "target": "chapter:GEN.27",
+      "note": {
+        "ko": "형인 척해 아버지를 속인 야곱이 이번에는 자매가 뒤바뀌는 속임을 당한다.",
+        "en": "Jacob, who fooled his father by posing as his brother, is now fooled by a switch of sisters."
+      }
+    },
+    {
+      "type": "parallel",
+      "target": "chapter:GEN.24",
+      "note": {
+        "ko": "아브라함의 종도 우물가에서 이 집안의 딸 리브가를 만났다.",
+        "en": "Abraham's servant also met a daughter of this family, Rebekah, at a well."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:GAL.6"
+      "target": "chapter:GEN.16",
+      "note": {
+        "ko": "하갈의 고통을 보고 들으신 하나님이 레아의 괴로움도 보고 들으신다.",
+        "en": "The God who saw and heard Hagar in her distress also sees and hears Leah."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:2SA.8"
-    },
-    {
-      "type": "related",
-      "target": "chapter:2SA.10"
-    },
-    {
-      "type": "related",
-      "target": "chapter:1KI.20"
-    },
-    {
-      "type": "related",
-      "target": "chapter:2KI.5"
+      "target": "chapter:MAT.1",
+      "note": {
+        "ko": "레아가 낳은 유다의 계보가 다윗을 거쳐 예수에게 이른다.",
+        "en": "The line of Judah, Leah's son, runs through David to Jesus."
+      }
     }
   ],
   "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 29:1",
+      "supports": "Jacob's fresh energy after Bethel"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 29:2-12",
+      "supports": "the well meeting as providentially timed; parallel with Gen 24"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 29:18",
+      "supports": "seven years as a high bride-price"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 29:14-30",
+      "supports": "Laban's deception as discipline for Jacob"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 29:23-26",
+      "supports": "parallels with the deception of Isaac; irony of Laban's words about the firstborn"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 29:28-30",
+      "supports": "Rachel given after the bridal week, followed by seven more years"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 29:30",
+      "supports": "favoritism as an ongoing cause of trouble in the family"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 29:31–30:24",
+      "supports": "God champions the despised; Judah's and Levi's lines come through Leah"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 29:32",
+      "supports": "Reuben wordplay"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 29:33",
+      "supports": "Simeon and hearing"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 29:34",
+      "supports": "Levi and attachment; hope unfulfilled"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 29:35",
+      "supports": "Judah and praise; Leah's consolation from the Lord"
+    },
+    {
+      "source": "bible-text",
+      "locator": "GEN.29"
+    },
     {
       "source": "tyndale-osn",
       "locator": "Study notes, Genesis 29"
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "needs_review",
     "flags": [
-      "source_extract_unreviewed"
-    ]
+      "ai_generated",
+      "disputed_topic",
+      "needs_fact_check"
+    ],
+    "notes": "General knowledge to check: (1) the Hebrew word for Leah's eyes (rak, 29:17) can mean weak or tender/soft, and its sense is disputed; (2) bride-price was normally paid to the bride's family; (3) Lev 18:18 later forbids marrying a wife's sister as a rival. Tyndale's note on 29:23-26 says Leah 'pretended' to be Rachel; the entry instead notes that the text makes Laban the actor and does not report Leah's part."
   },
   "text": {
-    "en": {
-      "origin": "source_extract",
-      "title": "Genesis 29",
-      "summary": "These chapters tell how God kept his promise by abundantly blessing Jacob with family and possessions. God also disciplined Jacob, leaving him to struggle with Laban for many years. Laban was Jacob’s match in deception, and thus a means of correction.",
+    "ko": {
+      "origin": "authored",
+      "title": "속인 자가 속고, 하나님은 레아를 보시다",
+      "summary": "야곱은 사랑하는 라헬을 위해 칠 년을 일하지만, 혼인 잔치 다음 날 아침 곁에 있는 사람은 레아였다. 아버지를 속였던 야곱이 외삼촌에게 속은 것이다. 라반의 계략은 두 자매에게도 깊은 상처를 남긴다. 그 집에서 아무도 돌아보지 않는 레아의 괴로움을 하나님이 보셨고, 레아는 네 아들의 이름에 그 사연을 담는다.",
       "sections": [
         {
-          "kind": "summary",
-          "heading": "Genesis 29:1–31:55",
-          "body": "These chapters tell how God kept his promise by abundantly blessing Jacob with family and possessions. God also disciplined Jacob, leaving him to struggle with Laban for many years. Laban was Jacob’s match in deception, and thus a means of correction.\nThe story of Jacob and Laban parallels Israel’s later sojourn in Egypt. Jacob struggled while serving his uncle but finally emerged with a large family (the founders of the twelve tribes) and great wealth. In Egypt, the Israelites suffered under their oppressors, but they also flourished, becoming a great nation of twelve large tribes and escaping with great riches.",
+          "kind": "context",
+          "heading": "우물가의 빈손 나그네",
+          "body": "벧엘에서 약속을 받은 야곱은 하란에 이르러 우물가에서 라헬을 만난다. 24장에서 아브라함의 종이 리브가를 만난 장면과 닮았다. 그러나 차이도 크다. 그 종은 약대 열 필과 예물을 가져왔고 먼저 기도했다. 야곱은 신부 집에 줄 것이 없는 채로 왔다. 내놓을 것은 노동뿐이다. 이 빈손이 라반에게 유리한 거래의 빌미가 된다. 라반은 그를 골육이라 부르며 반기지만, 한 달 뒤 두 사람의 대화는 품삯 이야기로 바뀐다.",
+          "basis": "scripture",
           "refs": [
-            "GEN.29.1-31.55"
+            "GEN.29.1-15",
+            "GEN.24.10-14"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 29:2-12",
-          "body": "Jacob’s meeting Rachel at the well was providentially timed by the sovereign God who was leading Jacob to fulfillment of the promises (cp. [24:12-20](ref:GEN.24.12-20)). The well was a reminder of God’s blessing (cp. [16:13-14](ref:GEN.16.13-14); [21:19](ref:GEN.21.19); [26:19-25](ref:GEN.26.19-25), [33](ref:GEN.26.33)).",
+          "kind": "culture",
+          "heading": "신부 값으로 치른 칠 년",
+          "body": "고대 근동에서 신랑 쪽은 보통 신부의 집에 혼인 예물을 주었다. 야곱은 재물 대신 칠 년의 노동을 제안한다. Tyndale 해설은 이것이 당시로서는 높은 값이었다고 설명한다.\n\n본문은 야곱의 사랑이 그 세월을 짧게 느끼게 했다고 전한다. 그러나 협상 자리에는 두 남자뿐이다. 레아와 라헬이 무엇을 원했는지는 기록되지 않는다. 훗날 두 자매는 아버지가 자신들을 팔았다고 말한다(창 31:15). 아름다운 사랑 이야기 뒤에 이런 그늘이 있다.",
+          "basis": "historical",
           "refs": [
-            "GEN.29.2-12"
+            "GEN.29.15-20",
+            "GEN.31.15"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 29:14-30",
-          "body": "Jacob’s joyful prospect of marriage to the lovely Rachel became an occasion for Laban’s shrewdness and Jacob’s discipline. Jacob and his mother had deceived his father and brother to gain the blessing; now his mother’s brother deceived him. Jacob received a dose of his own duplicity through twenty years of labor, affliction, and deception in Laban’s service ([31:38](ref:GEN.31.38)). In God’s justice, people harvest what they plant ([Gal 6:7](ref:GAL.6.7)). Laban’s deception was perfectly designed to make Jacob aware of his own craftiness. God often brings people into the lives of believers to discipline them. But Jacob was tenacious, and God blessed him abundantly with a large family and many possessions ([30:25-43](ref:GEN.30.25-43)) during this time of service.",
+          "kind": "message",
+          "heading": "거울처럼 돌아온 속임수",
+          "body": "라반은 저녁에 라헬 대신 레아를 데려간다. 야곱은 아침에야 알아차린다. 27장과 겹치는 점이 많다. 그때는 눈먼 이삭 앞에서 동생이 형인 척했고, 이번에는 어둠 속에서 언니가 동생 자리에 놓였다. 아우를 형보다 앞세우지 않는다는 라반의 변명은 형의 복을 가로챈 야곱에게 뼈아픈 말이다. Tyndale 해설은 하나님이 이 일을 야곱을 깨우치는 징계로 쓰셨다고 본다.\n\n그렇다고 라반의 잘못이 가벼워지지는 않는다. 레아를 데려간 사람도, 일을 꾸민 사람도 라반이다. 본문은 레아가 어떤 심정이었는지, 거절할 수 있었는지 말하지 않는다. 야곱이 받은 교훈의 대가를 레아가 함께 치렀다는 사실을 놓치지 말아야 한다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.29.14-30"
+            "GEN.29.22-27",
+            "GEN.27.18-24"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 29:23-26",
-          "body": "Like Isaac, Jacob was plied with food and wine (cp. [27:25](ref:GEN.27.25)), deprived of sight in the darkness (cp. [27:1](ref:GEN.27.1)), baffled by clothing (cp. [27:15](ref:GEN.27.15)), and misled by touch (cp. [27:23](ref:GEN.27.23)). The marriage had been consummated ([29:23](ref:GEN.29.23); see [2:24](ref:GEN.2.24)), so Jacob was bound to Leah.\n*It’s not our custom here to marry off a younger daughter ahead of the firstborn:* Laban’s words are a reminder of what Jacob did when he, the younger son, pretended to be his older brother to gain the blessing (ch [27](ref:GEN.27.1-46)). Now Leah, the older sister, pretended to be the younger sister to get a husband. God gave the deceiver a dose of his own deception as a discipline in his life.",
+          "kind": "people_places",
+          "heading": "레아, 라헬, 실바, 빌하",
+          "body": "17절은 레아의 안력이 부족했다고 옮겼다. 여기 쓰인 히브리어는 약하다는 뜻도, 부드럽다는 뜻도 될 수 있어서 흠을 말하는지 고운 점을 말하는지 의견이 갈린다. 분명한 것은 본문이 두 자매를 비교하는 시선 속에 레아를 세운다는 점이다.\n\n라헬과의 혼인은 십사 년을 다 채운 뒤가 아니라 레아의 혼인 칠 일이 끝난 직후였다. 야곱은 그다음에 칠 년을 더 일했다. 라반은 두 딸에게 실바와 빌하를 시녀로 준다. 두 여종도 재산처럼 건네진다. 그들의 생각은 한마디도 기록되지 않지만, 다음 장에서 이들은 이스라엘 네 지파의 어머니가 된다.",
+          "basis": "scholarly",
           "refs": [
-            "GEN.29.23-26"
+            "GEN.29.17",
+            "GEN.29.24",
+            "GEN.29.27-30"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 29:28-30",
-          "body": "After the bridal week ended ([29:27](ref:GEN.29.27)), Jacob also received Rachel as his wife, though he then would have to work an *additional seven years* (cp. [31:41](ref:GEN.31.41)). Laban seemed to have gained the upper hand.",
+          "kind": "message",
+          "heading": "네 이름에 담긴 레아의 마음",
+          "body": "레아가 지은 이름들은 히브리어 소리를 살린 말놀이이자 짧은 기도다. 르우벤은 하나님이 괴로움을 보셨다는 말과, 시므온은 들으셨다는 말과 이어진다. 레위에는 남편이 이제 자신과 연합하리라는 바람을 담았다. 그러나 그 바람은 이루어지지 않았다.\n\n넷째 유다에서 말이 달라진다. 남편의 이름은 사라지고 여호와를 찬송한다는 고백만 남는다. Tyndale 해설은 레아가 야곱의 사랑을 단념하고 여호와에게서 위로를 얻은 것으로 읽는다. 다만 30장에서 레아는 다시 남편의 마음을 바란다. 상처는 한 번의 고백으로 끝나지 않았다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.29.28-30"
+            "GEN.29.31-35",
+            "GEN.30.20"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 29:31–30:24",
-          "body": "The rivalry between these sisters explains much of the later rivalry among their sons, and then among the tribes, just as the rivalry between Jacob and Laban foreshadowed conflict between Israel and the Arameans of Damascus ([2 Sam 8:5-6](ref:2SA.8.5-6); [10:8-19](ref:2SA.10.8-19); [1 Kgs 20:1-34](ref:1KI.20.1-34); [2 Kgs 5:1–8:29](ref:2KI.5.1-8.29); [13:1-25](ref:2KI.13.1-25); [Isa 7:1-9](ref:ISA.7.1-9)).\nGod champions the cause of the poor and oppressed; he exalted Leah, the despised first wife, as the first to become a mother. Judah’s kingly tribe and Levi’s priestly line came through her despite Jacob’s favoritism for Rachel and her children. Despite the tension and jealousy resulting from Laban’s treachery and Jacob’s favoritism, God still built Jacob’s family and brought about the births of the tribal ancestors.",
+          "kind": "significance",
+          "heading": "밀려난 아내에게서 나온 두 줄기",
+          "body": "하나님은 하갈을 보고 들으셨던 것처럼 레아를 보고 들으신다. 제사장 지파 레위와 왕의 지파 유다가 모두 레아에게서 나온다. 마태복음의 족보도 유다를 거쳐 다윗과 예수에게 이른다.\n\n그렇다고 이 혼인의 모습이 본보기가 되는 것은 아니다. 한쪽을 더 사랑한 야곱의 편애는 아들들 세대까지 갈등을 남겼고, 훗날의 율법은 자매를 함께 아내로 삼아 서로 다투게 하는 일을 금한다(레 18:18). 하나님은 이 가정의 잘못을 승인하신 것이 아니라, 그 안에서 밀려난 사람을 붙드셨다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.29.31-30.24"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 29:31-35",
-          "body": "Leah’s first four sons were born in rapid succession, but *Rachel could not conceive*. She was barren, like Sarah and Rebekah (cp. [16:1](ref:GEN.16.1); [25:21](ref:GEN.25.21); see also [1 Sam 1:1-28](ref:1SA.1.1-28); [Luke 1:5-25](ref:LUK.1.5-25)).\nEach name is a memorable wordplay on Leah’s experience and hopes.",
-          "refs": [
-            "GEN.29.31-35"
+            "GEN.29.31",
+            "GEN.16.11-13",
+            "LEV.18.18",
+            "MAT.1.2-3"
           ]
         }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.29.25",
+          "note": "속인 적이 있는 야곱이 속았다고 항의한다. 27장이 메아리치는 순간이다."
+        },
+        {
+          "ref": "GEN.29.31",
+          "note": "남편이 보지 못한 레아의 처지를 하나님이 보신다."
+        },
+        {
+          "ref": "GEN.29.35",
+          "note": "사랑받으려는 애원에서 하나님을 향한 찬송으로 말이 옮겨 간다."
+        }
       ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "The Deceiver Deceived, and Leah Seen",
+      "summary": "Jacob works seven years for Rachel, the woman he loves, but the morning after the wedding feast he finds Leah beside him. The man who deceived his father has been deceived by his uncle. Laban's scheme wounds both sisters deeply. No one in that house seems to notice Leah's misery, but God sees it, and she writes her story into the names of her four sons.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Empty-handed at the well",
+          "body": "Fresh from God's promise at Bethel, Jacob reaches Haran and meets Rachel at a well. The scene resembles chapter 24, where Abraham's servant met Rebekah, but the differences matter. The servant came with ten camels and gifts, and he prayed first. Jacob arrives with nothing to offer a bride's family except his labor. That gives Laban the upper hand. Laban warmly calls him his own flesh and blood, yet a month later the talk has turned to wages.",
+          "basis": "scripture",
+          "refs": [
+            "GEN.29.1-15",
+            "GEN.24.10-14"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "Seven years as a bride-price",
+          "body": "In the ancient Near East a groom's side usually gave a marriage payment to the bride's family. Jacob offers seven years of work instead of goods. Tyndale notes that this was a high price for the time.\n\nThe text says love made those years feel short. But only two men are at the bargaining table. What Leah and Rachel wanted is not recorded. Later the sisters will say that their father sold them (Gen 31:15). That shadow lies behind the love story.",
+          "basis": "historical",
+          "refs": [
+            "GEN.29.15-20",
+            "GEN.31.15"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "A trick returned like a mirror",
+          "body": "In the evening Laban brings Leah instead of Rachel, and Jacob finds out only in the morning. The echoes of chapter 27 are many. Then, a younger brother posed as the elder before blind Isaac; now, in the dark, an elder sister is put in the younger one's place. Laban's excuse, that here the younger does not go before the elder, must have stung the man who took his elder brother's blessing. Tyndale sees God using the episode as discipline to open Jacob's eyes.\n\nThat does not make Laban's wrong any lighter. He planned it, and he brought Leah in. The text does not say how she felt or whether she could have refused. We should not miss that Leah, too, paid for the lesson Jacob received.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.29.22-27",
+            "GEN.27.18-24"
+          ]
+        },
+        {
+          "kind": "people_places",
+          "heading": "Leah, Rachel, Zilpah, Bilhah",
+          "body": "Verse 17 is often taken to say that Leah's eyes were weak. The Hebrew word can mean weak or soft, so readers disagree over whether it names a flaw or an attractive feature. What is clear is that the text places Leah under a gaze that compares the two sisters.\n\nJacob did not wait fourteen years to marry Rachel. The wedding came right after Leah's bridal week, and he worked the second seven years afterward. Laban gives Zilpah and Bilhah to his daughters as maids, handing them over like property. Not a word of their own thoughts is recorded, yet in the next chapter they become the mothers of four tribes of Israel.",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.29.17",
+            "GEN.29.24",
+            "GEN.29.27-30"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "Leah's heart in four names",
+          "body": "The names Leah chooses are Hebrew wordplays and also short prayers. Reuben is linked to God seeing her misery, Simeon to God hearing. In Levi she places her hope that her husband will now be attached to her. That hope was not fulfilled.\n\nWith the fourth son, Judah, her words change. Her husband drops out, and only praise of the Lord remains. Tyndale reads this as Leah giving up on Jacob's love and finding her comfort in the Lord. In chapter 30, though, she longs for her husband's heart again. One confession did not end the hurt.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.29.31-35",
+            "GEN.30.20"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "Two great lines from the unloved wife",
+          "body": "As God saw and heard Hagar, he sees and hears Leah. Levi, the priestly tribe, and Judah, the royal tribe, both come from her. Matthew's genealogy runs through Judah to David and on to Jesus.\n\nThis does not make the marriage a model. Jacob's favoritism left conflict that reached into his sons' generation, and later law forbids taking a wife's sister as a rival to her (Lev 18:18). God was not approving what was wrong in this family. He was holding on to the person it had pushed aside.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.29.31",
+            "GEN.16.11-13",
+            "LEV.18.18",
+            "MAT.1.2-3"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.29.25",
+          "note": "Jacob, himself a deceiver, protests at being deceived. Chapter 27 echoes here."
+        },
+        {
+          "ref": "GEN.29.31",
+          "note": "God sees what Leah's husband does not."
+        },
+        {
+          "ref": "GEN.29.35",
+          "note": "Leah's words move from pleading for love to praising God."
+        }
+      ],
+      "translatedFrom": "ko"
     }
-  },
-  "book": "GEN",
-  "chapter": 29
+  }
 }

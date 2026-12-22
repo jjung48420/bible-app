@@ -2,119 +2,296 @@
   "schema": 1,
   "id": "chapter:GEN.18",
   "type": "chapter_overview",
-  "version": 1,
-  "updated": "2026-12-21",
+  "version": 2,
+  "updated": "2026-12-22",
+  "book": "GEN",
+  "chapter": 18,
   "refs": [
     "GEN.18"
   ],
-  "tags": [],
+  "tags": [
+    "hospitality",
+    "prayer",
+    "judgment",
+    "justice",
+    "god-s-character",
+    "covenant"
+  ],
   "relations": [
     {
       "type": "part_of",
       "target": "book:GEN"
     },
     {
-      "type": "related",
-      "target": "chapter:EXO.24"
+      "type": "precedes",
+      "target": "chapter:GEN.19",
+      "note": {
+        "ko": "같은 방문자들을 맞는 소돔의 밤이 마므레의 한낮과 대조를 이룬다.",
+        "en": "Sodom's night-time reception of the visitors contrasts with midday at Mamre."
+      }
+    },
+    {
+      "type": "follows",
+      "target": "chapter:GEN.17",
+      "note": {
+        "ko": "아브라함이 웃었던 아들의 소식을 이제 사라가 듣고 웃는다.",
+        "en": "Sarah now laughs at the news that made Abraham laugh."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:MAT.26"
+      "target": "chapter:EXO.32",
+      "note": {
+        "ko": "모세도 심판을 앞둔 백성을 위해 하나님께 나아가 간구한다.",
+        "en": "Moses too comes before God to plead for people facing judgment."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:LUK.22"
+      "target": "chapter:EZK.16",
+      "note": {
+        "ko": "에스겔은 소돔의 죄로 교만과 풍족함 속에서 가난한 이를 외면한 일을 꼽는다.",
+        "en": "Ezekiel names pride and neglect of the poor amid plenty among Sodom's sins."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:ACT.2"
-    },
-    {
-      "type": "related",
-      "target": "chapter:1CO.11"
-    },
-    {
-      "type": "related",
-      "target": "chapter:PSA.69"
+      "target": "chapter:LUK.1",
+      "note": {
+        "ko": "마리아에게 전해진 말도 하나님께 불가능한 일이 없다는 이 물음을 떠올리게 한다.",
+        "en": "The message to Mary echoes this chapter's question about what is possible for God."
+      }
     }
   ],
   "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 18:1-15",
+      "supports": "visitors probably the Lord and two angels; contrast with Sodom; shared meal and covenant"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 18:2-8",
+      "supports": "visitors received as very important guests"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 18:3",
+      "supports": "uncertainty over when Abraham recognised his visitors"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 18:13-15",
+      "supports": "Sarah's hidden laughter known to God"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 18:14",
+      "supports": "rhetorical question about God's power"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 18:17-19",
+      "supports": "Abraham to teach righteousness and justice"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 18:20-21",
+      "supports": "God's investigation communicates justice in human terms"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 18:20",
+      "supports": "outcry linked with Ezek 16:49-50"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 18:22-33",
+      "supports": "intercession as a humble legal appeal to God's justice"
+    },
+    {
+      "source": "bible-text",
+      "locator": "GEN.18"
+    },
     {
       "source": "tyndale-osn",
       "locator": "Study notes, Genesis 18"
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "needs_review",
     "flags": [
-      "source_extract_unreviewed"
-    ]
+      "ai_generated",
+      "needs_fact_check",
+      "disputed_topic"
+    ],
+    "notes": "Beyond the Tyndale material: (1) three seahs as a very large quantity of flour, roughly 20 litres (estimates of the seah vary); (2) hospitality to travellers as a strong social duty; (3) later Christian association of the three visitors with the Trinity; (4) 'outcry' as a word used for the cry of the oppressed (cp. Exod 3:7); (5) that Abraham's reason for stopping at ten is not stated."
   },
   "text": {
-    "en": {
-      "origin": "source_extract",
-      "title": "Genesis 18",
-      "summary": "The Lord’s visit to Abraham set the time for Isaac’s birth. The three visitors were probably the Lord and two angels (see study note on 16:7). Abraham’s peaceful and generous reception of the visitors contrasts sharply with the chaos and corruption of Sodom (ch 19).",
+    "ko": {
+      "origin": "authored",
+      "title": "한낮의 손님과 소돔을 위한 간구",
+      "summary": "한낮에 찾아온 세 나그네를 아브라함은 온 집안을 움직여 대접한다. 손님은 내년에 사라가 아들을 낳으리라고 알리고, 장막 뒤에서 사라는 속으로 웃는다. 이어 하나님은 소돔을 살피러 간다고 말씀하시고, 아브라함은 그 성을 위해 여섯 번이나 묻는다. 하나님께 택함받은 사람의 일은 남을 위해 그분 앞에 서는 것이었다.",
       "sections": [
         {
-          "kind": "summary",
-          "heading": "Genesis 18:1-15",
-          "body": "The Lord’s visit to Abraham set the time for Isaac’s birth. The three visitors were probably the Lord and two angels (see study note on 16:7). Abraham’s peaceful and generous reception of the visitors contrasts sharply with the chaos and corruption of Sodom (ch [19](ref:GEN.19.1-38)). Eating together was important in making or confirming covenants; when God was ready to fulfill the covenant promise, he came in person to share a meal with Abraham. Fellowship with God has always been signified by a communal meal (see [Exod 24:9-11](ref:EXO.24.9-11); [Matt 26:17-30](ref:MAT.26.17-30) // [Luke 22:7-38](ref:LUK.22.7-38); [Acts 2:42](ref:ACT.2.42); [1 Cor 11:20-34](ref:1CO.11.20-34)).",
+          "kind": "culture",
+          "heading": "떡 조금이라더니 송아지까지",
+          "body": "먼 길을 가는 나그네에게 물과 음식과 그늘은 생명과 직결되었고, 환대는 무거운 사회적 의무였다. 아브라함의 접대는 의무를 훌쩍 넘는다. 가장 더운 때에 노인이 달려 나가 절하고, 떡을 조금 가져오겠다더니 고운 가루 세 스아를 반죽하게 한다. 스무 리터쯤으로 추정되는 많은 양이다. 거기에 좋은 송아지를 잡아 내고 자신은 곁에 서서 시중을 든다. 이 모습은 다음 장에서 손님을 해치려 드는 소돔과 맞세워진다.",
+          "basis": "historical",
           "refs": [
-            "GEN.18.1-15"
+            "GEN.18.1-8"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 18:2-8",
-          "body": "Abraham received his visitors as very important guests, perhaps realizing that they were messengers from God.",
+          "kind": "notes",
+          "heading": "세 손님은 누구인가",
+          "body": "1절은 여호와께서 나타나셨다고 하고 2절은 사람 셋이 서 있었다고 한다. 뒤에서는 여호와께서 남아 아브라함과 이야기하시고, 19장에서는 두 천사가 소돔에 이른다. 그래서 Tyndale 해설은 여호와와 두 천사였을 것으로 본다. 세 사람에게서 삼위일체를 떠올린 기독교 전통도 있으나 본문이 직접 말하는 내용은 아니다.\n\n아브라함이 언제 손님의 정체를 알아차렸는지도 분명하지 않다. Tyndale 해설은 함께 먹는 일이 언약을 맺거나 확인하는 자리에서 중요했다는 점에 주목한다. 약속을 이루실 때가 되자 하나님이 식탁에 손님으로 오셨다.",
+          "basis": "scholarly",
           "refs": [
-            "GEN.18.2-8"
+            "GEN.18.1-3",
+            "GEN.18.22",
+            "GEN.19.1"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 18:13-15",
-          "body": "Sarah thought her disbelieving laughter was hidden, but God knows human hearts (see [Ps 69:5](ref:PSA.69.5); [Prov 20:27](ref:PRO.20.27); [Mark 4:22](ref:MRK.4.22); [Luke 8:43-48](ref:LUK.8.43-48); [Heb 4:13](ref:HEB.4.13)), whether they stagger at the promises or step out in faith (see [Heb 11:11-12](ref:HEB.11.11-12)).",
+          "kind": "message",
+          "heading": "장막 뒤에서 들킨 웃음",
+          "body": "17장에서 웃은 사람은 아브라함이었고 이번에는 사라다. 이미 월경이 끊긴 몸으로 듣기에는 잔인하게 느껴질 수도 있는 약속이었다. 그의 웃음에는 오래 실망해 온 사람의 체념이 묻어난다.\n\n하나님은 소리 없는 웃음을 아시고, 여호와께 너무 어려운 일이 있겠느냐는 뜻의 물음을 던지신다. 그런데 사라의 속말을 옮기실 때 남편도 늙었다는 부분은 빼고 전하신다. 사라가 두려워 부인하자 바로잡으시지만, 그 때문에 약속을 거두지는 않으신다. 기한은 이미 정해졌다. 웃음은 이삭이라는 이름 속에 남는다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.18.13-15"
+            "GEN.18.9-15",
+            "GEN.17.17-19"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 18:16-33",
-          "body": "God took Abraham into his confidence as his prophet ([18:16-21](ref:GEN.18.16-21); see [20:7](ref:GEN.20.7)); Abraham, in turn, interceded for Sodom ([18:23-32](ref:GEN.18.23-32); see [Heb 7:23-26](ref:HEB.7.23-26)). God is able to do whatever he chooses to do; this passage affirms that it will be just and right.",
+          "kind": "message",
+          "heading": "택하신 까닭은 의와 공도",
+          "body": "소돔으로 향하는 길에서 하나님은 하시려는 일을 아브라함에게 숨기지 않기로 하신다. 그 이유가 19절에 나온다. 아브라함을 택하신 것은 자손에게 의와 공도, 곧 바르고 공정하게 사는 길을 가르치게 하시려는 것이었다. 선택은 특권이면서 책임이었다.\n\n소돔에서는 부르짖음이 올라오고 있었다. 성경에서 이런 부르짖음은 흔히 억눌린 이들의 외침이다. 에스겔 16장 49-50절도 소돔이 풍족하면서 가난한 이를 돕지 않았다고 지적한다. 직접 내려가 확인하겠다는 말씀은 하나님이 소문만 듣고 벌하지 않으심을 사람의 말로 보여 준다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.18.16-33"
+            "GEN.18.17-21",
+            "EZK.16.49-50"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 18:17-19",
-          "body": "Abraham was responsible for teaching his descendants righteousness and justice so that they might enjoy God’s blessings. It was important for Abraham to know how God’s righteousness was at work in judgment.",
-          "refs": [
-            "GEN.18.17-19"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 18:20-21",
-          "body": "The omniscient God was cautious in his judgment: He knew the sins of Sodom and Gomorrah, but this close scrutiny communicated God’s justice in human terms—he would not destroy the people of the plain unless he was absolutely sure they were wicked.",
-          "refs": [
-            "GEN.18.20-21"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 18:22-33",
-          "body": "Abraham probably thought there were more righteous people in Sodom and Gomorrah than there were (see study note on 19:14). In his concern for them, he *approached* the Lord with a legal appeal based on God’s justice. His prayer seems too bold at times, as though he were bargaining with God, but he approached God with genuine humility and reverence. He did not try to talk God into doing something against his will, but prayed for the well-being of others (contrast Lot’s prayer, [19:18-23](ref:GEN.19.18-23)). God is a righteous judge; righteousness exalts a nation ([Prov 14:34](ref:PRO.14.34)), and righteous people help to preserve society (cp. [Matt 5:13](ref:MAT.5.13)).",
+          "kind": "message",
+          "heading": "오십에서 열까지",
+          "body": "아브라함은 가까이 나아가 의인을 악인과 함께 멸하시겠느냐고 묻는다. 그의 근거는 하나님의 성품이다. 온 세상의 재판관이라면 옳게 행하셔야 한다는 것이다. 숫자는 오십에서 사십오, 사십, 삼십, 이십, 열로 내려가고, 하나님은 여섯 번 모두 받아들이신다.\n\n흥정처럼 보이지만 아브라함은 자신을 티끌에 비기며 조심스레 말한다. Tyndale 해설은 하나님의 뜻을 꺾으려는 시도가 아니라 정의에 호소하는 간구로 읽는다. 조카만 빼내 달라고 하지 않고 성 전체의 용서를 구했다는 점도 눈에 띈다. 왜 열에서 멈췄는지 본문은 말하지 않는다. 적은 수의 의인 때문에 많은 사람을 살려 두실 수 있다는 하나님의 뜻만은 분명해졌다.",
+          "basis": "interpretation",
           "refs": [
             "GEN.18.22-33"
           ]
+        },
+        {
+          "kind": "connections",
+          "heading": "사이에 서는 사람들",
+          "body": "12장에서 하나님은 아브라함을 통해 땅의 모든 족속이 복을 받으리라고 하셨다. 악하기로 이름난 이웃 성을 위해 간구하는 모습은 그 부름을 살아 내는 한 방식이다. 훗날 모세도 금송아지를 만든 백성을 위해 하나님 앞에 선다(출 32:11-14). 기독교 독자는 이 흐름의 끝에서 늘 살아서 간구하시는 그리스도를 본다(히 7:25). 결국 소돔에서는 열 사람도 찾지 못했지만, 19장 29절은 하나님이 아브라함을 기억하셨다고 적는다.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.12.3",
+            "EXO.32.11-14",
+            "HEB.7.25",
+            "GEN.19.29"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.18.14",
+          "note": "사라의 체념에 대한 하나님의 대답이다. 약속의 가능성을 사람의 몸이 아니라 하나님의 능력에 둔다."
+        },
+        {
+          "ref": "GEN.18.19",
+          "note": "하나님이 아브라함을 택하신 목적이 드러난다. 의와 공정을 대대로 가르치는 일이다."
+        },
+        {
+          "ref": "GEN.18.25",
+          "note": "아브라함은 하나님의 정의를 근거로 하나님께 묻는다. 담대한 기도의 바탕이 무엇인지 보여 준다."
         }
       ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "Midday Guests and a Plea for Sodom",
+      "summary": "Three travelers arrive at midday, and Abraham sets his whole household to work for them. One announces that Sarah will have a son within the year, and behind the tent flap Sarah laughs to herself. Then God says he is going to look into Sodom, and Abraham asks on the city's behalf six times. Being chosen by God meant standing before him for others.",
+      "sections": [
+        {
+          "kind": "culture",
+          "heading": "A little bread, and a whole calf",
+          "body": "For travelers, water, food and shade were matters of survival, and hospitality was a serious social duty. Abraham goes far beyond duty. In the hottest part of the day the old man runs out and bows; he offers a little bread, then has three seahs of fine flour kneaded, a large amount often estimated at around twenty liters. He adds a choice calf and stands by to serve. The scene is set against Sodom in the next chapter, where the townsmen try to harm the guests.",
+          "basis": "historical",
+          "refs": [
+            "GEN.18.1-8"
+          ]
+        },
+        {
+          "kind": "notes",
+          "heading": "Who were the three guests?",
+          "body": "Verse 1 says the Lord appeared; verse 2 says three men were standing there. Later the Lord stays to talk with Abraham, and in chapter 19 two angels reach Sodom. Tyndale therefore thinks they were probably the Lord and two angels. Some Christian tradition has seen a reminder of the Trinity in the three, but the text does not say so directly.\n\nNor is it clear when Abraham realized who they were. Tyndale points out that eating together mattered in making and confirming covenants. When the time came to fulfill the promise, God came as a guest at the table.",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.18.1-3",
+            "GEN.18.22",
+            "GEN.19.1"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "The laugh behind the tent flap",
+          "body": "In chapter 17 it was Abraham who laughed; now it is Sarah. To a woman long past childbearing, the promise might have sounded almost cruel. Her laughter carries the resignation of someone disappointed for many years.\n\nGod knows about the silent laugh and asks whether anything is beyond him. Yet when he repeats her thoughts, he leaves out the part about her husband being old. Afraid, Sarah denies it; he corrects her but does not withdraw the promise. The time is already set, and the laughter will live on in the name Isaac.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.18.9-15",
+            "GEN.17.17-19"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "Chosen for justice",
+          "body": "On the way toward Sodom God decides not to hide his plans from Abraham. Verse 19 gives the reason: Abraham was chosen to teach his descendants to live rightly and fairly. Being chosen was a privilege and also a responsibility.\n\nAn outcry was rising from Sodom. In the Bible such a cry is often that of the oppressed, and Ezekiel 16:49-50 likewise faults Sodom for having plenty and not helping the poor. God's statement that he will go down and see expresses in human terms that he does not punish on hearsay.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.18.17-21",
+            "EZK.16.49-50"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "From fifty to ten",
+          "body": "Abraham comes closer and asks whether God will destroy the innocent along with the guilty. He argues from God's own character: the judge of the whole world must do what is right. The number falls from fifty to forty-five, forty, thirty, twenty and ten, and God agrees all six times.\n\nIt looks like haggling, but Abraham speaks cautiously, comparing himself to dust. Tyndale reads this as an appeal to justice, not an attempt to bend God's will. It is also striking that he asks for the whole city to be spared, not simply for his nephew to be taken out. The text does not say why he stops at ten. What has become clear is that God is willing to spare many for the sake of a few.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.18.22-33"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "People who stand between",
+          "body": "In chapter 12 God said that all the families of the earth would be blessed through Abraham. Pleading for a neighboring city known for its evil is one way of living out that call. Moses later stands before God for the people who made the golden calf (Exod 32:11-14). Christian readers see this line lead to Christ, who always lives to intercede (Heb 7:25). Not even ten were found in Sodom, but Genesis 19:29 records that God remembered Abraham.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.12.3",
+            "EXO.32.11-14",
+            "HEB.7.25",
+            "GEN.19.29"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.18.14",
+          "note": "God's answer to Sarah's resignation. The promise depends on his power, not on what human bodies can do."
+        },
+        {
+          "ref": "GEN.18.19",
+          "note": "This verse shows why God chose Abraham: so that justice and right living would be taught from one generation to the next."
+        },
+        {
+          "ref": "GEN.18.25",
+          "note": "Abraham questions God on the basis of God's own justice, which is what makes such bold prayer possible."
+        }
+      ],
+      "translatedFrom": "ko"
     }
-  },
-  "book": "GEN",
-  "chapter": 18
+  }
 }

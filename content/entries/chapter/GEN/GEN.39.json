@@ -2,91 +2,276 @@
   "schema": 1,
   "id": "chapter:GEN.39",
   "type": "chapter_overview",
-  "version": 1,
-  "updated": "2026-12-21",
+  "version": 2,
+  "updated": "2026-12-22",
+  "book": "GEN",
+  "chapter": 39,
   "refs": [
     "GEN.39"
   ],
-  "tags": [],
+  "tags": [
+    "joseph",
+    "integrity",
+    "temptation",
+    "slavery",
+    "providence",
+    "god-s-character"
+  ],
   "relations": [
     {
       "type": "part_of",
       "target": "book:GEN"
     },
     {
-      "type": "related",
-      "target": "chapter:PRO.5"
+      "type": "parallel",
+      "target": "chapter:GEN.38",
+      "note": {
+        "ko": "유다와 요셉이 성적인 문제 앞에서 보인 서로 다른 모습이 나란히 놓인다. 두 장 모두 남겨 둔 물건이 증거로 쓰인다.",
+        "en": "Judah and Joseph are set side by side in how they act in sexual matters, and in both chapters something left behind becomes evidence."
+      }
+    },
+    {
+      "type": "background",
+      "target": "chapter:GEN.12",
+      "note": {
+        "ko": "아브라함의 후손을 통해 다른 민족이 복을 받으리라는 약속이 애굽 사람의 집에서 작게 이루어진다.",
+        "en": "The promise that other peoples would be blessed through Abraham's family is fulfilled on a small scale in an Egyptian household."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:PRO.1"
+      "target": "chapter:PRO.7",
+      "note": {
+        "ko": "젊은이에게 남의 아내의 유혹을 조심하라고 이르는 지혜의 가르침이다.",
+        "en": "Wisdom teaching that warns a young man against the advances of another man's wife."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:PRO.9"
+      "target": "chapter:ACT.7",
+      "note": {
+        "ko": "스데반은 형들의 시기로 팔려 간 요셉의 이야기를 하나님이 함께하셨다는 말로 요약한다.",
+        "en": "Stephen sums up the story of Joseph, sold through envy, by saying that God was with him."
+      }
     }
   ],
   "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 39:1-23",
+      "supports": "contrast with Judah in ch 38; God with Joseph despite slavery and prison"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 39:2",
+      "supports": "return of God's name to the narrative"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 39:5",
+      "supports": "blessing on Egypt through Joseph (22:18)"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 39:6-10",
+      "supports": "wisdom motif, Prov 5–7, and the fear of the Lord"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 39:14",
+      "supports": "her appeal to the servants as fellow Egyptians against a Hebrew"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 39:19-20",
+      "supports": "second time Joseph's clothing is used deceptively"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 39:21-23",
+      "supports": "Joseph put in charge wherever he prospered"
+    },
+    {
+      "source": "bible-text",
+      "locator": "GEN.39"
+    },
     {
       "source": "tyndale-osn",
       "locator": "Study notes, Genesis 39"
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "needs_review",
     "flags": [
-      "source_extract_unreviewed"
-    ]
+      "ai_generated",
+      "needs_fact_check",
+      "disputed_topic"
+    ],
+    "notes": "Not in the supplied notes: (1) the reading that Potiphar chose prison because he doubted his wife's account is common but only an inference, and is presented as such; (2) Acts 7:9-10 as a summary of Joseph's story; (3) the caution against using this chapter to dismiss reports of sexual violence is an editorial pastoral remark, not taken from a source. No claims are made about Egyptian law or household practice."
   },
   "text": {
-    "en": {
-      "origin": "source_extract",
-      "title": "Genesis 39",
-      "summary": "Joseph began as a slave, alienated from his brothers and separated from his father; he ended as Pharaoh’s viceroy. Through the trips to Egypt, the covenant family went from the brink of apostasy, divided by jealousy and deception, to being reconciled and united by Judah’s intercession and Joseph’s forgiveness.",
+    "ko": {
+      "origin": "authored",
+      "title": "종의 집에도 감옥에도 함께",
+      "summary": "종으로 팔린 요셉은 보디발의 집에서 신임을 얻지만, 주인 아내의 요구를 거절한 뒤 누명을 쓰고 옥에 갇힌다. 옳은 선택이 오히려 그를 더 낮은 곳으로 데려간 셈이다. 그런데 본문은 집에서도 옥에서도 여호와께서 그와 함께하셨다고 거듭 말한다. 이 장이 말하는 형통은 편안한 형편이 아니라 떠나지 않으시는 하나님이다.",
       "sections": [
         {
-          "kind": "summary",
-          "heading": "Genesis 39:1-23",
-          "body": "Joseph began as a slave, alienated from his brothers and separated from his father; he ended as Pharaoh’s viceroy. Through the trips to Egypt, the covenant family went from the brink of apostasy, divided by jealousy and deception, to being reconciled and united by Judah’s intercession and Joseph’s forgiveness.",
+          "kind": "context",
+          "heading": "다시 들려오는 하나님의 이름",
+          "body": "요셉이 팔려 가던 37장에는 하나님이라는 말이 없었고, 38장에서는 유다의 아들들을 심판하시는 분으로만 나왔다. 39장은 분위기가 다르다. 여호와라는 이름이 장의 처음과 끝에 몰려 나오며, 요셉과 함께하셨다는 말이 틀처럼 이야기를 감싼다(2-3절, 21-23절).\n\n바로 앞 38장과의 대조도 뚜렷하다. 자유로운 유다는 길가의 여인에게 스스로 다가갔고, 종이 된 요셉은 집요한 요구를 끝까지 물리친다. 두 이야기를 나란히 읽으면 두 형제의 차이가 보인다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.39.1-23"
+            "GEN.39.2-3",
+            "GEN.39.21-23",
+            "GEN.38.15-18"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 39:1-23",
-          "body": "Joseph’s integrity in Potiphar’s service contrasts with Judah’s moral failure (ch [38](ref:GEN.38.1-30)). God was with Joseph ([39:2-3](ref:GEN.39.2-3), [21](ref:GEN.39.21), [23](ref:GEN.39.23)) and enabled him to prosper and be a blessing (see study notes on 12:1-9; 28:16-22) despite his slavery and imprisonment.",
+          "kind": "message",
+          "heading": "애굽 사람의 집에 내린 복",
+          "body": "보디발은 바로의 시위대장이다. 그는 요셉이 하는 일마다 잘되는 까닭이 그의 하나님께 있음을 알아보고, 먹는 음식 말고는 집안일을 모두 맡긴다. 그때부터 복이 그 집과 밭에 미친다.\n\n하나님은 아브라함의 후손을 통해 온 민족이 복을 받으리라고 약속하셨다(12:3; 22:18). 그 약속이 종이 된 증손자를 통해 낯선 땅의 한 집에서 작게 모습을 드러낸다. 그렇다고 노예살이가 좋은 일이 되는 것은 아니다. 요셉은 훗날 자신이 끌려온 사람이라고 분명히 말한다(40:15).",
+          "basis": "interpretation",
           "refs": [
-            "GEN.39.1-23"
+            "GEN.39.1-6",
+            "GEN.12.3",
+            "GEN.22.18",
+            "GEN.40.15"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 39:6-10",
-          "body": "One of the major motifs of wisdom literature (see study note on 37:2–50:26) is to warn young people that immorality will lead them to disaster (cp. [Prov 5–7](ref:PRO.5.1-7.24)). Joseph was able to resist temptation because he had godly wisdom—he was guided by the fear of the Lord ([Prov 1:7](ref:PRO.1.7); [9:10](ref:PRO.9.10)).",
+          "kind": "message",
+          "heading": "거절의 두 가지 이유",
+          "body": "보디발의 아내는 요셉에게 동침을 요구한다. 한 번의 유혹이 아니라 날마다 이어진 압박이었고, 요구하는 쪽은 그의 처지를 좌우할 수 있는 주인의 아내였다. 요셉은 종이라 떠날 수도 없다.\n\n그는 먼저 자신을 믿고 모든 것을 맡긴 주인과의 신의를 든다. 이어 이 일이 하나님께 짓는 죄라고 말한다. 아무도 보지 않는 집에서도 하나님 앞에 서 있다는 의식이 그를 붙들었다. Tyndale 해설은 여기서 잠언의 가르침을 떠올린다. 하나님을 경외하는 데서 나오는 지혜가 젊은이를 지킨다는 것이다(잠 1:7; 5–7장). 요셉은 함께 있는 자리도 피했고, 마지막에는 붙잡힌 옷을 두고 달아난다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.39.6-10"
+            "GEN.39.7-12",
+            "PRO.1.7",
+            "PRO.7.1-27"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 39:19-20",
-          "body": "This was the second time that *Joseph*, while faithfully doing the right thing, was thrown into bondage with his clothing used deceptively as evidence (cp. [37:23-24](ref:GEN.37.23-24), [31-33](ref:GEN.37.31-33)).",
+          "kind": "background",
+          "heading": "거짓 고발이 통한 방식",
+          "body": "여인의 말은 듣는 사람에 따라 조금씩 달라진다. 집안의 종들에게는 히브리 사람이 우리를 희롱한다고 말한다. 신분은 달라도 같은 애굽 사람이라는 점을 앞세워 이방인에게 맞서는 편을 만든 것이다. 남편에게는 당신이 데려온 종이라고 하며 책임을 슬쩍 그에게 돌린다.\n\n증거는 이번에도 옷이다. 형들이 요셉의 채색옷으로 아버지를 속였듯, 여인은 그가 두고 간 옷으로 남편을 속인다. 요셉은 옳은 일을 하다가 두 번째로 옷을 빼앗기고 갇힌다. 본문은 그가 변명했는지조차 적지 않는다.",
+          "basis": "historical",
+          "refs": [
+            "GEN.39.13-20",
+            "GEN.37.31-33"
+          ]
+        },
+        {
+          "kind": "notes",
+          "heading": "조심해서 읽을 점",
+          "body": "보디발은 크게 노했지만 본문은 그 노여움이 누구를 향했는지 말하지 않는다. 처형이 아니라 옥에 가둔 것을 보고 그가 아내의 말을 다 믿지는 않았으리라 짐작하는 독자도 있다. 가능한 추측이지만 본문이 확인해 주지는 않는다.\n\n또 이 장은 한 사람의 거짓 고발을 다룰 뿐, 성폭력을 호소하는 사람의 말을 의심하라는 교훈이 아니다. 힘의 관계를 보면 원치 않는 요구를 받고, 거절했다가 보복당하고, 말할 기회도 얻지 못한 쪽은 요셉이다.",
+          "basis": "interpretation",
           "refs": [
             "GEN.39.19-20"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 39:21-23",
-          "body": "*Joseph* thrived in *prison* because God was with him. Each time Joseph prospered, he was put *in charge* of something.",
+          "kind": "significance",
+          "heading": "형통이라는 말을 다시 생각하기",
+          "body": "장의 끝은 시작을 닮았다. 전옥도 보디발처럼 요셉에게 모든 일을 맡기고, 여호와께서 함께하시므로 맡은 일이 잘된다. 달라진 것은 장소가 집에서 옥으로 내려갔다는 점이다. 그러므로 이 장의 형통은 고난이 없다는 뜻일 수 없다.\n\n갇힌 옥은 왕의 죄수를 두는 곳이었다. 독자는 아직 모르지만, 바로 그 사실이 다음 장에서 바로의 신하들을 만나는 길이 된다. 사도행전에서 스데반도 요셉의 생애를 하나님이 함께하신 이야기로 간추린다(행 7:9-10).",
+          "basis": "interpretation",
           "refs": [
-            "GEN.39.21-23"
+            "GEN.39.20-23",
+            "GEN.40.1-4",
+            "ACT.7.9-10"
           ]
         }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.39.9",
+          "note": "요셉은 사람과의 신의와 하나님 앞의 죄를 함께 말한다. 그에게 둘은 나뉘지 않았다."
+        },
+        {
+          "ref": "GEN.39.21",
+          "note": "가장 억울한 순간 뒤에 오는 말이다. 하나님의 인자하심은 옥문 앞에서 멈추지 않는다."
+        }
       ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "With Him in House and Prison",
+      "summary": "Sold as a slave, Joseph wins trust in Potiphar's house, then refuses his master's wife and is jailed on a false charge. Doing right takes him even lower. Yet the text says again and again, in the house and in the prison, that the Lord was with him. The success this chapter describes is not comfortable circumstances but a God who does not leave.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "God's name returns",
+          "body": "God was not mentioned in chapter 37, when Joseph was sold, and in chapter 38 he appeared only as the judge of Judah's sons. Chapter 39 feels different. The name of the Lord clusters at its beginning and end, and the statement that he was with Joseph frames the story (vv. 2-3, 21-23).\n\nThe contrast with chapter 38 is just as clear. Judah, a free man, went up to a woman by the road of his own accord; Joseph, a slave, holds out against relentless demands. Read side by side, the two stories show how different the brothers are.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.39.2-3",
+            "GEN.39.21-23",
+            "GEN.38.15-18"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "Blessing on an Egyptian household",
+          "body": "Potiphar is the captain of Pharaoh's guard. He recognizes that Joseph's God is the reason everything he does goes well, and hands over the whole household to him except for his own food. From then on blessing reaches the house and the fields.\n\nGod had promised that all peoples would be blessed through Abraham's descendants (12:3; 22:18). That promise now shows itself in a small way, in one home in a foreign land, through a great-grandson who has been enslaved. This does not make slavery good. Joseph will later say plainly that he was taken by force (40:15).",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.39.1-6",
+            "GEN.12.3",
+            "GEN.22.18",
+            "GEN.40.15"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "Two reasons for saying no",
+          "body": "Potiphar's wife demands that Joseph sleep with her. This was not a single temptation but daily pressure, and it came from his master's wife, who had power over his situation. As a slave, he could not simply leave.\n\nJoseph first points to his loyalty to the master who trusted him with everything. Then he says it would be a sin against God. Even in a house where no one was watching, he knew he stood before God. Tyndale is reminded of Proverbs, where wisdom rooted in the fear of the Lord protects the young (Prov 1:7; chs. 5–7). Joseph avoided even being near her, and in the end he left his garment in her grip and ran.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.39.7-12",
+            "PRO.1.7",
+            "PRO.7.1-27"
+          ]
+        },
+        {
+          "kind": "background",
+          "heading": "How the false charge worked",
+          "body": "The woman adjusts her story to her listeners. To the servants she says that a Hebrew is making sport of us. They differ in rank, but she appeals to them as fellow Egyptians and so gains allies against the foreigner. To her husband she speaks of the slave you brought here, quietly shifting some of the blame to him.\n\nOnce again the evidence is clothing. As the brothers used Joseph's robe to deceive their father, she uses the garment he left behind to deceive her husband. For the second time Joseph is doing what is right when he loses his clothing and his freedom. The text does not even record whether he defended himself.",
+          "basis": "historical",
+          "refs": [
+            "GEN.39.13-20",
+            "GEN.37.31-33"
+          ]
+        },
+        {
+          "kind": "notes",
+          "heading": "Reading with care",
+          "body": "Potiphar was furious, but the text does not say with whom. Because Joseph was imprisoned rather than executed, some readers suspect that Potiphar did not fully believe his wife. It is a possible guess, but the text does not confirm it.\n\nThe chapter also tells of one person's false accusation. It is not a lesson in doubting people who report sexual violence. In terms of power, Joseph is the one who faces unwanted demands, suffers retaliation for refusing, and is given no hearing.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.39.19-20"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "Rethinking success",
+          "body": "The end of the chapter resembles its beginning. Like Potiphar, the prison keeper puts everything in Joseph's hands, and because the Lord is with him the work goes well. What has changed is the place, which has dropped from a house to a prison. Success here, then, cannot mean freedom from suffering.\n\nThe prison was the one where the king's prisoners were held. Readers do not know it yet, but that detail opens the way for Joseph to meet Pharaoh's officials in the next chapter. In Acts, Stephen too sums up Joseph's life as a story of God being with him (Acts 7:9-10).",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.39.20-23",
+            "GEN.40.1-4",
+            "ACT.7.9-10"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.39.9",
+          "note": "Joseph speaks of loyalty to a person and sin against God together. For him the two were not separate."
+        },
+        {
+          "ref": "GEN.39.21",
+          "note": "These words follow the moment of greatest injustice. God's kindness does not stop at the prison door."
+        }
+      ],
+      "translatedFrom": "ko"
     }
-  },
-  "book": "GEN",
-  "chapter": 39
+  }
 }

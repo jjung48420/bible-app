@@ -2,127 +2,307 @@
   "schema": 1,
   "id": "chapter:GEN.17",
   "type": "chapter_overview",
-  "version": 1,
-  "updated": "2026-12-21",
+  "version": 2,
+  "updated": "2026-12-22",
+  "book": "GEN",
+  "chapter": 17,
   "refs": [
     "GEN.17"
   ],
-  "tags": [],
+  "tags": [
+    "covenant",
+    "circumcision",
+    "blessing",
+    "nations",
+    "god-s-character",
+    "faithfulness"
+  ],
   "relations": [
     {
       "type": "part_of",
       "target": "book:GEN"
     },
     {
-      "type": "related",
-      "target": "chapter:GAL.3"
+      "type": "follows",
+      "target": "chapter:GEN.16",
+      "note": {
+        "ko": "이스마엘이 태어난 지 십삼 년, 하나님이 다시 나타나 아들의 어머니가 사라임을 밝히신다.",
+        "en": "Thirteen years after Ishmael's birth God appears again and names Sarah as the mother of the promised son."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:GAL.5"
+      "target": "chapter:GEN.15",
+      "note": {
+        "ko": "15장에서 하나님이 홀로 맹세하신 언약에 17장은 사람이 몸에 지닐 표징을 더한다.",
+        "en": "To the covenant God swore alone in chapter 15, chapter 17 adds a sign for people to bear in their bodies."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:ROM.4"
+      "target": "chapter:ROM.4",
+      "note": {
+        "ko": "바울은 할례를 믿음으로 이미 얻은 의의 표로 설명한다.",
+        "en": "Paul explains circumcision as a sign of the righteousness Abraham already had by faith."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:JHN.8"
+      "target": "chapter:DEU.10",
+      "note": {
+        "ko": "모세는 마음에 할례를 행하라고 말하며 표징의 속뜻을 짚는다.",
+        "en": "Moses points to the sign's inner meaning by speaking of a circumcised heart."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:NUM.24"
-    },
-    {
-      "type": "related",
-      "target": "chapter:DEU.17"
+      "target": "chapter:ACT.15",
+      "note": {
+        "ko": "예루살렘 회의는 이방인 신자에게 할례를 요구할지를 다룬다.",
+        "en": "The Jerusalem council takes up whether Gentile believers must be circumcised."
+      }
     }
   ],
   "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 17:1-27",
+      "supports": "name changes and circumcision as signs of the promise"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 17:1",
+      "supports": "El-Shaddai emphasises God's power"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 17:4-5",
+      "supports": "wordplay in the name Abraham"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 17:9-14",
+      "supports": "circumcision as confirming sign of the covenant"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 17:14",
+      "supports": "meanings of being cut off"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 17:15-16",
+      "supports": "Sarah's new name and calling"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 17:17-18",
+      "supports": "Abraham's laughter as disbelief; reliance on Ishmael"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 17:19",
+      "supports": "Isaac means he laughs"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 17:20-21",
+      "supports": "Ishmael's blessing and Isaac's covenant line"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 17:23-27",
+      "supports": "immediate obedience; New Testament passages on circumcision"
+    },
+    {
+      "source": "bible-text",
+      "locator": "GEN.17"
+    },
     {
       "source": "tyndale-osn",
       "locator": "Study notes, Genesis 17"
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "needs_review",
     "flags": [
-      "source_extract_unreviewed"
-    ]
+      "ai_generated",
+      "needs_fact_check",
+      "disputed_topic"
+    ],
+    "notes": "Beyond the Tyndale material: (1) circumcision was practised by some neighbouring peoples (Jer 9:25-26), though timing and meaning varied; (2) the derivation of El Shaddai is uncertain; (3) Sarai and Sarah are generally taken as forms of the same word, princess; (4) some interpreters read Abraham's laughter as wonder or joy rather than disbelief; (5) Jewish communities still circumcise on the eighth day; (6) churches differ on the relation of circumcision to baptism (Col 2:11-12)."
   },
   "text": {
-    "en": {
-      "origin": "source_extract",
-      "title": "Genesis 17",
-      "summary": "God now gave the family signs that the promises would be fulfilled. He changed Abram’s name to Abraham (17:1-8), instituted the rite of circumcision as the sign of the covenant (17:9-14, 23-27), and changed Sarai’s name to Sarah (17:15-22).",
+    "ko": {
+      "origin": "authored",
+      "title": "새 이름과 몸에 새긴 언약",
+      "summary": "이스마엘이 태어난 뒤 십삼 년이 지나, 아흔아홉 살 아브람에게 하나님이 다시 나타나신다. 이름을 아브라함과 사라로 바꾸어 주시고, 온 집안 남자의 몸에 할례라는 언약의 표를 지니게 하신다. 아브라함은 엎드려 웃고, 그 웃음이 태어날 아들의 이름이 된다. 하나님은 사람이 더는 기대하지 않는 때에 약속의 날짜를 정하신다.",
       "sections": [
         {
-          "kind": "summary",
-          "heading": "Genesis 17:1-27",
-          "body": "God now gave the family signs that the promises would be fulfilled. He changed Abram’s name to Abraham ([17:1-8](ref:GEN.17.1-8)), instituted the rite of circumcision as the sign of the covenant ([17:9-14](ref:GEN.17.9-14), [23-27](ref:GEN.17.23-27)), and changed Sarai’s name to Sarah ([17:15-22](ref:GEN.17.15-22)).",
+          "kind": "context",
+          "heading": "십삼 년의 빈칸",
+          "body": "16장은 아브람이 여든여섯 살일 때 끝났고 17장은 아흔아홉 살에 시작한다. 그 사이에 하나님이 말씀하셨다는 기록은 없다. 아브람은 이스마엘을 약속의 아들로 여기며 키웠을 것이다. 그때 하나님이 전능한 하나님, 곧 엘샤다이라는 이름으로 나타나신다. 샤다이의 어원은 분명하지 않지만 Tyndale 해설은 능력을 강조하는 이름으로 본다. 사람의 가능성이 거의 닫힌 때에 어울리는 자기소개다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.17.1-27"
+            "GEN.16.16",
+            "GEN.17.1"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 17:4-5",
-          "body": "God guaranteed his promise by changing Abram’s name. *Abram* referred to his noble lineage, as Terah was the “exalted father” ([11:27](ref:GEN.11.27)). His new name, *Abraham* (Hebrew *’ab hamon*) was a wordplay on the promise of his own progeny (see also [John 8:31-59](ref:JHN.8.31-59); [Rom 4:16-17](ref:ROM.4.16-17); [Gal 3:7](ref:GAL.3.7), [15-19](ref:GAL.3.15-19), [29](ref:GAL.3.29)). Whenever the new name was used, he and his household would remember that a multitude of nations would issue from him.",
+          "kind": "message",
+          "heading": "부를 때마다 들리는 약속",
+          "body": "아브람은 높은 아버지라는 뜻이고, 아브라함은 많은 무리의 아버지라는 말과 소리가 통한다. 상속받을 적자가 없는 노인을 날마다 많은 민족의 아버지라 부르게 된 것이다. 이름이 현실을 앞질러 갔다.\n\n사래도 사라가 된다. 두 형태 모두 왕녀를 뜻하는 말로 보지만, 이제 그 이름에 여러 민족과 왕들의 어머니가 되리라는 약속이 붙는다. 아들을 낳을 사람이 사라라고 분명히 말씀하신 것은 여기가 처음이다. 하갈을 통한 계획은 사라를 약속 밖에 두었지만, 하나님은 처음부터 그를 빼놓지 않으셨다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.17.4-5"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 17:7-8",
-          "body": "The land of Canaan was to be an *everlasting* possession for the descendants of Abraham; the Lord would be their *God* forever (see [Jer 31:31-40](ref:JER.31.31-40); [Zech 8:8](ref:ZEC.8.8); [Luke 1:68-79](ref:LUK.1.68-79); [Rev 21:1-4](ref:REV.21.1-4)).",
-          "refs": [
-            "GEN.17.7-8"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 17:9-14",
-          "body": "God gave circumcision as a confirming sign that reminded all households of loyalty to *the covenant*.",
-          "refs": [
-            "GEN.17.9-14"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 17:15-16",
-          "body": "*Sarah:* The new name, fitting for one who would be the mother of kings, was a milestone in Sarah’s calling and brought attention to the promise.",
-          "refs": [
+            "GEN.17.4-6",
             "GEN.17.15-16"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 17:17-18",
-          "body": "Abraham *laughed* (Hebrew *yitskhaq*) because the promise seemed unbelievable; he had begun to believe that his line would come through *Ishmael*. But Abraham and Sarah would have a son of their own.",
+          "kind": "culture",
+          "heading": "할례는 무엇이었나",
+          "body": "할례는 남자의 포피를 베는 의식이다. 이스라엘만의 풍습은 아니어서 예레미야 9장 25-26절은 애굽과 에돔을 비롯한 이웃 민족들도 언급한다. 창세기 17장이 새롭게 한 것은 의미와 시기다. 태어난 지 여드레 된 아이에게 행하여, 스스로 무엇을 이루기 전에 이미 언약에 속했음을 표시하게 했다. 유대인 공동체는 지금도 이 전통을 지킨다.\n\n종과 이방 출신도 같은 표를 받았다. 혈통만으로 경계가 그어지지 않은 셈이다. 다만 본문은 돈으로 사람을 사던 노예제를 전제하고 있으며, 그들의 뜻을 물었다고 말하지는 않는다.",
+          "basis": "historical",
           "refs": [
-            "GEN.17.17-18"
+            "GEN.17.10-13",
+            "GEN.17.23-27",
+            "JER.9.25-26"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 17:20-21",
-          "body": "*Ishmael* would not be abandoned; his family would prosper (see [25:13-16](ref:GEN.25.13-16)), but the *covenant* promises were for *Isaac*.",
+          "kind": "notes",
+          "heading": "언약의 표와 끊어짐",
+          "body": "15장에서는 하나님만 쪼갠 짐승 사이를 지나셨다. 17장에서는 아브라함과 자손에게 지킬 몫이 주어진다. 하나님이 먼저 세우신 언약에 사람이 몸으로 응답하는 구조다. 할례가 언약을 만들어 낸 것은 아니며, 이미 받은 약속을 확인하는 표였다.\n\n그 표를 거부한 사람은 백성에게서 끊어진다고 한다. Tyndale 해설은 이 말이 공동체에서의 추방이나 사형을 뜻할 수도 있으나, 하나님이 때 이른 죽음으로 거두시리라는 경고일 때가 많다고 설명한다. 어느 쪽이든 언약을 가볍게 여기는 일을 엄중하게 다룬다.",
+          "basis": "scholarly",
           "refs": [
-            "GEN.17.20-21"
+            "GEN.17.7-14",
+            "GEN.15.17-18"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 17:23-27",
-          "body": "Having received God’s word about Isaac, Abraham immediately complied with God’s instructions. He implemented the rite of circumcision as an act of faith; it signified their participation in the covenant (cp. [Rom 4:11-12](ref:ROM.4.11-12); [Gal 5:2-6](ref:GAL.5.2-6), [11](ref:GAL.5.11); [6:15](ref:GAL.6.15); [Phil 3:2-3](ref:PHP.3.2-3); [Col 2:11-12](ref:COL.2.11-12); [1 Pet 3:21](ref:1PE.3.21)).",
+          "kind": "message",
+          "heading": "웃음이 이름이 되다",
+          "body": "백 살과 아흔 살 부부의 아이라는 말에 아브라함은 엎드린 채 웃는다. Tyndale 해설은 믿기지 않아 나온 웃음으로 읽고, 놀라움과 기쁨이 섞였다고 보는 이들도 있다. 이어서 그는 이스마엘이 하나님 앞에 살기를 구한다. 이미 있는 아들을 향한 아버지의 마음이 묻어나는 간청이다.\n\n하나님은 아이의 이름을 이삭, 곧 그가 웃는다로 정하신다. 이삭을 부를 때마다 믿지 못하던 순간과 그것을 넘어선 은혜가 함께 떠오를 것이다. 이스마엘도 잊히지 않는다. 그에게는 열두 방백과 큰 나라의 복이 약속되고, 언약의 계보는 이삭에게로 이어진다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.17.23-27"
+            "GEN.17.17-21",
+            "GEN.21.6"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "표보다 먼저 있던 믿음",
+          "body": "아브라함은 바로 그날 이스마엘과 온 집안 남자와 함께 할례를 받았다. 의심하며 웃던 사람이 미루지 않고 순종한 것이다. 바울은 순서에 주목한다. 아브라함은 할례받기 전에 이미 믿음으로 의롭다 여겨졌으므로, 할례받지 않은 이방인도 믿음 안에서 그를 조상이라 부를 수 있다(롬 4:9-12).\n\n구약 안에서도 표징은 속마음을 요구했다. 신명기 10장 16절은 마음의 할례를 말한다. 초기 교회는 이방인 신자에게 할례를 요구하지 않기로 했다(행 15장). 할례와 세례의 관계는 골로새서 2장 11-12절을 두고 교회 전통마다 이해가 다르다.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.17.23-27",
+            "ROM.4.9-12",
+            "DEU.10.16",
+            "ACT.15.1-29",
+            "COL.2.11-12"
           ]
         }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.17.5",
+          "note": "새 이름은 아직 이루어지지 않은 약속을 이미 정해진 일처럼 담고 있다."
+        },
+        {
+          "ref": "GEN.17.11",
+          "note": "할례의 뜻을 밝히는 구절이다. 몸의 흔적이 하나님과 맺은 언약을 기억하게 한다."
+        },
+        {
+          "ref": "GEN.17.19",
+          "note": "사라가 어머니라는 사실과 아이의 이름이 함께 밝혀진다. 기다림에 처음으로 구체적인 윤곽이 생긴다."
+        }
       ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "New Names and a Covenant Sign",
+      "summary": "Thirteen years after Ishmael's birth, God appears again to Abram, now ninety-nine. He renames the couple Abraham and Sarah and gives every male in the household circumcision as a sign of the covenant. Abraham falls on his face and laughs, and that laughter becomes the name of the son to come. When people have stopped expecting anything, God sets a date for the promise.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Thirteen silent years",
+          "body": "Chapter 16 ended with Abram at eighty-six; chapter 17 opens with him at ninety-nine. Nothing is recorded of God speaking in between. Abram had probably been raising Ishmael as the promised son. Now God appears as God Almighty, El Shaddai. The origin of Shaddai is uncertain, but Tyndale takes the name as stressing God's power. It is a fitting introduction when human possibilities have almost run out.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.16.16",
+            "GEN.17.1"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "A promise in every greeting",
+          "body": "Abram means exalted father, and Abraham sounds like the words for father of a multitude. An old man still without the promised heir would be addressed daily as the father of many nations. The name ran ahead of the facts.\n\nSarai becomes Sarah. Both forms are taken to mean princess, but the name now carries a promise that she will be mother of nations and kings. This is the first time God says plainly that Sarah will bear the son. The plan involving Hagar had left her outside the promise; God never had.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.17.4-6",
+            "GEN.17.15-16"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "What was circumcision?",
+          "body": "Circumcision is the removal of a male's foreskin. It was not unique to Israel; Jeremiah 9:25-26 mentions Egypt, Edom and other neighbors. What Genesis 17 makes new is its meaning and timing. Performed on a baby eight days old, it marked him as belonging to the covenant before he had achieved anything. Jewish communities keep this tradition to this day.\n\nSlaves and people of foreign origin received the same sign, so ancestry alone did not draw the boundary. Still, the text assumes a slave system in which people were bought, and it does not say that they were asked.",
+          "basis": "historical",
+          "refs": [
+            "GEN.17.10-13",
+            "GEN.17.23-27",
+            "JER.9.25-26"
+          ]
+        },
+        {
+          "kind": "notes",
+          "heading": "The sign, and being cut off",
+          "body": "In chapter 15 God alone passed between the pieces. In chapter 17 Abraham and his descendants are given a part to keep: God establishes the covenant first, and people answer with their bodies. Circumcision did not create the covenant; it confirmed a promise already given.\n\nAnyone refusing the sign would be cut off from the people. Tyndale explains that this could mean banishment or execution by the community, but most often warned that God would end a life early. In either case, treating the covenant lightly is a grave matter.",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.17.7-14",
+            "GEN.15.17-18"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "Laughter becomes a name",
+          "body": "Told that a couple aged a hundred and ninety will have a child, Abraham laughs, face to the ground. Tyndale hears disbelief; others hear wonder and joy mixed in. He then asks that Ishmael might live before God, a plea that shows a father's heart for the son he already has.\n\nGod names the child Isaac, meaning he laughs. Each time the name is spoken it will recall both the moment of disbelief and the grace that went beyond it. Ishmael is not forgotten: he is promised twelve princes and a great nation, while the covenant line runs through Isaac.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.17.17-21",
+            "GEN.21.6"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "Faith came before the sign",
+          "body": "That same day Abraham was circumcised with Ishmael and all the males of his household. The man who had laughed in doubt obeyed without delay. Paul draws attention to the order: Abraham was counted righteous by faith before his circumcision, so uncircumcised Gentiles who believe can also call him their father (Rom 4:9-12).\n\nThe Old Testament itself asked for something deeper than the sign; Deuteronomy 10:16 speaks of circumcising the heart. The early church decided not to require circumcision of Gentile believers (Acts 15). How circumcision relates to baptism is understood differently among church traditions, with Colossians 2:11-12 at the center of the discussion.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.17.23-27",
+            "ROM.4.9-12",
+            "DEU.10.16",
+            "ACT.15.1-29",
+            "COL.2.11-12"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.17.5",
+          "note": "The new name speaks of a promise not yet fulfilled as though it were already settled."
+        },
+        {
+          "ref": "GEN.17.11",
+          "note": "The verse that explains circumcision: a mark in the body as a reminder of the covenant with God."
+        },
+        {
+          "ref": "GEN.17.19",
+          "note": "Sarah is confirmed as the mother and the child is named. The long wait finally takes definite shape."
+        }
+      ],
+      "translatedFrom": "ko"
     }
-  },
-  "book": "GEN",
-  "chapter": 17
+  }
 }

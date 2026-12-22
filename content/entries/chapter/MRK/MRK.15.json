@@ -2,143 +2,318 @@
   "schema": 1,
   "id": "chapter:MRK.15",
   "type": "chapter_overview",
-  "version": 1,
-  "updated": "2026-12-21",
+  "version": 2,
+  "updated": "2026-12-22",
+  "book": "MRK",
+  "chapter": 15,
   "refs": [
     "MRK.15"
   ],
-  "tags": [],
+  "tags": [
+    "crucifixion",
+    "pilate",
+    "kingship",
+    "lament",
+    "irony",
+    "discipleship"
+  ],
   "relations": [
     {
       "type": "part_of",
       "target": "book:MRK"
     },
     {
-      "type": "related",
-      "target": "chapter:MAT.27"
+      "type": "quotes",
+      "target": "chapter:PSA.22",
+      "note": {
+        "ko": "옷을 나누는 일, 머리를 흔드는 조롱, 예수의 부르짖음이 모두 이 시편과 맞닿아 있다.",
+        "en": "The divided clothes, the shaken heads and Jesus' cry all echo this psalm."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:LUK.23"
+      "target": "chapter:MRK.1",
+      "note": {
+        "ko": "세례 때 갈라진 하늘과 하나님의 아들이라는 선언이, 찢어진 휘장과 백부장의 고백으로 되울린다.",
+        "en": "The torn heavens and the voice naming God's Son at the baptism are echoed by the torn curtain and the centurion's words."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:JHN.19"
+      "target": "chapter:MRK.10",
+      "note": {
+        "ko": "예고된 고난이 그대로 이루어지고, 두 제자가 청한 좌우 자리는 두 강도의 십자가가 된다.",
+        "en": "The predicted sufferings take place, and the places on his right and left go to two crucified robbers."
+      }
     },
     {
-      "type": "related",
-      "target": "chapter:JHN.20"
+      "type": "background",
+      "target": "chapter:ISA.53",
+      "note": {
+        "ko": "잠잠히 고난받는 종의 모습이 침묵하는 예수와 겹쳐 읽힌다.",
+        "en": "The servant who suffers in silence is read alongside the silent Jesus."
+      }
     },
     {
-      "type": "related",
-      "target": "chapter:JHN.18"
-    },
-    {
-      "type": "related",
-      "target": "chapter:LUK.24"
+      "type": "parallel",
+      "target": "chapter:LUK.23",
+      "note": {
+        "ko": "누가는 회개한 강도와, 공회의 결의에 동의하지 않은 요셉의 모습을 더 전한다.",
+        "en": "Luke adds the repentant criminal and tells us that Joseph had not agreed to the council's decision."
+      }
     }
   ],
   "sources": [
+    {
+      "source": "bible-text",
+      "locator": "MRK.15"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 15:1",
+      "supports": "Pilate's office, dates and reason for being in Jerusalem; the council's lack of capital authority"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 15:2",
+      "supports": "king of the Jews as the charge"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 15:6-8",
+      "supports": "the release custom is known only from the Gospels"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 15:15",
+      "supports": "Pilate condemned an innocent man; flogging"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 15:21-22",
+      "supports": "Simon of Cyrene, his sons, and the crossbeam"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 15:24",
+      "supports": "crucifixion as slow and shameful Roman punishment"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 15:25",
+      "supports": "the third hour in Mark and the sixth in John as rough estimates"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 15:34",
+      "supports": "the cry quotes Psalm 22:1"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 15:35-36",
+      "supports": "why bystanders heard Elijah"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 15:38",
+      "supports": "two possible curtains and their meanings"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 15:39",
+      "supports": "witnesses to Jesus as Son of God, ending with a Gentile officer"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 15:40-41",
+      "supports": "the women as supporters and witnesses"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Mark 15:43-45",
+      "supports": "Joseph of Arimathea, a council member"
+    },
     {
       "source": "tyndale-osn",
       "locator": "Study notes, Mark 15"
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "needs_review",
     "flags": [
-      "source_extract_unreviewed"
-    ]
+      "ai_generated",
+      "needs_fact_check",
+      "disputed_topic"
+    ],
+    "notes": "General knowledge beyond the brief: (1) passion narratives were later misused to blame Jews collectively and to justify persecution; (2) crucifixion was a Roman, not a Jewish, method of execution, used against slaves and rebels; (3) interpreters differ on whether the cry of 15:34 expresses only abandonment or also the hope with which Psalm 22 ends. Disputed: which curtain was torn; the hour of the crucifixion. The KRV text supplied has no verse 28 and transliterates the cry as 엘리, while the Tyndale note and NKJV have Eloi."
   },
   "text": {
-    "en": {
-      "origin": "source_extract",
-      "title": "Mark 15",
-      "summary": "Following the story of Peter’s denial, Mark turns back to Jesus and what happened at his trial. Pilate’s wavering under pressure fits what is known of him from other sources.",
+    "ko": {
+      "origin": "authored",
+      "title": "조롱 속에 드러난 왕",
+      "summary": "빌라도는 예수에게서 아무 죄도 대지 못하면서도 무리의 비위를 맞추려고 십자가형을 내린다. 자색 옷과 가시관, 죄패와 야유는 모두 예수를 가짜 왕으로 비웃지만, 독자는 그 조롱이 사실을 말하고 있음을 안다. 제자들이 사라진 자리에서 예수를 하나님의 아들이라 부른 사람은 처형을 지켜본 로마 백부장이었다.",
       "sections": [
         {
-          "kind": "summary",
-          "heading": "Mark 15:1-15",
-          "body": "Following the story of Peter’s denial, Mark turns back to Jesus and what happened at his trial. Pilate’s wavering under pressure fits what is known of him from other sources.",
+          "kind": "background",
+          "heading": "누가 예수를 죽였는가",
+          "body": "마가는 책임 있는 이들을 구체적으로 적는다. 대제사장들이 장로들, 서기관들과 의논해 예수를 넘기고 고소했다. 빌라도는 그 동기가 시기임을 알았고 예수의 잘못을 대지도 못했지만, 무리를 만족시키려고 사형을 내렸다. 채찍질과 조롱과 처형은 로마 군인들이 했다. 십자가형은 로마의 형벌이었다.\n\n빌라도 앞에서 소리친 무리도 대제사장들이 부추긴 특정한 사람들이었다. 예수도, 제자들도, 끝까지 지켜본 여자들도, 장례를 치른 요셉도 유대인이었다. 후대에 이 이야기로 유대인 전체를 정죄하고 박해한 일은 본문을 심각하게 왜곡한 것이다.",
+          "basis": "historical",
           "refs": [
-            "MRK.15.1-15"
+            "MRK.15.1-20"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Mark 15:3-5",
-          "body": "Pilate sought a self-defense from Jesus concerning the charges.",
+          "kind": "people_places",
+          "heading": "빌라도와 바라바",
+          "body": "빌라도는 주후 26–36년에 유대를 다스린 총독이다. 평소에는 가이사랴에 머물다가, 해방의 기억으로 민심이 달아오르는 유월절이면 예루살렘에 올라왔다. 그에게 유대인의 왕이란 말은 종교 논쟁이 아니라 반역 혐의였다.\n\n명절에 죄수를 놓아주는 전례는 복음서 밖에서는 확인되지 않지만 네 복음서가 모두 전한다. 바라바는 민란 중에 살인한 무리와 함께 갇혀 있던 사람이다. 민란에 얽혀 갇힌 사람이 풀려나고, 반역하지 않은 예수가 반역자의 죽음을 맞는다. 독자는 여기서 많은 사람을 위한 대속물이라는 10장의 말을 떠올리게 된다.",
+          "basis": "historical",
           "refs": [
-            "MRK.15.3-5"
+            "MRK.15.1-15",
+            "MRK.10.45"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Mark 15:6-8",
-          "body": "The *custom* described in [15:6-8](ref:MRK.15.6-8) is not known outside of the Gospels, but all four Gospels refer to it ([Matt 27:15-21](ref:MAT.27.15-21); [Luke 23:18-25](ref:LUK.23.18-25); [John 18:37-40](ref:JHN.18.37-40)); in many instances prisoners in the ancient world were released on special holidays.\n*Barabbas:* See also [Matt 27:16-17](ref:MAT.27.16-17); [Luke 23:19](ref:LUK.23.19).\n*who had committed murder in an uprising:* Pilate’s willingness to release Barabbas ([Matt 15:15](ref:MAT.15.15)) probably indicates that he had not killed Roman citizens or soldiers.",
+          "kind": "message",
+          "heading": "거꾸로 선 즉위식",
+          "body": "군인들의 희롱은 왕의 즉위식을 흉내 낸다. 자색 옷을 입히고, 관을 씌우고, 인사하고, 무릎을 꿇는다. 십자가 위에는 왕이라는 패가 붙고, 좌우에는 두 강도가 자리한다. 야고보와 요한이 청했던 영광의 좌우 자리가 실제로 어떤 곳이었는지 드러난 셈이다.\n\n대제사장들과 서기관들은 남은 구원하면서 자기는 구원하지 못한다고 비웃는다. 마가의 독자에게 이 말은 뜻밖의 진실이다. 예수는 남을 구원하기 위해 자기를 구원하지 않는다.",
+          "basis": "interpretation",
           "refs": [
-            "MRK.15.6-8"
+            "MRK.15.16-32",
+            "MRK.10.37-40"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Mark 15:9-14",
-          "body": "Pilate apparently hoped to release Jesus, but the crowd was *stirred up* beyond discussion.",
+          "kind": "significance",
+          "heading": "버림받은 이의 부르짖음",
+          "body": "예수의 마지막 말은 시편 22편의 첫 줄이다. 마가는 이를 원래 소리대로 적고 뜻을 풀어 주며, 곁에 있던 이들은 엘리야를 부르는 줄로 잘못 듣는다. 제비 뽑아 옷을 나누는 일과 머리를 흔드는 조롱도 같은 시편을 떠올리게 한다.\n\n이 외침을 버림받은 고통 그대로 읽는 이들이 있고, 하나님의 구원을 찬양하며 끝나는 시편 전체를 함께 읽는 이들도 있다. 마가는 고통을 줄여 말하지 않는다. 그러면서도 예수가 끝까지 하나님을 자기 하나님으로 불렀음을 전한다.",
+          "basis": "interpretation",
           "refs": [
-            "MRK.15.9-14"
+            "MRK.15.24",
+            "MRK.15.29",
+            "MRK.15.33-37",
+            "PSA.22.1-31"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Mark 15:16-41",
-          "body": "The crucifixion account is one of the most historically certain accounts of ancient history. Why would the early church create a story in which the object of their faith was crucified? This story was and still is an offense to Jews and absurd nonsense to Gentiles ([1 Cor 1:23](ref:1CO.1.23)).",
+          "kind": "connections",
+          "heading": "찢어진 휘장과 백부장",
+          "body": "찢어진 것이 성소 입구의 휘장인지 지성소 앞 휘장인지는 확실하지 않다. 앞의 것이라면 성전에 닥칠 심판의 표지로, 뒤의 것이라면 하나님께 나아가는 길이 열린 표지로 읽힌다.\n\n1장에서 예수가 세례를 받을 때 하늘이 갈라지고 하늘의 음성이 그를 아들이라 불렀다. 이제 휘장이 갈라지고 이방인 백부장이 같은 이름을 말한다. 마가가 첫 문장에서 밝힌 예수의 정체를 사람이 입으로 말한 자리는 기적의 현장이 아니라 십자가 앞이었다.",
+          "basis": "interpretation",
           "refs": [
-            "MRK.15.16-41"
+            "MRK.15.38-39",
+            "MRK.1.1",
+            "MRK.1.10-11"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Mark 15:21-22",
-          "body": "After they left the walled city of Jerusalem, Jesus’ strength apparently failed. The Roman soldiers forced *Simon*... *from Cyrene* in northern Africa *to carry Jesus’ cross* (cp. [Matt 5:41](ref:MAT.5.41)). Normally, a crucifixion victim was forced to carry the horizontal crossbeam (the patibulum) of his own cross to the place of execution. The vertical post (the staticulum) was sometimes left permanently in the ground as a warning and deterrent (like a hangman’s scaffold in a public square).\nSimon was *the father of Alexander and Rufus*, who were probably known to Mark’s readers (cp. [Rom 16:13](ref:ROM.16.13)).\n*Golgotha* is Aramaic, meaning *Place of the Skull*. In the Latin Vulgate, “skull” is calvariae (“Calvary”). In Jesus’ day, Golgotha lay outside the walled city of Jerusalem ([John 19:20](ref:JHN.19.20); see [Matt 27:32](ref:MAT.27.32); [Heb 13:12](ref:HEB.13.12)). When Herod Antipas later enlarged the city with the so-called third wall, Golgotha was enclosed.",
+          "kind": "people_places",
+          "heading": "끝까지 남은 사람들",
+          "body": "열두 제자가 보이지 않는 동안 뜻밖의 이름들이 등장한다. 구레네 사람 시몬은 억지로 십자가를 지는데, 마가가 두 아들의 이름까지 적은 것으로 보아 독자들이 아는 집안이었을 것이다. 갈릴리에서부터 예수를 섬긴 막달라 마리아와 다른 마리아와 살로메는 죽음을 지켜본다. 공회원 요셉은 위험을 무릅쓰고 시신을 청한다. 두 마리아가 무덤의 위치를 보아 둔 덕분에 16장의 이야기가 이어진다.",
+          "basis": "historical",
           "refs": [
-            "MRK.15.21-22"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Mark 15:29-32",
-          "body": "Jesus was being mocked and abused by the people passing by, the religious leaders, and the revolutionaries.\n*The people passing by shouted abuse* (literally blasphemed), wagged their heads in contempt (see [Lam 2:15](ref:LAM.2.15)), and ridiculed his claim that he would destroy the Temple (see [Mark 14:58](ref:MRK.14.58)).",
-          "refs": [
-            "MRK.15.29-32"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Mark 15:35-36",
-          "body": "The Aramaic term Eloi and its Hebrew equivalent Eli ([Matt 27:46](ref:MAT.27.46)) sound sufficiently close to “Elijah” that some bystanders thought that Jesus was calling out for *the prophet Elijah* to rescue him (see [Mal 4:5](ref:MAL.4.5)).",
-          "refs": [
-            "MRK.15.35-36"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Mark 15:40-41",
-          "body": "These *women* had supplied some of Jesus’ economic needs (see [Luke 8:2-3](ref:LUK.8.2-3)). They were also present at the burial ([Mark 15:47](ref:MRK.15.47)) and the empty tomb ([16:1-8](ref:MRK.16.1-8)) and would be the first witnesses of Jesus’ resurrection.\n*Mary Magdalene*, from the village of Magdala near the shore of the Sea of Galilee, was a key figure in the resurrection accounts ([16:1](ref:MRK.16.1), [9](ref:MRK.16.9); [Matt 28:1](ref:MAT.28.1); [Luke 24:10](ref:LUK.24.10); [John 20:1](ref:JHN.20.1), [11-18](ref:JHN.20.11-18)).\n*Mary (the mother of James the younger):* This James might have been James the son of Alphaeus ([Mark 3:18](ref:MRK.3.18)).\n*Salome* is mentioned only here and in [Mark 16:1](ref:MRK.16.1).",
-          "refs": [
-            "MRK.15.40-41"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Mark 15:43-45",
-          "body": "*Joseph of Arimathea* (possibly from the village of Ramathaim, twenty miles northwest of Jerusalem) was *an honored member of the high council* and a secret disciple of Jesus who *was waiting for the Kingdom of God to come* (see [Matt 27:57](ref:MAT.27.57); [Luke 23:50-51](ref:LUK.23.50-51); [John 19:38](ref:JHN.19.38)). He courageously requested the body of Jesus from Pilate for burial. Since he was a member of the high council and was not known to be Jesus’ disciple, it served Rome’s purposes to grant his request: It would satisfy Jewish concerns about leaving the dead exposed after sunset ([Deut 21:22-23](ref:DEU.21.22-23)), and Jesus’ disciples would not receive the body.",
-          "refs": [
-            "MRK.15.43-45"
+            "MRK.15.21",
+            "MRK.15.40-47"
           ]
         }
+      ],
+      "keyVerses": [
+        {
+          "ref": "MRK.15.15",
+          "note": "빌라도의 판결은 확신이 아니라 계산에서 나왔다. 마가는 그의 책임을 덮지 않는다."
+        },
+        {
+          "ref": "MRK.15.34",
+          "note": "시편 22편의 첫 줄로 드린, 마가복음 속 예수의 마지막 말이다."
+        },
+        {
+          "ref": "MRK.15.39",
+          "note": "마가복음에서 예수의 죽음을 보고 그를 하나님의 아들이라 부른 첫 사람은 이방인이다."
+        }
       ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "A King Revealed Through Mockery",
+      "summary": "Pilate can find no crime in Jesus, yet he sends him to the cross to please a crowd. The purple robe, the crown of thorns, the placard and the jeers all ridicule Jesus as a pretend king, while the reader knows that the mockery is telling the truth. With the disciples gone, the one who calls him God's Son is the Roman centurion at his execution.",
+      "sections": [
+        {
+          "kind": "background",
+          "heading": "Who killed Jesus?",
+          "body": "Mark is specific about responsibility. The chief priests, after conferring with the elders and scribes, handed Jesus over and accused him. Pilate knew they were acting out of envy and could name no wrong Jesus had done, but he ordered his death to satisfy the crowd. Roman soldiers did the flogging, the mocking and the killing. Crucifixion was a Roman punishment.\n\nThe crowd that shouted was a particular group of people stirred up by the chief priests. Jesus was a Jew, and so were his disciples, the women who stayed to watch and Joseph, who buried him. When later generations used this story to condemn and persecute Jewish people as a whole, they gravely distorted it.",
+          "basis": "historical",
+          "refs": [
+            "MRK.15.1-20"
+          ]
+        },
+        {
+          "kind": "people_places",
+          "heading": "Pilate and Barabbas",
+          "body": "Pilate governed Judea from AD 26 to 36. He normally lived in Caesarea but came up to Jerusalem for Passover, when memories of liberation ran high. To him, king of the Jews was a charge of rebellion, not a point of theology.\n\nThe custom of freeing a prisoner at the feast is not attested outside the Gospels, though all four report it. Barabbas was being held with rebels who had committed murder in an uprising. A man jailed over a revolt goes free, and Jesus, who had led no revolt, dies a rebel's death. Readers may well think of the ransom for many in chapter 10.",
+          "basis": "historical",
+          "refs": [
+            "MRK.15.1-15",
+            "MRK.10.45"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "A coronation turned upside down",
+          "body": "The soldiers' game imitates a coronation, with a purple robe, a crown, a salute and bent knees. Above the cross hangs a sign calling Jesus king, and on his right and left are two robbers. James and John had asked for the places beside him in glory; here we see what those places turned out to be.\n\nThe chief priests and scribes sneer that he rescued others but cannot rescue himself. For Mark's readers this is truer than the speakers know. It is in order to save others that Jesus does not save himself.",
+          "basis": "interpretation",
+          "refs": [
+            "MRK.15.16-32",
+            "MRK.10.37-40"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "The cry of the forsaken",
+          "body": "Jesus' last words in Mark are the first line of Psalm 22. Mark records the sound of the original and then translates it; some bystanders mishear it as a call to Elijah. The casting of lots for his clothes and the shaking of heads recall the same psalm.\n\nSome read the cry simply as the pain of abandonment. Others hear the whole psalm behind it, which ends in praise for God's rescue. Mark does nothing to soften the agony. He also shows that to the very end Jesus called on God as his own God.",
+          "basis": "interpretation",
+          "refs": [
+            "MRK.15.24",
+            "MRK.15.29",
+            "MRK.15.33-37",
+            "PSA.22.1-31"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "The torn curtain and the centurion",
+          "body": "It is not certain whether the curtain that tore hung at the entrance to the sanctuary or before the Most Holy Place. The first would suggest judgment coming on the temple; the second, a way opened into God's presence.\n\nAt Jesus' baptism in chapter 1 the heavens were torn open and a voice called him Son. Now the curtain is torn, and a Gentile officer uses the same title. Mark announced who Jesus was in his opening line. The place where a human bystander finally says it is not the scene of a miracle but the foot of a cross.",
+          "basis": "interpretation",
+          "refs": [
+            "MRK.15.38-39",
+            "MRK.1.1",
+            "MRK.1.10-11"
+          ]
+        },
+        {
+          "kind": "people_places",
+          "heading": "The ones who stayed",
+          "body": "While the twelve are nowhere to be seen, unexpected names appear. Simon of Cyrene is forced to carry the cross; since Mark names his two sons, the family was probably known to his readers. Mary Magdalene, another Mary and Salome, who had supported Jesus since Galilee, watch him die. Joseph, a member of the council, takes a risk and asks for the body. Because the two Marys see where the tomb is, the story can go on into chapter 16.",
+          "basis": "historical",
+          "refs": [
+            "MRK.15.21",
+            "MRK.15.40-47"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "MRK.15.15",
+          "note": "Pilate's sentence came from calculation, not conviction, and Mark does not hide his responsibility."
+        },
+        {
+          "ref": "MRK.15.34",
+          "note": "Jesus' last words in Mark, taken from the opening of Psalm 22."
+        },
+        {
+          "ref": "MRK.15.39",
+          "note": "The first human being in Mark to see Jesus die and call him God's Son is a Gentile."
+        }
+      ],
+      "translatedFrom": "ko"
     }
-  },
-  "book": "MRK",
-  "chapter": 15
+  }
 }

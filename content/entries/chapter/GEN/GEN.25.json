@@ -2,151 +2,314 @@
   "schema": 1,
   "id": "chapter:GEN.25",
   "type": "chapter_overview",
-  "version": 1,
-  "updated": "2026-12-21",
+  "version": 2,
+  "updated": "2026-12-22",
+  "book": "GEN",
+  "chapter": 25,
   "refs": [
     "GEN.25"
   ],
-  "tags": [],
+  "tags": [
+    "genealogy",
+    "birthright",
+    "family-conflict",
+    "election",
+    "prayer",
+    "edom"
+  ],
   "relations": [
     {
       "type": "part_of",
       "target": "book:GEN"
     },
     {
-      "type": "related",
-      "target": "chapter:HEB.12"
+      "type": "background",
+      "target": "chapter:GEN.17",
+      "note": {
+        "ko": "이스마엘에게서 열두 방백이 나리라는 약속이 이 장의 족보에서 이루어진다.",
+        "en": "The promise that twelve princes would come from Ishmael is fulfilled in this chapter's genealogy."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:HOS.12"
+      "target": "chapter:GEN.27",
+      "note": {
+        "ko": "장자의 명분에 이어 축복까지 야곱에게 넘어가며 형제의 갈등이 폭발한다.",
+        "en": "After the birthright the blessing also passes to Jacob, and the brothers' conflict erupts."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:MAL.1"
+      "target": "chapter:ROM.9",
+      "note": {
+        "ko": "바울은 쌍둥이가 태어나기 전에 주어진 말씀을 들어 하나님의 택하심을 논한다.",
+        "en": "Paul appeals to the word given before the twins were born in discussing God's choice."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:ROM.9"
+      "target": "chapter:HEB.12",
+      "note": {
+        "ko": "히브리서는 한 그릇 음식에 장자의 명분을 판 에서를 경고의 예로 든다.",
+        "en": "Hebrews holds up Esau, who sold his birthright for one meal, as a warning."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:LEV.26"
-    },
-    {
-      "type": "related",
-      "target": "chapter:DEU.7"
+      "target": "chapter:GEN.33",
+      "note": {
+        "ko": "오랜 세월 뒤 에서는 달려와 야곱을 끌어안는다.",
+        "en": "Many years later Esau runs to embrace Jacob."
+      }
     }
   ],
   "sources": [
+    {
+      "source": "bible-text",
+      "locator": "GEN.25"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 25:5-6",
+      "supports": "gifts to the other sons; Isaac's place as heir protected"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 25:7-8",
+      "supports": "Abraham lived until the twins were fifteen; literary arrangement"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 25:16",
+      "supports": "twelve sons of Ishmael fulfil 17:20"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 25:21",
+      "supports": "twenty years of barrenness and Isaac's prayer"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 25:22",
+      "supports": "Rebekah probably inquired through a prophet"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 25:23",
+      "supports": "Israel and Edom; choice of the younger against custom"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 25:25",
+      "supports": "wordplays on Esau, Seir and Edom"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 25:26",
+      "supports": "meaning of the name Jacob"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 25:27-34",
+      "supports": "Jacob drove a ruthless bargain; Esau ruled by appetite"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 25:28",
+      "supports": "both parents practiced favoritism"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 25:33-34",
+      "supports": "Esau was not near death; contempt for the birthright"
+    },
     {
       "source": "tyndale-osn",
       "locator": "Study notes, Genesis 25"
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "needs_review",
     "flags": [
-      "source_extract_unreviewed"
-    ]
+      "ai_generated",
+      "needs_fact_check",
+      "disputed_topic"
+    ],
+    "notes": "General knowledge to check: (1) the firstborn's double share (Deut 21:17) as background to the birthright; (2) the KRV's red-bean stew (팥죽) is lentil stew in Hebrew; (3) Christians disagree on whether Rom 9 speaks of individuals or peoples and on the nature of election. KRV 25:3 reads as though Jokshan, Sheba and Dedan were a list; the NKJV has Jokshan as father of Sheba and Dedan. Tyndale treats Esau's hairiness as a sign of an unspiritual character; this was left out."
   },
   "text": {
-    "en": {
-      "origin": "source_extract",
-      "title": "Genesis 25",
-      "summary": "Though Abraham had sons by another wife, he safeguarded Isaac’s inheritance and blessing.",
+    "ko": {
+      "origin": "authored",
+      "title": "한 시대의 끝, 다투는 쌍둥이",
+      "summary": "아브라함이 죽자 이삭과 이스마엘이 함께 그를 장사한다. 이야기는 이스마엘의 자손을 정리한 뒤 이삭의 집으로 옮겨 간다. 스무 해를 기다려 얻은 쌍둥이 에서와 야곱은 태중에서부터 다투고, 장성해서는 죽 한 그릇에 장자의 명분을 사고판다. 하나님의 약속은 본받을 만한 사람들이 아니라 흠 많은 가족을 통해 이어진다.",
       "sections": [
         {
-          "kind": "summary",
-          "heading": "Genesis 25:1-11",
-          "body": "Though Abraham had sons by another wife, he safeguarded Isaac’s inheritance and blessing.",
+          "kind": "context",
+          "heading": "아브라함의 마지막",
+          "body": "아브라함은 후처 그두라에게서도 여섯 아들을 얻었다. 그는 다른 아들들에게 재물을 주어 동쪽으로 보내고 모든 소유는 이삭에게 물려준다. 약속의 상속자를 분명히 하려는 조치였다. 그가 백칠십오 세로 죽자 이삭과 이스마엘이 나란히 막벨라 굴에 장사한다. 한 집에서 내쫓겼던 아들이 아버지의 무덤 앞에 이삭과 함께 선 것이다. 본문은 두 사람이 무슨 말을 나누었는지 전하지 않고 이름만 나란히 적는다.",
+          "basis": "scripture",
           "refs": [
+            "GEN.21.14",
             "GEN.25.1-11"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 25:2-4",
-          "body": "The birth of these nations from Abraham partially fulfilled God’s promise to him ([12:2](ref:GEN.12.2); [17:4](ref:GEN.17.4)).",
+          "kind": "notes",
+          "heading": "시간 순서가 아닌 이야기 순서",
+          "body": "아브라함의 죽음이 먼저 나오지만, 나이를 계산하면 그는 쌍둥이가 열다섯 살이 될 때까지 살아 있었다. 아브라함은 백 살에 이삭을 얻었고 이삭은 예순 살에 쌍둥이를 얻었기 때문이다. 창세기는 한 세대의 이야기를 매듭짓고 나서 다음 세대로 넘어간다. 이스마엘의 족보가 이삭보다 앞에 놓인 것도 같은 방식이다. 곁가지를 먼저 정리하지만 무시하지는 않는다. 이스마엘의 열두 아들은 17장에서 주신 약속이 그대로 이루어졌음을 보여 준다.",
+          "basis": "historical",
           "refs": [
-            "GEN.25.2-4"
+            "GEN.17.20",
+            "GEN.21.5",
+            "GEN.25.7-18",
+            "GEN.25.26"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 25:5-6",
-          "body": "*Abraham* loved all his sons, so *before he died*, he *gave* them *gifts* and *sent them* away as he had sent Ishmael ([21:8-14](ref:GEN.21.8-14)). In this way, he preserved Isaac’s position as his heir.",
+          "kind": "people_places",
+          "heading": "이름에 담긴 앞날",
+          "body": "이삭은 마흔에 결혼해 예순에 아들을 얻었으니, 리브가는 스무 해 동안 아이가 없었다. 이삭은 아내를 위해 기도한다. 태중의 다툼에 놀란 리브가도 하나님께 나아가 묻고, 두 민족에 대한 말씀을 받는다. Tyndale 해설은 선지자를 통해 물었으리라고 짐작한다. 먼저 나온 아이는 붉고 털이 많았다. 에서라는 이름은 털을 가리키는 말과 소리가 비슷하고, 별명 에돔은 붉다는 말과 닿아 있다. 그의 자손은 에돔 족속이 된다. 야곱은 발꿈치를 잡고 나와 발꿈치라는 말에서 온 이름을 얻었고, 이 이름은 뒤에 속이는 자라는 뜻으로 들리게 된다.",
+          "basis": "historical",
           "refs": [
-            "GEN.25.5-6"
+            "GEN.25.20-26",
+            "GEN.27.36"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 25:7-8",
-          "body": "Abraham’s death is recorded before the births of Jacob and Esau, but he lived until they were fifteen years old ([25:19-26](ref:GEN.25.19-26); cp. [21:5](ref:GEN.21.5); [25:26](ref:GEN.25.26)). This literary arrangement closes Abraham’s story before focusing on Isaac’s family.",
+          "kind": "culture",
+          "heading": "장자의 명분이란",
+          "body": "장자의 명분은 맏아들이 지니는 상속의 권리와 집안을 잇는 지위를 가리킨다. 뒷날의 율법은 맏아들에게 두 몫을 주라고 정한다(신 21:17). 이 가문에서는 하나님이 아브라함에게 주신 약속을 잇는 문제와도 얽혀 있었다. 그런데 하나님은 태어나기도 전에 큰 자가 어린 자를 섬기리라고 하셨다. 맏이가 앞선다는 당시의 상식을 뒤집는 말씀이다. 창세기에서는 이삭, 야곱, 에브라임처럼 동생이 앞서는 일이 거듭된다.",
+          "basis": "historical",
           "refs": [
-            "GEN.25.7-8"
+            "GEN.25.23",
+            "GEN.25.31-34",
+            "GEN.48.14-19",
+            "DEU.21.17"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 25:12-18",
-          "body": "This record lists Ishmael’s descendants before tracing Isaac’s ([25:19–35:29](ref:GEN.25.19-35.29)), which is in keeping with the literary arrangement of Genesis (see Genesis Book Introduction, “Summary”).",
-          "refs": [
-            "GEN.25.12-18"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 25:19-26",
-          "body": "Jacob’s struggle for supremacy began before the twins were born (see [Hos 12:3](ref:HOS.12.3)).",
-          "refs": [
-            "GEN.25.19-26"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 25:19-20",
-          "body": "*Isaac... married Rebekah:* Isaac’s marriage tied him and his family even more closely to Abraham’s ancestors. Had he married a Canaanite, the covenant faith would have been imperiled by this corrupt, syncretistic people.",
-          "refs": [
-            "GEN.25.19-20"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 25:24-26",
-          "body": "When the twins were born, the unusual circumstances inspired each boy’s name and hinted at what would happen to them in the future.",
-          "refs": [
-            "GEN.25.24-26"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 25:27-34",
-          "body": "Jacob and Esau each developed in accord with his initial characteristics ([25:24-26](ref:GEN.25.24-26)). Esau, the reddish, hairy man, cared about physical things rather than spiritual things (see [Heb 12:16](ref:HEB.12.16)); he was finally overcome by physical appetites and sold his birthright. Jacob, the heel grabber, knew the birthright’s value and drove a ruthless bargain to gain it presumptuously from his brother.",
+          "kind": "message",
+          "heading": "죽 한 그릇 앞의 두 사람",
+          "body": "본문은 누구도 편들지 않는다. 야곱은 지친 형에게 음식을 나누는 대신 값을 부르고 맹세까지 받아 낸다. Tyndale 해설도 이를 무자비한 거래라 부른다. 하나님이 이미 말씀하신 것을 자기 수완으로 움켜쥐려 한 셈이다. 에서는 죽게 되었다고 말하지만, 먹고 마신 뒤 훌쩍 일어나 가는 모습은 그 말이 과장이었음을 보여 준다. 마지막 평가는 에서를 향한다. 그는 눈앞의 배고픔 때문에 자기 몫을 하찮게 여겼다.\n\n부모의 책임도 가볍지 않다. 이삭은 에서를, 리브가는 야곱을 더 사랑했고, 그 치우침은 27장에서 집안을 갈라놓는다.",
+          "basis": "interpretation",
           "refs": [
             "GEN.25.27-34"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 25:31-33",
-          "body": "*Jacob* was the better hunter on this occasion, but great danger lay in exercising such strong ambition. God’s people should desire the things of God, but they must not seek them in the flesh (see [Zech 4:6](ref:ZEC.4.6); [Gal 5:16-17](ref:GAL.5.16-17); [Eph 6:10-12](ref:EPH.6.10-12)). The Lord dealt severely with Jacob to purge him of carnal methods. He later received the promise not as crafty Jacob the usurper, but as Israel (meaning, “God fights”), with God fighting on his behalf ([Gen 32:28](ref:GEN.32.28)).",
+          "kind": "connections",
+          "heading": "택하심을 둘러싼 물음",
+          "body": "말라기와 바울은 이 형제를 들어 하나님의 택하심을 말한다(말 1:2-3; 롬 9:10-13). 바울이 주목한 것은 쌍둥이가 선이나 악을 행하기 전에 말씀이 주어졌다는 점이다. 야곱이 더 나아서 뽑힌 것이 아니라는 뜻이다. 이 말씀이 개인의 구원을 가리키는지 민족의 역할을 가리키는지는 기독교 안에서도 해석이 갈린다. 창세기 자체는 에서를 미움의 대상으로 그리지 않는다. 33장에서 그는 달려와 동생을 끌어안고, 36장은 그의 자손을 길게 기록한다.",
+          "basis": "scholarly",
           "refs": [
-            "GEN.25.31-33"
+            "GEN.33.4",
+            "GEN.36.1-43",
+            "MAL.1.2-3",
+            "ROM.9.10-13"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.25.9",
+          "note": "갈라졌던 두 아들의 이름이 아버지의 장례에서 나란히 놓인다."
+        },
+        {
+          "ref": "GEN.25.23",
+          "note": "태어나기 전에 주어진 말씀이 야곱 이야기 전체의 바탕이 된다."
+        },
+        {
+          "ref": "GEN.25.34",
+          "note": "본문이 직접 내린 평가다. 에서의 잘못은 배고픔이 아니라 귀한 것을 가볍게 여긴 데 있다."
+        }
+      ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "An Era Ends, Twins at Odds",
+      "summary": "When Abraham dies, Isaac and Ishmael bury him together. The story lists Ishmael's descendants and then turns to Isaac's household. After twenty years of waiting, the twins Esau and Jacob struggle even in the womb, and as grown men they trade the birthright for a bowl of stew. God's promise moves forward not through model people but through a deeply flawed family.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Abraham's last days",
+          "body": "Abraham also had six sons by another wife, Keturah. He gives his other sons gifts and sends them east, leaving all he owns to Isaac so that there is no doubt about the heir of the promise. When he dies at 175, Isaac and Ishmael together bury him in the cave of Machpelah. The son once sent away from the household stands with Isaac at their father's grave. The text does not tell us what they said to each other; it simply sets their names side by side.",
+          "basis": "scripture",
+          "refs": [
+            "GEN.21.14",
+            "GEN.25.1-11"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 25:33-34",
-          "body": "*Esau* eagerly took Jacob’s bait and fell into the trap. He ate and left too quickly to have been near death ([25:32](ref:GEN.25.32)). The final comment on the passage explains that Esau* showed contempt for* his birthright, considering it worthless ([Heb 12:16](ref:HEB.12.16)). It is foolish to sacrifice spiritual blessings to satisfy physical appetites (cp. [Gen 3:6](ref:GEN.3.6)).",
+          "kind": "notes",
+          "heading": "Story order, not calendar order",
+          "body": "Abraham's death comes first in the text, but the ages show that he lived until the twins were fifteen: he was a hundred when Isaac was born, and Isaac was sixty when the twins were born. Genesis closes one generation's story before opening the next. Placing Ishmael's genealogy before Isaac's follows the same pattern. The side branch is dealt with first, but it is not ignored. Ishmael's twelve sons show that the promise given in chapter 17 was kept.",
+          "basis": "historical",
           "refs": [
-            "GEN.25.33-34"
+            "GEN.17.20",
+            "GEN.21.5",
+            "GEN.25.7-18",
+            "GEN.25.26"
+          ]
+        },
+        {
+          "kind": "people_places",
+          "heading": "Names that hint at the future",
+          "body": "Isaac married at forty and became a father at sixty, so Rebekah was childless for twenty years. Isaac prays for her. Alarmed by the struggle inside her, Rebekah too goes to ask God and receives a word about two nations; Tyndale suggests she inquired through a prophet. The first baby is red and hairy. Esau sounds like the Hebrew for hair, and his other name, Edom, is linked with red; his descendants become the Edomites. Jacob comes out gripping his brother's heel and gets a name from the word for heel, one that will later be heard as deceiver.",
+          "basis": "historical",
+          "refs": [
+            "GEN.25.20-26",
+            "GEN.27.36"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "What was a birthright?",
+          "body": "The birthright was the eldest son's claim to inheritance and his standing as the one who would carry on the family. Later law gives the firstborn a double share (Deut 21:17). In this family it was also bound up with inheriting God's promise to Abraham. Yet before the birth God had said that the older would serve the younger, overturning the usual assumption that the eldest comes first. In Genesis the younger repeatedly moves ahead: Isaac, Jacob, Ephraim.",
+          "basis": "historical",
+          "refs": [
+            "GEN.25.23",
+            "GEN.25.31-34",
+            "GEN.48.14-19",
+            "DEU.21.17"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "Two men and a bowl of stew",
+          "body": "The text takes no one's side. Instead of sharing food with his exhausted brother, Jacob names a price and even extracts an oath. Tyndale too calls it a ruthless bargain. He is grasping by his own cunning at what God had already spoken of. Esau says he is about to die, but the way he eats, drinks, gets up and leaves shows that he was exaggerating. The closing verdict falls on Esau: for the hunger of the moment he treated his own portion as worthless.\n\nThe parents share the responsibility. Isaac loved Esau more and Rebekah loved Jacob more, and in chapter 27 that favoritism will tear the family apart.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.25.27-34"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "Questions about God's choice",
+          "body": "Malachi and Paul both point to these brothers when they speak of God's choosing (Mal 1:2-3; Rom 9:10-13). What Paul notices is that the word came before the twins had done anything good or bad: Jacob was not chosen for being better. Christians differ on whether this concerns the salvation of individuals or the role of peoples. Genesis itself does not make Esau an object of hatred. In chapter 33 he runs to embrace his brother, and chapter 36 records his descendants at length.",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.33.4",
+            "GEN.36.1-43",
+            "MAL.1.2-3",
+            "ROM.9.10-13"
           ]
         }
-      ]
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.25.9",
+          "note": "At their father's burial the names of two separated sons stand side by side."
+        },
+        {
+          "ref": "GEN.25.23",
+          "note": "This word, given before the birth, underlies the whole story of Jacob."
+        },
+        {
+          "ref": "GEN.25.34",
+          "note": "The narrator's own verdict. Esau's fault was not being hungry but making light of something precious."
+        }
+      ],
+      "translatedFrom": "ko"
     }
-  },
-  "book": "GEN",
-  "chapter": 25
+  }
 }

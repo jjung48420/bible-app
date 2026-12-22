@@ -2,135 +2,320 @@
   "schema": 1,
   "id": "chapter:GEN.35",
   "type": "chapter_overview",
-  "version": 1,
-  "updated": "2026-12-21",
+  "version": 2,
+  "updated": "2026-12-22",
+  "book": "GEN",
+  "chapter": 35,
   "refs": [
     "GEN.35"
   ],
-  "tags": [],
+  "tags": [
+    "covenant",
+    "faithfulness",
+    "bethel",
+    "idolatry",
+    "lament",
+    "twelve-tribes"
+  ],
   "relations": [
     {
       "type": "part_of",
       "target": "book:GEN"
     },
     {
-      "type": "related",
-      "target": "chapter:JOS.5"
+      "type": "background",
+      "target": "chapter:GEN.28",
+      "note": {
+        "ko": "야곱이 도망길에 벧엘에서 한 서원이 이 장에서 마무리된다.",
+        "en": "The vow Jacob made at Bethel as a fugitive is completed in this chapter."
+      }
+    },
+    {
+      "type": "follows",
+      "target": "chapter:GEN.34",
+      "note": {
+        "ko": "세겜의 폭력으로 위태로워진 가족을 하나님이 벧엘로 부르신다.",
+        "en": "God calls to Bethel a family endangered by the violence at Shechem."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:JOS.18"
+      "target": "chapter:JOS.24",
+      "note": {
+        "ko": "여호수아도 세겜에서 이스라엘에게 이방 신을 버리라고 요구한다.",
+        "en": "At Shechem Joshua likewise calls Israel to put away foreign gods."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:1SA.10"
+      "target": "chapter:JER.31",
+      "note": {
+        "ko": "예레미야는 포로로 끌려간 자손을 두고 우는 라헬을 그린다.",
+        "en": "Jeremiah pictures Rachel weeping for descendants taken into exile."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:2SA.16"
+      "target": "chapter:GEN.49",
+      "note": {
+        "ko": "르우벤은 빌하의 일로 장자의 탁월함을 잃는다.",
+        "en": "Reuben loses his place as firstborn because of what he did with Bilhah."
+      }
     }
   ],
   "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 35:1-29",
+      "supports": "transition between generations; three deaths; removal of idols"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 35:1-7",
+      "supports": "return to Bethel, about fifteen miles south of Shechem, to complete the vow"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 35:2-4",
+      "supports": "exclusive devotion requires removing other gods"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 35:5",
+      "supports": "people had heard of the massacre at Shechem"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 35:9-15",
+      "supports": "the name Israel and the promise confirmed"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 35:11-12",
+      "supports": "God Almighty; kings added to the promise"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 35:18",
+      "supports": "Ben-oni and Benjamin"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 35:19",
+      "supports": "Rachel not buried at Machpelah; Benjaminite location of the tomb"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 35:22",
+      "supports": "Reuben's act as a possible bid for headship; loss of birthright; Jacob's delayed response"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 35:23-26",
+      "supports": "twelve sons as leaders of the twelve tribes"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 35:27-29",
+      "supports": "Esau and Jacob together bury Isaac"
+    },
+    {
+      "source": "bible-text",
+      "locator": "GEN.35"
+    },
     {
       "source": "tyndale-osn",
       "locator": "Study notes, Genesis 35"
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "needs_review",
     "flags": [
-      "source_extract_unreviewed"
-    ]
+      "ai_generated",
+      "disputed_topic",
+      "needs_fact_check"
+    ],
+    "notes": "General knowledge to check: (1) Allon-bacuth means oak of weeping; (2) Josh 24:23, Jer 31:15 and Matt 2:18 as echoes; (3) Rebekah's death is not narrated in Genesis (her burial is mentioned in 49:31). The site of Rachel's tomb is disputed: 35:19 associates it with the road to Ephrath/Bethlehem, while Tyndale, citing 1 Sam 10:2, places it in Benjamin. The KRV wording in 35:22 suggests adultery by both; the entry notes that the text says nothing of Bilhah's consent."
   },
   "text": {
-    "en": {
-      "origin": "source_extract",
-      "title": "Genesis 35",
-      "summary": "This chapter highlights God’s promises, Jacob’s vow, and the transition to Jacob’s sons’ carrying on the covenant. Deborah, Rachel, and Isaac all died, marking the end of an era and of the account of Isaac’s family (25:19–35:29).",
+    "ko": {
+      "origin": "authored",
+      "title": "다시 벧엘로, 그리고 이별들",
+      "summary": "세겜의 참극 뒤 하나님은 야곱을 처음 만나 주신 벧엘로 다시 부르신다. 야곱의 집은 이방 신상을 땅에 묻고 길을 떠나고, 하나님은 새 이름과 약속을 확인해 주신다. 그러나 그 뒤에 드보라, 라헬, 이삭의 죽음이 이어진다. 약속을 새로 받은 가족에게도 슬픔은 찾아온다. 한 세대가 저물고 열두 아들의 시대가 시작된다.",
       "sections": [
         {
-          "kind": "summary",
-          "heading": "Genesis 35:1-29",
-          "body": "This chapter highlights God’s promises, Jacob’s vow, and the transition to Jacob’s sons’ carrying on the covenant. Deborah, Rachel, and Isaac all died, marking the end of an era and of the account of Isaac’s family ([25:19–35:29](ref:GEN.25.19-35.29)).\nIdols were removed ([35:1-4](ref:GEN.35.1-4)) and pure worship was established ([35:6-7](ref:GEN.35.6-7)). During this transition, the faith had to be revitalized so that the covenant could be carried forward by Jacob’s sons.",
+          "kind": "context",
+          "heading": "미뤄 둔 서원의 자리로",
+          "body": "34장은 하나님에 대한 언급 없이 끝났다. 35장은 하나님의 말씀으로 시작한다. 세겜에서 남쪽으로 하루 이틀이면 갈 만한 벧엘은 야곱이 도망하던 날 서원한 곳이다. 가나안에 돌아와 세겜에 자리 잡은 뒤에도 그 서원은 남아 있었다. 하나님은 그를 부르시며 도망자였던 때를 떠올리게 하신다.\n\n가는 길에 주변 성읍들이 두려움에 사로잡혀 야곱의 가족을 뒤쫓지 않는다. 야곱은 보복을 걱정했으나 하나님이 막으셨다. 이것이 세겜에서 한 일을 승인했다는 뜻은 아니다. 잘못 때문에 위험해진 가족을 하나님이 지켜 주신 것이다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.35.1-29"
+            "GEN.35.1-5",
+            "GEN.34.30",
+            "GEN.28.20-22"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 35:1-7",
-          "body": "*Jacob* returned *to Bethel*, about fifteen miles south of Shechem, to complete the vows he had made there ([28:20-22](ref:GEN.28.20-22)).",
+          "kind": "culture",
+          "heading": "상수리나무 아래 묻은 신들",
+          "body": "야곱은 집안사람들에게 이방 신상을 내놓고, 몸을 깨끗이 하고, 옷을 갈아입으라고 한다. 이 집에 그런 신상이 있었다는 사실이 놀랍다. 라헬이 가져온 드라빔도 있었을 수 있고, 세겜에서 약탈한 물건도 있었을 수 있으나 본문은 출처를 밝히지 않는다. 귀고리까지 함께 내놓은 것으로 보아 신앙과 관련된 장신구였던 듯하다.\n\n야곱은 그것들을 세겜 근처 나무 아래 묻는다. 훗날 여호수아도 같은 세겜에서 백성에게 이방 신을 치우라고 요구한다(수 24:23). 하나님께 나아가는 일은 다른 신들과 헤어지는 일이기도 했다.",
+          "basis": "historical",
           "refs": [
-            "GEN.35.1-7"
+            "GEN.35.2-4",
+            "GEN.31.19",
+            "JOS.24.23"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 35:2-4",
-          "body": "Jacob had vowed wholehearted devotion to the Lord ([28:20-22](ref:GEN.28.20-22)); establishing this required that his family remove all *pagan idols* and cease their devotion to other gods. God permits no rivals; only the Lord was to be their God (cp. [Josh 5:1-9](ref:JOS.5.1-9)).",
+          "kind": "message",
+          "heading": "이름과 약속을 다시 확인하시다",
+          "body": "하나님은 벧엘에서 이스라엘이라는 이름을 다시 불러 주신다. 브니엘에서 이미 받은 이름이다. 그 사이 야곱은 여전히 두려워했고, 딸이 폭력을 당했을 때 잠잠했으며, 아들들을 막지 못했다. 그런 뒤에도 하나님은 이름을 거두지 않고 확인하신다.\n\n약속도 아브라함에게 하신 말씀과 이어진다. 많은 자손과 땅에 더해, 왕들이 그에게서 나오리라는 말씀이 있다(창 17:6). 야곱은 전에 했던 것처럼 돌기둥을 세우고 기름을 붓는다. 처음에는 약속을 막 들은 사람으로서, 이번에는 그 약속이 지켜진 것을 겪은 사람으로서 한 일이다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.35.2-4"
+            "GEN.35.9-15",
+            "GEN.32.28",
+            "GEN.17.6",
+            "GEN.28.18"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 35:6-7",
-          "body": "Jacob *built an altar* at *Bethel* as God had instructed ([35:1](ref:GEN.35.1); cp. [12:8](ref:GEN.12.8)).",
+          "kind": "people_places",
+          "heading": "길 위에서 죽은 라헬",
+          "body": "벧엘을 떠나 에브랏으로 가던 길에 라헬이 아이를 낳다가 숨을 거둔다. 자식이 없으면 죽겠다던 라헬이 아이를 낳으며 죽는다는 사실이 애달프다. 본문은 이 죽음을 어떤 죄의 벌로 설명하지 않는다. 라헬은 아들을 베노니, 곧 슬픔의 아들이라 부르고, 야곱은 베냐민, 곧 오른손의 아들로 바꾼다. Tyndale 해설은 슬픔의 날을 소망으로 돌리려 한 이름으로 본다.\n\n라헬은 조상들의 막벨라 굴이 아니라 길가에 묻힌다. 무덤 자리는 베들레헴 쪽이라는 전통과 베냐민 땅이라는 견해가 갈린다. 훗날 예레미야는 끌려가는 자손을 위해 우는 라헬을 그리고(렘 31:15), 마태는 베들레헴 아기들의 죽음 앞에서 그 말씀을 떠올린다(마 2:18).",
+          "basis": "scholarly",
           "refs": [
-            "GEN.35.6-7"
+            "GEN.35.16-20",
+            "GEN.30.1",
+            "1SA.10.2",
+            "JER.31.15",
+            "MAT.2.18"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 35:9-15",
-          "body": "At *Bethel*, God confirmed the promise he had made there earlier; he reiterated Jacob’s change of *name* from *Jacob* to *Israel* as proof that the blessing had been given.",
+          "kind": "message",
+          "heading": "한 절로 적힌 르우벤과 빌하의 일",
+          "body": "르우벤이 아버지의 첩 빌하와 동침한 일은 한 절로만 기록된다. Tyndale 해설은 맏아들이 아버지의 자리를 차지하려 한 행동이었을 가능성을 든다. 이 일로 그는 장자의 권리를 잃는다(창 49:3-4).\n\n본문은 빌하의 뜻에 대해 아무 말도 하지 않는다. 여종이었던 빌하와 집안의 맏아들은 대등한 처지가 아니었으므로, 빌하에게 책임을 돌릴 근거는 없다. 라헬이 죽은 뒤 빌하는 더욱 의지할 곳이 없었을 것이다. 야곱은 이번에도 들었다고만 기록되고, 그의 판단은 임종 때에야 드러난다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.35.9-15"
+            "GEN.35.22",
+            "GEN.49.3-4"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 35:11-12",
-          "body": "God’s reference to himself as *God Almighty* assured Jacob that his promise could and would be fulfilled. At Bethel, God had promised that Jacob would have descendants in the land (cp. [28:13-14](ref:GEN.28.13-14)); here he added that his descendants would include *kings* (see [17:6](ref:GEN.17.6)).",
+          "kind": "significance",
+          "heading": "한 세대의 끝, 열두 아들",
+          "body": "이 장에는 세 번의 장례가 있다. 리브가의 유모 드보라의 죽음까지 기록하고, 그 나무를 통곡의 상수리나무라 부른 점이 눈에 띈다. 정작 리브가의 죽음은 창세기에 따로 서술되지 않는다. 마지막으로 이삭이 백팔십 세에 죽자 에서와 야곱이 함께 장사한다. 아버지가 죽으면 동생을 죽이겠다던 에서였다(창 27:41).\n\n그 사이에 열두 아들의 명단이 놓인다. 편애받은 아내의 아들도, 여종의 아들도 같은 목록에 오른다. 다툼과 상처가 많은 집이었지만 이들이 이스라엘 열두 지파의 시작이 된다. 다음 이야기의 중심은 야곱에게서 요셉과 형제들로 옮겨 간다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.35.11-12"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 35:14-15",
-          "body": "In fulfilling his vow ([28:20-22](ref:GEN.28.20-22)), Jacob’s actions were almost identical to his actions in the earlier experience at Bethel (cp. [28:16-19](ref:GEN.28.16-19)).",
-          "refs": [
-            "GEN.35.14-15"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 35:16-20",
-          "body": "Benjamin’s birth completed the family, but it was a sorrowful event because *Rachel died* in childbirth (see study note on 31:32).",
-          "refs": [
-            "GEN.35.16-20"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 35:23-26",
-          "body": "The twelve sons became leaders of the twelve tribes of Israel. Their names are the firstfruits of the nation.",
-          "refs": [
-            "GEN.35.23-26"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 35:27-29",
-          "body": "*Esau and Jacob* (listed here in ordinary birth order) came together—probably for the first time since they had reconciled ([33:16-17](ref:GEN.33.16-17))—to bury *Isaac* in *Hebron* (see [13:18](ref:GEN.13.18); [23:1-2](ref:GEN.23.1-2), [17-19](ref:GEN.23.17-19)).",
-          "refs": [
-            "GEN.35.27-29"
+            "GEN.35.8",
+            "GEN.35.22-29",
+            "GEN.27.41"
           ]
         }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.35.3",
+          "note": "야곱이 자기 삶을 돌아보며 하는 고백. 벧엘의 약속은 빈말이 아니었다."
+        },
+        {
+          "ref": "GEN.35.10",
+          "note": "실패를 겪은 뒤에도 하나님은 새 이름을 거두지 않으신다."
+        },
+        {
+          "ref": "GEN.35.18",
+          "note": "같은 아이에게 붙은 두 이름에 어머니의 슬픔과 아버지의 소망이 함께 담겨 있다."
+        }
       ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "Back to Bethel, and Many Farewells",
+      "summary": "After the bloodshed at Shechem, God calls Jacob back to Bethel, where they first met. The household buries its foreign gods and sets out, and God confirms Jacob's new name and the promise. Then come the deaths of Deborah, Rachel and Isaac. Grief visits even a family whose promise has just been renewed. One generation fades, and the time of the twelve sons begins.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Back to a vow left waiting",
+          "body": "Chapter 34 ended without any mention of God. Chapter 35 opens with God speaking. Bethel, a day or two's journey south of Shechem, is where Jacob made his vow when he was on the run. He had come back to Canaan and settled at Shechem, but the vow still stood. God's call reminds him of his days as a fugitive.\n\nOn the way, fear grips the surrounding towns, and no one pursues the family. Jacob had worried about reprisals, but God prevents them. This does not mean that God approved what was done at Shechem. He protected a family whose own wrongdoing had put it in danger.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.35.1-5",
+            "GEN.34.30",
+            "GEN.28.20-22"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "Gods buried under an oak",
+          "body": "Jacob tells his household to hand over their foreign gods, wash, and change their clothes. It is surprising that such images were there at all. They may have included the idols Rachel took, or plunder from Shechem, but the text does not say where they came from. Since earrings were given up as well, these were probably ornaments with religious meaning.\n\nJacob buries everything under a tree near Shechem. Later, also at Shechem, Joshua tells the people to put away their foreign gods (Josh 24:23). To come to God was also to part with other gods.",
+          "basis": "historical",
+          "refs": [
+            "GEN.35.2-4",
+            "GEN.31.19",
+            "JOS.24.23"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "Name and promise confirmed",
+          "body": "At Bethel God again calls him Israel, the name already given at Peniel. In between, Jacob had still been fearful, had kept silent when his daughter was assaulted, and had not restrained his sons. Even so, God does not take the name back. He confirms it.\n\nThe promise continues what was said to Abraham. Besides many descendants and the land, kings will come from him (Gen 17:6). As before, Jacob sets up a stone pillar and pours oil on it. The first time, he had only just heard the promise. Now he has lived through its keeping.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.35.9-15",
+            "GEN.32.28",
+            "GEN.17.6",
+            "GEN.28.18"
+          ]
+        },
+        {
+          "kind": "people_places",
+          "heading": "Rachel dies on the road",
+          "body": "On the way from Bethel to Ephrath, Rachel dies giving birth. She once said that she would die without children, and it is painful that she dies bearing one. The text does not explain her death as punishment for any sin. She names the boy Ben-oni, son of my sorrow; Jacob changes it to Benjamin, son of the right hand. Tyndale sees a name meant to turn a day of grief toward hope.\n\nRachel is buried by the road, not in the family cave at Machpelah. One tradition places the tomb near Bethlehem, while others locate it in Benjamin's territory. Jeremiah later pictures Rachel weeping for descendants being carried away (Jer 31:15), and Matthew recalls those words when the infants of Bethlehem are killed (Matt 2:18).",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.35.16-20",
+            "GEN.30.1",
+            "1SA.10.2",
+            "JER.31.15",
+            "MAT.2.18"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "Reuben and Bilhah, in one verse",
+          "body": "That Reuben slept with Bilhah, his father's secondary wife, is recorded in a single verse. Tyndale suggests that the eldest son may have been trying to take his father's place. Because of it he loses his rights as firstborn (Gen 49:3-4).\n\nThe text says nothing about what Bilhah wanted. She had been a servant and he was the eldest son of the house. They did not stand as equals, and there is no basis for putting the blame on her. With Rachel dead, she would have had even less protection. Once again we are told only that Jacob heard. His judgment comes out on his deathbed.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.35.22",
+            "GEN.49.3-4"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "A generation ends, twelve sons remain",
+          "body": "There are three burials in this chapter. Strikingly, even the death of Deborah, Rebekah's nurse, is recorded, and the tree over her grave is called the oak of weeping. Rebekah's own death is never narrated in Genesis. Last of all Isaac dies at 180, and Esau and Jacob bury him together. This is the Esau who had planned to kill his brother once their father was dead (Gen 27:41).\n\nIn between stands the list of twelve sons. Sons of the favored wife and sons of the servants appear on the same roll. It was a house full of rivalry and hurt, yet these are the beginnings of Israel's twelve tribes. The story will now shift from Jacob to Joseph and his brothers.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.35.8",
+            "GEN.35.22-29",
+            "GEN.27.41"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.35.3",
+          "note": "Jacob looks back over his life and testifies that the promise at Bethel was not empty."
+        },
+        {
+          "ref": "GEN.35.10",
+          "note": "Even after failure, God does not withdraw the new name."
+        },
+        {
+          "ref": "GEN.35.18",
+          "note": "Two names for one child hold a mother's sorrow and a father's hope."
+        }
+      ],
+      "translatedFrom": "ko"
     }
-  },
-  "book": "GEN",
-  "chapter": 35
+  }
 }

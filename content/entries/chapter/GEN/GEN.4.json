@@ -2,119 +2,327 @@
   "schema": 1,
   "id": "chapter:GEN.4",
   "type": "chapter_overview",
-  "version": 1,
-  "updated": "2026-12-21",
+  "version": 2,
+  "updated": "2026-12-22",
+  "book": "GEN",
+  "chapter": 4,
   "refs": [
     "GEN.4"
   ],
-  "tags": [],
+  "tags": [
+    "sin",
+    "anger",
+    "judgment",
+    "grace",
+    "genealogy",
+    "curse"
+  ],
   "relations": [
     {
       "type": "part_of",
       "target": "book:GEN"
     },
     {
-      "type": "related",
-      "target": "chapter:EXO.23"
+      "type": "follows",
+      "target": "chapter:GEN.3",
+      "note": {
+        "ko": "하나님의 물음, 회피하는 대답, 땅에 얽힌 저주, 동쪽으로의 추방이 3장과 같은 순서로 되풀이된다.",
+        "en": "God's questions, an evasive answer, a curse tied to the ground and exile to the east repeat the pattern of chapter 3."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:EXO.34"
+      "target": "chapter:HEB.11",
+      "note": {
+        "ko": "히브리서는 아벨의 제사가 더 나았던 까닭을 믿음에서 찾는다.",
+        "en": "Hebrews traces the superiority of Abel's offering to his faith."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:ECC.1"
+      "target": "chapter:1JN.3",
+      "note": {
+        "ko": "요한은 형제를 사랑하라고 권하면서 가인을 반대되는 예로 든다.",
+        "en": "John holds up Cain as the opposite of the love believers owe one another."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:LEV.2"
-    },
-    {
-      "type": "related",
-      "target": "chapter:DEU.26"
-    },
-    {
-      "type": "related",
-      "target": "chapter:HEB.11"
+      "target": "chapter:MAT.18",
+      "note": {
+        "ko": "예수께서 베드로에게 말씀하신 끝없는 용서는 라멕이 뽐낸 끝없는 복수와 정반대다.",
+        "en": "The limitless forgiveness Jesus teaches Peter is the reverse of Lamech's limitless revenge."
+      }
     }
   ],
   "sources": [
+    {
+      "source": "bible-text",
+      "locator": "GEN.4"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 4:2",
+      "supports": "Abel's name means breath or vapor"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 4:3",
+      "supports": "grain offerings were acceptable; Cain's offering judged a token gift; heart attitude"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 4:4-5",
+      "supports": "Abel gave the best animals and richest parts"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 4:7",
+      "supports": "sin pictured as an animal lying in wait"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 4:8",
+      "supports": "the word brother used seven times in 4:2-11"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 4:9",
+      "supports": "God's questions recall those of chapter 3; Cain's defiance"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 4:10",
+      "supports": "Abel's blood personified as a legal witness"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 4:11-12",
+      "supports": "Cain banished from the soil he had contaminated with innocent blood"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 4:15",
+      "supports": "sevenfold as the full weight of justice; the mark as gracious protection"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 4:16",
+      "supports": "Nod reflects Cain's fate; location unknown; exile to the east"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 4:17–5:32",
+      "supports": "contrast of the lines of Cain and Seth; cultural advances in Cain's line"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 4:17",
+      "supports": "Cain's wife probably a sister; the city perhaps built in defiance of the sentence"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 4:23-24",
+      "supports": "Lamech's boast as escalation of violence"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 4:26",
+      "supports": "Enosh means humankind; calling on the name of the Lord as sacrifice and prayer"
+    },
     {
       "source": "tyndale-osn",
       "locator": "Study notes, Genesis 4"
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "needs_review",
     "flags": [
-      "source_extract_unreviewed"
-    ]
+      "ai_generated",
+      "needs_fact_check",
+      "disputed_topic"
+    ],
+    "notes": "General knowledge beyond the supplied notes, to check: (1) the name Nod resembles the Hebrew word for wandering in 4:12, 14; (2) the mark of Cain was later misread as dark skin and used to justify racism; (3) Matt 18:22 echoes the seventy-sevenfold of Gen 4:24; (4) 1 John 3:12 cites Cain. Disputed: why Cain's offering was not accepted, and the identity of Cain's wife."
   },
   "text": {
-    "en": {
-      "origin": "source_extract",
-      "title": "Genesis 4",
-      "summary": "the best portions of the firstborn lambs: Or the firstborn of his flock and their fat portions. Abel was giving God the best animals and the richest parts. Abel’s offering, in contrast to Cain’s, was the best he had to offer.",
+    "ko": {
+      "origin": "authored",
+      "title": "네 아우가 어디 있느냐",
+      "summary": "에덴 밖에서 태어난 첫 형제 사이에서 첫 살인이 일어난다. 하나님은 분노한 가인에게 미리 경고하셨고, 살인 뒤에는 아벨의 피가 호소하는 소리를 들으신다. 가인의 후손은 성과 악기와 금속 도구를 만들지만 폭력도 함께 자라 라멕의 노래에 이른다. 문명이 발전한다고 해서 죄가 저절로 줄지는 않는다는 것을 4장은 보여 준다.",
       "sections": [
         {
-          "kind": "summary",
-          "heading": "Genesis 4:4-5",
-          "body": "*the best portions of the firstborn lambs:* Or the firstborn of his flock and their fat portions. Abel was giving God the best animals and the richest parts. Abel’s offering, in contrast to Cain’s, was the best he had to offer. True worship is a costly privilege.",
+          "kind": "context",
+          "heading": "3장의 메아리",
+          "body": "4장은 3장과 닮은 꼴로 짜여 있다. 3장에서 하나님은 아담에게 어디 있느냐고 물으셨고, 여기서는 가인에게 아우가 어디 있느냐고 물으신다. 두 번 다 사람은 대답을 피한다. 아담 때는 땅이 저주를 받았고, 이제는 가인이 땅에서 저주를 받는다. 그리고 가인도 에덴의 동쪽으로 떠난다. 하나님과의 관계가 깨진 일이 한 세대 만에 형제 사이의 살인으로 번진 것이다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.4.4-5"
+            "GEN.3.9-19",
+            "GEN.4.9-16"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 4:11-12",
-          "body": "As with his father (cp. [3:9-12](ref:GEN.3.9-12), [17-19](ref:GEN.3.17-19)), Cain’s interrogation ([4:9-10](ref:GEN.4.9-10)) was followed by God’s verdict. Adam’s sin had already caused *the ground* to be cursed. Now Cain was *cursed* and *banished* from the land he farmed because he had contaminated it with innocent blood.\n*homeless wanderer:* Cain was condemned to ceaseless roving in a land that would provide neither sustenance nor security. The effects of sin were escalating.",
+          "kind": "message",
+          "heading": "왜 가인의 제물은 받지 않으셨을까",
+          "body": "본문은 이유를 직접 말하지 않는다. 곡식이라서 거절된 것은 아니다. 훗날 율법은 곡식 제물도 드리게 한다(레 2:14). 실마리는 묘사의 차이에 있다. 아벨은 첫 새끼와 기름, 곧 가장 좋은 것을 드렸다고 하는데, 가인의 제물에는 그런 설명이 없다. Tyndale 해설은 이를 근거로 가인이 형식적인 제물을 드렸고 마음가짐이 문제였다고 본다. 히브리서도 아벨의 믿음에 주목한다(히 11:4).\n\n더 분명한 것은 그다음이다. 하나님은 가인을 버려두지 않고 먼저 말을 거신다. 죄는 문 앞에 웅크린 짐승처럼 그려지고, 가인은 그것을 다스려야 한다는 말을 듣는다. 살인은 피할 수 없는 운명이 아니라 경고를 듣고도 택한 길이었다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.4.11-12"
+            "GEN.4.3-7",
+            "LEV.2.14",
+            "HEB.11.4"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 4:13-14",
-          "body": "For Cain, eviction *from the land*—the domain of his vocation as a farmer (see [4:2](ref:GEN.4.2); cp. [3:23](ref:GEN.3.23))—amounted to exile from God’s *presence.* The Israelites were warned that unfaithfulness to the Sinai covenant would similarly result in eviction from the Promised Land and from God’s presence in the Temple (see, e.g., [Lev 26:27-32](ref:LEV.26.27-32)).",
+          "kind": "message",
+          "heading": "일곱 번 불린 아우, 말하는 피",
+          "body": "2–11절에는 형제를 뜻하는 말이 일곱 번 나온다. 저자는 가인이 죽인 사람이 누구인지 독자가 잊지 못하게 한다. 아벨이라는 이름은 숨, 덧없는 김을 뜻해 그의 짧은 생애와 겹친다. 이야기 속에서 아벨은 한마디도 하지 않는다. 그러나 죽은 뒤 그의 피가 법정의 증인처럼 하나님께 호소한다. 사람은 모른다고 잡아뗄 수 있어도, 하나님은 말없이 사라진 피해자의 목소리를 들으신다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.4.13-14"
+            "GEN.4.2-11"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 4:17–5:32",
-          "body": "These back-to-back genealogies do more than list names for the record. They contrast the ways that human culture spread, some in rebellion against God (Cain, [4:17-24](ref:GEN.4.17-24)) and some in obedience to God (Seth, [4:25–5:32](ref:GEN.4.25-5.32)). In Genesis, the history of the rejected branch is generally explained before carrying forward the line that led to Israel. Two points of contrast are especially worth noting: (1) Lamech, the seventh from Adam through the lineage of Cain, is the main focus of the first genealogy. Like his ancestor, Lamech took human life and had to live in constant fear of death as a consequence ([4:23-24](ref:GEN.4.23-24)). By contrast, Enoch, the seventh from Adam through the lineage of Seth (see [4:25–5:32](ref:GEN.4.25-5.32)), lived in a way that pleased God and avoided death altogether ([5:24](ref:GEN.5.24)). (2) Advances in human culture and technology came through Cain’s line (the first city, livestock, shelter, metallurgy, music), but the effects of sin still dominated. No technological advances are mentioned in Seth’s line; instead, people began “to worship the Lord” ([4:26](ref:GEN.4.26)) and to find “favor with the Lord” (see [6:8](ref:GEN.6.8)).",
+          "kind": "significance",
+          "heading": "가인의 표는 저주가 아니다",
+          "body": "농부였던 가인에게 땅에서 쫓겨나는 벌은 생업과 삶의 터전을 한꺼번에 잃는 일이었다. 그가 정착한 놋이라는 이름은 떠돈다는 말과 통하며, 위치는 알려져 있지 않다. 가인이 자기도 죽임을 당할까 두려워하자 하나님은 표를 주어 보호하신다. 표가 어떤 모양이었는지 본문은 말하지 않는다. 분명한 것은 그 목적이 낙인이 아니라 보호였다는 점이다. 훗날 이 표를 검은 피부로 해석해 인종 차별의 근거로 삼은 이들이 있었지만, 본문에는 그런 내용이 전혀 없다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.4.17-5.32"
+            "GEN.4.11-16"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 4:20-22",
-          "body": "Technological advancement masks increasing self-assertion and distance from God (see study note on 4:17–5:32).",
+          "kind": "people_places",
+          "heading": "기술은 늘고 폭력도 는다",
+          "body": "가인의 후손에게서 성과 목축, 음악, 금속 기술이 나온다. 본문은 이런 기술을 악하다고 하지 않는다. 다만 그 목록 끝에 라멕을 세운다. 두 아내를 둔 라멕은 자기를 다치게 한 젊은이를 죽였다고 아내들 앞에서 노래한다. 하나님이 가인을 보호하려고 하신 칠 배라는 말을 가져다가 칠십칠 배의 복수를 뽐내는 말로 바꾼다. 가인은 벌을 두려워했지만 라멕은 자기 살인을 자랑한다.",
+          "basis": "scripture",
           "refs": [
-            "GEN.4.20-22"
+            "GEN.4.17-24"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 4:23-24",
-          "body": "Lamech’s chilling taunt shows the further escalation of sin’s effects on humanity. Cain’s line had reached a crescendo of violence with Lamech’s contempt for life. In his arrogance, he put his deed into poetic verse.\n*punished seventy-seven times!* God warned that anyone who tried to kill Cain would experience the full weight of justice ([4:15](ref:GEN.4.15)). Lamech’s declaration that anyone who harmed him would receive an even more severe penalty is a claim to be accountable to no one, including God.",
+          "kind": "notes",
+          "heading": "가인의 아내는 누구였나",
+          "body": "본문은 가인의 아내가 어디서 왔는지 설명하지 않는다. Tyndale 해설은 아담에게 다른 딸들이 있었다는 5장 4절에 근거해 누이였을 것으로 추정한다. 가인이 자기를 죽일지 모른다고 두려워한 사람들이 누구인지도 본문은 밝히지 않는다. 저자의 관심은 인구의 기원보다 죄가 번져 가는 모습에 있다.",
+          "basis": "scholarly",
           "refs": [
-            "GEN.4.23-24"
+            "GEN.4.14",
+            "GEN.4.17",
+            "GEN.5.4"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 4:25-26",
-          "body": "The story returns to Adam and follows the line of Seth, whose lineage led to Abraham and the Israelite nation.",
+          "kind": "connections",
+          "heading": "셋과 에노스, 다른 길",
+          "body": "마지막 두 절에서 이야기는 아담에게로 돌아간다. 하와는 셋을 하나님이 아벨 대신 주신 아들로 받아들인다. 셋의 아들 에노스는 이름부터 사람이라는 뜻으로, 구약에서 이 말은 흔히 인간의 연약함을 드러낸다. 바로 그 무렵 사람들이 여호와를 부르며 예배하기 시작한다. 라멕의 자랑 바로 뒤에 놓인 이 짧은 기록은 노아와 아브라함으로 이어질 줄기를 가리킨다.",
+          "basis": "interpretation",
           "refs": [
             "GEN.4.25-26"
           ]
         }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.4.7",
+          "note": "살인 전에 주어진 경고다. 분노가 행동이 되기 전에 돌이킬 길이 있었다."
+        },
+        {
+          "ref": "GEN.4.9",
+          "note": "가인의 되물음에 하나님은 이어지는 심판으로 답하신다. 형제의 생명은 그의 책임이었다."
+        },
+        {
+          "ref": "GEN.4.26",
+          "note": "폭력의 계보가 끝난 자리에서 예배하는 사람들이 등장한다."
+        }
       ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "Where Is Your Brother?",
+      "summary": "The first brothers born outside Eden become the first murderer and the first victim. God warns the angry Cain beforehand, and afterward hears the cry of Abel's blood. Cain's descendants build a city and develop music and metalwork, but violence grows alongside them, ending in Lamech's boastful song. Genesis 4 shows that progress in civilization does not by itself reduce sin.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Echoes of chapter 3",
+          "body": "Chapter 4 is built to resemble chapter 3. There God asked Adam where he was; here he asks Cain where his brother is. Both times the human dodges the question. In Adam's case the ground was cursed; now Cain himself is cursed from the ground. And Cain, too, leaves for the east of Eden. Within a single generation, the break with God has spread to murder between brothers.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.3.9-19",
+            "GEN.4.9-16"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "Why was Cain's offering not accepted?",
+          "body": "The text never says directly. The problem was not that he brought produce, since the law later provides for grain offerings (Lev 2:14). The clue lies in how the gifts are described. Abel brought firstborn animals and their fat, the best he had; nothing similar is said of Cain's. On this basis Tyndale judges that Cain made a token gift and that his attitude was at fault. Hebrews likewise points to Abel's faith (Heb 11:4).\n\nWhat follows is clearer. God does not abandon Cain but speaks to him first. Sin is pictured as an animal crouching at the door, and Cain is told he must master it. The murder was not fate. It was a path chosen after a warning.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.4.3-7",
+            "LEV.2.14",
+            "HEB.11.4"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "Seven times a brother, and blood that speaks",
+          "body": "The word brother appears seven times in verses 2–11; the author will not let us forget whom Cain killed. Abel's name means breath or vapor, which suits his short life. He never speaks a word in the story. Yet after his death his blood appeals to God like a witness in court. A killer may claim to know nothing, but God hears the voice of a victim who has been silenced.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.4.2-11"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "The mark of Cain is not a curse",
+          "body": "For a farmer, being driven from the soil meant losing both livelihood and home. The name Nod, where Cain settles, is related to the idea of wandering, and its location is unknown. When Cain fears being killed in turn, God gives him a mark for protection. The text does not say what it looked like. What is clear is that it was meant to guard him, not to brand him. Some later readers claimed the mark was dark skin and used it to defend racism; nothing in the passage says any such thing.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.4.11-16"
+          ]
+        },
+        {
+          "kind": "people_places",
+          "heading": "Skills grow, and so does violence",
+          "body": "A city, herding, music and metalwork all appear among Cain's descendants. The text does not call these skills evil. But it places Lamech at the end of the list. Lamech, who has two wives, sings to them of killing a young man who had injured him. He takes the word sevenfold, which God had used to protect Cain, and turns it into a boast of seventy-sevenfold revenge. Cain feared punishment; Lamech is proud of his killing.",
+          "basis": "scripture",
+          "refs": [
+            "GEN.4.17-24"
+          ]
+        },
+        {
+          "kind": "notes",
+          "heading": "Who was Cain's wife?",
+          "body": "The text does not explain where Cain's wife came from. Tyndale suggests she was probably a sister, since 5:4 says Adam had other daughters. Nor are we told who the people were that Cain feared might kill him. The author is less interested in the origins of the population than in how sin spreads.",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.4.14",
+            "GEN.4.17",
+            "GEN.5.4"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "Seth and Enosh: another way",
+          "body": "The last two verses return to Adam. Eve receives Seth as a son God has given in Abel's place. Seth's own son is Enosh, whose name means humankind, a word the Old Testament often uses to bring out human frailty. It is around then that people begin to worship the Lord by name. Set directly after Lamech's boast, this brief notice points to the line that will lead to Noah and Abraham.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.4.25-26"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.4.7",
+          "note": "A warning given before the murder. There was still a way back before anger became action."
+        },
+        {
+          "ref": "GEN.4.9",
+          "note": "God answers Cain's retort with the judgment that follows: his brother's life was his responsibility."
+        },
+        {
+          "ref": "GEN.4.26",
+          "note": "Where the record of violence ends, worshipers appear."
+        }
+      ],
+      "translatedFrom": "ko"
     }
-  },
-  "book": "GEN",
-  "chapter": 4
+  }
 }

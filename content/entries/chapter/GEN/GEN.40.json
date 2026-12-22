@@ -2,87 +2,238 @@
   "schema": 1,
   "id": "chapter:GEN.40",
   "type": "chapter_overview",
-  "version": 1,
-  "updated": "2026-12-21",
+  "version": 2,
+  "updated": "2026-12-22",
+  "book": "GEN",
+  "chapter": 40,
   "refs": [
     "GEN.40"
   ],
-  "tags": [],
+  "tags": [
+    "joseph",
+    "dreams",
+    "faithfulness",
+    "injustice",
+    "providence"
+  ],
   "relations": [
     {
       "type": "part_of",
       "target": "book:GEN"
+    },
+    {
+      "type": "background",
+      "target": "chapter:GEN.37",
+      "note": {
+        "ko": "꿈 때문에 구덩이에 던져졌던 요셉이 이제 갇힌 곳에서 남의 꿈을 풀어 준다.",
+        "en": "Joseph, thrown into a pit because of his dreams, now interprets the dreams of others in confinement."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.41",
+      "note": {
+        "ko": "두 해 뒤 바로의 꿈 앞에서 술 맡은 관원장이 비로소 요셉을 떠올린다.",
+        "en": "Two years later Pharaoh's dreams finally bring Joseph back to the cupbearer's mind."
+      }
+    },
+    {
+      "type": "parallel",
+      "target": "chapter:DAN.2",
+      "note": {
+        "ko": "다니엘도 이방 왕의 꿈 앞에서 비밀을 밝히는 분은 하나님이라고 말한다.",
+        "en": "Daniel, too, facing a foreign king's dream, says that it is God who reveals what is hidden."
+      }
     }
   ],
   "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 40:1-23",
+      "supports": "Joseph's readiness to interpret shows he still trusted God's revelation; fulfillment as confirmation"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 40:1-4",
+      "supports": "Joseph trusted with two of Pharaoh's chief officials"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 40:5-8",
+      "supports": "why the officials were troubled; interpretation belongs to God"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 40:9-19",
+      "supports": "the two dreams prepare for Pharaoh's two dreams"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 40:14-15",
+      "supports": "Joseph saw a chance to seek release"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 40:20-22",
+      "supports": "the baker's death and the absolute authority of the king's word"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 40:23",
+      "supports": "forgotten by the cupbearer but not by God"
+    },
+    {
+      "source": "bible-text",
+      "locator": "GEN.40"
+    },
     {
       "source": "tyndale-osn",
       "locator": "Study notes, Genesis 40"
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "needs_review",
     "flags": [
-      "source_extract_unreviewed"
-    ]
+      "ai_generated",
+      "needs_fact_check"
+    ],
+    "notes": "Hebrew points from general knowledge to check: (1) the expression lift up the head is used in 40:13, 19 and 20 (KRV renders v19 as cutting off the head); (2) the word for the dungeon in 40:15 is the same as the pit in ch 37; (3) the kindness requested in 40:14 is hesed. The text does not say what the two officials had done, and the entry says so."
   },
   "text": {
-    "en": {
-      "origin": "source_extract",
-      "title": "Genesis 40",
-      "summary": "Joseph did not lose faith in God’s promises, as evidenced by his readiness to interpret the dreams of two prisoners. He was still convinced that God’s revelation in his own two dreams (37:5-11) was true, and he had not abandoned hope that they would be fulfilled.",
+    "ko": {
+      "origin": "authored",
+      "title": "잊힌 사람, 잊지 않으시는 하나님",
+      "summary": "옥에 갇힌 요셉은 바로의 두 관원장을 섬기다가 그들의 근심을 알아차리고 꿈을 풀어 준다. 해석은 사흘 만에 그대로 이루어져 한 사람은 복직하고 한 사람은 죽는다. 그러나 살아난 관원장은 요셉의 부탁을 잊는다. 하나님의 뜻을 바르게 전한 사람도 기다림에서 면제되지는 않는다는 것을 이 장은 숨기지 않는다.",
       "sections": [
         {
-          "kind": "summary",
-          "heading": "Genesis 40:1-23",
-          "body": "Joseph did not lose faith in God’s promises, as evidenced by his readiness to interpret the dreams of two prisoners. He was still convinced that God’s revelation in his own two dreams ([37:5-11](ref:GEN.37.5-11)) was true, and he had not abandoned hope that they would be fulfilled. When the fellow prisoners’ dreams were fulfilled exactly as Joseph said, this confirmed that his previous dreams were from God.",
+          "kind": "context",
+          "heading": "왕의 죄수들과 만나다",
+          "body": "39장 끝에서 요셉이 갇힌 곳은 왕의 죄수를 두는 옥이었다. 그 덕분에 그는 바로의 술 맡은 관원장과 떡 굽는 관원장을 만난다. 왕이 마시고 먹는 것을 맡은 높은 신하들이다. 두 사람이 무슨 잘못을 했는지 본문은 말하지 않는다.\n\n시위대장은 요셉에게 이들의 시중을 맡긴다. 신뢰를 받았다는 뜻이지만, 여전히 종이자 죄수의 자리다.",
+          "basis": "scripture",
           "refs": [
-            "GEN.40.1-23"
+            "GEN.40.1-4",
+            "GEN.39.20"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "남의 근심을 알아보는 눈",
+          "body": "이야기는 작은 물음에서 움직이기 시작한다. 아침에 들어간 요셉이 두 사람의 어두운 얼굴을 보고 까닭을 묻는다. 억울하게 갇힌 사람이 다른 이의 표정을 살핀 것이다.\n\n두 사람은 꿈이 앞날과 관련되었다고 느끼면서도 풀어 줄 사람이 없어 괴로워했다. 요셉은 해석이 하나님께 속한 일이라고 먼저 말한 뒤에 꿈을 들려 달라고 한다. 자기 재주를 내세우지 않은 것이다. Tyndale 해설은 여기서 요셉의 믿음을 본다. 자신의 두 꿈이 이루어질 기미조차 없던 때에도, 꿈으로 뜻을 알리시는 하나님을 여전히 신뢰했다는 것이다.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.40.5-8",
+            "GEN.37.5-11"
           ]
         },
         {
           "kind": "summary",
-          "heading": "Genesis 40:1-4",
-          "body": "*Joseph* was so faithful and trustworthy that *the captain of the guard* trusted him with the care of two of Pharaoh’s *chief... officials*.",
+          "heading": "닮은 두 꿈, 갈라진 두 운명",
+          "body": "꿈은 서로 닮았다. 세 가지와 세 광주리는 모두 사흘을 뜻하고, 둘 다 바로에게 올릴 것이 나온다. 그러나 술 맡은 관원장은 잔을 바로의 손에 드리는 데까지 이르고, 떡 굽는 관원장의 음식은 새들이 먹어 버린다.\n\n히브리어 본문은 머리를 든다는 같은 표현으로 두 사람의 앞날을 말한다. 한 사람에게는 지위가 회복된다는 뜻이고, 다른 사람에게는 목이 잘린다는 뜻이다. 사흘째 바로의 생일 잔치에서 말 그대로 이루어진다. 요셉은 듣기 좋은 해석만 전하지 않았다. 왕의 한마디에 생사가 갈리는 세계의 냉혹함도 이 대목에 드러난다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.40.1-4"
+            "GEN.40.9-22"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 40:5-8",
-          "body": "*Pharaoh’s cup-bearer and baker* looked *worried* because they knew that their futures were somehow bound up in these ominous and disturbing dreams that they could not understand.\nJoseph still had faith that *interpreting dreams is God’s business* and that he would understand them with God’s help. He knew he had not misinterpreted his own dreams.",
+          "kind": "message",
+          "heading": "나를 기억해 달라는 부탁",
+          "body": "요셉은 술 맡은 관원장에게 바로 앞에서 자기 사정을 말해 달라고 부탁한다. 하나님을 신뢰하면서도 억울함을 말하고 풀려날 길을 찾는다. 믿음은 고통을 괜찮은 척하는 일이 아니다.\n\n그는 자신이 히브리 땅에서 강제로 끌려왔고 애굽에서도 갇힐 일을 하지 않았다고 말한다. 여기서 옥을 가리키는 히브리어는 형들이 그를 던져 넣은 구덩이와 같은 말이다. 요셉의 처지에서 두 장소는 하나로 이어져 있었다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.40.5-8"
+            "GEN.40.14-15",
+            "GEN.37.24"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 40:9-19",
-          "body": "Joseph listened to the dreams and offered their interpretations. These dreams were not trivial; they were ominous warnings from God about what everyone was going to face. These two dreams prepared for Pharaoh’s two dreams, which revealed the periods of life and death that the nation would soon experience.",
+          "kind": "significance",
+          "heading": "잊었다는 말로 끝나는 장",
+          "body": "부탁받은 사람은 풀려나자 요셉을 잊는다. 이야기는 여기서 뚝 끊기고, 다음 장은 두 해가 지난 뒤에야 시작된다. 그동안 요셉에게는 아무 설명도 주어지지 않는다.\n\n그래도 헛된 만남은 아니었다. 이 두 꿈은 다음 장에 나올 바로의 두 꿈을 준비한다. 해석이 정확히 이루어진 일을 아는 증인이 왕 곁에 있기 때문이다. Tyndale 해설의 말처럼 관원장은 잊었지만 하나님은 잊지 않으셨다. 다만 이 말은 뒷이야기를 아는 독자의 고백이며, 옥에 남은 요셉에게는 아직 보이지 않는 일이었다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.40.9-19"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 40:14-15",
-          "body": "Because he knew that the chief cup-bearer was going back into Pharaoh’s personal service, Joseph saw an opportunity to seek his own release from prison.",
-          "refs": [
-            "GEN.40.14-15"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 40:20-22",
-          "body": "The interpretations Joseph gave the prisoners proved true. The death of the *chief baker* speaks of the harsh realities of life in ancient Egypt, with a king whose word was his land’s highest law.",
-          "refs": [
-            "GEN.40.20-22"
+            "GEN.40.23",
+            "GEN.41.1",
+            "GEN.41.9-13"
           ]
         }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.40.8",
+          "note": "요셉은 자기 능력보다 하나님을 먼저 내세운다. 바로 앞에서도 같은 태도를 보인다(41:16)."
+        },
+        {
+          "ref": "GEN.40.23",
+          "note": "장을 닫는 이 짧은 문장이 두 해의 침묵을 연다."
+        }
       ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "Forgotten, but Not by God",
+      "summary": "In prison Joseph attends two of Pharaoh's officials, notices their distress, and interprets their dreams. Within three days everything happens as he said: one man is restored and the other is put to death. But the one who lives forgets Joseph's request. The chapter is honest about it. Even someone who speaks truly for God is not excused from waiting.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Among the king's prisoners",
+          "body": "At the end of chapter 39 Joseph was put in the prison that held the king's prisoners. That is how he meets Pharaoh's chief cupbearer and chief baker, high officials responsible for what the king drank and ate. The text does not say what they had done wrong.\n\nThe captain of the guard assigns Joseph to attend them. It is a sign of trust, but his position is still that of a slave and a prisoner.",
+          "basis": "scripture",
+          "refs": [
+            "GEN.40.1-4",
+            "GEN.39.20"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "Noticing someone else's trouble",
+          "body": "The story turns on a small question. Coming in one morning, Joseph sees the two men's gloomy faces and asks what is wrong. A man who has been jailed unjustly is paying attention to how others feel.\n\nThe officials sensed that their dreams concerned their future and were troubled that no one could explain them. Before asking to hear the dreams, Joseph says that interpretation belongs to God; he does not advertise a skill of his own. Tyndale sees his faith here. Even with no sign that his own two dreams would come true, he still trusted the God who makes his purposes known through dreams.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.40.5-8",
+            "GEN.37.5-11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Similar dreams, opposite endings",
+          "body": "The dreams are alike. Three branches and three baskets both mean three days, and both contain something meant for Pharaoh. But the cupbearer gets as far as placing the cup in Pharaoh's hand, while birds eat the baker's food.\n\nThe Hebrew text uses the same expression, lifting the head, for both men's futures. For one it means being restored to office, for the other losing his head. On the third day, at Pharaoh's birthday feast, it happens just so. Joseph did not deliver only the welcome interpretation. The scene also shows the harshness of a world where one word from the king decides who lives.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.40.9-22"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "A plea to be remembered",
+          "body": "Joseph asks the cupbearer to raise his case with Pharaoh. He trusts God, and he also names the injustice and looks for a way out. Faith does not mean pretending that suffering is fine.\n\nHe says he was taken by force from the land of the Hebrews and has done nothing in Egypt to deserve prison. The Hebrew word he uses for the dungeon is the same one used for the pit into which his brothers threw him. For Joseph, the one place led straight to the other.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.40.14-15",
+            "GEN.37.24"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "A chapter that ends in forgetting",
+          "body": "Once free, the man forgets Joseph. The story breaks off there, and the next chapter opens only after two years have gone by. Joseph is given no explanation in the meantime.\n\nStill, the meeting was not wasted. These two dreams prepare for Pharaoh's two dreams in the next chapter, because someone close to the king now knows that Joseph's interpretations came true. As Tyndale says, the cupbearer forgot, but God did not. That, however, is what readers who know the rest of the story can say. Joseph, left in prison, could not yet see it.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.40.23",
+            "GEN.41.1",
+            "GEN.41.9-13"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.40.8",
+          "note": "Joseph points to God before any ability of his own. He will do the same before Pharaoh (41:16)."
+        },
+        {
+          "ref": "GEN.40.23",
+          "note": "This short closing sentence opens two years of silence."
+        }
+      ],
+      "translatedFrom": "ko"
     }
-  },
-  "book": "GEN",
-  "chapter": 40
+  }
 }

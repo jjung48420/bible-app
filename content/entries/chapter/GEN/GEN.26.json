@@ -2,127 +2,289 @@
   "schema": 1,
   "id": "chapter:GEN.26",
   "type": "chapter_overview",
-  "version": 1,
-  "updated": "2026-12-21",
+  "version": 2,
+  "updated": "2026-12-22",
+  "book": "GEN",
+  "chapter": 26,
   "refs": [
     "GEN.26"
   ],
-  "tags": [],
+  "tags": [
+    "famine",
+    "deception",
+    "blessing",
+    "wells",
+    "covenant",
+    "peacemaking"
+  ],
   "relations": [
     {
       "type": "part_of",
       "target": "book:GEN"
     },
     {
-      "type": "related",
-      "target": "chapter:1SA.21"
+      "type": "parallel",
+      "target": "chapter:GEN.20",
+      "note": {
+        "ko": "아브라함도 그랄에서 사라를 누이라 속였다. 그때는 왕이 사라를 데려갔지만 이번에는 리브가를 데려가지 않는다.",
+        "en": "Abraham too passed Sarah off as his sister in Gerar. Then the king took her; this time Rebekah is not taken."
+      }
     },
     {
-      "type": "related",
-      "target": "chapter:PSA.34"
+      "type": "parallel",
+      "target": "chapter:GEN.12",
+      "note": {
+        "ko": "흉년을 만난 아브라함은 애굽으로 내려갔지만, 이삭은 내려가지 말라는 말씀을 듣는다.",
+        "en": "Faced with famine, Abraham went down to Egypt; Isaac is told not to."
+      }
+    },
+    {
+      "type": "parallel",
+      "target": "chapter:GEN.21",
+      "note": {
+        "ko": "우물 다툼과 그랄 왕과의 맹세, 브엘세바라는 이름이 아브라함 때와 짝을 이룬다.",
+        "en": "The quarrel over wells, the oath with the king of Gerar and the name Beersheba match events in Abraham's day."
+      }
+    },
+    {
+      "type": "precedes",
+      "target": "chapter:GEN.27",
+      "note": {
+        "ko": "에서의 결혼으로 생긴 부모의 근심이 27장의 끝에서 다시 나온다.",
+        "en": "The parents' grief over Esau's marriages returns at the end of chapter 27."
+      }
     }
   ],
   "sources": [
+    {
+      "source": "bible-text",
+      "locator": "GEN.26"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 26:1-35",
+      "supports": "a digression from Jacob's story; the blessing passed to Isaac despite his failures"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 26:1",
+      "supports": "this Abimelech probably not the man of chapter 20; a dynastic name or title"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 26:2-5",
+      "supports": "legal terms later used in Deuteronomy"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 26:6-11",
+      "supports": "relation to the other wife-sister stories"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 26:8",
+      "supports": "wordplay between Isaac's name and the verb for caressing"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 26:14-16",
+      "supports": "envy, stopped wells and expulsion"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 26:17-22",
+      "supports": "Isaac gave up wells rather than fight"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 26:26-33",
+      "supports": "treaty similar to that with Abraham"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 26:33",
+      "supports": "the name of the well renewed by the oath"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 26:34-35",
+      "supports": "Esau's marriages prepare for chapter 27"
+    },
     {
       "source": "tyndale-osn",
       "locator": "Study notes, Genesis 26"
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "needs_review",
     "flags": [
-      "source_extract_unreviewed"
-    ]
+      "ai_generated",
+      "needs_fact_check",
+      "disputed_topic"
+    ],
+    "notes": "General knowledge to check: (1) this is the one chapter in which Isaac is the main actor; (2) meanings of Esek (contention), Sitnah (opposition) and Rehoboth (wide places); (3) many scholars treat Philistines here as a later name for the area, and the three wife-sister stories and two Beersheba namings as variant traditions; (4) some scholars see 26:5 as the wording of a later Deuteronomic editor; (5) the events may be set before the twins' birth, since no children are mentioned before 26:34. The distinction between earlier and later Philistines comes from the Tyndale note on Genesis 21:32, which is in the brief for chapter 21, not chapter 26, so it is not listed as a citation here."
   },
   "text": {
-    "en": {
-      "origin": "source_extract",
-      "title": "Genesis 26",
-      "summary": "In this digression from Jacob’s story, Isaac’s prosperity (ch 26) shows that the blessing had passed to him (cp. 25:11) despite his failures of faith.",
+    "ko": {
+      "origin": "authored",
+      "title": "아버지의 우물을 다시 파다",
+      "summary": "이삭은 아버지의 길을 다시 걷는다. 흉년을 만나고, 그랄에서 아내를 누이라 속이고, 우물을 두고 다투고, 브엘세바에서 맹세를 맺는다. 아버지의 약속을 물려받았지만 아버지의 두려움도 물려받았다. 그래도 하나님은 그와 함께하시고, 이삭은 싸우는 대신 자리를 옮기며 끝내 평화에 이른다. 약속은 세대마다 새로 살아 내야 하는 것이었다.",
       "sections": [
         {
-          "kind": "summary",
-          "heading": "Genesis 26:1-35",
-          "body": "In this digression from Jacob’s story, Isaac’s prosperity (ch [26](ref:GEN.26.1-35)) shows that the blessing had passed to him (cp. [25:11](ref:GEN.25.11)) despite his failures of faith.",
+          "kind": "context",
+          "heading": "이삭이 주인공인 한 장",
+          "body": "이삭은 아버지 아브라함과 아들 야곱 사이에서 조용한 인물이다. 그가 이야기를 이끄는 장은 사실상 이곳뿐이다. 쌍둥이 이야기 사이에 끼어 있어 흐름이 끊긴 듯 보이고, 에서의 결혼을 전하는 끝부분 말고는 자녀가 언급되지 않아 쌍둥이가 태어나기 전의 일일 수도 있다. 장자의 명분과 축복을 둘러싼 다툼 사이에서, 이 장은 그 복이 무엇인지를 먼저 보여 준다. 흉년에 아브라함은 애굽으로 내려갔지만 이삭은 그 땅에 머물라는 말씀을 듣고, 함께하시겠다는 약속을 받는다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.26.1-35"
+            "GEN.12.10",
+            "GEN.25.11",
+            "GEN.26.1-6"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 26:2-5",
-          "body": "The Lord assured Isaac that the covenant promises (cp. [12:2-3](ref:GEN.12.2-3); [15:5-8](ref:GEN.15.5-8); [17:3-8](ref:GEN.17.3-8); [22:15-18](ref:GEN.22.15-18); [28:13-14](ref:GEN.28.13-14)) would pass to him because Abraham faithfully *listened* to God and *obeyed all* his *requirements, commands, decrees, and instructions*. These terms were later used in Deuteronomy to describe God’s full legal covenant with Israel. An Israelite reader would immediately think of the complete Torah when hearing these words and be prompted to obey God’s law as Abraham did, though Abraham had only a few commands from the Lord. Through these words, the text emphasizes that Abraham would have obeyed the later commands if he had had them, because he was an obedient servant of the Lord.",
+          "kind": "message",
+          "heading": "물려받은 두려움",
+          "body": "함께하시겠다는 약속을 듣고도 이삭은 목숨을 잃을까 두려워 리브가를 누이라 한다. 이번에는 왕이 여인을 데려가지 않았고, 꿈이나 재앙도 없다. 왕이 창밖으로 두 사람이 다정하게 있는 모습을 보고 알아챘을 뿐이다. 껴안다로 옮긴 히브리어는 이삭의 이름과 같은 뿌리에서 나왔고, 21장에서 이스마엘의 행동을 가리킨 말이기도 하다.\n\n이삭은 자기 두려움을 말하지만, 아비멜렉은 리브가가 해를 입고 백성이 죄를 짊어질 뻔했다고 지적한다. 이삭이 헤아리지 않은 다른 사람의 위험을 이방 왕이 먼저 본다. 왕은 이 부부를 건드리지 말라고 명한다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.26.2-5"
+            "GEN.21.9",
+            "GEN.26.7-11"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 26:6-11",
-          "body": "While staying in Gerar, Isaac, like his father, deceived people into believing that his wife was his sister. Some suppose that this story duplicates the stories of Abraham’s deception ([12:10-20](ref:GEN.12.10-20); [20:1-18](ref:GEN.20.1-18)), but the differences are greater than the similarities, and the son’s repetition of his father’s lie is natural. Through numerous parallels with Abraham, ch [26](ref:GEN.26.1-35) shows how God’s plan continued with Isaac. Even when Isaac jeopardized the covenant as his father had, God prevented disaster and preserved the marriage. Abraham’s descendants would be blessed because of Abraham, but they had to exercise their own faith to enjoy the blessings. Genuine faith in God’s promises engenders a fearless walk with him; cowering in fear endangers the blessing and mocks the faith.",
+          "kind": "notes",
+          "heading": "반복과 이름을 둘러싼 논의",
+          "body": "아내를 누이라 속인 이야기는 12장, 20장에 이어 세 번째다. 하나의 전승이 여러 갈래로 전해졌다고 보는 학자가 많지만, Tyndale 해설은 차이가 더 크다며 아들이 아버지의 거짓말을 따라 한 별개의 사건으로 본다. 이 장의 아비멜렉도 20장의 왕과 다른 사람이며, 이 이름이 왕조의 이름이나 칭호였으리라고 설명한다.\n\n블레셋이라는 이름도 논의가 있다. 역사에 잘 알려진 블레셋 사람은 족장 시대보다 훨씬 뒤에 이 해안에 정착했다. 그래서 여기서는 후대의 이름으로 그 지역의 이전 주민을 불렀다고 보는 설명이 널리 받아들여진다.",
+          "basis": "scholarly",
           "refs": [
+            "GEN.12.10-20",
+            "GEN.20.1-18",
+            "GEN.26.1",
             "GEN.26.6-11"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 26:10-11",
-          "body": "Isaac, like his father, was rebuked by *Abimelech* (see study note on 20:1-18). This legal wording would remind Israel of how important it was to preserve marital purity. Abimelech recognized the danger to his own people. Though his decree preserved his own society, it was also a word from God that preserved the sanctity of Isaac’s and Israel’s marriages. If Isaac’s marriage had ended here, there would have been no Israelite society.",
+          "kind": "culture",
+          "heading": "우물 이름에 새긴 다툼과 평화",
+          "body": "이삭은 농사로 백 배를 거두고 큰 부자가 된다. 이를 시기한 블레셋 사람들은 아브라함 때 판 우물을 흙으로 메운다. 마른 땅에서 우물을 막는 것은 삶의 터전을 빼앗는 일이다. 떠나라는 말을 들은 이삭은 골짜기로 옮겨 아버지의 우물을 다시 파고 옛 이름을 되살린다.\n\n새로 판 우물을 두고 또 다툼이 일자 그는 이름을 붙이고 옮겨 간다. 에섹은 다툼, 싯나는 대적함이라는 뜻이다. 세 번째 우물에는 다툼이 없어 넓은 곳이라는 뜻의 르호봇이라 부른다. 힘이 없어서만은 아니었다. 왕이 두려워할 만큼 강해진 사람이 싸움 대신 양보를 택한 것이다.",
+          "basis": "historical",
           "refs": [
-            "GEN.26.10-11"
+            "GEN.26.12-22"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 26:12-13",
-          "body": "*Isaac* lived in the land as a temporary settler, enjoying abundant prosperity because of God’s blessing; *his crops* flourished and he became* very rich*.",
+          "kind": "significance",
+          "heading": "쫓아낸 이들과 나눈 식탁",
+          "body": "브엘세바에서 하나님은 다시 나타나 두려워하지 말라고 하신다. 이 장을 끌고 온 것이 이삭의 두려움이었으니 꼭 맞는 말씀이다. 이삭은 단을 쌓고 예배한다. 그 뒤 자신을 내보낸 아비멜렉이 찾아와 하나님이 이삭과 함께 계심을 보았다며 맹세를 청한다. 이삭은 서운함을 숨기지 않고 말하지만, 곧 잔치를 베풀고 평안히 보낸다. 바로 그날 종들이 물을 얻었다고 알린다. 21장에서 아브라함의 맹세로 붙은 브엘세바라는 이름이 아들의 맹세로 다시 새겨진다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.26.12-13"
+            "GEN.21.31",
+            "GEN.26.23-33"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 26:14-16",
-          "body": "*The Philistines* envied Isaac’s prosperity and *filled* his *wells with dirt*. The king then *ordered Isaac to leave* that region because he was *too powerful* for them (cp. [21:22-23](ref:GEN.21.22-23)).",
+          "kind": "connections",
+          "heading": "아브라함의 순종과 뒤따를 갈등",
+          "body": "5절은 아브라함이 하나님의 명령과 계명과 율례와 법도를 지켰다고 말한다. 시내산 율법이 아직 없던 때인데도 훗날의 율법 용어가 쓰였다. Tyndale 해설은 율법을 받은 이스라엘 독자가 아브라함에게서 순종의 본을 보게 하려는 표현으로 읽는다. 후대 편집의 흔적으로 보는 학자도 있다.\n\n마지막 두 절은 분위기를 바꾼다. 에서가 헷 여인 둘과 결혼하고 부모는 근심한다. 이 짧은 언급이 축복을 둘러싼 27장의 소동과 야곱의 길 떠남을 준비한다.",
+          "basis": "scholarly",
           "refs": [
-            "GEN.26.14-16"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 26:17-22",
-          "body": "*Isaac moved... to the Gerar Valley* (away from the city of Gerar itself, [26:6](ref:GEN.26.6), but probably still within ten miles) and *reopened* his father’s *wells*. Isaac was also opposed there, but chose not to fight back; he relinquished one well after another until God’s blessing outdid the opposition. Whenever Isaac reopened a well, and regardless of how often enemies caused them to cave in, he found water. God was blessing Isaac and that blessing could not be hindered. Finally, the Philistines left Isaac alone.",
-          "refs": [
-            "GEN.26.17-22"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 26:23-25",
-          "body": "At *Beersheba,... the* Lord *appeared to* Isaac to confirm his covenant (cp. [21:31-33](ref:GEN.21.31-33)). *Isaac* responded in faith as his father had done by building *an altar* to the Lord and proclaiming the Lord’s identity and nature (see study note on 12:8; [21:33](ref:GEN.21.33)).",
-          "refs": [
-            "GEN.26.23-25"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 26:26-33",
-          "body": "This *treaty* is similar to the one an earlier king had made with Abraham (cp. [21:22-31](ref:GEN.21.22-31)). This king acknowledged that God was blessing Isaac and realized that a treaty with Isaac would benefit him. No opposition can hinder God’s blessing—it will flourish, and other nations will see it and seek peace with God’s people to share in the blessing.",
-          "refs": [
-            "GEN.26.26-33"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 26:34-35",
-          "body": "Esau’s marriages illustrate how unfit he was to lead the covenant people into God’s blessings, and how foolish was Isaac’s later attempt to bless Esau ([27:1-40](ref:GEN.27.1-40)). Esau later married a third wife in a vain attempt to do the right thing ([28:6-9](ref:GEN.28.6-9)).",
-          "refs": [
-            "GEN.26.34-35"
+            "GEN.26.5",
+            "GEN.26.34-35",
+            "GEN.27.46"
           ]
         }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.26.22",
+          "note": "세 번째 우물에서 다툼이 멎는다. 이삭은 넓어진 자리를 하나님이 주신 것으로 고백한다."
+        },
+        {
+          "ref": "GEN.26.24",
+          "note": "두려움에 끌려 거짓말했던 이삭에게 하나님이 두려워하지 말라고 하신다."
+        }
       ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "Digging His Father's Wells Again",
+      "summary": "Isaac walks his father's road again. He faces famine, calls his wife his sister in Gerar, meets quarrels over wells and swears an oath at Beersheba. He has inherited his father's promise, and his father's fear as well. Still God is with him, and by moving on rather than fighting, Isaac comes at last to peace. The promise had to be lived out afresh in each generation.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "The one chapter that is Isaac's",
+          "body": "Between his father Abraham and his son Jacob, Isaac is a quiet figure. This is really the only chapter in which he leads the story. It seems to interrupt the account of the twins, and since no children are mentioned until the closing note on Esau's marriages, most of it may describe a time before they were born. Set between the struggles over birthright and blessing, it shows first what that blessing is. In a famine Abraham had gone down to Egypt, but Isaac is told to stay in the land and is promised God's presence.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.12.10",
+            "GEN.25.11",
+            "GEN.26.1-6"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "An inherited fear",
+          "body": "Even after hearing that God will be with him, Isaac fears for his life and says Rebekah is his sister. This time the king does not take the woman, and there is no dream or plague. He simply looks out of a window, sees the couple being affectionate and understands. The Hebrew verb for what he saw shares its root with Isaac's name, and it is the same verb used of Ishmael in chapter 21.\n\nIsaac speaks of his own fear. Abimelech points out that Rebekah could have been violated and his people made guilty. A foreign king is the first to see the danger to others that Isaac had not considered, and he orders that no one touch the couple.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.21.9",
+            "GEN.26.7-11"
+          ]
+        },
+        {
+          "kind": "notes",
+          "heading": "Debates about repetition and names",
+          "body": "This is the third story of a wife passed off as a sister, after chapters 12 and 20. Many scholars think one tradition came down in several forms. Tyndale finds the differences greater and sees a separate event in which the son copies his father's lie. It also suggests that this Abimelech is not the king of chapter 20, and that the name was a dynastic name or title.\n\nThe name Philistine is debated too. The Philistines best known to history settled on this coast long after the patriarchs. A widely accepted explanation is that a later name is used here for the earlier people of the region.",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.12.10-20",
+            "GEN.20.1-18",
+            "GEN.26.1",
+            "GEN.26.6-11"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "Quarrels and peace in the names of wells",
+          "body": "Isaac's crops yield a hundredfold and he becomes very rich. His envious neighbors fill the wells from Abraham's day with earth. In dry country, blocking a well takes away a person's livelihood. Told to leave, Isaac moves to the valley, reopens his father's wells and restores their old names.\n\nWhen new wells bring new quarrels, he names each one and moves on. Esek means contention and Sitnah means opposition. No one disputes the third, so he calls it Rehoboth, meaning wide places. This was not simply weakness. A man strong enough to worry a king chose to give way rather than fight.",
+          "basis": "historical",
+          "refs": [
+            "GEN.26.12-22"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "A table shared with those who sent him away",
+          "body": "At Beersheba God appears again and tells him not to be afraid, the very word needed by a man whose fear has shaped the chapter. Isaac builds an altar and worships. Then Abimelech, who had sent him away, comes to say that he has seen God is with Isaac and to ask for an oath. Isaac does not hide his hurt, but he gives a feast and sends them off in peace. That same day his servants report that they have found water. The name Beersheba, tied to Abraham's oath in chapter 21, is confirmed by the oath of his son.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.21.31",
+            "GEN.26.23-33"
+          ]
+        },
+        {
+          "kind": "connections",
+          "heading": "Abraham's obedience, trouble ahead",
+          "body": "Verse 5 says that Abraham kept God's commands, statutes and laws. The law of Sinai did not yet exist, but the vocabulary is that of later law. Tyndale reads it as a way of showing Israelites who had received the law a model of obedience in Abraham. Some scholars see the hand of a later editor.\n\nThe last two verses change the mood. Esau marries two Hittite women, and his parents are grieved. This brief notice prepares for the turmoil over the blessing in chapter 27 and for Jacob's departure.",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.26.5",
+            "GEN.26.34-35",
+            "GEN.27.46"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.26.22",
+          "note": "At the third well the quarrel stops. Isaac acknowledges that God has given him this room."
+        },
+        {
+          "ref": "GEN.26.24",
+          "note": "To the Isaac who lied out of fear, God says not to be afraid."
+        }
+      ],
+      "translatedFrom": "ko"
     }
-  },
-  "book": "GEN",
-  "chapter": 26
+  }
 }

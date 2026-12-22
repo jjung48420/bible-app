@@ -2,131 +2,297 @@
   "schema": 1,
   "id": "chapter:GEN.38",
   "type": "chapter_overview",
-  "version": 1,
-  "updated": "2026-12-21",
+  "version": 2,
+  "updated": "2026-12-22",
+  "book": "GEN",
+  "chapter": 38,
   "refs": [
     "GEN.38"
   ],
-  "tags": [],
+  "tags": [
+    "judah",
+    "tamar",
+    "levirate-marriage",
+    "widowhood",
+    "repentance",
+    "genealogy"
+  ],
   "relations": [
     {
       "type": "part_of",
       "target": "book:GEN"
     },
     {
-      "type": "related",
-      "target": "chapter:MAT.1"
+      "type": "background",
+      "target": "chapter:DEU.25",
+      "note": {
+        "ko": "자식 없이 죽은 형제의 대를 잇는 관습이 훗날 이스라엘의 율법에 담긴다.",
+        "en": "The custom of raising an heir for a brother who died childless is later written into Israel's law."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:RUT.4"
+      "target": "chapter:RUT.4",
+      "note": {
+        "ko": "베들레헴 장로들은 룻을 축복하며 다말과 베레스를 떠올리고, 베레스의 계보는 다윗까지 이어진다.",
+        "en": "The elders of Bethlehem recall Tamar and Perez as they bless Ruth, and the line of Perez runs on to David."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:DEU.25"
+      "target": "chapter:MAT.1",
+      "note": {
+        "ko": "마태는 예수의 족보에 유다와 베레스만이 아니라 다말의 이름도 적는다.",
+        "en": "Matthew's genealogy of Jesus names Tamar alongside Judah and Perez."
+      }
+    },
+    {
+      "type": "parallel",
+      "target": "chapter:GEN.37",
+      "note": {
+        "ko": "37장에서 옷을 내밀며 알아보라고 했던 형제들처럼, 이번에는 다말이 유다에게 물건을 내밀며 알아보라고 한다.",
+        "en": "As the brothers held out a robe for their father to identify in chapter 37, Tamar now holds out Judah's belongings for him to identify."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:RUT.3"
-    },
-    {
-      "type": "related",
-      "target": "chapter:1CH.4"
+      "target": "chapter:GEN.44",
+      "note": {
+        "ko": "자기 잘못을 인정한 유다는 훗날 베냐민을 대신해 종이 되겠다고 나선다.",
+        "en": "Having admitted his wrong here, Judah later offers himself as a slave in Benjamin's place."
+      }
     }
   ],
   "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 38:1-30",
+      "supports": "the chapter as a carefully placed interlude; assimilation with Canaan and the move to Egypt"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 38:8",
+      "supports": "levirate custom, its purpose and its later place in Deut 25:5-10"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 38:9-10",
+      "supports": "Onan used the relationship while refusing its obligation"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 38:11",
+      "supports": "Judah also failed Tamar; contrast with Boaz"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 38:14-19",
+      "supports": "Tamar acted to secure an heir under the levirate custom"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 38:17",
+      "supports": "asking for a pledge"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 38:18",
+      "supports": "identification seal and cord"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 38:24-26",
+      "supports": "Judah's hypocrisy in condemning Tamar"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 38:26",
+      "supports": "meaning of Judah's admission; Ruth 4:12 and Matt 1:3"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 38:27-30",
+      "supports": "twins compared with Jacob and Esau; the line passes through Perez"
+    },
+    {
+      "source": "bible-text",
+      "locator": "GEN.38"
+    },
     {
       "source": "tyndale-osn",
       "locator": "Study notes, Genesis 38"
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "needs_review",
     "flags": [
-      "source_extract_unreviewed"
-    ]
+      "ai_generated",
+      "needs_fact_check",
+      "disputed_topic"
+    ],
+    "notes": "General knowledge to check: (1) the Hebrew request to identify the items in 38:25 uses the same wording as 37:32; (2) the name Perez is linked with breaking through; (3) Lev 18:15 later forbids relations with a daughter-in-law; (4) the general remark that a childless widow's place and future in the family were at stake. Disputed: whether the custom gave Tamar a claim on Judah himself (Tyndale says it did; Deut 25 mentions only brothers), and how to weigh Tamar's deception. The chapter does not state Tamar's ethnicity; Tyndale calls her Canaanite, and the entry attributes this. Tyndale's remark on 38:7 explaining Er's wickedness by his Canaanite mother was deliberately not used."
   },
   "text": {
-    "en": {
-      "origin": "source_extract",
-      "title": "Genesis 38",
-      "summary": "The story of Judah and Tamar is a carefully placed interlude; it reports what was happening in the family of Judah, who would later rise to prominence, and it shows the beginnings of assimilation with the people of the land to help explain why God sent the family to Egypt (chs 39–47).",
+    "ko": {
+      "origin": "authored",
+      "title": "자기 잘못을 인정한 유다",
+      "summary": "요셉이 팔려 간 뒤 이야기는 갑자기 유다의 집으로 옮겨 간다. 두 아들을 잃은 유다는 며느리 다말에게 한 약속을 지키지 않고, 다말은 위험을 무릅쓰고 스스로 길을 찾는다. 다말을 죽이려던 유다는 자기 물건 앞에서 자신이 더 잘못했음을 인정한다. 불편한 이 이야기에서 다윗과 예수로 이어지는 계보가 나온다.",
       "sections": [
         {
-          "kind": "summary",
-          "heading": "Genesis 38:1-30",
-          "body": "The story of *Judah* and *Tamar* is a carefully placed interlude; it reports what was happening in the family of Judah, who would later rise to prominence, and it shows the beginnings of assimilation with the people of the land to help explain why God sent the family to Egypt (chs [39–47](ref:GEN.39.1-47.31)). The Egyptians were strict separatists ([43:32](ref:GEN.43.32)); the Israelites would retain their unique identity better in Egypt than in Canaan.",
+          "kind": "context",
+          "heading": "왜 요셉 이야기를 끊는가",
+          "body": "37장은 요셉이 애굽에 팔렸다는 말로 끝나고 39장은 바로 그 지점에서 다시 시작한다. 그 사이에 낀 38장은 엉뚱해 보이지만 자리를 잘 잡은 막간이다. 요셉을 팔자고 했던 유다가 형제들을 떠나 어떻게 살았는지를 보여 준다. 훗날 유다는 집안을 이끄는 인물이 된다. 이 장은 그 변화가 어디서 시작되었는지를 짐작하게 한다.\n\n유다는 가나안 여인과 결혼해 그 땅 사람들 속에 섞여 산다. Tyndale 해설은 약속의 가족이 고유한 정체성을 잃어 가던 이런 사정이, 하나님이 그들을 애굽으로 보내신 배경을 설명해 준다고 본다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.38.1-30"
+            "GEN.38.1-5",
+            "GEN.37.26-27"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 38:7-10",
-          "body": "In this story, *the* Lord is mentioned as the sovereign judge who took the lives of Judah’s *evil* sons.",
+          "kind": "culture",
+          "heading": "죽은 형제의 대를 잇는 관습",
+          "body": "이 장을 이해하는 열쇠는 흔히 계대 결혼이라 부르는 관습이다. 남자가 자식 없이 죽으면 형제나 가까운 친족이 그 아내와 결혼해, 태어난 아이가 죽은 사람의 이름과 재산을 잇게 했다. 이 관습은 뒤에 이스라엘의 율법에도 들어간다(신 25:5-10). 자녀도 남편도 없는 여인에게는 가족 안의 자리와 앞날이 걸린 문제이기도 했다.\n\n오난의 잘못은 이 책임을 속으로 저버린 데 있다. 그는 다말과의 관계는 이어 가면서 형의 상속자가 생기는 일은 일부러 막았다. 겉으로는 의무를 다하는 듯하면서 다말을 이용한 것이다.",
+          "basis": "historical",
           "refs": [
-            "GEN.38.7-10"
+            "GEN.38.6-10",
+            "DEU.25.5-10"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 38:9-10",
-          "body": "*Onan* married Tamar, but *was not willing* to provide an *heir* for his brother. He would have sex with Tamar but not fulfill his responsibility to his dead brother ([38:8](ref:GEN.38.8)).",
+          "kind": "message",
+          "heading": "유다가 다말에게 한 일",
+          "body": "본문은 두 아들이 자기 악 때문에 죽었다고 밝힌다. 그런데 유다는 셀라마저 죽을까 두려워 다말을 친정으로 돌려보내고 기다리게 한다. 셀라가 자란 뒤에도 약속은 지켜지지 않는다. 다말은 다른 집에 시집갈 수도, 유다의 집에서 자리를 얻을 수도 없는 처지에 묶였다.\n\n다말은 과부의 옷을 벗고 얼굴을 가린 채 딤나 길가에 앉는다. 며느리인 줄 모른 유다는 창녀로 여겨 관계를 맺는다. 석 달 뒤 다말의 임신을 들은 유다는 불사르라고 명한다. 자기가 한 일은 묻어 둔 채 다말에게만 죽음을 선고한 것이다. 같은 행동을 두고 남자와 여자에게 전혀 다른 잣대가 놓였다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.38.9-10"
+            "GEN.38.11-19",
+            "GEN.38.24"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 38:12-13",
-          "body": "Without a marriage, the family’s future was in jeopardy.\n*Judah’s wife died:* This made Judah available to fulfill the responsibility of providing an heir.",
+          "kind": "background",
+          "heading": "도장과 끈과 지팡이",
+          "body": "유다가 값으로 약속한 염소 새끼는 그 자리에 없었으므로, 다말은 담보를 요구한다. 도장은 무늬를 새긴 돌이나 금속 원통으로, 보통 끈에 꿰어 목에 걸고 다녔다. 진흙이나 밀랍 위에 굴리면 주인만의 자국이 남았다. 곧 신원을 증명하는 물건이었다.\n\n끌려 나가던 다말은 이 물건들을 유다에게 보내며 임자를 알아보라고 한다. 히브리어로는 형들이 피 묻은 옷을 야곱에게 보내며 했던 말(37:32)과 같은 표현이다. 아버지를 속이는 자리에 있던 유다가 이제 같은 말 앞에서 진실을 마주한다.",
+          "basis": "historical",
           "refs": [
-            "GEN.38.12-13"
+            "GEN.38.17-18",
+            "GEN.38.25",
+            "GEN.37.32"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 38:14-19",
-          "body": "*Tamar* realized that she would have to take matters into her own hands if the family were to have a future. Tamar acted in keeping with the levirate custom (see study note on 38:8) out of loyalty to her deceased husband. She had a legal right to an heir by Judah’s son or by Judah, so she lured her father-in-law into having sex with her. Jacob’s family was deceived again, this time by a Canaanite daughter-in-law.",
+          "kind": "notes",
+          "heading": "다말의 행동을 어떻게 볼까",
+          "body": "유다는 다말이 자기보다 옳다고 말하고, 그 이유로 셀라를 주지 않은 자신의 잘못을 든다. Tyndale 해설은 유다가 창녀에게 간 일은 죄였지만 다말에게는 유다 집안에서 상속자를 얻을 법적 권리가 있었다고 본다. 다만 신명기의 규정은 형제만 언급하므로, 그 의무가 시아버지에게까지 미쳤는지는 논의할 여지가 있다. 훗날의 율법은 시아버지와 며느리의 관계를 금한다(레 18:15).\n\n본문은 이 방법을 본받으라고 권하지 않는다. 유다도 다시는 다말을 가까이하지 않았다. 그러나 책임을 저버린 쪽이 누구인지는 분명히 한다. Tyndale은 다말을 가나안 여인으로 보지만, 본문은 그의 출신을 밝히지 않는다.",
+          "basis": "scholarly",
           "refs": [
-            "GEN.38.14-19"
+            "GEN.38.26",
+            "LEV.18.15"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 38:20-23",
-          "body": "*Judah* had gone in to Tamar as a regular prostitute (Hebrew *zonah*, [38:15](ref:GEN.38.15)), whereas *Hirah* was mistakenly looking for a *shrine prostitute* (Hebrew *qedeshah*), of which there were none.",
+          "kind": "significance",
+          "heading": "베레스에서 다윗과 예수까지",
+          "body": "다말은 쌍둥이를 낳는다. 먼저 손을 내민 세라의 손에 붉은 실이 매였지만, 먼저 나온 아이는 베레스였다. 야곱과 에서의 출생처럼 여기서도 순서가 뒤집힌다.\n\n약속의 계보는 유다가 그토록 지키려던 셀라가 아니라 베레스를 통해 이어진다. 베들레헴의 장로들은 룻을 축복하며 다말의 이름을 부르고(룻 4:12), 그 끝에는 다윗이 있다. 마태복음도 예수의 족보에 다말을 적는다(마 1:3). 성경은 이 가족의 부끄러운 대목을 지우지 않고, 밀려났던 여인의 이름과 함께 남겨 두었다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.38.20-23"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 38:24-26",
-          "body": "*Judah* played the hypocrite when he condemned *Tamar* to death for adultery. When she produced the *seal and cord and walking stick* that identified him as the father, he withdrew the condemnation.",
-          "refs": [
-            "GEN.38.24-26"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 38:27-30",
-          "body": "Judah’s line continued because of Tamar. The *twins* replaced Judah’s two slain sons ([38:7](ref:GEN.38.7), [10](ref:GEN.38.10)); their birth was similar to the birth of Jacob and Esau ([25:21-26](ref:GEN.25.21-26)) in that the “red” one was born first, but the other son pushed past him in later life. Jacob’s gaining the right to rule over his older brother ([27:29](ref:GEN.27.29)) seemed to be relived in Judah’s line. The line was carried on through Perez and not through the elder son Shelah, whom he had gone to such lengths to protect ([38:11](ref:GEN.38.11); see [1 Chr 4:21](ref:1CH.4.21)), nor through the elder twin Zerah (see [Ruth 4:13-22](ref:RUT.4.13-22); [Matt 1:3](ref:MAT.1.3)).",
-          "refs": [
-            "GEN.38.27-30"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 38:29-30",
-          "body": "*Perez* pushed past his brother, just as Joseph would soon do in relation to his brothers (chs [39–47](ref:GEN.39.1-47.31)).",
-          "refs": [
-            "GEN.38.29-30"
+            "GEN.38.27-30",
+            "RUT.4.12",
+            "RUT.4.18-22",
+            "MAT.1.3"
           ]
         }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.38.11",
+          "note": "겉으로는 기다리라는 말이지만 속마음은 달랐다. 다말의 막막한 처지가 여기서 시작된다."
+        },
+        {
+          "ref": "GEN.38.26",
+          "note": "유다가 자기 잘못을 공개적으로 인정하는 순간이다. 뒤에 나타날 변화의 첫 조짐으로 읽을 수 있다."
+        }
       ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "Judah Admits Tamar Was Right",
+      "summary": "With Joseph sold, the story suddenly shifts to Judah's household. After losing two sons, Judah breaks his promise to his daughter-in-law Tamar, and she takes a dangerous step to secure her future. Ready to have her killed, Judah is confronted with his own belongings and admits that he is the one more in the wrong. From this uncomfortable story comes the family line that leads to David and to Jesus.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Why interrupt Joseph's story?",
+          "body": "Chapter 37 ends with Joseph sold in Egypt, and chapter 39 picks up at that very point. Chapter 38 looks out of place between them, but it is a carefully placed interlude. It shows how Judah, who had proposed selling Joseph, lived after leaving his brothers. He will later become a leader in the family, and this chapter hints at where the change began.\n\nJudah marries a Canaanite woman and settles among the people of the land. Tyndale sees here a family of promise losing its distinct identity, which helps explain why God sent them to Egypt.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.38.1-5",
+            "GEN.37.26-27"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "Raising an heir for a dead brother",
+          "body": "The key to this chapter is a custom usually called levirate marriage. When a man died childless, his brother or a near relative married the widow, and the child carried on the dead man's name and inherited his property. The custom later entered Israel's law (Deut 25:5-10). For a woman with neither husband nor children, her place in the family and her future were also at stake.\n\nOnan's wrong was to betray this duty in secret. He continued to have relations with Tamar while deliberately preventing an heir for his brother. He appeared to be doing his duty, but he was using her.",
+          "basis": "historical",
+          "refs": [
+            "GEN.38.6-10",
+            "DEU.25.5-10"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "What Judah did to Tamar",
+          "body": "The text says the two sons died for their own evil. Judah, however, afraid that Shelah would die too, sends Tamar back to her father's house to wait. Shelah grows up and the promise is still not kept. Tamar is trapped, unable to marry elsewhere and without a place in Judah's home.\n\nShe takes off her widow's clothes, veils her face, and sits by the road to Timnah. Judah, not knowing who she is, takes her for a prostitute and sleeps with her. Three months later he hears she is pregnant and orders her to be burned. He passes a death sentence on her while keeping quiet about what he himself had done. The man and the woman are measured by entirely different standards.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.38.11-19",
+            "GEN.38.24"
+          ]
+        },
+        {
+          "kind": "background",
+          "heading": "The seal, the cord and the staff",
+          "body": "Judah did not have the promised young goat with him, so Tamar asked for a pledge. A seal was a stone or metal cylinder engraved with a design, usually worn around the neck on a cord. Rolled over clay or wax, it left its owner's unique mark. In effect it was proof of identity.\n\nAs she is being led out, Tamar sends these things to Judah and asks him to identify the owner. In Hebrew the wording matches what the brothers said when they sent the bloodstained robe to Jacob (37:32). Judah had taken part in deceiving his father. Now the same words bring him face to face with the truth.",
+          "basis": "historical",
+          "refs": [
+            "GEN.38.17-18",
+            "GEN.38.25",
+            "GEN.37.32"
+          ]
+        },
+        {
+          "kind": "notes",
+          "heading": "How should we view what Tamar did?",
+          "body": "Judah says Tamar is more in the right than he is, and gives as the reason his own failure to give her Shelah. Tyndale judges that Judah sinned in going to a prostitute, but that Tamar had a legal right to an heir from his family. The rule in Deuteronomy mentions only brothers, so whether the duty reached a father-in-law is open to discussion. Later law forbids relations between a man and his daughter-in-law (Lev 18:15).\n\nThe text does not hold up her method as a model, and Judah never slept with her again. But it is clear about who had abandoned his responsibility. Tyndale regards Tamar as a Canaanite; the chapter itself does not say where she came from.",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.38.26",
+            "LEV.18.15"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "From Perez to David and Jesus",
+          "body": "Tamar gives birth to twins. Zerah puts out a hand first and has a scarlet thread tied to it, but Perez is the first to be born. As with Jacob and Esau, the expected order is overturned.\n\nThe line of promise runs not through Shelah, whom Judah tried so hard to protect, but through Perez. The elders of Bethlehem speak Tamar's name when they bless Ruth (Ruth 4:12), and that line ends in David. Matthew also includes Tamar in the genealogy of Jesus (Matt 1:3). Scripture does not erase this family's shameful chapter. It preserves it, together with the name of the woman who had been pushed aside.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.38.27-30",
+            "RUT.4.12",
+            "RUT.4.18-22",
+            "MAT.1.3"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.38.11",
+          "note": "Judah tells her to wait but has something else in mind. Tamar's helpless position begins here."
+        },
+        {
+          "ref": "GEN.38.26",
+          "note": "Judah openly admits his wrong. It can be read as the first sign of the change that appears later."
+        }
+      ],
+      "translatedFrom": "ko"
     }
-  },
-  "book": "GEN",
-  "chapter": 38
+  }
 }

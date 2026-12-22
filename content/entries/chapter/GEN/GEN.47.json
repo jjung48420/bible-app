@@ -2,91 +2,300 @@
   "schema": 1,
   "id": "chapter:GEN.47",
   "type": "chapter_overview",
-  "version": 1,
-  "updated": "2026-12-21",
+  "version": 2,
+  "updated": "2026-12-22",
+  "book": "GEN",
+  "chapter": 47,
   "refs": [
     "GEN.47"
   ],
-  "tags": [],
+  "tags": [
+    "famine",
+    "slavery",
+    "land",
+    "blessing",
+    "joseph",
+    "egypt"
+  ],
   "relations": [
     {
       "type": "part_of",
       "target": "book:GEN"
     },
     {
-      "type": "related",
-      "target": "chapter:EXO.1"
+      "type": "background",
+      "target": "chapter:GEN.41",
+      "note": {
+        "ko": "풍년 동안 거둔 곡식이 47장에서 백성에게 팔린다. 오분의 일이라는 비율도 그때 처음 나온다.",
+        "en": "The grain collected in the years of plenty is what is sold to the people in chapter 47. The one-fifth rate first appears there too."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:HEB.7"
+      "target": "chapter:EXO.1",
+      "note": {
+        "ko": "47장에서는 애굽 백성이 바로의 종이 되고, 출애굽기 1장에서는 이스라엘이 바로의 압제 아래 놓인다.",
+        "en": "In chapter 47 the Egyptians become Pharaoh's servants; in Exodus 1 Israel falls under Pharaoh's oppression."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:1KI.1"
+      "target": "chapter:LEV.25",
+      "note": {
+        "ko": "이스라엘의 율법은 땅을 영원히 팔지 못하게 하고, 가난해진 동족을 종으로 부리지 못하게 한다.",
+        "en": "Israel's law forbids selling land permanently and treating an impoverished fellow Israelite as a slave."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:HEB.11",
+      "note": {
+        "ko": "히브리서는 죽음을 앞둔 야곱이 경배한 일을 믿음의 행위로 든다.",
+        "en": "Hebrews names the dying Jacob's worship as an act of faith."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.23",
+      "note": {
+        "ko": "야곱이 묻히기를 바란 선영은 아브라함이 헷 족속에게서 산 막벨라 굴이다.",
+        "en": "The family tomb where Jacob asks to be buried is the cave of Machpelah that Abraham bought from the Hittites."
+      }
     }
   ],
   "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 47:1",
+      "supports": "Goshen and the later name, region of Rameses; its location"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 47:7-10",
+      "supports": "Jacob blessing Pharaoh as God's representative; Heb 7:7; Gen 12:2-3"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 47:13-26",
+      "supports": "a positive assessment of Joseph's administration; money, livestock and land as payment"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 47:21",
+      "supports": "the Hebrew words for slaves and towns; why most translations choose slaves"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 47:27",
+      "supports": "growth of descendants fulfilled, possession of Canaan still awaited"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 47:29-31",
+      "supports": "burial at Machpelah; the oath with the hand under the thigh"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 47:31",
+      "supports": "Jacob's bowing as worship"
+    },
+    {
+      "source": "bible-text",
+      "locator": "GEN.47"
+    },
     {
       "source": "tyndale-osn",
       "locator": "Study notes, Genesis 47"
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "needs_review",
     "flags": [
-      "source_extract_unreviewed"
-    ]
+      "ai_generated",
+      "needs_fact_check",
+      "disputed_topic"
+    ],
+    "notes": "Disputed: the ethics of Joseph's policy. Tyndale's wholly positive judgement is named as Tyndale's, and a critical reading is set beside it. 47:21: KRV follows the traditional Hebrew text (moved the people to the cities); Tyndale prefers 'made them slaves'. General knowledge to check: (1) the reading 'slaves' has the support of the Samaritan Pentateuch and the Septuagint; (2) Heb 11:21 'staff' versus Gen 47:31 'bed' comes from the same Hebrew consonants being read differently, with the Septuagint reading 'staff'; (3) many regard the name Rameses in 47:11 as a later name used for the reader's benefit. Cross-references checked from general knowledge: Abraham 175 (Gen 25:7), Isaac 180 (35:28), Lev 25:23, 39-42."
   },
   "text": {
-    "en": {
-      "origin": "source_extract",
-      "title": "Genesis 47",
-      "summary": "Pharaoh responded as Joseph hoped by giving Jacob’s family the best part of the land; he even gave some of the brothers oversight of his own livestock (47:6).",
+    "ko": {
+      "origin": "authored",
+      "title": "살려 준 양식, 넘어간 땅",
+      "summary": "야곱의 집안은 고센에 자리를 얻고, 늙은 나그네 야곱은 바로를 축복한다. 한편 애굽 백성은 기근 속에서 돈과 짐승과 땅을 차례로 내놓고 마침내 바로의 종이 된다. 요셉의 정책은 많은 생명을 살렸지만 모든 권력을 바로에게 모아 주기도 했다. 본문은 구원과 예속을 나란히 적어 두고 독자에게 쉬운 결론을 내주지 않는다.",
       "sections": [
         {
-          "kind": "context",
-          "heading": "Genesis 45:16–47:12",
-          "body": "This section is transitional, as the family moved from Canaan to Goshen, where they would live for the next four centuries.",
+          "kind": "people_places",
+          "heading": "바로를 축복한 나그네",
+          "body": "세상에서 손꼽히는 권력자 앞에 기근을 피해 온 노인이 선다. 그런데 복을 비는 쪽은 야곱이다. 들어갈 때와 나올 때 두 번 바로를 축복한다. Tyndale 해설은 이를 야곱이 하나님의 대리자로 선 모습으로 읽고, 아브라함 집안을 축복하는 사람에게 복을 주시겠다는 약속(12:3)과 연결한다.\n\n나이를 묻는 말에 야곱은 자기 삶을 나그네 길이라고 부르며 짧고 험했다고 답한다. 백삼십 세이지만, 백칠십오 세를 산 아브라함과 백팔십 세를 산 이삭에게는 못 미친다. 속이고 속으며 아들을 잃었던 세월을 그는 미화하지 않는다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.45.16-47.12"
+            "GEN.47.7-10",
+            "GEN.12.3",
+            "GEN.25.7",
+            "GEN.35.28"
+          ]
+        },
+        {
+          "kind": "background",
+          "heading": "고센, 라암세스 땅",
+          "body": "형제들은 바로에게 잠시 머물러 살러 왔다고 말한다. 주인이 아니라 손님이라는 뜻이다. 바로는 좋은 땅을 내주고, 능력 있는 사람에게는 왕의 가축까지 맡기라고 한다. 11절은 이 지역을 라암세스라고 부른다. Tyndale 해설에 따르면 고센이라는 이름은 고대 애굽 문헌에 나오지 않으며, 후대 애굽 기록에서는 라암세스 지역이라 불렸다. 출애굽기에서 라암세스는 이스라엘이 강제로 지은 성의 이름이기도 하다(출 1:11). 환대의 땅에 훗날의 고난이 겹쳐 보인다.",
+          "basis": "historical",
+          "refs": [
+            "GEN.47.1-6",
+            "GEN.47.11-12",
+            "EXO.1.11"
           ]
         },
         {
           "kind": "summary",
-          "heading": "Genesis 47:1-6",
-          "body": "Pharaoh responded as Joseph hoped by giving Jacob’s family the best part of the land; he even gave some of the brothers oversight of his own livestock ([47:6](ref:GEN.47.6)).",
-          "refs": [
-            "GEN.47.1-6"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 47:7-10",
-          "body": "When *Jacob* entered Pharaoh’s court and when he left, he *blessed Pharaoh*, an indication of Jacob’s position as God’s representative (see [Heb 7:7](ref:HEB.7.7)). God had promised that he would bless those who blessed Abraham’s family ([Gen 12:2-3](ref:GEN.12.2-3)), so he now blessed Pharaoh and Egypt.",
-          "refs": [
-            "GEN.47.7-10"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 47:13-26",
-          "body": "The Lord blessed Pharaoh because Pharaoh was blessing Abraham’s descendants ([12:3](ref:GEN.12.3)). Through Joseph’s wise administration in Egypt, the Lord saved the people from starvation and prospered Pharaoh. In selling food to the Egyptians during the years of famine, Joseph accepted money, livestock, and finally land as payment, until almost all of Egypt belonged to Pharaoh. Meanwhile, God provided Israel with some of the best land in Egypt where they could live, work, and multiply.",
+          "heading": "돈, 짐승, 땅, 그리고 몸",
+          "body": "기근이 깊어지면서 백성이 가진 것이 하나씩 사라진다. 먼저 돈이 바닥나고, 이어 짐승이 넘어가고, 새해가 되자 땅과 몸만 남는다. 백성은 양식과 씨앗을 얻는 대가로 자기들과 땅을 사 달라고 한다. 요셉은 땅을 바로의 것으로 삼고 씨앗을 주며, 거둔 것의 오분의 일을 바로에게 바치고 나머지는 백성이 갖게 한다. 제사장의 땅만은 예외였다. 그들은 바로에게서 따로 양식을 받았기 때문이다.",
+          "basis": "scripture",
           "refs": [
             "GEN.47.13-26"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 47:29-31",
-          "body": "*bury me with my ancestors:* Cp. [49:29-33](ref:GEN.49.29-33). Jacob wanted to be buried with Abraham and Isaac in the cave of Machpelah (see study note on 49:29-33; see [23:1-20](ref:GEN.23.1-20); [25:7-10](ref:GEN.25.7-10); [35:27-29](ref:GEN.35.27-29)).\n*Put your hand under my thigh:* This custom (cp. [24:1-9](ref:GEN.24.1-9) and study note on 24:2) was a serious oath to carry on the covenant, which had as its main promise innumerable descendants in the Promised Land.",
+          "kind": "message",
+          "heading": "구원인가 예속인가",
+          "body": "이 정책의 평가는 갈린다. Tyndale 해설은 하나님이 요셉의 지혜로운 행정을 통해 백성을 굶주림에서 건지셨다고 긍정적으로 본다. 백성 스스로도 요셉이 자기들을 살렸다고 말한다(25절).\n\n그러나 불편한 사실도 본문 안에 있다. 창고의 곡식은 풍년 때 바로 그 백성의 땅에서 거둔 것이었다(41:34-35, 48). 종이 되겠다는 제안은 백성이 먼저 했지만, 굶어 죽을 처지에서 나온 말을 자유로운 선택이라 부르기는 어렵다. 요셉의 가족은 양식을 그냥 받고 땅까지 얻었으니 대비도 뚜렷하다. 그래서 요셉이 생명을 살리면서 바로에게 지나친 힘을 모아 주었다고 비판하는 독자도 있다.\n\n본문은 있었던 일을 전할 뿐, 사람을 종으로 삼는 제도를 본보기로 내세우지 않는다. 얼마 뒤 요셉을 알지 못하는 왕이 일어나 이스라엘을 억압한다(출 1:8-11). 훗날 율법은 땅을 영영 팔지 못하게 하고 가난해진 동족을 종처럼 부리지 말라고 한다(레 25:23, 39-42).",
+          "basis": "scholarly",
           "refs": [
-            "GEN.47.29-31"
+            "GEN.47.12",
+            "GEN.47.19-25",
+            "GEN.41.34-35",
+            "GEN.41.48",
+            "EXO.1.8-11",
+            "LEV.25.23",
+            "LEV.25.39-42"
+          ]
+        },
+        {
+          "kind": "notes",
+          "heading": "21절: 성읍으로인가, 종으로인가",
+          "body": "개역한글은 요셉이 백성을 성읍들로 옮겼다고 옮긴다. 전통 히브리어 본문을 따른 것이다. 그러나 여러 번역은 백성을 종으로 삼았다고 읽는다. 히브리어로 성읍(아림)과 종(아바딤)은 글자 모양이 아주 비슷해서, 베껴 쓰는 과정에서 바뀌었을 수 있다. Tyndale 해설은 앞뒤 문맥상 종이 더 자연스럽다고 본다. 어느 쪽이든 백성이 자기들의 땅과 맺어 온 관계가 크게 달라졌다는 점은 같다.",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.47.20-21"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "애굽에 묻지 말아 달라",
+          "body": "야곱은 애굽에서 열일곱 해를 더 산다. 요셉이 팔려 가기 전에 아버지 곁에서 지낸 햇수와 같다(37:2). 집안은 번성하지만 야곱의 마음은 가나안에 있다. 그는 요셉의 손을 자기 환도뼈 아래 넣게 하고 맹세를 받는다. 아브라함의 종도 했던 엄숙한 맹세 방식이다(24:2-9). 자손은 늘었지만 땅의 약속은 아직 남았으므로, 무덤 자리로 믿음을 표현한 것이다.\n\n31절에서 야곱은 침상 머리에서 경배한다. 히브리서는 지팡이 머리에 의지해 경배했다고 전한다(히 11:21). 같은 히브리어 자음을 침상으로도 지팡이로도 읽을 수 있어 생긴 차이다.",
+          "basis": "historical",
+          "refs": [
+            "GEN.47.27-31",
+            "GEN.24.2-9",
+            "GEN.37.2",
+            "HEB.11.21"
           ]
         }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.47.9",
+          "note": "야곱은 자기 삶을 나그네 길로 요약한다. 약속을 받았지만 고난도 많았던 생애다."
+        },
+        {
+          "ref": "GEN.47.25",
+          "note": "살았다는 감사와 종이 되겠다는 말이 한 문장에 함께 있다. 이 장의 긴장을 압축한다."
+        },
+        {
+          "ref": "GEN.47.30",
+          "note": "애굽에서 넉넉히 살면서도 야곱은 약속의 땅에 묻히기를 바란다."
+        }
       ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "Lives Saved, Land Surrendered",
+      "summary": "Jacob's family settles in Goshen, and the old wanderer blesses Pharaoh. Meanwhile the famine drives the Egyptians to give up money, livestock and land, until they become Pharaoh's servants. Joseph's policy kept many people alive, but it also gathered power into Pharaoh's hands. The text sets rescue and servitude side by side and does not hand the reader an easy verdict.",
+      "sections": [
+        {
+          "kind": "people_places",
+          "heading": "The wanderer who blessed Pharaoh",
+          "body": "An old man fleeing famine stands before one of the most powerful rulers in the world, and it is Jacob who gives the blessing. He blesses Pharaoh twice, on arriving and on leaving. Tyndale sees him standing there as God's representative, and connects the scene with God's promise to bless those who bless Abraham's family (12:3).\n\nAsked his age, Jacob calls his life a journey as a stranger, short and hard. He is 130, but Abraham lived to 175 and Isaac to 180. He does not dress up the years of deceiving, being deceived and losing a son.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.47.7-10",
+            "GEN.12.3",
+            "GEN.25.7",
+            "GEN.35.28"
+          ]
+        },
+        {
+          "kind": "background",
+          "heading": "Goshen, the land of Rameses",
+          "body": "The brothers tell Pharaoh they have come to stay for a time, as guests rather than owners. Pharaoh gives them good land and says that capable men among them may even look after his own herds. Verse 11 calls the area Rameses. According to Tyndale, the name Goshen does not appear in ancient Egyptian texts, and later Egyptian writings call it the region of Rameses. In Exodus, Rameses is also a city the Israelites are forced to build (Exod 1:11). Over this land of welcome falls the shadow of later suffering.",
+          "basis": "historical",
+          "refs": [
+            "GEN.47.1-6",
+            "GEN.47.11-12",
+            "EXO.1.11"
+          ]
+        },
+        {
+          "kind": "summary",
+          "heading": "Money, animals, land, bodies",
+          "body": "As the famine deepens, the people lose what they have piece by piece. First the money runs out, then the livestock goes, and by the next year only their land and their own bodies are left. They ask Joseph to buy them and their land in return for food and seed. Joseph makes the land Pharaoh's, supplies seed, and sets the terms: a fifth of each harvest goes to Pharaoh and the people keep the rest. Only the priests' land is exempt, because they receive an allowance from Pharaoh.",
+          "basis": "scripture",
+          "refs": [
+            "GEN.47.13-26"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "Rescue or servitude?",
+          "body": "Readers judge this policy differently. Tyndale sees it positively: through Joseph's wise administration God saved the people from starvation. The people themselves say that Joseph saved their lives (v. 25).\n\nBut there are uncomfortable facts in the text too. The grain in the storehouses had been gathered from these same people's land in the good years (41:34-35, 48). They were the ones who proposed becoming servants, yet words spoken on the edge of starvation can hardly be called a free choice. The contrast with Joseph's family, who received food without payment and land besides, is sharp. So some readers criticize Joseph for saving lives while handing Pharaoh too much power.\n\nThe text reports what happened; it does not hold up the enslaving of people as a model. In time a king who does not know Joseph will oppress Israel (Exod 1:8-11). Israel's later law forbids selling land for good and forbids working an impoverished fellow Israelite as a slave (Lev 25:23, 39-42).",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.47.12",
+            "GEN.47.19-25",
+            "GEN.41.34-35",
+            "GEN.41.48",
+            "EXO.1.8-11",
+            "LEV.25.23",
+            "LEV.25.39-42"
+          ]
+        },
+        {
+          "kind": "notes",
+          "heading": "Verse 21: to the cities, or into slavery?",
+          "body": "The Korean Revised Version, like the NKJV, says that Joseph moved the people into the cities, following the traditional Hebrew text. Many translations say instead that he made them slaves. In Hebrew the words for cities (arim) and slaves (abadim) look very much alike, so one could have been miscopied as the other. Tyndale thinks slaves fits the context better. Either way, the people's relationship to their own land changed profoundly.",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.47.20-21"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "Do not bury me in Egypt",
+          "body": "Jacob lives seventeen more years in Egypt, the same number Joseph had spent near his father before he was sold (37:2). The family flourishes, but Jacob's heart is in Canaan. He has Joseph place a hand under his thigh and swear, the same solemn form of oath that Abraham's servant took (24:2-9). His descendants had multiplied, but the promise of the land was still open, so he expressed his faith through his choice of grave.\n\nIn verse 31 Jacob worships at the head of his bed. Hebrews says he worshiped leaning on the top of his staff (Heb 11:21). The difference arises because the same Hebrew consonants can be read as either bed or staff.",
+          "basis": "historical",
+          "refs": [
+            "GEN.47.27-31",
+            "GEN.24.2-9",
+            "GEN.37.2",
+            "HEB.11.21"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.47.9",
+          "note": "Jacob sums up his life as a stranger's journey: rich in promise, and full of hardship."
+        },
+        {
+          "ref": "GEN.47.25",
+          "note": "Gratitude for survival and acceptance of servitude share one sentence. The chapter's tension is all here."
+        },
+        {
+          "ref": "GEN.47.30",
+          "note": "Though he lives comfortably in Egypt, Jacob wants to be buried in the promised land."
+        }
+      ],
+      "translatedFrom": "ko"
     }
-  },
-  "book": "GEN",
-  "chapter": 47
+  }
 }

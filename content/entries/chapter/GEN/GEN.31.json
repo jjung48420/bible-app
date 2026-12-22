@@ -2,159 +2,311 @@
   "schema": 1,
   "id": "chapter:GEN.31",
   "type": "chapter_overview",
-  "version": 1,
-  "updated": "2026-12-21",
+  "version": 2,
+  "updated": "2026-12-22",
+  "book": "GEN",
+  "chapter": 31,
   "refs": [
     "GEN.31"
   ],
-  "tags": [],
+  "tags": [
+    "covenant",
+    "providence",
+    "jacob",
+    "leah-and-rachel",
+    "deception",
+    "idolatry",
+    "work"
+  ],
   "relations": [
     {
       "type": "part_of",
       "target": "book:GEN"
     },
     {
-      "type": "related",
-      "target": "chapter:DEU.32"
+      "type": "background",
+      "target": "chapter:GEN.28",
+      "note": {
+        "ko": "벧엘의 하나님이 그때의 서원과 귀향 약속을 상기시키신다.",
+        "en": "The God of Bethel recalls the vow made there and the promise to bring Jacob home."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:LEV.15"
+      "target": "chapter:GEN.35",
+      "note": {
+        "ko": "라헬이 가져온 드라빔 같은 이방 신상들을 야곱의 집이 땅에 묻고, 라헬은 길에서 세상을 떠난다.",
+        "en": "Jacob's household buries its foreign gods, and Rachel dies on the journey."
+      }
+    },
+    {
+      "type": "parallel",
+      "target": "chapter:EXO.12",
+      "note": {
+        "ko": "종살이하던 자손이 많은 재물을 가지고 떠나는 출애굽의 모습이 여기서 미리 비친다.",
+        "en": "The exodus, when a people in service leave with great wealth, is foreshadowed here."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:EXO.22",
+      "note": {
+        "ko": "훗날의 율법은 찢긴 짐승의 증거를 가져온 목자에게 배상을 요구하지 않는다.",
+        "en": "Later law does not demand repayment from a keeper who brings the remains of a torn animal."
+      }
     }
   ],
   "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 29:1–31:55",
+      "supports": "Jacob's years with Laban as a parallel to Israel in Egypt"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 31:1-2",
+      "supports": "jealousy of Laban's sons"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 31:4-13",
+      "supports": "Jacob seeks his wives' willing agreement"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 31:14-16",
+      "supports": "Laban had squandered property meant to provide for his daughters"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 31:19-20",
+      "supports": "possible reasons for the theft; stole/outwitted wordplay"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 31:32",
+      "supports": "Jacob's oath unknowingly endangers Rachel"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 31:33-35",
+      "supports": "the idols desecrated by being sat on"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 31:3",
+      "supports": "similarities between Jacob's return and Israel's exodus"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 31:42",
+      "supports": "the God Isaac feared saw Jacob's work"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 31:45-48",
+      "supports": "border monument; the name witness pile in two languages"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 31:49",
+      "supports": "watchtower name expresses mutual distrust"
+    },
+    {
+      "source": "bible-text",
+      "locator": "GEN.31"
+    },
     {
       "source": "tyndale-osn",
       "locator": "Study notes, Genesis 31"
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "needs_review",
     "flags": [
-      "source_extract_unreviewed"
-    ]
+      "ai_generated",
+      "disputed_topic",
+      "needs_fact_check"
+    ],
+    "notes": "General knowledge to check: (1) Jegar-sahadutha is Aramaic and Galeed Hebrew; (2) Exod 22:13 as a comparison for the shepherd's liability in 31:39; (3) popular use of Mizpah as a word of affection; (4) purposes of teraphim and the link with inheritance claims are disputed. The Hebrew of 'the Fear of Isaac' (31:42, 53) has been explained in other ways; the entry follows the KRV rendering."
   },
   "text": {
-    "en": {
-      "origin": "source_extract",
-      "title": "Genesis 31",
-      "summary": "Jacob’s return journey precipitated a confrontation with Laban that set a permanent boundary between Israel (Jacob) and Aram (Laban). God kept his word to Jacob by prospering him in Paddan-aram and protecting him on his journey home.",
+    "ko": {
+      "origin": "authored",
+      "title": "이십 년 만에 돌아가는 길",
+      "summary": "라반의 태도가 바뀌고 하나님의 말씀이 임하자 야곱은 가족을 이끌고 몰래 떠난다. 라헬은 아버지의 드라빔을 훔치고, 라반은 칠 일 길을 뒤쫓아 온다. 서로 믿지 못하는 두 사람은 돌무더기를 경계로 삼고 헤어진다. 이십 년의 억울한 수고를 누가 보았는가라는 물음에, 이 장은 하나님이 보셨다고 답한다.",
       "sections": [
         {
           "kind": "context",
-          "heading": "Genesis 29:1–31:55",
-          "body": "These chapters tell how God kept his promise by abundantly blessing Jacob with family and possessions. God also disciplined Jacob, leaving him to struggle with Laban for many years. Laban was Jacob’s match in deception, and thus a means of correction.\nThe story of Jacob and Laban parallels Israel’s later sojourn in Egypt. Jacob struggled while serving his uncle but finally emerged with a large family (the founders of the twelve tribes) and great wealth. In Egypt, the Israelites suffered under their oppressors, but they also flourished, becoming a great nation of twelve large tribes and escaping with great riches.",
+          "heading": "떠나야 할 때",
+          "body": "30장 끝에서 야곱은 큰 부자가 되었다. 그러자 라반의 아들들은 그가 아버지 재산을 빼앗았다고 수군거리고, 라반의 얼굴빛도 달라진다. 이때 하나님이 고향으로 돌아가라고 하신다. 사람의 적대와 하나님의 부르심이 같은 방향을 가리킨 것이다. 하나님은 자신을 벧엘의 하나님으로 밝히신다. 도망자 야곱에게 다시 데려오겠다고 하신 약속이 이십 년 만에 실행되기 시작한다.",
+          "basis": "scripture",
           "refs": [
-            "GEN.29.1-31.55"
+            "GEN.31.1-3",
+            "GEN.31.13",
+            "GEN.28.15"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 31:1-21",
-          "body": "Jacob’s return journey precipitated a confrontation with Laban that set a permanent boundary between Israel (Jacob) and Aram (Laban). God kept his word to Jacob by prospering him in Paddan-aram and protecting him on his journey home.",
+          "kind": "people_places",
+          "heading": "한목소리를 낸 두 자매",
+          "body": "야곱은 라헬과 레아를 들로 불러 사정을 설명한다. 라반의 귀를 피하는 동시에 두 사람의 뜻을 얻으려는 자리다. 줄곧 다투던 자매가 여기서는 함께 대답한다. 아버지가 자기들을 팔고 그 돈까지 다 써 버렸으며, 남처럼 대했다는 것이다. Tyndale 해설은 라반이 딸들의 생계를 받쳐 주어야 할 재산을 탕진했다고 설명한다.\n\n이 말은 29장의 혼인 거래를 딸들의 편에서 다시 보게 한다. 그때 기록되지 않았던 두 사람의 생각이 이제야 들린다. 두 사람은 아버지의 집을 떠나는 데 동의한다.",
+          "basis": "historical",
           "refs": [
-            "GEN.31.1-21"
+            "GEN.31.4-16",
+            "GEN.29.18-28"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 31:1-2",
-          "body": "The animosity of *Laban’s sons* against *Jacob* grew because his flocks were multiplying faster than Laban’s. They were jealous of God’s blessing on Jacob and afraid that he would completely overrun them.",
+          "kind": "culture",
+          "heading": "라헬은 왜 드라빔을 훔쳤나",
+          "body": "드라빔은 집안에서 모시던 신상이다. 라헬이 왜 훔쳤는지 본문은 말하지 않는다. Tyndale 해설은 몇 가지 가능성을 든다. 라반이 써 버린 재산을 되찾으려 했을 수도 있고, 그 신상을 섬겼을 수도 있다. 후대의 관습에 비추어 상속권을 주장하는 뜻이었다는 견해도 있다. 어느 하나로 단정하기는 어렵다.\n\n본문은 여기서 부부를 나란히 놓는다. 라헬은 신상을 훔쳤고, 야곱은 히브리어 표현으로 라반의 마음을 훔쳤다. 곧 그를 속였다. 야곱은 라헬의 일을 모른 채 훔친 사람은 살지 못하리라고 장담한다. 사랑하는 아내를 위험에 빠뜨린 줄은 전혀 몰랐다.",
+          "basis": "scholarly",
           "refs": [
-            "GEN.31.1-2"
+            "GEN.31.19-20",
+            "GEN.31.30-32"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 31:4-13",
-          "body": "Jacob explained to his wives how God had blessed him despite Laban’s opposition. He was not sure they would want to leave Laban and go to Canaan. He wanted to take a willing family, so he had to make an effective appeal. He rehearsed God’s leading and provision over the years and then told them that he had to keep the vow he had made at Bethel ([28:20-22](ref:GEN.28.20-22)).",
+          "kind": "message",
+          "heading": "안장 밑에 깔린 신들",
+          "body": "라반은 장막을 차례로 뒤지지만 드라빔은 약대 안장 아래 있고, 라헬이 그 위에 앉아 있다. 라헬은 경수 때문에 일어날 수 없다고 말한다. 그 말이 사실인지 본문은 밝히지 않는다. 훗날의 정결 규정에 비추어 보면, 신상은 더없이 욕된 자리에 놓인 셈이다.\n\n이야기에는 풍자가 있다. 라반이 자기 신이라 부르며 애타게 찾는 것은 도둑맞고, 숨겨지고, 깔려 앉혀도 아무 말을 못 한다. 반면 야곱의 하나님은 밤에 라반에게 직접 나타나 그를 막으신다. 가족을 지킨 것은 라헬이 챙긴 신상이 아니었다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.31.4-13"
+            "GEN.31.24",
+            "GEN.31.33-35",
+            "LEV.15.19-24"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 31:14-16",
-          "body": "The women responded immediately that they would go with Jacob because God had blessed him. They were very willing to leave Laban, who had squandered their wealth (the property that would have provided for them). They knew that what God had given to Jacob would also be theirs.",
+          "kind": "culture",
+          "heading": "목자의 이십 년",
+          "body": "수색이 헛일로 끝나자 야곱은 쌓였던 말을 쏟아 낸다. 두 아내를 위해 십사 년, 양떼를 위해 육 년을 일했고, 품삯은 열 번이나 바뀌었다. 들짐승에게 찢긴 양도, 도둑맞은 양도 자기가 물어냈다. 훗날의 율법은 찢긴 짐승의 증거를 보이면 목자에게 배상을 면해 준다(출 22:13). 그에 견주면 야곱이 진 부담은 무거웠다.\n\n낮의 더위와 밤의 추위 속에 잠을 설친 노동을 하나님이 살피셨다는 것이 그의 결론이다. 그는 하나님을 이삭이 경외하는 이라고 부른다. 아버지의 신앙이 어느새 그의 증언이 되어 있다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.31.14-16"
+            "GEN.31.36-42",
+            "EXO.22.13"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 31:17-21",
-          "body": "Jacob left Laban secretly out of fear of reprisal ([31:31](ref:GEN.31.31)).",
+          "kind": "background",
+          "heading": "돌무더기와 미스바의 뜻",
+          "body": "라반의 제안으로 두 사람은 언약을 맺고 돌기둥과 돌무더기를 세운다. 라반은 아람어로, 야곱은 히브리어로 이를 증거의 무더기라고 부른다. 같은 뜻을 두 언어로 부른 이름이다. Tyndale 해설은 이곳이 훗날 이스라엘과 아람의 경계로 남았다고 설명한다.\n\n미스바는 망대, 지켜보는 곳이라는 뜻이다. 떨어져 있는 이들의 애틋한 인사말로 쓰이기도 하지만, 본래는 서로 믿을 수 없으니 하나님이 감시해 주시기를 바라는 말이었다. 라반은 딸들을 박대하지 말라는 조건도 넣는다. 그 딸들이 바로 아버지에게 팔렸다고 말한 이들이라는 점이 얄궂다.",
+          "basis": "historical",
           "refs": [
-            "GEN.31.17-21"
+            "GEN.31.43-53"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 31:19-20",
-          "body": "*Rachel stole her father’s household idols:* Rachel probably wanted to regain some of the assets Laban had squandered; possibly she also worshiped idols (cp. [35:2-4](ref:GEN.35.2-4)). To have the idols may have signified claiming the family inheritance, as customs in subsequent periods indicate. Laban apparently felt vulnerable without them. Whatever her reasons, Rachel’s theft almost brought disaster on the fleeing family when Laban caught up with them.\nA wordplay shows that Rachel and Jacob were very much alike—Rachel *stole* (Hebrew *wattignob*) Laban’s household gods, and Jacob *outwitted* (Hebrew *wayyignob,* “stole the heart of, deceived”) *Laban*.",
+          "kind": "significance",
+          "heading": "작은 출애굽",
+          "body": "Tyndale 해설은 야곱의 이십 년이 이스라엘의 애굽 생활과 닮았다고 본다. 남의 땅에서 고된 일을 했으나 가족은 늘었고, 재물을 얻어 떠났으며, 추격당했으나 하나님이 막으셨다. 종살이에서 나온 이스라엘은 조상의 이야기에서 자기들의 길을 알아보았을 것이다. 하나님은 억울한 노동을 보시고 약속한 땅으로 데려오시는 분이다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.31.19-20"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 31:22-23",
-          "body": "The theft of the idols ([31:19](ref:GEN.31.19)) was probably the main reason that Laban and his men chased Jacob. It was one thing for Jacob to take his family and flocks—Laban probably still believed they were all his—but another matter entirely to take his household gods. Laban may have feared that Jacob would return someday to claim all of Laban’s estate. When he failed to find the gods, he asked for a treaty to keep Jacob away ([31:43-53](ref:GEN.31.43-53)).\nIt took Laban *seven days* to catch up with Jacob.",
-          "refs": [
-            "GEN.31.22-23"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 31:25-30",
-          "body": "The dispute between the two men used the language of legal controversies and lawsuits (see also [31:36](ref:GEN.31.36)). In his first argument, Laban presented himself as a wounded party that Jacob had robbed.",
-          "refs": [
-            "GEN.31.25-30"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 31:33-35",
-          "body": "*Laban* searched for the idols but *found nothing*. Laban never dreamed that a woman having her *monthly period* would desecrate the idols by *sitting on them* (cp. [Lev 15:19-24](ref:LEV.15.19-24)).",
-          "refs": [
-            "GEN.31.33-35"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 31:36-42",
-          "body": "Jacob retaliated by accusing Laban of false charges and humiliation. Laban now became the defendant, for his charges were demeaning and apparently groundless.",
-          "refs": [
-            "GEN.31.36-42"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 31:43-44",
-          "body": "*Laban* pushed for a treaty to settle the dispute—he felt vulnerable, so he wanted to secure the borders. Jacob did not need a treaty, since God had provided for him and protected him.",
-          "refs": [
-            "GEN.31.43-44"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 31:45-48",
-          "body": "The *stone* and the *heap* of stones were a *monument* to the border treaty between the two men, as a witness to future generations. Each man named the monument *witness pile* in his native language. It remained the perpetual border between Israel and the kingdom of Aram (Syria), two nations often at war.",
-          "refs": [
-            "GEN.31.45-48"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 31:50-53",
-          "body": "Laban added some face-saving stipulations to the treaty, using many words to cover up his own untrustworthiness and portray Jacob as the unethical party. He even took credit for the monument Jacob had erected (*this monument I have set*, [31:51](ref:GEN.31.51)). The women and children would be much safer and better cared for with Jacob than they ever were with Laban.",
-          "refs": [
-            "GEN.31.50-53"
+            "GEN.31.17-24",
+            "EXO.12.35-36"
           ]
         }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.31.42",
+          "note": "이십 년을 정리하는 야곱의 증언. 빈손을 면한 것은 하나님이 수고를 보셨기 때문이다."
+        },
+        {
+          "ref": "GEN.31.49",
+          "note": "미스바는 다정한 작별 인사이기 전에 서로를 믿지 못하는 두 사람의 다짐이었다."
+        }
       ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "Heading Home After Twenty Years",
+      "summary": "When Laban's attitude sours and God speaks, Jacob takes his family and slips away. Rachel steals her father's household gods, and Laban chases them for seven days. Unable to trust each other, the two men make a heap of stones their boundary and part. Who noticed Jacob's twenty years of unfair labor? This chapter answers that God did.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Time to leave",
+          "body": "Chapter 30 ended with Jacob a very rich man. Now Laban's sons mutter that he has taken their father's property, and Laban's own face has changed toward him. Then God tells him to go home. Human hostility and God's call point in the same direction. God identifies himself as the God of Bethel. The promise made to a fugitive, that he would be brought back, begins to be carried out twenty years later.",
+          "basis": "scripture",
+          "refs": [
+            "GEN.31.1-3",
+            "GEN.31.13",
+            "GEN.28.15"
+          ]
+        },
+        {
+          "kind": "people_places",
+          "heading": "Two sisters with one voice",
+          "body": "Jacob calls Rachel and Leah out to the field and explains the situation. It is out of Laban's hearing, and it is also an effort to win their agreement. The sisters who have been rivals all along now answer together: their father sold them, used up the money, and treated them as outsiders. Tyndale explains that Laban had squandered property that should have provided for them.\n\nTheir words make us look again at the marriage deal of chapter 29, this time from the daughters' side. What they thought was not recorded then; now at last we hear it. They agree to leave their father's house.",
+          "basis": "historical",
+          "refs": [
+            "GEN.31.4-16",
+            "GEN.29.18-28"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "Why did Rachel steal the idols?",
+          "body": "Teraphim were images of gods kept in the home. The text does not say why Rachel took them. Tyndale lists several possibilities. She may have wanted to recover some of what Laban had wasted, or she may have worshiped them herself. In light of customs from later periods, having them may have signaled a claim to the inheritance. It is hard to settle on one answer.\n\nThe text sets husband and wife side by side. Rachel stole the idols; Jacob, in the Hebrew idiom, stole Laban's heart, meaning that he deceived him. Knowing nothing of what Rachel has done, Jacob declares that whoever has the gods will not live. He has no idea that he has put the wife he loves in danger.",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.31.19-20",
+            "GEN.31.30-32"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "Gods under a saddle",
+          "body": "Laban searches tent after tent, but the idols are under a camel saddle and Rachel is sitting on it. She says she cannot get up because she is having her period. The text does not tell us whether that was true. In light of Israel's later purity laws, the idols could hardly be in a more humiliating place.\n\nThe story has a satirical edge. The things Laban calls his gods and hunts for so anxiously can be stolen, hidden and sat on without a word. Jacob's God, meanwhile, comes to Laban himself at night and stops him. It was not the images Rachel packed that kept the family safe.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.31.24",
+            "GEN.31.33-35",
+            "LEV.15.19-24"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "A shepherd's twenty years",
+          "body": "When the search turns up nothing, everything Jacob has held in pours out. He worked fourteen years for his two wives and six for the flocks, and his wages were changed ten times. He made good the loss of animals torn by predators and animals stolen. Later law excuses a keeper who can show the remains of a torn animal (Exod 22:13). By that measure Jacob's burden was heavy.\n\nHis conclusion is that God saw his work, through hot days and cold, sleepless nights. He calls God the one Isaac fears. His father's faith has by now become his own testimony.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.31.36-42",
+            "EXO.22.13"
+          ]
+        },
+        {
+          "kind": "background",
+          "heading": "The stone heap and Mizpah",
+          "body": "At Laban's suggestion the two men make a covenant and set up a pillar and a heap of stones. Laban names it in Aramaic and Jacob in Hebrew, and both names mean witness heap. Tyndale explains that it remained the border between Israel and Aram.\n\nMizpah means watchtower or lookout. It is sometimes used as a tender word between people who are apart, but originally it asked God to keep watch because neither man could trust the other. Laban also adds a condition that Jacob must not mistreat his daughters. The irony is that these are the daughters who said their father had sold them.",
+          "basis": "historical",
+          "refs": [
+            "GEN.31.43-53"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "A small exodus",
+          "body": "Tyndale sees Jacob's twenty years as resembling Israel's time in Egypt. He did hard service in someone else's land, yet his family grew; he left with wealth; he was pursued, and God held the pursuer back. Israelites who had come out of slavery could have recognized their own road in their ancestor's story. God sees unjust labor and brings his people to the land he promised.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.31.17-24",
+            "EXO.12.35-36"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.31.42",
+          "note": "Jacob sums up twenty years. He is not leaving empty-handed, because God saw his toil."
+        },
+        {
+          "ref": "GEN.31.49",
+          "note": "Before it was a fond farewell, Mizpah was a pledge between two men who did not trust each other."
+        }
+      ],
+      "translatedFrom": "ko"
     }
-  },
-  "book": "GEN",
-  "chapter": 31
+  }
 }

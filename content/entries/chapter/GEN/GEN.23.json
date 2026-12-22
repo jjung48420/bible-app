@@ -2,95 +2,280 @@
   "schema": 1,
   "id": "chapter:GEN.23",
   "type": "chapter_overview",
-  "version": 1,
-  "updated": "2026-12-21",
+  "version": 2,
+  "updated": "2026-12-22",
+  "book": "GEN",
+  "chapter": 23,
   "refs": [
     "GEN.23"
   ],
-  "tags": [],
+  "tags": [
+    "burial",
+    "land",
+    "lament",
+    "town-gate",
+    "sojourner",
+    "ancient-near-east"
+  ],
   "relations": [
     {
       "type": "part_of",
       "target": "book:GEN"
+    },
+    {
+      "type": "background",
+      "target": "chapter:GEN.12",
+      "note": {
+        "ko": "이 땅을 자손에게 주겠다는 약속이 처음 주어진 곳이다. 23장에서 아브라함은 그 땅의 한 조각을 돈을 주고 산다.",
+        "en": "Here the land was first promised to Abraham's offspring. In chapter 23 he pays money for one small piece of it."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:GEN.49",
+      "note": {
+        "ko": "야곱은 애굽에서 죽으면서 자신을 막벨라 굴에 묻어 달라고 당부하고, 그곳에 묻힌 이들의 이름을 꼽는다.",
+        "en": "Dying in Egypt, Jacob asks to be buried at Machpelah and names those who already lie there."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:HEB.11",
+      "note": {
+        "ko": "히브리서는 족장들이 나그네로 살다가 약속의 성취를 다 보지 못한 채 믿음으로 죽었다고 말한다.",
+        "en": "Hebrews says the patriarchs lived as strangers and died in faith without seeing the promise fulfilled."
+      }
     }
   ],
   "sources": [
+    {
+      "source": "bible-text",
+      "locator": "GEN.23"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 23:1-20",
+      "supports": "burial normally in the ancestral homeland; the purchase ties Abraham's future to Canaan"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 23:1-2",
+      "supports": "Isaac's age at Sarah's death"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 23:3-4",
+      "supports": "Hittites in Canaan; Abraham's status as a foreigner"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 23:5-6",
+      "supports": "polite address and possible obligation"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 23:9",
+      "supports": "those later buried in the cave"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 23:11",
+      "supports": "Ephron's offer to give was not meant as a gift"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 23:12-13",
+      "supports": "Abraham accepted the whole field to get the cave"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 23:15",
+      "supports": "four hundred shekels as a very high price"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 23:16-20",
+      "supports": "public transaction at the gate; the land as a down payment on the promise"
+    },
     {
       "source": "tyndale-osn",
       "locator": "Study notes, Genesis 23"
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "needs_review",
     "flags": [
-      "source_extract_unreviewed"
-    ]
+      "ai_generated",
+      "needs_fact_check",
+      "disputed_topic"
+    ],
+    "notes": "General knowledge to check: (1) Sarah is the only woman whose age at death the Bible records; (2) scholars disagree on whether the Hittites of Canaan were connected with the Hittite empire of Anatolia; (3) a shekel was a unit of weight before coinage; (4) the traditional site in Hebron is revered by Jews, Christians and Muslims. Jer 32:9 (seventeen shekels) is cited only as a rough comparison, since the field sizes are unknown."
   },
   "text": {
-    "en": {
-      "origin": "source_extract",
-      "title": "Genesis 23",
-      "summary": "When Sarah... died, Abraham acquired a parcel of land for a burial place. This transaction was the first sign that a permanent transition had taken place, as people were normally buried in their ancestral homeland (cp.",
+    "ko": {
+      "origin": "authored",
+      "title": "약속의 땅에서 처음 가진 것",
+      "summary": "사라가 백이십칠 세로 헤브론에서 죽는다. 온 땅을 약속받은 아브라함에게는 아내를 묻을 땅 한 평이 없다. 그는 성문 앞에서 예를 갖춰 흥정하고, 매우 비싼 값을 다 치른 뒤 막벨라의 밭과 굴을 산다. 약속의 땅에서 그가 처음 소유한 것은 무덤이었고, 그 무덤은 후손이 이 땅에서 살리라는 믿음의 표시가 된다.",
       "sections": [
         {
-          "kind": "summary",
-          "heading": "Genesis 23:1-20",
-          "body": "When *Sarah... died*, Abraham acquired a parcel of land for a burial place. This transaction was the first sign that a permanent transition had taken place, as people were normally buried in their ancestral homeland (cp. [49:29–50:13](ref:GEN.49.29-50.13)). In burying Sarah, Abraham detached from his just-mentioned ancestral home (where his relatives still lived, [22:20-24](ref:GEN.22.20-24)); his future would be in Canaan, where his descendants would realize the promise.",
+          "kind": "context",
+          "heading": "고향 소식 뒤에 온 죽음",
+          "body": "22장은 동쪽 고향에 있는 형제 나홀의 집안이 번성했다는 소식으로 끝났다. 바로 이어서 사라가 죽는다. 이삭이 서른일곱 살 때의 일이다. 성경이 죽은 나이를 기록한 여인은 사라뿐이어서, 이 가문의 첫 어머니가 차지하는 무게를 느끼게 한다. 당시 사람들은 보통 조상의 땅에 묻혔다. 그러니 아브라함이 사라를 가나안에 묻기로 한 것은 단순한 편의가 아니다. 집안의 앞날이 떠나온 고향이 아니라 이곳에 있다는 선언이다.",
+          "basis": "historical",
           "refs": [
-            "GEN.23.1-20"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 23:1-2",
-          "body": "*Sarah was 127 years old:* Isaac was 37 at this time (cp. [17:17](ref:GEN.17.17)).\n*Hebron:* See study note on 13:18.",
-          "refs": [
+            "GEN.17.17",
+            "GEN.22.20-24",
             "GEN.23.1-2"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 23:3-4",
-          "body": "Abraham bargained with local *Hittite elders* for a *piece of land* for a burial site. These Hittites had apparently migrated south to Canaan from the great Hittite empire in eastern Asia Minor (modern Turkey; cp. [10:15](ref:GEN.10.15)).\nAbraham was *a stranger and a foreigner* among these people; his hope was in God’s promise that he would eventually possess the land.",
+          "kind": "message",
+          "heading": "나그네의 자리",
+          "body": "아브라함은 자신을 나그네요 우거한 자라고 소개한다. 그 땅에서 오래 살았지만 땅에 대한 권리는 없다는 뜻이다. 헷 족속은 그를 하나님의 방백이라 높여 부르지만, 아브라함은 두 번이나 몸을 굽힌다. 하나님께 이 땅을 약속받았다는 말은 꺼내지 않는다. 약속을 내세워 남의 땅을 요구하지 않고, 주인의 동의를 얻어 정당한 값을 치르려 한다. 약속을 믿는 일과 이웃을 존중하는 일이 여기서는 부딪치지 않는다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.23.3-4"
+            "GEN.23.3-9",
+            "GEN.23.12"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 23:5-6",
-          "body": "*my lord, you are an honored prince:* Either Abraham was highly regarded by these people, or they were politely appealing to his generosity.\n*Choose the finest.... No one here will refuse:* They were willing to accommodate his request, especially if they could legally obligate him to themselves ([23:11](ref:GEN.23.11)).",
+          "kind": "culture",
+          "heading": "그냥 드리겠다는 말의 속뜻",
+          "body": "에브론은 밭과 굴을 드리겠다고 거듭 말한다. 오늘의 귀에는 선물처럼 들리지만, Tyndale 해설은 이를 정중한 흥정의 절차로 본다. 아브라함은 굴만 사고 싶어 했는데 에브론은 밭까지 묶어 내놓았다. 값을 묻자 은 사백 세겔을 대수롭지 않은 듯 말하지만, 매우 비싼 값이다. 훗날 예레미야가 친척의 밭을 살 때 낸 은은 열일곱 세겔이었다(렘 32:9). 밭의 크기를 알 수 없어 그대로 견줄 수는 없어도 차이가 크다.\n\n아브라함은 깎지 않는다. 공짜로 받거나 헐값에 얻으면 빚진 처지가 되고, 나중에 소유를 두고 다툴 틈이 생길 수 있었다.",
+          "basis": "historical",
           "refs": [
-            "GEN.23.5-6"
+            "GEN.23.8-16",
+            "JER.32.9"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 23:7-16",
-          "body": "Abraham wanted to *buy* Ephron’s *cave at Machpelah*, but *Ephron* wanted him to buy the entire field.",
+          "kind": "background",
+          "heading": "성문에서 맺은 계약",
+          "body": "거래는 사람들이 드나드는 성문에서 이루어진다. 성문은 재판과 계약이 공개적으로 처리되는 자리였다. 본문은 듣는 데서, 앞에서라는 표현을 되풀이하고, 은을 무게로 달아 건넸다는 점과 밭과 굴과 나무까지 넘어간 목록을 꼼꼼히 적는다. 이야기라기보다 계약서에 가까운 문체다. 누구도 이 소유를 뒤집을 수 없게 하려는 기록이다. 룻기에서 보아스가 성문의 장로들 앞에서 일을 매듭짓는 장면도 같은 관습을 보여 준다.",
+          "basis": "historical",
           "refs": [
-            "GEN.23.7-16"
+            "GEN.23.10",
+            "GEN.23.16-18",
+            "RUT.4.1-11"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 23:12-13",
-          "body": "Abraham didn’t want the whole field, but he was willing to take it to get the cave.",
+          "kind": "people_places",
+          "heading": "헷 족속과 막벨라",
+          "body": "헷 족속은 오늘의 터키 지역에 있던 헷 제국과 같은 이름으로 불린다. Tyndale 해설은 그들이 그곳에서 남쪽으로 옮겨 온 사람들이라고 보지만, 가나안의 헷 사람이 그 제국과 어떤 관계였는지는 학자마다 의견이 다르다. 막벨라는 마므레 앞, 헤브론에 있었다. 뒤에 아브라함과 이삭과 리브가, 레아와 야곱도 이곳에 묻힌다. 오늘날 헤브론에서 이 굴로 전해지는 장소는 유대교, 기독교, 이슬람교 모두가 거룩하게 여긴다.",
+          "basis": "scholarly",
           "refs": [
-            "GEN.23.12-13"
+            "GEN.23.17-20",
+            "GEN.49.29-32",
+            "GEN.50.13"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 23:16-20",
-          "body": "Abraham *paid the amount* and finalized the transaction, avoiding indebtedness by accepting no gifts from the people (cp. [14:21-24](ref:GEN.14.21-24)). The *Hittite elders witnessed the transaction*, ensuring that no one could challenge Abraham’s full ownership of the land. The transaction took place *at the city gate*, where public legal and business dealings were conducted (cp. [19:1](ref:GEN.19.1)). The land became Abraham’s *permanent possession,* a down payment on God’s promise to give him the land. Abraham knew that God’s promise was not fulfilled ([12:7](ref:GEN.12.7)) by this acquisition, so he planned for the future. By buying land for his dead, he declared that God’s promises do not end with this life. This is the hope of all who die in faith.",
+          "kind": "significance",
+          "heading": "무덤으로 시작된 성취",
+          "body": "땅의 약속은 12장부터 여러 번 주어졌지만, 아브라함이 살아서 얻은 땅은 우물 하나와 이 무덤이 달린 밭 정도다. 약속에 견주면 초라해 보인다. 그러나 죽은 이를 이 땅에 묻는다는 것은 약속이 자기 생애에서 끝나지 않는다고 믿는 행동이다. Tyndale 해설은 이 밭을 하나님이 주실 땅의 계약금에 견준다. 훗날 애굽에서 죽는 야곱이 굳이 이 굴로 돌아오려 한 것도 같은 믿음에서였다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.23.16-20"
+            "GEN.12.7",
+            "GEN.21.30",
+            "GEN.23.19-20",
+            "HEB.11.13"
           ]
         }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.23.4",
+          "note": "온 땅을 약속받은 사람이 스스로를 나그네라 부른다. 약속과 현실 사이의 긴장이 담긴 말이다."
+        },
+        {
+          "ref": "GEN.23.20",
+          "note": "무덤 하나의 소유가 확정된다. 작지만 약속의 땅에서 인정받은 첫 땅이다."
+        }
       ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "The First Land He Owned",
+      "summary": "Sarah dies at Hebron at the age of 127. Abraham has been promised the whole land, yet he does not own enough of it to bury his wife. At the city gate he bargains with courtesy, pays a very high price in full, and buys the field and cave of Machpelah. His first property in the promised land is a grave, and that grave becomes a sign of faith that his descendants will live here.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "News from home, then a death",
+          "body": "Chapter 22 ended with news that the family of Abraham's brother Nahor was flourishing back east. Next we read that Sarah has died. Isaac was thirty-seven. She is the only woman whose age at death the Bible records, a hint of the weight carried by this family's first mother. People were normally buried in their ancestral homeland, so burying Sarah in Canaan was more than a matter of convenience. It declared that the family's future lay here, not in the home they had left.",
+          "basis": "historical",
+          "refs": [
+            "GEN.17.17",
+            "GEN.22.20-24",
+            "GEN.23.1-2"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "A foreigner's place",
+          "body": "Abraham introduces himself as a foreigner and a resident outsider: he has lived there for years but has no claim to land. The Hittites honor him as a prince of God, yet it is Abraham who bows, twice. He never mentions that God has promised him this land. He does not use the promise to demand what belongs to others, but seeks the owner's consent and offers a fair price. Here, trusting the promise and respecting one's neighbors do not conflict.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.23.3-9",
+            "GEN.23.12"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "When giving does not mean a gift",
+          "body": "Ephron keeps saying that he gives the field and the cave. To us it sounds like a gift, but Tyndale reads it as the etiquette of bargaining. Abraham wanted only the cave; Ephron added the field. He mentions four hundred shekels of silver as if it were nothing, though it was a very high price. Jeremiah later paid seventeen shekels for a relative's field (Jer 32:9). We do not know the size of either field, so the comparison is rough, but the gap is striking.\n\nAbraham does not haggle. Taking the land free or cheaply could have left him indebted and opened the door to later disputes over ownership.",
+          "basis": "historical",
+          "refs": [
+            "GEN.23.8-16",
+            "JER.32.9"
+          ]
+        },
+        {
+          "kind": "background",
+          "heading": "A contract at the gate",
+          "body": "The deal is made at the city gate, where legal and business matters were handled in public. The text keeps noting who was listening and who was present. It records that the silver was weighed out and lists what changed hands: field, cave and trees. It reads more like a deed than a story, a record meant to keep anyone from overturning the sale. The same custom appears in Ruth, when Boaz settles matters before the elders at the gate.",
+          "basis": "historical",
+          "refs": [
+            "GEN.23.10",
+            "GEN.23.16-18",
+            "RUT.4.1-11"
+          ]
+        },
+        {
+          "kind": "people_places",
+          "heading": "The Hittites and Machpelah",
+          "body": "These Hittites share a name with the Hittite empire in what is now Turkey. Tyndale thinks they had migrated south from there, but scholars disagree about how the Hittites of Canaan were related to that empire. Machpelah was near Mamre, at Hebron. Abraham, Isaac, Rebekah, Leah and Jacob would later be buried there too. The site in Hebron traditionally identified with the cave is held sacred today by Jews, Christians and Muslims.",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.23.17-20",
+            "GEN.49.29-32",
+            "GEN.50.13"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "A fulfillment that begins with a grave",
+          "body": "The land had been promised again and again since chapter 12, but all Abraham gained in his lifetime was a well and this field with its tomb. Set beside the promise, it looks meager. Yet to bury one's dead here is to act on the belief that the promise does not end with one's own life. Tyndale compares the field to a down payment on the land God would give. When Jacob, dying in Egypt, insisted on being brought back to this cave, he was acting on the same faith.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.12.7",
+            "GEN.21.30",
+            "GEN.23.19-20",
+            "HEB.11.13"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.23.4",
+          "note": "The man promised the whole land calls himself a foreigner. The tension between promise and reality is in these words."
+        },
+        {
+          "ref": "GEN.23.20",
+          "note": "Ownership of one burial place is settled: small, but his first recognized land in Canaan."
+        }
+      ],
+      "translatedFrom": "ko"
     }
-  },
-  "book": "GEN",
-  "chapter": 23
+  }
 }

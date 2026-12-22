@@ -2,103 +2,287 @@
   "schema": 1,
   "id": "chapter:GEN.13",
   "type": "chapter_overview",
-  "version": 1,
-  "updated": "2026-12-21",
+  "version": 2,
+  "updated": "2026-12-22",
+  "book": "GEN",
+  "chapter": 13,
   "refs": [
     "GEN.13"
   ],
-  "tags": [],
+  "tags": [
+    "generosity",
+    "covenant",
+    "blessing",
+    "places",
+    "temptation"
+  ],
   "relations": [
     {
       "type": "part_of",
       "target": "book:GEN"
     },
     {
-      "type": "related",
-      "target": "chapter:DEU.7"
+      "type": "follows",
+      "target": "chapter:GEN.12",
+      "note": {
+        "ko": "애굽에서 더 불어난 재산이 13장의 다툼을 부르고, 아브람은 처음 쌓았던 단으로 돌아간다.",
+        "en": "Wealth increased in Egypt leads to the quarrel of chapter 13, and Abram returns to his earlier altar."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:JDG.1"
+      "target": "chapter:GEN.19",
+      "note": {
+        "ko": "롯이 고른 땅의 끝과, 그가 피하게 될 소알이 19장에서 드러난다.",
+        "en": "Chapter 19 shows the end of the land Lot chose and his flight to Zoar."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:JDG.3"
+      "target": "chapter:GEN.3",
+      "note": {
+        "ko": "보기에 좋은 것을 보고 취하는 흐름이 여자의 선택과 닮았다.",
+        "en": "Lot's seeing and choosing what looks good resembles the choice made in Eden."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:EXO.17"
-    },
-    {
-      "type": "related",
-      "target": "chapter:NUM.20"
-    },
-    {
-      "type": "related",
-      "target": "chapter:PSA.95"
+      "target": "chapter:EXO.17",
+      "note": {
+        "ko": "다툼을 뜻하는 므리바가 광야에서 하나님과 다툰 장소의 이름이 된다.",
+        "en": "Meribah, the word for strife here, becomes the name of the place where Israel quarreled with God."
+      }
     }
   ],
   "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 13:1-7",
+      "supports": "conflict amid blessing; return to the earlier altar"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 13:2",
+      "supports": "Egyptian stay increased Abram's wealth"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 13:5-7",
+      "supports": "Canaanites and Perizzites held the well-watered land; quarrel left Abram vulnerable"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 13:8-13",
+      "supports": "Abram's generosity as faith; Lot's choice as self-seeking"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 13:8",
+      "supports": "meribah, strife; later wilderness place name"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 13:10",
+      "supports": "ironies of the garden, Egypt and Sodom; Zoar"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 13:11",
+      "supports": "location of the plain near the south end of the Dead Sea; now desolate"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 13:14-17",
+      "supports": "Abram waited for God to give; Lot took"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 13:18",
+      "supports": "Hebron and Mamre; patriarchal burials"
+    },
+    {
+      "source": "bible-text",
+      "locator": "GEN.13"
+    },
     {
       "source": "tyndale-osn",
       "locator": "Study notes, Genesis 13"
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "needs_review",
     "flags": [
-      "source_extract_unreviewed"
-    ]
+      "ai_generated",
+      "needs_fact_check",
+      "disputed_topic"
+    ],
+    "notes": "Beyond the Tyndale material: (1) that the senior member of a family group would normally have first choice; (2) that some scholars locate the cities of the plain north rather than south of the Dead Sea; (3) pasture and water as the practical limit on combined herds."
   },
   "text": {
-    "en": {
-      "origin": "source_extract",
-      "title": "Genesis 13",
-      "summary": "This story is set in conflict amid God’s blessings. In the opening verses, Abram returns to a place where he had built an altar. Previous events are emphasized as Abram’s return to the land is described (13:3-4); Abram renewed his worship and again proclaimed the Lord’s name (cp.",
+    "ko": {
+      "origin": "authored",
+      "title": "먼저 고른 롯, 받은 아브람",
+      "summary": "재산이 너무 많아 함께 살 수 없게 된 아브람과 롯이 갈라선다. 땅을 약속받은 아브람은 선택권을 조카에게 넘기고, 롯은 물이 넉넉한 요단 들을 고른다. 그 풍경은 에덴 같았지만 곁에는 소돔이 있었다. 롯이 떠난 뒤 하나님은 아브람에게 사방을 바라보라 하신다. 움켜쥐지 않은 손에 약속이 더 넓게 주어진다.",
       "sections": [
         {
-          "kind": "summary",
-          "heading": "Genesis 13:1-7",
-          "body": "This story is set in conflict amid God’s blessings. In the opening verses, Abram returns to a place where he had built an altar. Previous events are emphasized as Abram’s return to the land is described ([13:3-4](ref:GEN.13.3-4)); Abram renewed his worship and again proclaimed the Lord’s name (cp. [12:8](ref:GEN.12.8)).",
+          "kind": "context",
+          "heading": "처음 단으로 돌아오다",
+          "body": "애굽에서 부끄럽게 내보내진 아브람은 벧엘과 아이 사이, 전에 장막을 쳤던 곳으로 돌아간다. 본문은 그곳이 앞서 단을 쌓은 자리임을 굳이 짚는다. 애굽에 머무는 동안에는 단을 쌓았다는 말이 없었다. 길을 잃었던 사람이 예배하던 자리에서 다시 시작하는 장면이다. 다만 그의 곁에는 애굽에서 더 불어난 재산이 있었고, 이것이 곧 새로운 문제를 부른다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.13.1-7"
+            "GEN.12.8",
+            "GEN.12.20",
+            "GEN.13.1-4"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 13:5-7",
-          "body": "*Lot* was also *wealthy*, with *flocks and herds*. *Tents* figure prominently in Lot’s story ([13:12](ref:GEN.13.12)).\nThe *Canaanites and Perizzites* (see [34:30](ref:GEN.34.30); [Deut 7:1](ref:DEU.7.1); [Judg 1:4](ref:JDG.1.4); [3:5](ref:JDG.3.5)) held the well-watered land; the quarrel between Abram’s and Lot’s herdsmen left Abram more vulnerable to attack.",
+          "kind": "background",
+          "heading": "부유해서 생긴 다툼",
+          "body": "양과 소를 치는 집안에는 풀밭과 물이 곧 한계였다. 두 집안의 가축이 늘자 한 지역에서 함께 먹일 수가 없었다. 게다가 가나안 사람과 브리스 사람이 이미 그 땅에 살고 있었다. Tyndale 해설은 물 좋은 땅을 그들이 차지하고 있었고, 친족끼리의 분쟁은 아브람을 외부의 공격에 더 취약하게 만들었다고 설명한다. 이 다툼을 부른 것은 가난이 아니라 넉넉함이었다.",
+          "basis": "historical",
           "refs": [
             "GEN.13.5-7"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 13:8-13",
-          "body": "Abram, to whom the land was promised, might have told Lot to find his own place. Abram’s generosity was an act of faith; he knew that even if he gave the whole land away, God would still give it to him and his descendants. Abram did not have to cling to things, whereas Lot’s choices were self-seeking.",
+          "kind": "message",
+          "heading": "약속받은 사람이 양보하다",
+          "body": "집안의 어른이고 땅의 약속까지 받은 아브람이라면 먼저 고르는 것이 자연스러웠다. 그런데 그는 롯에게 좌우를 고르게 하고 자신은 남은 쪽을 택하겠다고 한다. 그가 내세운 이유는 두 사람이 한 골육이라는 것이었다.\n\nTyndale 해설은 이 너그러움을 믿음의 행동으로 읽는다. 하나님이 주시겠다고 한 땅이라면 지금 양보해도 잃지 않는다고 믿었다는 것이다. 12장에서 목숨을 지키려고 아내를 위험에 내몰던 사람이 여기서는 손을 편다. 약속을 믿는 일이 재산과 관계를 다루는 태도에서 드러난다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.13.8-13"
+            "GEN.13.8-9"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 13:11-18",
-          "body": "The narrator makes numerous contrasts between Lot and Abram.",
+          "kind": "message",
+          "heading": "롯의 눈에 비친 땅",
+          "body": "10절은 롯이 본 들판을 두 곳에 견준다. 하나는 여호와의 동산이고 다른 하나는 애굽이다. 듣기에는 최고의 칭찬이지만 독자에게는 불안한 비교다. 동산은 눈에 좋은 것을 취했다가 잃은 곳이고, 애굽은 아브람이 방금 곤욕을 치른 곳이다. 화자는 이 풍경이 소돔과 고모라가 멸망하기 이전의 모습이라는 말까지 덧붙인다. 롯은 아직 모르고 독자는 아는 결말이다.\n\n본문은 롯의 속마음을 직접 말하지 않는다. Tyndale 해설은 그의 선택이 철저히 이기적이었다고 평가한다. 분명한 것은 그의 장막이 조금씩 소돔 쪽으로 옮겨 갔고, 그 성의 악함이 바로 이어 언급된다는 점이다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.13.11-18"
+            "GEN.13.10-13",
+            "GEN.3.6"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 13:14-17",
-          "body": "Abram could give Lot the choice land because he believed in God’s promise. Abram waited for God to give him the land; Lot just took what he wanted.",
+          "kind": "significance",
+          "heading": "다시 눈을 들어 보라",
+          "body": "롯이 스스로 눈을 들어 땅을 골랐다면, 아브람은 하나님의 말씀을 듣고 눈을 든다. 롯은 한 방향을 얻었고 아브람은 동서남북을 받는다. 약속도 자세해진다. 땅은 영원히 주어지고, 자손은 땅의 티끌에 견주어진다. 롯이 떠나 가까운 피붙이마저 줄어든 바로 그때 주어진 말씀이다.\n\n하나님은 그 땅을 가로세로로 걸어 보라고도 하신다. 아직 한 조각도 소유하지 못한 땅을 걷는 일은 약속을 발로 배우는 일이었다.",
+          "basis": "interpretation",
           "refs": [
             "GEN.13.14-17"
           ]
+        },
+        {
+          "kind": "people_places",
+          "heading": "요단 들과 헤브론",
+          "body": "롯이 고른 들의 성읍들은 사해 남쪽 끝 부근에 있었다고 Tyndale 해설은 본다. 북쪽으로 보는 학자들도 있어 위치는 확정되지 않았다. 롯이 바라본 경계로 나오는 소알은 훗날 그가 두 딸과 피신할 작은 성이다(19:22-23).\n\n아브람은 헤브론의 마므레 상수리 수풀로 옮겨 또 단을 쌓는다. 산지에 자리한 이곳은 족장들의 중심지가 되고, 사라와 아브라함을 비롯한 여러 식구가 이 근처에 묻힌다(23:19; 49:29-32).",
+          "basis": "historical",
+          "refs": [
+            "GEN.13.10-12",
+            "GEN.13.18",
+            "GEN.19.22-23",
+            "GEN.23.19",
+            "GEN.49.29-32"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.13.9",
+          "note": "약속을 가진 사람이 선택권을 내준다. 아브람의 믿음이 너그러움으로 나타난 순간이다."
+        },
+        {
+          "ref": "GEN.13.10",
+          "note": "아름다운 풍경 속에 다가올 멸망이 함께 언급된다. 눈에 좋은 것이 곧 안전한 것은 아님을 보여 준다."
+        },
+        {
+          "ref": "GEN.13.15",
+          "note": "양보한 직후에 하나님이 땅의 약속을 다시, 더 넓게 확인해 주신다."
         }
       ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "Lot Chooses, Abram Receives",
+      "summary": "Abram and Lot have too much livestock to stay together, so they part. Abram, who holds the promise of the land, lets his nephew choose first, and Lot picks the well-watered plain of the Jordan. It looked like Eden, but Sodom was next door. After Lot leaves, God tells Abram to look in every direction. The promise is widened for the man who did not cling to it.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Back to the first altar",
+          "body": "Sent out of Egypt in disgrace, Abram goes back to his old campsite between Bethel and Ai. The text makes a point of saying he had built an altar there before; no altar is mentioned during his time in Egypt. A man who had lost his way starts again at the place where he worshiped. But he also brings back wealth that grew in Egypt, and it soon causes a new problem.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.12.8",
+            "GEN.12.20",
+            "GEN.13.1-4"
+          ]
+        },
+        {
+          "kind": "background",
+          "heading": "A quarrel born of plenty",
+          "body": "For herding families, pasture and water set the limits. As both households' animals multiplied, one area could no longer feed them all. Canaanites and Perizzites were already living there too. Tyndale explains that they held the well-watered land, and that a family feud left Abram more exposed to attack. The strife came from abundance, not poverty.",
+          "basis": "historical",
+          "refs": [
+            "GEN.13.5-7"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "The heir to the promise gives way",
+          "body": "As the elder, and the one promised the land, Abram could naturally have chosen first. Instead he lets Lot pick left or right and says he will take what remains. His reason is that they are family.\n\nTyndale reads this generosity as an act of faith: if God had pledged the land, yielding it now would not lose it. The man who endangered his wife in chapter 12 to save his own life now opens his hand. Trust in the promise shows in how he handles property and people.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.13.8-9"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "What Lot saw",
+          "body": "Verse 10 compares the plain to two places: the Lord's garden and Egypt. It sounds like the highest praise, but it should make readers uneasy. The garden was lost when people took what looked good, and Egypt is where Abram has just come to grief. The narrator even adds that this was how things looked before Sodom and Gomorrah fell, an ending the reader knows and Lot does not.\n\nThe text never states Lot's motives. Tyndale judges his choice wholly selfish. What is plain is that his tents moved step by step toward Sodom, and that the city's wickedness is mentioned at once.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.13.10-13",
+            "GEN.3.6"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "Look again",
+          "body": "Lot raised his eyes and picked for himself; Abram raises his eyes because God tells him to. Lot gained one direction, Abram receives all four. The promise grows more detailed as well: the land is given for good, and his descendants are compared to the dust of the ground. These words come just as his circle of close kin has shrunk.\n\nGod also tells him to walk the length and breadth of the land. Walking ground he did not yet own was a way of learning the promise on foot.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.13.14-17"
+          ]
+        },
+        {
+          "kind": "people_places",
+          "heading": "The plain and Hebron",
+          "body": "Tyndale places the cities of the plain near the southern end of the Dead Sea. Some scholars look to the north, so the location is not settled. Zoar, named at the edge of Lot's view, is the small town where he and his two daughters will later take refuge (19:22-23).\n\nAbram moves to the oaks of Mamre at Hebron and builds another altar. This place in the hills becomes a center for the patriarchs, and Sarah, Abraham and others of the family are buried nearby (23:19; 49:29-32).",
+          "basis": "historical",
+          "refs": [
+            "GEN.13.10-12",
+            "GEN.13.18",
+            "GEN.19.22-23",
+            "GEN.23.19",
+            "GEN.49.29-32"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.13.9",
+          "note": "The man with the promise gives away the choice. Here Abram's faith takes the form of generosity."
+        },
+        {
+          "ref": "GEN.13.10",
+          "note": "A lovely view is described alongside its coming ruin. What looks good is not always safe."
+        },
+        {
+          "ref": "GEN.13.15",
+          "note": "Right after Abram yields, God confirms the promise of the land again, and more broadly."
+        }
+      ],
+      "translatedFrom": "ko"
     }
-  },
-  "book": "GEN",
-  "chapter": 13
+  }
 }

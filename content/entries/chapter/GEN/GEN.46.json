@@ -2,83 +2,305 @@
   "schema": 1,
   "id": "chapter:GEN.46",
   "type": "chapter_overview",
-  "version": 1,
-  "updated": "2026-12-21",
+  "version": 2,
+  "updated": "2026-12-22",
+  "book": "GEN",
+  "chapter": 46,
   "refs": [
     "GEN.46"
   ],
-  "tags": [],
+  "tags": [
+    "genealogy",
+    "covenant",
+    "joseph",
+    "jacob",
+    "egypt",
+    "nations"
+  ],
   "relations": [
     {
       "type": "part_of",
       "target": "book:GEN"
     },
     {
+      "type": "background",
+      "target": "chapter:GEN.26",
+      "note": {
+        "ko": "하나님은 흉년 때 이삭에게 애굽으로 내려가지 말라고 하셨고, 브엘세바에서 밤에 나타나 두려워 말라고 하셨다.",
+        "en": "During a famine God told Isaac not to go down to Egypt, and at Beersheba he appeared by night and told him not to fear."
+      }
+    },
+    {
+      "type": "background",
+      "target": "chapter:GEN.15",
+      "note": {
+        "ko": "자손이 이방에서 객이 되었다가 다시 나오리라는 아브라함에게 주신 말씀이 여기서 시작된다.",
+        "en": "God's word to Abraham, that his descendants would live as strangers abroad and then come out, begins to unfold here."
+      }
+    },
+    {
       "type": "related",
-      "target": "chapter:1CH.5"
+      "target": "chapter:GEN.10",
+      "note": {
+        "ko": "민족들의 목록과 야곱 집안의 칠십 명을 나란히 읽는 해석이 있다.",
+        "en": "Some read the table of nations side by side with the seventy of Jacob's household."
+      }
+    },
+    {
+      "type": "precedes",
+      "target": "chapter:EXO.1",
+      "note": {
+        "ko": "출애굽기는 애굽에 온 칠십 명을 다시 언급하고, 그들이 큰 민족으로 불어난 이야기로 시작한다.",
+        "en": "Exodus opens by recalling the seventy who came to Egypt and how they grew into a great people."
+      }
+    },
+    {
+      "type": "related",
+      "target": "chapter:ACT.7",
+      "note": {
+        "ko": "스데반은 야곱 집안의 수를 일흔다섯으로 말한다. 다른 셈법과 본문 전승을 반영한다.",
+        "en": "Stephen gives the number of Jacob's household as seventy-five, reflecting a different count and textual tradition."
+      }
     }
   ],
   "sources": [
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 46:1",
+      "supports": "Beersheba's links with Abraham, Isaac and Jacob; Abraham's earlier journey to Egypt in famine"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 46:2-4",
+      "supports": "the promise to go with Jacob, make his family great in Egypt and bring them out"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 46:4",
+      "supports": "the promise of a peaceful death"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 46:8-27",
+      "supports": "all the tribes went to Egypt together"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 46:26",
+      "supports": "who is left out of the sixty-six"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 46:27",
+      "supports": "who is added to reach seventy; seventy as a symbolic number; the seventy nations"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 46:29",
+      "supports": "Joseph was seventeen at the parting and thirty-nine at the reunion"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 46:34",
+      "supports": "Egyptian segregation from Semitic shepherds and its effect on Israel's identity"
+    },
+    {
+      "source": "bible-text",
+      "locator": "GEN.46"
+    },
     {
       "source": "tyndale-osn",
       "locator": "Study notes, Genesis 46"
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "needs_review",
     "flags": [
-      "source_extract_unreviewed"
-    ]
+      "ai_generated",
+      "needs_fact_check",
+      "disputed_topic"
+    ],
+    "notes": "Count checked against the names: Leah 33, Zilpah 16, Rachel 14, Bilhah 7 = 70. The Leah names including Er and Onan come to 33 without Dinah; leaving out Er and Onan (died in Canaan, v12) and adding Dinah gives 32, so 33 is commonly explained by counting Jacob. 66 = 32 + 16 + 11 (without Joseph, Manasseh, Ephraim) + 7; adding Joseph, his two sons and Jacob gives 70. This reconstruction is standard but is an inference; v15 itself does not say that Jacob is counted. General knowledge to check: (1) Acts 7:14's seventy-five agrees with the Greek translation (Septuagint) of Gen 46:27 and Exod 1:5; (2) the suggestion that the list represents later clans rather than a strict passenger list (Benjamin's ten sons, Perez's two sons); (3) how widespread Egyptian aversion to shepherds was."
   },
   "text": {
-    "en": {
-      "origin": "source_extract",
-      "title": "Genesis 46",
-      "summary": "God reassured Jacob about his move to Egypt.",
+    "ko": {
+      "origin": "authored",
+      "title": "약속의 땅을 떠나는 칠십 명",
+      "summary": "야곱은 아들을 만나러 가는 기쁜 길에서도 브엘세바에 멈추어 제사를 드린다. 약속의 땅을 떠나는 일이 두려웠기 때문이다. 하나님은 애굽까지 함께 가시고 다시 데려오시겠다고 약속하신다. 이어지는 긴 이름의 목록은 약속을 짊어진 온 집안이 함께 움직였음을 보여 준다. 떠나는 길도 하나님이 함께하시면 약속에서 멀어지는 길이 아니다.",
       "sections": [
         {
           "kind": "context",
-          "heading": "Genesis 45:16–47:12",
-          "body": "This section is transitional, as the family moved from Canaan to Goshen, where they would live for the next four centuries.",
+          "heading": "왜 브엘세바에서 멈추었을까",
+          "body": "브엘세바는 가나안 남쪽 끝, 애굽으로 가는 길목에 있다. 아브라함이 하나님의 이름을 부른 곳이고(21:33), 이삭이 살며 제단을 쌓은 곳이다(26:23-25). 야곱도 에서를 피해 떠날 때 여기서 출발했다(28:10).\n\n야곱에게는 두려워할 이유가 있었다. 할아버지 아브라함은 기근 때 애굽에 갔다가 아내를 잃을 뻔했고(12장), 아버지 이삭은 흉년에 애굽으로 가지 말라는 말씀을 들었다(26:2). 무엇보다 가나안은 하나님이 약속하신 땅이다. 그래서 그는 국경을 넘기 전에 아버지의 하나님께 먼저 나아간다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.45.16-47.12"
+            "GEN.46.1",
+            "GEN.21.33",
+            "GEN.26.2",
+            "GEN.26.23-25",
+            "GEN.28.10"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 46:1-4",
-          "body": "God reassured Jacob about his move to Egypt.",
+          "kind": "message",
+          "heading": "내려가고, 다시 올라오리라",
+          "body": "하나님은 밤의 이상 가운데 그를 두 번 부르시고 네 가지를 약속하신다. 애굽에서 큰 민족을 이루게 하시고, 함께 내려가시며, 다시 데리고 올라오시고, 요셉이 임종을 지키게 하신다는 것이다. 야곱 자신은 죽어서 가나안으로 돌아오고(50:13), 그 자손은 출애굽 때 돌아온다. 한 사람에게 하신 말씀 안에 한 민족의 미래가 함께 담겨 있다. 요셉의 손이 눈을 감겨 준다는 약속은, 아들을 먼저 보냈다고 여겨 온 아버지에게 더없이 따뜻한 위로였을 것이다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.46.1-4"
+            "GEN.46.2-4",
+            "GEN.15.13-16",
+            "GEN.50.13"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 46:2-4",
-          "body": "In a night vision, the Lord repeated his promise to go with Jacob and make his family into a great nation in Egypt. The same God who led the family into Egypt promised to bring them out of Egypt to live once again in the land of Canaan.",
-          "refs": [
-            "GEN.46.2-4"
-          ]
-        },
-        {
-          "kind": "summary",
-          "heading": "Genesis 46:8-27",
-          "body": "This genealogy of *the sons of Jacob* shows that all the tribes *of Israel* went together to the land of Egypt; they would all leave together as well (see the book of Exodus).",
+          "kind": "notes",
+          "heading": "칠십 명은 어떻게 센 수일까",
+          "body": "명단은 어머니별로 묶여 있다. 레아 쪽 33명, 실바 쪽 16명, 라헬 쪽 14명, 빌하 쪽 7명으로 합하면 70명이다. 그런데 26절에는 66명이라는 수도 나온다. 이는 야곱과 함께 길을 떠난 사람만 센 것이다. 이미 애굽에 있던 요셉과 두 아들, 그리고 야곱 자신은 빠졌고, 며느리들도 셈에 넣지 않았다. 이 네 사람을 더하면 70명이 된다.\n\n레아 쪽 33명은 조금 더 따져 볼 만하다. 가나안에서 죽은 엘과 오난을 빼고 디나를 더하면 32명이라, 흔히 야곱을 여기에 넣어 33명으로 본다. 본문이 직접 밝히지는 않지만 이렇게 세면 66과 70이 모두 맞아떨어진다.",
+          "basis": "scholarly",
           "refs": [
             "GEN.46.8-27"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 46:28-34",
-          "body": "Jacob finally saw his son Joseph again; their reunion was overwhelmingly joyful.",
+          "kind": "significance",
+          "heading": "칠십이라는 수의 뜻",
+          "body": "성경에서 칠십은 충만함을 나타내는 수로도 쓰인다. Tyndale 해설은 10장에 나오는 칠십 민족과 연결해, 이 작은 집안을 통해 세상 모든 민족이 복을 받으리라는 약속(12:3)을 떠올린다. 신명기는 칠십 명이 하늘의 별처럼 많아졌다고 회고한다(신 10:22). 한편 사도행전에서 스데반은 일흔다섯 명이라고 말하는데(행 7:14), 이는 구약의 헬라어 번역에 나오는 수와 같다. 요셉의 후손을 더 넣어 센 전승으로 보인다. 누구를 넣느냐에 따라 수는 달라지지만, 적은 무리가 큰 민족이 되었다는 요점은 같다.",
+          "basis": "scholarly",
           "refs": [
-            "GEN.46.28-34"
+            "GEN.46.27",
+            "GEN.12.3",
+            "EXO.1.5",
+            "DEU.10.22",
+            "ACT.7.14"
+          ]
+        },
+        {
+          "kind": "people_places",
+          "heading": "명단에 남은 사람들",
+          "body": "이 목록은 단순한 승객 명부와는 조금 다르다. 죽은 엘과 오난의 이름이 남아 있고, 소년으로 불리던 베냐민에게 벌써 아들이 열이나 있다. 그래서 훗날 지파와 가문의 뿌리가 될 이름을 모아 적은 것으로 보는 이들도 있다. 여자의 이름은 많지 않지만, 상처를 겪은 디나와 아셀의 딸 세라가 기록되어 있다. 여종 실바와 빌하의 자손도 레아와 라헬의 자손과 함께 이스라엘로 꼽힌다. 형제들 사이에 있던 차별과 다툼을 넘어 온 집안이 함께 간다.",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.46.12",
+            "GEN.46.15-25",
+            "GEN.44.20"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "포옹, 그리고 고센에 살 준비",
+          "body": "열일곱 살에 헤어진 아들은 이제 서른아홉이다. 요셉은 수레를 몰고 고센까지 마중 나와 아버지를 안고 오래 운다. 길잡이로 앞서 간 사람이 유다라는 점도 눈에 띈다. 요셉을 팔자고 했던 그가 이제 아버지를 요셉에게 데려온다.\n\n요셉은 곧 현실적인 준비를 한다. 바로가 직업을 물으면 목축하는 사람이라고 밝히라는 것이다. 애굽 사람들이 목축을 꺼렸으므로 그들은 따로 떨어진 고센에 살게 된다. Tyndale 해설은 이 분리 덕분에 이스라엘이 정체성을 잃지 않고 한 민족으로 자랄 수 있었다고 본다. 멸시가 뜻밖의 울타리가 된 셈이다.",
+          "basis": "historical",
+          "refs": [
+            "GEN.46.28-34",
+            "GEN.37.26-27",
+            "GEN.43.32"
           ]
         }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.46.3",
+          "note": "약속의 땅을 떠나는 두려움 앞에서 하나님은 애굽이 큰 민족을 이루는 자리가 되리라고 하신다."
+        },
+        {
+          "ref": "GEN.46.4",
+          "note": "함께 내려가고 다시 데려오시겠다는 약속이다. 야곱의 장례와 출애굽을 모두 내다본다."
+        },
+        {
+          "ref": "GEN.46.30",
+          "note": "평생 슬픔을 안고 산 야곱이 이제는 여한이 없다고 말한다."
+        }
       ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "Seventy Leave the Promised Land",
+      "summary": "Even on the happy road to see his son, Jacob stops at Beersheba to offer sacrifices, because leaving the promised land frightens him. God promises to go with him to Egypt and to bring him back. The long list of names shows the whole household that carries the promise moving together. When God goes along, even a road away from the land is not a road away from the promise.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "Why stop at Beersheba?",
+          "body": "Beersheba lies at the southern edge of Canaan, on the way to Egypt. Abraham called on God's name there (21:33), and Isaac lived there and built an altar (26:23-25). Jacob himself set out from there when he fled from Esau (28:10).\n\nHe had reasons to be afraid. His grandfather Abraham had gone to Egypt in a famine and nearly lost his wife (ch. 12). His father Isaac, in another famine, was told not to go there (26:2). Above all, Canaan was the land God had promised. So before he crosses the border, he turns first to his father's God.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.46.1",
+            "GEN.21.33",
+            "GEN.26.2",
+            "GEN.26.23-25",
+            "GEN.28.10"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "Down, and up again",
+          "body": "In a night vision God calls him twice by name and promises four things: to make his family a great nation in Egypt, to go down with him, to bring him up again, and to have Joseph with him at his death. Jacob himself will return to Canaan only for burial (50:13); his descendants will return in the exodus. A word to one man holds a people's future. And the promise that Joseph's hand would close his eyes must have been a tender comfort to a father who had thought his son was dead.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.46.2-4",
+            "GEN.15.13-16",
+            "GEN.50.13"
+          ]
+        },
+        {
+          "kind": "notes",
+          "heading": "How do you get to seventy?",
+          "body": "The list is grouped by mother: 33 for Leah, 16 for Zilpah, 14 for Rachel and 7 for Bilhah, which makes 70. Yet verse 26 also gives the number 66. That counts only those who made the journey with Jacob. It leaves out Joseph and his two sons, who were already in Egypt, and Jacob himself; the sons' wives are not counted either. Add those four people and the total is 70.\n\nLeah's 33 deserves a closer look. Without Er and Onan, who died in Canaan, and with Dinah added, the names come to 32, so Jacob is commonly counted here to make 33. The text does not say so directly, but counted this way both 66 and 70 work out.",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.46.8-27"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "What seventy means",
+          "body": "In the Bible seventy can also stand for fullness. Tyndale connects it with the seventy nations of chapter 10 and recalls the promise that all peoples would be blessed through this small family (12:3). Deuteronomy looks back on seventy people who became as many as the stars (Deut 10:22). In Acts, Stephen says seventy-five (Acts 7:14), the number found in the Greek translation of the Old Testament, which seems to include more of Joseph's descendants. The figure shifts with who is included, but the point is the same: a handful became a great people.",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.46.27",
+            "GEN.12.3",
+            "EXO.1.5",
+            "DEU.10.22",
+            "ACT.7.14"
+          ]
+        },
+        {
+          "kind": "people_places",
+          "heading": "The people on the list",
+          "body": "This is not quite a passenger list. Er and Onan are named though they are dead, and Benjamin, recently spoken of as a boy, already has ten sons. Some therefore think it gathers the names that would become the roots of later tribes and clans. Few women are named, but Dinah, who had been so badly wronged, is here, and so is Asher's daughter Serah. The descendants of the servants Zilpah and Bilhah are counted as Israel alongside those of Leah and Rachel. Past the old rankings and rivalries, the whole family goes together.",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.46.12",
+            "GEN.46.15-25",
+            "GEN.44.20"
+          ]
+        },
+        {
+          "kind": "culture",
+          "heading": "An embrace, and plans for Goshen",
+          "body": "The son Jacob lost at seventeen is now thirty-nine. Joseph drives his chariot out to Goshen, holds his father and weeps for a long time. It is worth noticing who went ahead to arrange the way: Judah. The man who proposed selling Joseph now brings their father to him.\n\nJoseph then turns to practical matters. If Pharaoh asks their occupation, they are to say that they keep livestock. Because Egyptians looked down on herding, the family would live apart in Goshen. Tyndale suggests that this separation let Israel grow into a people without losing its identity. Contempt became an unexpected fence around them.",
+          "basis": "historical",
+          "refs": [
+            "GEN.46.28-34",
+            "GEN.37.26-27",
+            "GEN.43.32"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.46.3",
+          "note": "As Jacob fears leaving the promised land, God says Egypt is where the family will become a great nation."
+        },
+        {
+          "ref": "GEN.46.4",
+          "note": "God will go down with him and bring him back. The promise looks ahead to both Jacob's burial and the exodus."
+        },
+        {
+          "ref": "GEN.46.30",
+          "note": "After a life weighed down by grief, Jacob says he can now die content."
+        }
+      ],
+      "translatedFrom": "ko"
     }
-  },
-  "book": "GEN",
-  "chapter": 46
+  }
 }

@@ -2,12 +2,21 @@
   "schema": 1,
   "id": "chapter:GEN.6",
   "type": "chapter_overview",
-  "version": 1,
-  "updated": "2026-12-21",
+  "version": 2,
+  "updated": "2026-12-22",
+  "book": "GEN",
+  "chapter": 6,
   "refs": [
     "GEN.6"
   ],
-  "tags": [],
+  "tags": [
+    "sin",
+    "judgment",
+    "grace",
+    "covenant",
+    "flood",
+    "god-s-character"
+  ],
   "relations": [
     {
       "type": "part_of",
@@ -15,82 +24,286 @@
     },
     {
       "type": "related",
-      "target": "chapter:1PE.3"
+      "target": "chapter:JOB.1",
+      "note": {
+        "ko": "하나님의 아들들이라는 같은 표현이 하나님 앞에 모인 하늘의 존재들을 가리킨다.",
+        "en": "The same phrase, sons of God, refers there to heavenly beings gathered before God."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:2PE.2"
+      "target": "chapter:NUM.13",
+      "note": {
+        "ko": "가나안을 정탐한 이들의 보고에 네피림이라는 이름이 다시 나온다.",
+        "en": "The name Nephilim reappears in the report of the spies sent into Canaan."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:JOB.38"
+      "target": "chapter:EXO.2",
+      "note": {
+        "ko": "방주를 뜻하는 드문 히브리어가 아기 모세를 살린 상자에 다시 쓰인다.",
+        "en": "The rare Hebrew word for the ark is used again for the basket that saved the infant Moses."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:1SA.15"
+      "target": "chapter:HEB.11",
+      "note": {
+        "ko": "히브리서는 방주를 지은 노아의 순종을 믿음의 본보기로 든다.",
+        "en": "Hebrews presents Noah's building of the ark as an example of faith."
+      }
     },
     {
       "type": "related",
-      "target": "chapter:EXO.2"
-    },
-    {
-      "type": "related",
-      "target": "chapter:JOB.1"
+      "target": "chapter:MAT.24",
+      "note": {
+        "ko": "예수께서는 홍수 직전의 무심한 일상을 들어 깨어 있으라고 가르치신다.",
+        "en": "Jesus uses the unsuspecting days before the flood to teach watchfulness."
+      }
     }
   ],
   "sources": [
+    {
+      "source": "bible-text",
+      "locator": "GEN.6"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 6:1-2",
+      "supports": "three main readings of the sons of God, with their supports and difficulties; echo of 3:6"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 6:3",
+      "supports": "120 years as lifespan limit or grace period"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 6:4",
+      "supports": "Nephilim possibly fallen ones; judged to be the offspring of the sons of God; Num 13"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 6:5",
+      "supports": "heart as the center of will and thought; pervasiveness of evil"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 6:6",
+      "supports": "God's regret and pain"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 6:9",
+      "supports": "Noah's righteousness does not mean sinlessness"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 6:14",
+      "supports": "ark as a barge for survival; tebah in Exod 2; uncertain wood"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 6:16",
+      "supports": "opening for light and air; no sail or rudder"
+    },
+    {
+      "source": "tyndale-osn",
+      "locator": "Study note Genesis 6:18",
+      "supports": "first explicit mention of covenant, linked to chapter 9"
+    },
     {
       "source": "tyndale-osn",
       "locator": "Study notes, Genesis 6"
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "needs_review",
     "flags": [
-      "source_extract_unreviewed"
-    ]
+      "ai_generated",
+      "needs_fact_check",
+      "disputed_topic"
+    ],
+    "notes": "Disputed: the identity of the sons of God (6:1-4), the Nephilim, and the 120 years; three readings are given without choosing one. General knowledge beyond the supplied notes, to check: (1) the same Hebrew verb lies behind corrupt and destroy in 6:11-13; (2) ark dimensions of roughly 135 x 23 x 14 m, assuming a cubit of about 45 cm; (3) in Hebrew the verb for God's regret in 6:6-7 and the word linked to Noah's name in 5:29 share the root nacham. New tag 'flood' introduced for chapters 6-9."
   },
   "text": {
-    "en": {
-      "origin": "source_extract",
-      "title": "Genesis 6",
-      "summary": "Human wickedness reached a climax, prompting God to send the flood to destroy all living things. A glimmer of hope appears in God’s favor toward Noah (6:8).",
+    "ko": {
+      "origin": "authored",
+      "title": "근심하시는 하나님, 은혜 입은 노아",
+      "summary": "사람의 악이 마음 깊은 곳까지 퍼지고 세상은 폭력으로 가득 찬다. 하나님은 차가운 재판관이 아니라 마음 아파하시는 창조주로 그려진다. 홍수의 결정은 그 아픔에서 나온다. 그러나 노아에게는 은혜가 주어지고, 구원의 배를 만드는 방법과 언약의 약속이 뒤따른다. 심판을 알리는 장에서 이미 구원의 준비가 시작된 것이다.",
       "sections": [
         {
-          "kind": "summary",
-          "heading": "Genesis 6:1-8",
-          "body": "Human wickedness reached a climax, prompting God to send the flood to destroy all living things. A glimmer of hope appears in God’s favor toward Noah ([6:8](ref:GEN.6.8)).",
+          "kind": "context",
+          "heading": "좋다고 하신 세상이 달라지다",
+          "body": "1장에서 하나님은 지으신 것을 보시고 좋다고 하셨다. 6장에서는 다시 보시니 사람의 악이 가득하다. 문제는 몇 가지 잘못된 행동이 아니라, 생각과 의지가 나오는 마음 전체가 기울어졌다는 데 있다. 이어지는 단락은 그 결과를 폭력이라는 말로 요약한다. 가인의 살인과 라멕의 노래가 이제 온 세상의 모습이 되었다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.6.1-8"
+            "GEN.6.5",
+            "GEN.6.11-13",
+            "GEN.1.31"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 6:1-2",
-          "body": "The *sons of God* have generally been understood as fallen angels (cp. the same Hebrew phrase in [Job 1:6](ref:JOB.1.6); [2:1](ref:JOB.2.1); [38:7](ref:JOB.38.7); [Pss 29:1](ref:PSA.29.1); [89:7](ref:PSA.89.7)). This interpretation is prominent in ancient Jewish and Christian literature (e.g., 1 Enoch 6:1–7:6; Justin Martyr, Apology 2.5) and is apparently supported by the New Testament (see [1 Pet 3:18-20](ref:1PE.3.18-20); [2 Pet 2:4](ref:2PE.2.4); [Jude 1:6-7](ref:JUD.1.6-7)). Some interpreters do not believe that God would permit angels to procreate with humans and doubt that the above New Testament texts should be read in this way. Another possibility is that sons of God refers to the righteous descendants of Seth, while the *beautiful women* were female descendants of Cain’s wicked line. This interpretation is in harmony with [Gen 4:17–5:32](ref:GEN.4.17-5.32) but is weakened by the language of [6:1-2](ref:GEN.6.1-2), which seems to refer to the daughters of humanity in general, not the daughters of Cain specifically. Others believe that sons of God refers to tyrannical human kings (possibly demon-possessed) who took Lamech’s polygamy ([4:19](ref:GEN.4.19)) to a new height of wickedness by seizing the daughters of the righteous. Language reminiscent of [3:6](ref:GEN.3.6) (*saw... took*) shows the rebellious nature of this act.",
+          "kind": "notes",
+          "heading": "하나님의 아들들은 누구인가",
+          "body": "1–4절은 창세기에서 가장 풀기 어려운 대목 가운데 하나이며, 해석은 크게 셋으로 나뉜다.\n\n첫째, 타락한 천사로 보는 견해다. 욥기에서 같은 표현이 하늘의 존재를 가리키고, 고대 유대교와 초기 기독교 문헌에 널리 나타난다. 베드로후서 2장 4절과 유다서 6절도 이 이야기를 떠올리게 한다고 보는 이가 많다. 다만 천사가 사람과 자녀를 낳을 수 있느냐는 반론이 있다.\n\n둘째, 셋의 경건한 후손이 가인의 후손과 결혼했다는 견해다. 바로 앞의 두 계보와 잘 이어지지만, 본문이 말하는 여자들은 가인의 딸이 아니라 사람의 딸 전체로 보인다는 약점이 있다.\n\n셋째, 여자들을 마음대로 빼앗은 폭군들로 보는 견해다.\n\n어느 견해에서든 행동의 주체는 하나님의 아들들이며, 딸들을 탓하는 말은 본문에 없다. 보고 취했다는 표현은 3장에서 열매를 보고 딴 장면을 닮았다.",
+          "basis": "scholarly",
           "refs": [
-            "GEN.6.1-2"
+            "GEN.6.1-4",
+            "JOB.1.6",
+            "2PE.2.4",
+            "JUD.1.6",
+            "GEN.3.6"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 6:11-13",
-          "body": "See [6:5-7](ref:GEN.6.5-7).\n*violence* (Hebrew *khamas*): Murder had especially corrupted the line of Cain ([4:8](ref:GEN.4.8), [23-24](ref:GEN.23.1-24.67)).",
+          "kind": "notes",
+          "heading": "네피림과 백이십 년",
+          "body": "네피림은 떨어진 자들이라는 뜻일 수 있으나 확실하지 않다. Tyndale 해설은 문맥상 하나님의 아들들이 낳은 자손이라고 보지만, 본문은 그 무렵 네피림이 있었다고 할 뿐 관계를 또렷이 밝히지 않는다. 민수기에서는 겁에 질린 정탐꾼들이 가나안의 거인들을 같은 이름으로 부른다(민 13:33).\n\n백이십 년도 두 가지로 읽힌다. 사람의 수명을 제한하셨다는 뜻일 수도 있고, 홍수까지 남겨 두신 유예 기간일 수도 있다. 홍수 뒤에도 백이십 세를 훌쩍 넘긴 사람이 많다는 점이 첫째 읽기의 어려움이다.",
+          "basis": "scholarly",
           "refs": [
+            "GEN.6.3-4",
+            "NUM.13.33",
+            "GEN.11.10-26"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "심판하시는 분의 마음",
+          "body": "사람의 마음은 악으로 기울었고, 하나님의 마음은 그 때문에 아프다. 5절과 6절은 이 두 마음을 나란히 놓는다. 하나님이 한탄하셨다는 말은 계산이 틀려 당황하셨다는 뜻이라기보다, 사람의 악을 남의 일처럼 여기지 않으신다는 표현으로 읽힌다. 또 11–13절에서 땅이 썩었다는 말과 하나님이 멸하신다는 말은 히브리어로 같은 뿌리에서 나왔다. 사람들이 이미 망가뜨린 세상을 하나님이 그 결말까지 이르게 하신다는 울림이 있다.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.6.5-7",
             "GEN.6.11-13"
           ]
         },
         {
-          "kind": "summary",
-          "heading": "Genesis 6:19-20",
-          "body": "God’s instructions to Noah repeat the language of creation (*every kind*, cp. [1:24](ref:GEN.1.24)).\n*a male and a female:* These animals would procreate and repopulate the earth after the flood.",
+          "kind": "significance",
+          "heading": "은혜가 먼저 나온다",
+          "body": "노아가 의롭다는 소개는 9절에 있지만, 그가 은혜를 입었다는 말은 그보다 앞선 8절에 있다. 의인이라는 말도 죄가 전혀 없었다는 뜻은 아니다. 9장에서 노아는 술에 취해 쓰러진다. 그의 삶을 설명하는 말은 에녹에게 쓰였던 것과 같은, 하나님과의 동행이다. 18절에는 언약이라는 말이 성경에서 처음 나온다. 그 내용은 홍수가 끝난 뒤 9장에서 자세히 밝혀진다.",
+          "basis": "interpretation",
           "refs": [
-            "GEN.6.19-20"
+            "GEN.6.8-9",
+            "GEN.6.18",
+            "GEN.5.24",
+            "GEN.9.8-17"
+          ]
+        },
+        {
+          "kind": "background",
+          "heading": "돛도 키도 없는 배",
+          "body": "방주는 항해용 배라기보다 물에 떠서 버티도록 만든 긴 상자에 가깝다. 한 규빗을 약 45cm로 잡으면 길이 135m, 너비 23m, 높이 14m쯤 되는 삼층 구조다. 돛이나 키에 대한 말은 없다. 어디로 갈지는 노아가 정할 수 없었다. 개역한글이 잣나무로 옮긴 목재가 정확히 무엇인지는 알 수 없다. 방주를 뜻하는 히브리어 테바는 이곳 말고는 갓난 모세를 나일강에 띄운 상자에만 쓰인다(출 2:3). 두 이야기 모두 역청을 바른 공간이 물에서 생명을 지킨다.",
+          "basis": "historical",
+          "refs": [
+            "GEN.6.14-16",
+            "EXO.2.3"
           ]
         }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.6.6",
+          "note": "성경은 하나님을 사람의 악 앞에서 아파하시는 분으로 소개한다."
+        },
+        {
+          "ref": "GEN.6.8",
+          "note": "어두운 진단 뒤에 놓인 전환점. 노아의 이야기는 은혜에서 시작한다."
+        },
+        {
+          "ref": "GEN.6.22",
+          "note": "노아는 이 장에서 한마디도 하지 않는다. 그의 믿음은 순종으로 드러난다."
+        }
       ]
+    },
+    "en": {
+      "origin": "translated",
+      "title": "A Grieving God and Favored Noah",
+      "summary": "Human evil has reached the depths of the heart, and violence fills the world. God appears not as a cold judge but as a creator in pain, and the decision to send the flood comes out of that grief. Yet Noah receives grace, followed by plans for a vessel of rescue and the promise of a covenant. In the very chapter that announces judgment, salvation is already being prepared.",
+      "sections": [
+        {
+          "kind": "context",
+          "heading": "The good world has changed",
+          "body": "In chapter 1 God looked at what he had made and called it good. In chapter 6 he looks again and finds human evil everywhere. The trouble is not a handful of bad acts; the whole heart, the source of thought and will, has gone wrong. The next paragraph sums up the result in the word violence. Cain's murder and Lamech's song have become the way of the world.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.6.5",
+            "GEN.6.11-13",
+            "GEN.1.31"
+          ]
+        },
+        {
+          "kind": "notes",
+          "heading": "Who were the sons of God?",
+          "body": "Verses 1–4 are among the hardest in Genesis. There are three main readings.\n\nThe first takes them as fallen angels. The same phrase refers to heavenly beings in Job, and this view is widespread in ancient Jewish and early Christian writings. Many think 2 Peter 2:4 and Jude 6 also have this story in mind. Others object that angels could not have children with humans.\n\nThe second sees godly descendants of Seth marrying descendants of Cain. This fits the two genealogies just before, but the text seems to speak of human daughters in general, not of Cain's in particular.\n\nThe third sees tyrants who seized whatever women they wanted.\n\nOn any of these views, it is the sons of God who act, and the text lays no blame on the daughters. The language of seeing and taking recalls the taking of the fruit in chapter 3.",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.6.1-4",
+            "JOB.1.6",
+            "2PE.2.4",
+            "JUD.1.6",
+            "GEN.3.6"
+          ]
+        },
+        {
+          "kind": "notes",
+          "heading": "The Nephilim and the 120 years",
+          "body": "Nephilim may mean fallen ones, but this is not certain. Tyndale infers from the context that they were the children of the sons of God; the text itself says only that they were around at that time and does not spell out the connection. In Numbers, frightened spies use the same name for the giants of Canaan (Num 13:33).\n\nThe 120 years can also be read two ways: as a limit on the human lifespan, or as a period of grace before the flood. The difficulty with the first is that many people after the flood live well beyond 120.",
+          "basis": "scholarly",
+          "refs": [
+            "GEN.6.3-4",
+            "NUM.13.33",
+            "GEN.11.10-26"
+          ]
+        },
+        {
+          "kind": "message",
+          "heading": "The heart of the judge",
+          "body": "The human heart is bent toward evil, and God's heart aches because of it. Verses 5 and 6 set the two side by side. To say that God was sorry suggests less that he had miscalculated than that human evil is never a matter of indifference to him. In verses 11–13, moreover, the words for the earth's corruption and for God's destroying it come from the same Hebrew root. The echo suggests that God is bringing to its conclusion a ruin people had already begun.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.6.5-7",
+            "GEN.6.11-13"
+          ]
+        },
+        {
+          "kind": "significance",
+          "heading": "Grace comes first",
+          "body": "Noah is introduced as righteous in verse 9, but the statement that he found favor comes earlier, in verse 8. Nor does righteous mean sinless; in chapter 9 he will lie drunk in his tent. What sums up his life is the phrase already used of Enoch: he walked with God. In verse 18 the word covenant appears for the first time in the Bible. Its content is spelled out in chapter 9, once the flood is over.",
+          "basis": "interpretation",
+          "refs": [
+            "GEN.6.8-9",
+            "GEN.6.18",
+            "GEN.5.24",
+            "GEN.9.8-17"
+          ]
+        },
+        {
+          "kind": "background",
+          "heading": "A ship with no sail or rudder",
+          "body": "The ark is less a ship for sailing than a long box made to stay afloat. With a cubit of about 45 cm, it would be roughly 135 m long, 23 m wide and 14 m high, with three decks. No sail or rudder is mentioned; Noah could not choose where it went. The exact kind of wood is unknown. The Hebrew word for the ark, tebah, is used elsewhere only for the basket in which the infant Moses was set afloat on the Nile (Exod 2:3). In both stories a space sealed with pitch keeps life safe from the water.",
+          "basis": "historical",
+          "refs": [
+            "GEN.6.14-16",
+            "EXO.2.3"
+          ]
+        }
+      ],
+      "keyVerses": [
+        {
+          "ref": "GEN.6.6",
+          "note": "The Bible presents a God who is pained by human evil."
+        },
+        {
+          "ref": "GEN.6.8",
+          "note": "The turning point after a dark diagnosis. Noah's story starts with grace."
+        },
+        {
+          "ref": "GEN.6.22",
+          "note": "Noah never speaks in this chapter. His faith is seen in obedience."
+        }
+      ],
+      "translatedFrom": "ko"
     }
-  },
-  "book": "GEN",
-  "chapter": 6
+  }
 }
